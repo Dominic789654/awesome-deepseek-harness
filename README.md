@@ -2905,6 +2905,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [flumpfox/dsh-knowledge-base](https://github.com/flumpfox/dsh-knowledge-base) — Local knowledge bases for the DSH agent built from external sources: Confluence Server / Data Center over REST API or HTML export zip, and Jira Server / Data Center over REST API 2 with JQL queries; Obsidian and more sources planned.
 - [vkxkzsp769-cloud/dsh-layered-memory](https://github.com/vkxkzsp769-cloud/dsh-layered-memory) — Layered long-term memory plugin: L0->L3 pyramid, drill-down traceability, self-improvement from failures, and portable export/import.
 - [xyzOvO/dsh-selfnote](https://github.com/xyzOvO/dsh-selfnote) — Self-narrative memory: the model writes notes to itself, kept across sessions and injected back every turn.
+- [geyonder/dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) — Inspired by DeepSeek's official Super Agent, turns DSH into a mobile-friendly command center across all your local projects: triage waiting/unread sessions in one view, route one-line prompts into the right workspace, recall `@Bot` knowledge across repos, and share plain-Markdown `.memory/` with Claude Code, Codex & Cursor.
 
 
 ## Cost & Usage Tracking
