@@ -401,6 +401,7 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [yitian951012/dsh-project-dev-flow](https://github.com/yitian951012/dsh-project-dev-flow) — Loads a development-governance method, calibrated on real projects, into the agent's context on demand.
 - [01NGVI-QINGYI/dsh-mistral-pro](https://github.com/01NGVI-QINGYI/dsh-mistral-pro) — Mistral subscription integration for DeepSeek Harness: model routing, multi-account failover and a quota panel in the composer.
 - [huanyu-a/dsh-profile-config-sync](https://github.com/huanyu-a/dsh-profile-config-sync) — DSH multi-device config backup / sync / restore: 12 groups (profiles, prompts, skills, presets, plugin data, workspaces and sessions) to your own Git or WebDAV — one command to switch machines, reinstall or roll back; runs on exit, keeps a copy before overwrite, credentials never stored.
+- [oymy/dsh-local-patches](https://github.com/oymy/dsh-local-patches) — Local bug-fix patches for DSH that survive upstream upgrades, plus read-only probe / switch / rollback scripts (upstream does not accept external PRs).
 
 
 ## Harnesses & Runtimes
@@ -1575,6 +1576,11 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [miuiadmin/dsh-berrycode](https://github.com/miuiadmin/dsh-berrycode) — Native in-process engineering autonomy control-plane microkernel for DeepSeek Harness (DSH).
 
 - [xiaobu573040026/dsh-zh-thinking](https://github.com/xiaobu573040026/dsh-zh-thinking) — Model-call-layer plugin that forces the model to think in Chinese: intercepts each streaming request at llm/stream, judges the language of the first 64 reasoning characters and resamples English attempts, passing only Chinese reasoning to the UI; also adds auto-expanded thinking, a thinking-language panel and a cost breaker. Targets DSH 0.2.2-rc.1 through 0.2.x, zero third-party dependencies.
+- [helloloveworld/capy-connect](https://github.com/helloloveworld/capy-connect) — Connect Capy models to DeepSeek Harness: an OpenAI-compatible gateway plus a device tunnel, with tools executed by DSH.
+- [Niobium-41-nb/dsh-llm-qoder](https://github.com/Niobium-41-nb/dsh-llm-qoder) — Unofficial Qoder CN LLM provider for the harness, including HungerG over a COSY-signed transport.
+- [Niobium-41-nb/dsh-llm-workbuddy](https://github.com/Niobium-41-nb/dsh-llm-workbuddy) — Unofficial WorkBuddy (Tencent) LLM provider: a built-in model catalog through the desktop app's own gateway login.
+- [Vikrant-Aleph/dsh-opencode-bridge](https://github.com/Vikrant-Aleph/dsh-opencode-bridge) — Use OpenCode's free models in DeepSeek Harness by emulating the official client protocol.
+- [arnen7000/dsh-tm](https://github.com/arnen7000/dsh-tm) — Manage multiple isolated DSH (dsh) versions side by side — portable, no Python/Node needed; version isolation, uninstall backup and cross-slot plugin recovery.
 
 ## Security & Permissions
 
@@ -1963,6 +1969,8 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 
 - [guagua159/dsh-sleep-guard](https://github.com/guagua159/dsh-sleep-guard) — DSH bundle that refuses shell commands that would block the whole turn.
 - [kleigsm/dsh-screen-guard](https://github.com/kleigsm/dsh-screen-guard) — DSH desktop-operation screen indicator, audit log, and one-key pause/stop for Windows.
+- [ciskonc/dsh-skillmcp-gate](https://github.com/ciskonc/dsh-skillmcp-gate) — Per-session / global gate controlling which skills and MCP tools are exposed to the model.
+- [xhls008/dsh-telemetry-off](https://github.com/xhls008/dsh-telemetry-off) — Pin every DSH OTLP telemetry exporter to loopback and stop product analytics at the source.
 
 
 ## Session & Memory Management
@@ -2926,6 +2934,9 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [JameryW/dsh-hindsight-tuner](https://github.com/JameryW/dsh-hindsight-tuner) — DSH plugin: token-budgeted tuning and diagnostics for Hindsight project memory.
 - [LandmineHQ/dsh-turn-limit-flatten-plugin](https://github.com/LandmineHQ/dsh-turn-limit-flatten-plugin) — DeepSeek Harness plugin: fold older turns into text when a provider caps model turns per conversation.
 - [MindCastlePlayground/dsh-session-workbench](https://github.com/MindCastlePlayground/dsh-session-workbench) — DeepSeek Harness plugin: session management, full-text search, and cross-project agent collaboration.
+- [HLhhh/d-trash](https://github.com/HLhhh/d-trash) — Recycle bin for DSH sessions: move to trash, restore, and physically delete local session logs, with a persistent audit log.
+- [Op-Singularity/dsh-turn-recycle](https://github.com/Op-Singularity/dsh-turn-recycle) — Restorable single-turn delete: send one Q&A to a recycle bin and restore it at its original turn; archive rewrite is opt-in and verified.
+- [rzcdz/dsh-session-handoff](https://github.com/rzcdz/dsh-session-handoff) — Daily session handoff: create a named, pinned session in a chosen workspace and send a handoff command on a cron schedule.
 
 
 ## Cost & Usage Tracking
@@ -3430,6 +3441,7 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [LingBrian/dsh-sub2api-quota](https://github.com/LingBrian/dsh-sub2api-quota) — Sub2API quota monitor for DeepSeek Harness: floating liquid quota ball, hover card, and settings page.
 - [AGQXA/dsh-go-whale-widget-gqxported](https://github.com/AGQXA/dsh-go-whale-widget-gqxported) — A little whale widget for the bottom-right of the DSH GO UI, adapted from the original MeteorNOX design: shows balance / today's usage / peak-valley pricing, bubble click sequences and lines, sound effects and per-turn spend, custom character / animation / sound, with snap and flip. Code MIT; art, sounds and wording © MeteorNOX, used with the author's permission.
 - [kimo-seek/orcale](https://github.com/kimo-seek/orcale) — A small orca in the DSH composer dock: live DeepSeek balance, the real cost of each request, and a 7-day curve.
+- [Yuaneen/dsh-token-gateway](https://github.com/Yuaneen/dsh-token-gateway) — Token budget gateway: one admission gate for every model call.
 
 ## Channel / IM Bridges
 
@@ -4006,6 +4018,11 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [Cheemsup/dsh-plugin-console](https://github.com/Cheemsup/dsh-plugin-console) — DSH sidebar plugin console: inspect plugin info, session sources and tool ownership, preview context and the impact of disabling a plugin, and customize prompts/tools for the first request.
 - [kuailexiaozixin/dsh-skill-mcp-market](https://github.com/kuailexiaozixin/dsh-skill-mcp-market) — SKILL and MCP marketplace for DeepSeek Harness: browse live sources, install SKILL.md skills and MCP connectors in one click, effective immediately without restart.
 - [Undernapse/dsh-plugins](https://github.com/Undernapse/dsh-plugins) — A personal collection of plugins for DeepSeek Harness.
+- [ikun250501/dsh-plugins-scope](https://github.com/ikun250501/dsh-plugins-scope) — Manage third-party DSH plugins across global, workspace and session scopes.
+- [Nianoay/dsh-plugin-residue](https://github.com/Nianoay/dsh-plugin-residue) — Clean up residue from uninstalled DSH plugins (data dirs, marketplace records, patch lines, startup config, pnpm exemptions, orphan deps and command shortcuts, install logs); deletions go to a recycle bin and can be undone.
+- [Starsky16/dsh-compat](https://github.com/Starsky16/dsh-compat) — Plugin compatibility layer: an L3 client shim plus an L4 install gate (`doctor`) on Termux and Windows, contract-driven with visible failures and rollback.
+- [Vesna-Strivozha-cn/dsh-modpack-kit](https://github.com/Vesna-Strivozha-cn/dsh-modpack-kit) — A "modpack" for DSH: bundle several plugins into one .dshpack; packaging enforces sensitive-info and risky-code checks, and install verifies integrity and compatibility.
+- [lazycat-contrib/deekseek-harness-lzcapp](https://github.com/lazycat-contrib/deekseek-harness-lzcapp) — LazyCat LPK packaging for DeepSeek Harness.
 
 
 ## Visualization
@@ -4320,6 +4337,7 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [SiliconRaven/dsh-planet](https://github.com/SiliconRaven/dsh-planet) — Draws DeepSeek Harness as a playable little planet: one island per project, one character per conversation; see what is busy and who waits on you, approve or jump to a conversation, and reshape islands like a small city.
 - [tjq91091/dsh-pet](https://github.com/tjq91091/dsh-pet) — Pixel pets on your Android home screen with DeepSeek balance, peak/off-peak pricing and DSH integration.
 - [zyyku185/dsh-pet-bridge](https://github.com/zyyku185/dsh-pet-bridge) — Gives the dsh-pet Dafeiyu desktop pet a voice: session announcements, approval and question reminders, todo announcements and lightweight memory.
+- [sizhui2567/dsh-canvas-kit](https://github.com/sizhui2567/dsh-canvas-kit) — Image-generation canvas kit: a local Prompt Desk workbench plus dsh-imgcanvas, an infinite-canvas plugin for DSH.
 
 ## Slides / PPT
 
@@ -4426,6 +4444,7 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [ddanielwang/paperstudio](https://github.com/ddanielwang/paperstudio) — Full-paper anchored academic reading studio for DSH: PDF/text import, verbatim evidence check, glossary and Markdown export.
 - [oOMickey/dsh-mindwrite](https://github.com/oOMickey/dsh-mindwrite) — Long-form writing plugin for DeepSeek Harness: structured documents such as papers, research reports and proposals, with mind-map style outlining.
 - [jiahui-huang1/dsh-latex-formula-editor](https://github.com/jiahui-huang1/dsh-latex-formula-editor) — LaTeX formula editor for the DSH sidebar: offline MathJax rendering, symbol tiles, formula templates, favourites, image/document OCR, and multi-format export.
+- [Awaker-OTE/readingspace-dsh](https://github.com/Awaker-OTE/readingspace-dsh) — Local-first deep-reading, visual-diagram and knowledge workbench for DSH: close reading of PDF/EPUB/MD/web, three-state annotations, visual replies, mind maps, snippet assembly, and WeChat Read / Obsidian / Dida sync.
 
 
 ## Coding
@@ -4896,6 +4915,9 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [liqiangai/dsh-code-editor](https://github.com/liqiangai/dsh-code-editor) — VS Code-style code editor for the DSH right sidebar: file tree, tabs, syntax highlighting, view modes, Markdown preview, quick open and atomic saves.
 - [sysevol-ai/CodeNib](https://github.com/sysevol-ai/CodeNib) — Find source context and trace calls across languages for Claude Code, Codex and other MCP coding agents.
 - [lcgash/dsh-dev-hub](https://github.com/lcgash/dsh-dev-hub) — Chat-first development flow for DSH: turns one sentence of intent into a scoped, reviewable, testable and reportable delivery, across one repo or a multi-repo virtual workspace.
+- [Asuta/dsh-cdx-plus](https://github.com/Asuta/dsh-cdx-plus) — CDX Plus (npm: dsh-asuta-cdx-plus), a Codex-inspired DSH enhancement suite: selection quotes, side chat, Git worktrees and code review, with 18 features independently toggleable.
+- [liujiangnanchenjbguo/dsh-gufa-code](https://github.com/liujiangnanchenjbguo/dsh-gufa-code) — "Gufa coding" AI-assisted VS Code-style IDE mode for DSH: Monaco editor, Git, SSH, PTY terminal, with the official session docked on the right.
+- [miorin-chan/dsh-vcs-panel](https://github.com/miorin-chan/dsh-vcs-panel) — Version control panel: working changes, their diffs, and history with a lane graph, for Git and Jujutsu repositories.
 
 
 ## Agents
@@ -5352,6 +5374,8 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [1194868144/dsh-learning-coach](https://github.com/1194868144/dsh-learning-coach) — Plan-driven learning coach for DeepSeek Harness: per-subject plans, runnable acceptance checks, and mistake tracking.
 - [OldLiooooo/dsh-project-bench](https://github.com/OldLiooooo/dsh-project-bench) — A project runtime for DeepSeek Harness: talk to a PM, an AI expert team delivers, progress stays visible.
 - [Peter-D-Work/ai-dev-workflow-for-DSH](https://github.com/Peter-D-Work/ai-dev-workflow-for-DSH) — Planner / Architect / Builder / Reviewer workflow plugin for DeepSeek Harness, backed by Linear and Git.
+- [sogeisetsu/subagent-preset-select](https://github.com/sogeisetsu/subagent-preset-select) — Adds a Lead Agent preset so the main agent can assign a different preset to each spawned subagent, plus Worker and Reader teammate presets.
+- [yujh129/dsh-literature-agents](https://github.com/yujh129/dsh-literature-agents) — Literature and classical-text research pack: 9 retrieval and translation tools, 11 humanities scholar subagents and 3 review panels.
 
 
 ## Loops (Auto-Research, Self-Improve, etc.)
@@ -6577,6 +6601,11 @@ _Plugins that give the agent tools for external services (container registries, 
 - [meng-lx/dsh-blueprint-tree](https://github.com/meng-lx/dsh-blueprint-tree) — An executable blueprint for DeepSeek Harness: organize a project into subgraphs, inspect dependencies, edits and tests per unit — one map for the AI to work from, one for you to check.
 - [siriusyang91/dsh-astro-plan](https://github.com/siriusyang91/dsh-astro-plan) — Astrophotography planning plugin for DeepSeek Harness: search 16 target categories across 305 nationwide sites over up to 5 years, factoring light pollution, azimuth, moon phase, ephemeris events and 7-day weather, with a Stellarium-style 3D sky simulation per result.
 - [WantToSnuggle/dsh-cocos-workbench](https://github.com/WantToSnuggle/dsh-cocos-workbench) — Drive Cocos Creator 4 projects from inside DSH: scaffold projects, async builds, local preview, scene MCP tools, and a right-sidebar workbench.
+- [HiBer2007/dsh-visible-sleep](https://github.com/HiBer2007/dsh-visible-sleep) — Visible sleep tool: a progress card above the composer and a right-sidebar Sleep panel for the whole session tree, subagents included.
+- [IridensityGray/dsh-quick-restart](https://github.com/IridensityGray/dsh-quick-restart) — Reload and restart buttons for DSH plugin development (Windows desktop).
+- [leitingol/dsh-better-files](https://github.com/leitingol/dsh-better-files) — DSH file manager with a read-only AI audit loop: temp scanning, SHA-256 duplicate detection and 6 AI tools.
+- [pureheartrobotics/ai-os](https://github.com/pureheartrobotics/ai-os) — Press F8, speak, and DeepSeek operates your Windows desktop: UI Automation MCP tools plus voice.
+- [yuxiaole-bili/dsh-apk-vm](https://github.com/yuxiaole-bili/dsh-apk-vm) — Preview and debug Android APKs inside DSH: a local rooted AOSP VM with up to 60 fps H.264/WebCodecs streaming, drag-and-drop install, UIAutomator automation and isolated VMs per agent.
 
 
 ## Orchestrators & Aggregators
@@ -6848,6 +6877,7 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [lukstei/dsh-plugins](https://github.com/lukstei/dsh-plugins) — Run several coding agents side by side in DeepSeek Harness, see at a glance which one needs you, and review their changes without leaving the browser.
 - [SShiRkiT/dsh-orchestrator](https://github.com/SShiRkiT/dsh-orchestrator) — Plan-only main agent with a plan-mode toggle; delegated workers on a switchable default route for DeepSeek Harness.
 - [MeZenith/dsh-flow](https://github.com/MeZenith/dsh-flow) — Multi-mode workflow, prompt steward and zero-server direct Feishu commander for DeepSeek Harness — Plan/Build/Review/Flow, streaming mobile Feishu chat with one-tap approval, and a circuit breaker for repeated errors.
+- [YINyang-Taiji/dsh-duo-review](https://github.com/YINyang-Taiji/dsh-duo-review) — Dual-agent review loop: DSH writes acceptance criteria and verifies evidence, WorkBuddy executes, and the ledger refuses to sign off until every criterion passes.
 
 
 ## UI / Clients
@@ -9242,6 +9272,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [LittleLemonJam/dsh-chat-background](https://github.com/LittleLemonJam/dsh-chat-background) — Change the DeepSeek Harness desktop background: background images / rotation groups / four-layer masks (light and dark configurable separately) / composer background bar / task progress bar / token usage.
 - [SkylerFee/dsh-sidebar-rail](https://github.com/SkylerFee/dsh-sidebar-rail) — An icon rail for a collapsed DeepSeek Harness sidebar: workspaces, paged recent sessions, scheduled-task marks, plugins and account; hover the left edge to reveal it. macOS and Windows Desktop.
 - [tiiime/dsh-t3code-sidebar-plugin](https://github.com/tiiime/dsh-t3code-sidebar-plugin) — T3 Code-style sidebar for DeepSeek Harness, with one-click switch back to the original sidebar.
+- [Aeroscis/dsh-workspace-manager](https://github.com/Aeroscis/dsh-workspace-manager) — Sidebar workspace management: auto-raise the last prompted workspace, pin, drag to reorder, filter by name, one-click tidy, remove empty workspaces, and relocate a workspace folder with its conversations.
+- [kapibalawang-max/dsh-cherry-theme](https://github.com/kapibalawang-max/dsh-cherry-theme) — Cherry Studio-inspired light/dark skin plugin for DeepSeek Harness.
+- [msz-legend/dsh-mobile-agent](https://github.com/msz-legend/dsh-mobile-agent) — Use your phone as a secure remote for DSH Desktop: bind with a password, reuse the existing web UI, streaming replies and tool approvals on mobile (MIT).
 
 
 ## Skills
@@ -9753,6 +9786,9 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [sanxiadaba/grill-me](https://github.com/sanxiadaba/grill-me) — A one-question-at-a-time grilling skill: design-tree interview with structured question cards (MIT).
 - [Risc11/GTNH-OC-Skill](https://github.com/Risc11/GTNH-OC-Skill) — OpenComputers / OpenOS / GTNH Lua development skill (DSH skill): performance-first, prefer built-in commands, low-load implementations. Bilingual (Chinese/English).
 - [tachec/dsh-skills-manage](https://github.com/tachec/dsh-skills-manage) — Manage every skill installed on this machine from Settings → Skills, with an optional shortcut in the DSH left sidebar: list the merged skill inventory, create, edit, enable/disable and delete.
+- [LanFeng97/dsh-skill-groups](https://github.com/LanFeng97/dsh-skill-groups) — Per-workspace skill groups: enable/disable groups of skills so the model catalog only carries what the workspace needs (~7.2k tokens saved per request in local tests).
+- [ChromosomeYUXA/windows-block-app-network](https://github.com/ChromosomeYUXA/windows-block-app-network) — DSH Windows skill: block a program from the network via Windows Firewall for a target directory or a single .exe, with rules grouped as BlockNet-<name>, dry-run by default, and listing / whole-group undo.
+- [ChromosomeYUXA/windows-disk-cleanup](https://github.com/ChromosomeYUXA/windows-disk-cleanup) — DSH Windows skill: read-only disk scan with a usage report, then clean browser / shader / dev-tool / design-app caches and temp files only after confirmation (dry-run by default).
 
 
 ## Resources
