@@ -2921,6 +2921,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [flumpfox/dsh-knowledge-base](https://github.com/flumpfox/dsh-knowledge-base) — 为 DSH agent 构建本地知识库：支持 Confluence Server / Data Center（REST API 或 HTML 导出包）与 Jira Server / Data Center（REST API 2 + JQL 查询），计划支持 Obsidian 等更多来源。
 - [vkxkzsp769-cloud/dsh-layered-memory](https://github.com/vkxkzsp769-cloud/dsh-layered-memory) — 分层长期记忆插件：L0→L3 金字塔、可下钻溯源、从失败中自我改进，并支持导出/导入迁移。
 - [xyzOvO/dsh-selfnote](https://github.com/xyzOvO/dsh-selfnote) — 自我叙述库：模型写给自己看的话，跨会话保留并每回合注入。
+- [geyonder/dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) —— 受 DeepSeek 官方 Super Agent 启发，把 DSH 变成面向个人多项目的统一总控台（移动端友好）：待拍板与未读会话跨库一屏收拢，一句话直达目标工作区，按需 `@Bot` 跨项目借脑，纯 Markdown `.memory/` 与 Claude Code / Codex / Cursor 通用。
 
 
 ## 成本与用量统计
