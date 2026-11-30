@@ -6677,6 +6677,7 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [raydoomed/dsh-noesia](https://github.com/raydoomed/dsh-noesia) —— DeepSeek Harness 的 Noesia 语音伴侣：Vidu 组件形象 + DeepSeek TTS。
 - [shu-224224/dsh-outbound](https://github.com/shu-224224/dsh-outbound) —— DSH 出站代理插件：模型请求直连，网页抓取跟随代理，支持实时检测 DSH 代理情况。
 - [total-quality/dsh-total-quality](https://github.com/total-quality/dsh-total-quality) —— 全质开源质量平台 · DeepSeek Harness 插件：支持员工与主管协作、现场异常上报、SPC 和企业知识库。
+- [tia-forge/dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) —— 西门子 TIA Portal 的 DSH 插件：TIA 文档检索、梯形图生成与渲染、云端 PLC 仿真；本机装了 TiaLink 网关时可经 Openness 读写 V17–V21 工程块。
 
 
 ## 编排器与聚合器
