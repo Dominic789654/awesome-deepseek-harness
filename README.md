@@ -6669,6 +6669,7 @@ _Plugins that give the agent tools for external services (container registries, 
 - [raydoomed/dsh-noesia](https://github.com/raydoomed/dsh-noesia) — Noesia voice companion for DeepSeek Harness: Vidu component avatar plus DeepSeek TTS.
 - [shu-224224/dsh-outbound](https://github.com/shu-224224/dsh-outbound) — DSH outbound proxy plugin: model requests connect directly, web scraping follows the proxy, with live detection of the DSH proxy status.
 - [total-quality/dsh-total-quality](https://github.com/total-quality/dsh-total-quality) — Total Quality open-source quality platform · DSH plugin: staff–supervisor collaboration, on-site abnormality reporting, SPC and an enterprise knowledge base.
+- [tia-forge/dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) — DSH plugin for Siemens TIA Portal: documentation search, ladder-logic generation and rendering, and cloud PLC simulation; with the local TiaLink gateway it reads and writes V17-V21 project blocks over Openness.
 
 
 ## Orchestrators & Aggregators
