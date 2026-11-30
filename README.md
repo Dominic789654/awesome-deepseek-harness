@@ -6620,8 +6620,7 @@ _Plugins that give the agent tools for external services (container registries, 
 - [codel6i/dsh-weread-shelf](https://github.com/codel6i/dsh-weread-shelf) — WeRead bookshelf plugin for DSH: a Vue 3 + Element Plus shelf with reading progress, notes and a shelf assistant.
 - [jaminliu89/rekit](https://github.com/jaminliu89/rekit) — Reverse-engineering chain one-click deployer: installs REA + Craft Anything + REAP into 9 AI agents, including a DSH plugin.
 - [Kairos0922/dsh-langfuse-otel](https://github.com/Kairos0922/dsh-langfuse-otel) — Langfuse-compliant OpenTelemetry traces for DSH: one trace per turn with sessions, users, latency and token usage; configured on the Plugins page.
-- [mrzturn/dsh-switchman](https://github.com/mrzturn/dsh-switchman) — dsh-switchman — a plugin for DeepSeek Harness.
-- [woniuzfb/voice-edge](https://github.com/woniuzfb/voice-edge) — Gemini macOS task ⇄ free OpenAI API relay / mirror inside DeepSeek Harness ✦ Microsoft 365 Copilot.
+- [mrzturn/dsh-switchman](https://github.com/mrzturn/dsh-switchman) — Context dispatch plugin for DSH: automatic context trimming, a token watermark that hands over at a ceiling, intent-based model routing, six model pools and tiered verification.
 
 
 ## Orchestrators & Aggregators

@@ -6628,8 +6628,7 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [codel6i/dsh-weread-shelf](https://github.com/codel6i/dsh-weread-shelf) —— 微信读书书架 DSH 插件：Vue 3 + Element Plus 书架，带阅读进度、笔记与书架助手。
 - [jaminliu89/rekit](https://github.com/jaminliu89/rekit) —— 溯链 · 逆向工程链路一键部署器：把 REA + Craft Anything + REAP 装进 9 个 AI Agent，含 DSH 插件。
 - [Kairos0922/dsh-langfuse-otel](https://github.com/Kairos0922/dsh-langfuse-otel) —— 面向 DSH 的符合 Langfuse 规范的 OpenTelemetry 链路：每轮一条 trace，含会话、用户、时延与 token 用量；在插件页配置。
-- [mrzturn/dsh-switchman](https://github.com/mrzturn/dsh-switchman) —— dsh-switchman——一个 DeepSeek Harness 插件。
-- [woniuzfb/voice-edge](https://github.com/woniuzfb/voice-edge) —— Gemini macOS 任务 ⇄ DeepSeek Harness 中的免费 OpenAI API 中转/镜像 ✦ Microsoft 365 Copilot。
+- [mrzturn/dsh-switchman](https://github.com/mrzturn/dsh-switchman) —— DSH 上下文调度插件：自动上下文裁剪、到达上限时自动交接的 token 水位线、按意图路由模型、六个模型池与分级校验。
 
 
 ## 编排器与聚合器
