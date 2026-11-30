@@ -9362,6 +9362,7 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [TindalosKorone/dsh-retirement-clock](https://github.com/TindalosKorone/dsh-retirement-clock) — DSH retirement countdown with pension and mortgage estimates.
 - [uitTe/dsh-sidebar-restore](https://github.com/uitTe/dsh-sidebar-restore) — Restores the collapsed sidebar as a 56px icon rail in DeepSeek Harness for Windows — hover workspace flyout, customizable sidebar colors, transparency and icon visibility, plus a minimal-rail mode.
 - [ZYL-star-source/dsh-grill-deck](https://github.com/ZYL-star-source/dsh-grill-deck) — A grilling mode for DeepSeek Harness: answer on a card instead of typing — bundles the grilling, grill-me and grill-with-docs skills behind a selector built on native option cards.
+- [bekov001/dsh-android](https://github.com/bekov001/dsh-android) — DSH for Android: native Android messenger client for DeepSeek Harness (Kotlin + Jetpack Compose, no WebView, 2.5 MB APK, MIT). Pin sessions as named chats, live streaming over WebSocket mux, Keystore-encrypted pairing, built-in demo mode (pairs via `@linxin666/dsh-remote-web-ui`; approval cards not yet implemented).
 
 
 ## Skills

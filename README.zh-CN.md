@@ -9360,6 +9360,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [TindalosKorone/dsh-retirement-clock](https://github.com/TindalosKorone/dsh-retirement-clock) —— DSH 退休倒计时、养老金与房贷估算插件。
 - [uitTe/dsh-sidebar-restore](https://github.com/uitTe/dsh-sidebar-restore) —— 为 DeepSeek Harness 的 Windows 桌面端把收起后消失的侧边栏还原为 56px 图标轨道：悬停浮出工作区卡片，可在设置页自定义侧边栏颜色、透明度与图标显隐，并支持极简轨道模式。
 - [ZYL-star-source/dsh-grill-deck](https://github.com/ZYL-star-source/dsh-grill-deck) —— DeepSeek Harness 的拷问模式：点卡片作答而不是打字——把 grilling、grill-me、grill-with-docs 三个 skill 包在基于原生选项卡的选题器后面。
+- [bekov001/dsh-android](https://github.com/bekov001/dsh-android) —— DSH for Android：纯原生 Android 远程聊天客户端（Kotlin + Jetpack Compose，无 WebView，2.5 MB APK，MIT），可将常用会话置顶为命名聊天窗口，支持实时流式、Android Keystore 加密配对与内置 Demo 模式（经 `@linxin666/dsh-remote-web-ui` 配对，审批卡片暂未实现）。
 
 ## Skill
 
