@@ -5514,7 +5514,7 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [Eason-22/dsh-goal-contract](https://github.com/Eason-22/dsh-goal-contract) —— 在你离开时守住 AI 智能体的目标：不能悄悄改目标，里程碑完成必须有真实命令退出码，遇到重复失败、死循环或文字复读就停下，而不是空转一整夜。
 - [xiaobu573040026/dsh-autonomy](https://github.com/xiaobu573040026/dsh-autonomy) — DSH 自我治理插件：侧边栏「智囊」控制台、验证分级闸门、锚点记忆网络与工具自发现。
 - [yongzhangwhu/dsh-autoharness](https://github.com/yongzhangwhu/dsh-autoharness) —— DSH 的自主、可验证任务执行：计划 → 执行 → 验证 → 反思，带实时面板。
-- [Equinox-ando/dsh-autoloop](https://github.com/Equinox-ando/dsh-autoloop) —— 需求→证据门禁驱动的自主闭环交付插件：G0–G11 机器判定 + 34 文件骨架模板 + 零依赖 CLI。
+- [Equinox-ando/dsh-autoloop](https://github.com/Equinox-ando/dsh-autoloop) —— 需求→证据门禁驱动的自主闭环交付插件：G0–G11 机器判定 + 项目骨架模板 + 零依赖 CLI。
 
 ## MCP Server
 
@@ -9349,14 +9349,14 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [CryingCamel/Ascii-Shark](https://github.com/CryingCamel/Ascii-Shark) —— 全窗口 ASCII 海洋与可定制的鲨鱼群，支持 Google Antigravity、DeepSeek Harness（DSH）与 Codex Desktop。
 - [DuneLemming/dsh-fish-bridge](https://github.com/DuneLemming/dsh-fish-bridge) —— 同一条鱼，同一段会话：为 dsh-fish 提供原文对话桥与 Windows 桌面入口。
 - [Firefly26710Lover/dsh-firefly-pet](https://github.com/Firefly26710Lover/dsh-firefly-pet) —— 流萤桌宠：透明置顶的 DSH 桌面伴侣，能聊天、会碎碎念、播报任务进度。
-- [forkgo430/dsh-gui-forkgo](https://github.com/forkgo430/dsh-gui-forkgo) —— DSH 的图形层 —— 让 AI 直接操控整台 Windows 机器：看屏幕、点击、输入、快捷键、窗口与进程、文件、注册表、命令、剪贴板、虚拟桌面、独立子会话。8 个工具 + 一份教 AI 按顺序使用它们的技能 · Windows only。
+- [forkgo430/dsh-gui-forkgo](https://github.com/forkgo430/dsh-gui-forkgo) —— DSH 的图形层 —— 让 AI 直接操控整台 Windows 机器：看屏幕、点击、输入、快捷键、窗口与进程、文件、注册表、命令、剪贴板、虚拟桌面、独立子会话。一整套工具 + 一份教 AI 按顺序使用它们的技能 · Windows only。
 - [hesixian/dsh-workspace-order](https://github.com/hesixian/dsh-workspace-order) —— DSH Web 侧栏的工作区排序管理器：拖拽排序、置顶区、重名目录加父目录前缀、项目族配色，顺序写回 Host registry。
 - [HiZhaoQun/deepseek-harness-canvas](https://github.com/HiZhaoQun/deepseek-harness-canvas) —— DeepSeek Harness 的无限会话画布插件：每一轮对话都变成一张相连的卡片。
 - [hseons/dsh-cmdk](https://github.com/hseons/dsh-cmdk) —— DeepSeek Harness 的 ⌘K 命令面板：会话与全文搜索、跳到具体消息、查询模式，以及供插件扩展的 provider API。
 - [Lightfrom/dsh-restart-button](https://github.com/Lightfrom/dsh-restart-button) —— DeepSeek Harness 一键重启：侧边栏按钮，重启应用并在新实例响应后自动刷新页面。
 - [NoCandles/dsh-stock-bar](https://github.com/NoCandles/dsh-stock-bar) —— DeepSeek Harness 插件：窗口顶部常驻股票行情条——自选与持仓盈亏、K 线/分时、五档盘口、成交流水、价格预警、AI 复盘（可追问/定时跟踪）；装了 dsh-better-sidebar 时还可作为右侧栏「股票」页打开。
 - [sadaseww/dsh-lite-kanban](https://github.com/sadaseww/dsh-lite-kanban) —— 需求任务看板：DSH Web GUI 的轻量「需求→会话→任务卡」看板插件。
-- [say007go/dsh-palette](https://github.com/say007go/dsh-palette) —— DSH 配色插件：55 款精选主题（31 深色 + 24 浅色），覆盖经典、暖色、冷色、极简、高对比与复古风格。
+- [say007go/dsh-palette](https://github.com/say007go/dsh-palette) —— DSH 配色插件：精选深浅两套配色，覆盖经典、暖色、冷色、极简、高对比与复古风格。
 - [TindalosKorone/dsh-retirement-clock](https://github.com/TindalosKorone/dsh-retirement-clock) —— DSH 退休倒计时、养老金与房贷估算插件。
 - [uitTe/dsh-sidebar-restore](https://github.com/uitTe/dsh-sidebar-restore) —— 为 DeepSeek Harness 的 Windows 桌面端把收起后消失的侧边栏还原为 56px 图标轨道：悬停浮出工作区卡片，可在设置页自定义侧边栏颜色、透明度与图标显隐，并支持极简轨道模式。
 - [ZYL-star-source/dsh-grill-deck](https://github.com/ZYL-star-source/dsh-grill-deck) —— DeepSeek Harness 的拷问模式：点卡片作答而不是打字——把 grilling、grill-me、grill-with-docs 三个 skill 包在基于原生选项卡的选题器后面。
