@@ -4539,6 +4539,8 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [PretttyC/dsh-session-share](https://github.com/PretttyC/dsh-session-share) —— 把当前 DSH 会话分享为 Markdown、单文件 HTML 页面，或一张长图 PNG。
 - [Roland0511/dsh-marktext](https://github.com/Roland0511/dsh-marktext) —— MarkText（muya 引擎）所见即所得 Markdown 编辑器，接入 DeepSeek Harness 右侧栏。
 - [zlk555/abies-tmjx](https://github.com/zlk555/abies-tmjx) —— DSH 插件与可选模式：给它一份题目，它会解答并写出含答案表、逐题解析、知识点与易错点的 Word 文档，输出文件名形如 <原名>解析.docx。
+- [PerryLink/dsh-docx-redline](https://github.com/PerryLink/dsh-docx-redline) —— DOCX 结构检查、字节级往返与受限的精确 run 文本替换（2026-10-31 冻结）。
+- [PerryLink/dsh-gongwen-flow-check](https://github.com/PerryLink/dsh-gongwen-flow-check) —— 依据党政机关公文处理工作条例核对公文流转记录：只提示差异，不作定性结论。
 
 
 ## 写代码
@@ -5482,6 +5484,7 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [LuckyZ10/pantheon](https://github.com/LuckyZ10/pantheon) —— 用一张 agent 网络来构建软件 —— 一个开源的 DeepSeek Harness 插件，让不懂代码的人也能造出自己的软件。
 - [ZhangjiaxinGZS/dsh-role-team](https://github.com/ZhangjiaxinGZS/dsh-role-team) —— DeepSeek Harness 插件：对话式 AI 角色养成、共享长期记忆、严格的分团队会话隔离，以及多栏团队协作。
 - [gufch3/dsh-multi-agent](https://github.com/gufch3/dsh-multi-agent) —— 在 DeepSeek Harness 中运行 Antigravity 与 Codex，支持 SSH 远程工作空间、跨引擎子代理以及只读 /btw 线程。
+- [suifei/dsh-ai-team](https://github.com/suifei/dsh-ai-team) —— 文渊阁——把工作交给一支 AI 团队：有 owner 的任务、独立验收与 append-only 账本，并与 DSH 原生模型目录联动。
 
 
 ## 循环（自动研究 / 自我改进等）
@@ -6769,6 +6772,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [shuzitansuo/dsh-todolist-shuzitansuo](https://github.com/shuzitansuo/dsh-todolist-shuzitansuo) —— 一个简单的 DSH 待办清单插件。
 - [susirsusir/dsh-mobile-mirror](https://github.com/susirsusir/dsh-mobile-mirror) —— 在 DSH 内镜像并操控 Android 手机：H.264 画面流、UI 树工具与输入租约。
 - [xianmua/dsh-browser-relay](https://github.com/xianmua/dsh-browser-relay) —— DSH 与浏览器扩展之间的通信桥：让 DSH 会话通过 WebExtension 中继直接驱动浏览器自动化（browser_* 工具）。
+- [HKSJZXP/dsh-inkstone](https://github.com/HKSJZXP/dsh-inkstone) —— 把书生·端砚（Intern InkStone）接进 DSH：粘贴 API Key 自动校验并生成模型提供商。
+- [M0Yun/dsh-computer-control](https://github.com/M0Yun/dsh-computer-control) —— DSH 电脑控制插件，两种可切换状态：动手操作（点得准、看得见、验得出来）与观看学习。
+- [PerryLink/dsh-freight-audit](https://github.com/PerryLink/dsh-freight-audit) —— 运费费率卡版本管理、承运商账单稽核、追回汇总与差异导出（2026-10-31 冻结）。
+- [PerryLink/dsh-ghg](https://github.com/PerryLink/dsh-ghg) —— 用电活动数据入库、基于区位的 GHG 计算、逐行校验、工作底稿与部分 ESRS 包（2026-10-31 冻结）。
+- [PerryLink/dsh-hs-candidate](https://github.com/PerryLink/dsh-hs-candidate) —— HS 前三大候选、12 要素完整性、RVC 校验与税则版本闸门（2026-10-31 冻结）。
+- [ste1lifex/PROTORIG-ES](https://github.com/ste1lifex/PROTORIG-ES) —— 自制 480×480 圆屏智能手表，同时是 DSH 可编程外设：固件、插件与表壳设计。
+- [XLNC-L/dsh-connect-madao](https://github.com/XLNC-L/dsh-connect-madao) —— 把华为云码道（CodeArts Agent）的模型接入 DSH：11 个模型、图片、工具调用、思考强度与每日签到。
 
 
 ## 编排器与聚合器
@@ -7065,6 +7075,8 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [keli-wen/cospan](https://github.com/keli-wen/cospan) —— 跨编码 Agent 的统一编排：用一个异步委派协议连接 Antigravity、Codex、Claude Code 与 DeepSeek Harness。
 - [renjiegod/godbot](https://github.com/renjiegod/godbot) —— 把 Claude Code、Codex、Antigravity 与 DSH 编成一支队伍：委派任务、审阅结果、接管原生 Agent 会话。
 - [yhuan416/dsh-opencode-client](https://github.com/yhuan416/dsh-opencode-client) —— 作为 DSH 插件的 OpenCode 跨服务器观测台与原生子代理后端。
+- [abbaababa/dsh-workplan](https://github.com/abbaababa/dsh-workplan) —— 面向 DSH 的计划优先多 Agent 编排：先出计划再派活、进度可看、90%+ KV-cache 复用省 Token、防跑偏锚点，以及卡住后自动打捞并唤醒。
+- [AleixRocal/dsh-subagent-routing](https://github.com/AleixRocal/dsh-subagent-routing) —— DSH 子代理路由表：按任务类型（flash / strong / premium）选模型，并提供给 skill、命令与 subagent_route 工具使用。
 
 
 ## UI / 客户端
@@ -9480,6 +9492,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [xiaojiuop/dsh-wallpaper-studio](https://github.com/xiaojiuop/dsh-wallpaper-studio) —— 把图片、视频或内置渐变铺成 DSH 整个界面的背景，并可调主题色与面板透明度。
 - [YaoZhang0224/dsh-slash-menu](https://github.com/YaoZhang0224/dsh-slash-menu) —— DSH 斜杠命令菜单：输入框工具栏上的 / 按钮，列出全部八个官方斜杠命令，带二级子选项面板与实时技能目录。
 - [yincongcyincong/VA](https://github.com/yincongcyincong/VA) —— 开源桌面 3D 角色（macOS / Windows）：绑定 Codex、Claude Code 或 DSH 会话，用麦克风发消息，角色在桌面显示字幕并朗读回复；支持导入模型、复刻音色与自定义动作。
+- [APFSDS-Dog/dsh-limbs](https://github.com/APFSDS-Dog/dsh-limbs) —— DSH 模型选择器插件：搜索、键盘导航、按提供商分组与实时状态指示。
+- [Hanerson/dsh-promptor](https://github.com/Hanerson/dsh-promptor) —— DSH Web GUI 的提示词改写：一键把输入框草稿变成精确提示词，采用前逐处展示改动。
+- [IQzhan/dsh-rebooter](https://github.com/IQzhan/dsh-rebooter) —— 轻量 DSH 桌面外壳：默认页面在独立窗口中打开、不依赖浏览器；面板可开启、关闭、重启、更新服务，关掉窗口不会停服。
 
 ## Skill
 
