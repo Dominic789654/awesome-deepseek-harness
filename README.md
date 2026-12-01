@@ -4526,6 +4526,8 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [PretttyC/dsh-session-share](https://github.com/PretttyC/dsh-session-share) — Share the current DSH session as Markdown, a single-file HTML page, or a PNG long image.
 - [Roland0511/dsh-marktext](https://github.com/Roland0511/dsh-marktext) — MarkText (muya) WYSIWYG Markdown editor for the DeepSeek Harness right sidebar.
 - [zlk555/abies-tmjx](https://github.com/zlk555/abies-tmjx) — DSH plugin and selectable mode: feed it a question sheet and it solves the questions, then writes a Word document with the answer table, per-question explanations, knowledge points and common mistakes.
+- [PerryLink/dsh-docx-redline](https://github.com/PerryLink/dsh-docx-redline) — DOCX structure inspection, byte-exact roundtrip and limited exact-run text replace (frozen 2026-10-31).
+- [PerryLink/dsh-gongwen-flow-check](https://github.com/PerryLink/dsh-gongwen-flow-check) — Official-document circulation check for DSH following the Party and government document-handling regulation: it only reports differences and never issues a verdict.
 
 
 ## Coding
@@ -5471,6 +5473,7 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [LuckyZ10/pantheon](https://github.com/LuckyZ10/pantheon) — Build software out of a web of agents — an open-source DeepSeek Harness plugin, letting people who cannot code build their own software.
 - [ZhangjiaxinGZS/dsh-role-team](https://github.com/ZhangjiaxinGZS/dsh-role-team) — DeepSeek Harness plugin for conversational AI role cultivation, shared long-term memory, strict per-team session isolation, and multi-column team collaboration.
 - [gufch3/dsh-multi-agent](https://github.com/gufch3/dsh-multi-agent) — Run Antigravity and Codex inside DeepSeek Harness with SSH remote workspaces, cross-engine subagents and read-only /btw threads.
+- [suifei/dsh-ai-team](https://github.com/suifei/dsh-ai-team) — Wen Yuan Ge — hand work to an AI team: owned tasks, independent acceptance and an append-only ledger, wired into the native DSH model catalog.
 
 
 ## Loops (Auto-Research, Self-Improve, etc.)
@@ -6761,6 +6764,13 @@ _Plugins that give the agent tools for external services (container registries, 
 - [shuzitansuo/dsh-todolist-shuzitansuo](https://github.com/shuzitansuo/dsh-todolist-shuzitansuo) — A simple todo-list plugin for DSH.
 - [susirsusir/dsh-mobile-mirror](https://github.com/susirsusir/dsh-mobile-mirror) — Mirror and drive an Android phone from inside DSH: H.264 stream, UI-tree tools and an input lease.
 - [xianmua/dsh-browser-relay](https://github.com/xianmua/dsh-browser-relay) — Bridge between DSH and a browser extension: let DSH sessions drive browser automation through a WebExtension relay (browser_* tools).
+- [HKSJZXP/dsh-inkstone](https://github.com/HKSJZXP/dsh-inkstone) — Connects Intern InkStone (书生·端砚) to DSH: paste an API key, it validates it and generates the model provider.
+- [M0Yun/dsh-computer-control](https://github.com/M0Yun/dsh-computer-control) — Computer control for DSH with two switchable modes: act on the screen (click precisely, see it, verify the result) and watch-and-learn.
+- [PerryLink/dsh-freight-audit](https://github.com/PerryLink/dsh-freight-audit) — Freight ratecard versioning, carrier bill audit, recovery summary and variance export (frozen 2026-10-31).
+- [PerryLink/dsh-ghg](https://github.com/PerryLink/dsh-ghg) — Electricity activity ingest, location-based GHG calculation, row verification, workpaper and a partial ESRS pack (frozen 2026-10-31).
+- [PerryLink/dsh-hs-candidate](https://github.com/PerryLink/dsh-hs-candidate) — HS Top-3 candidates, 12-element completeness, RVC check and a tariff version gate (frozen 2026-10-31).
+- [ste1lifex/PROTORIG-ES](https://github.com/ste1lifex/PROTORIG-ES) — A self-made 480×480 round-screen smartwatch that doubles as a DSH programmable peripheral: firmware, plugin and watch-case design.
+- [XLNC-L/dsh-connect-madao](https://github.com/XLNC-L/dsh-connect-madao) — Connects Huawei Cloud CodeArts Agent (码道) models to DSH: 11 models, images, tool calls, thinking effort and a daily check-in.
 
 
 ## Orchestrators & Aggregators
@@ -7040,6 +7050,8 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [keli-wen/cospan](https://github.com/keli-wen/cospan) — Unified orchestration across coding agents: connect Antigravity, Codex, Claude Code and DeepSeek Harness through one async delegation protocol.
 - [renjiegod/godbot](https://github.com/renjiegod/godbot) — Run Claude Code, Codex, Antigravity and DSH as one team: delegate tasks, review results and take over native agent sessions.
 - [yhuan416/dsh-opencode-client](https://github.com/yhuan416/dsh-opencode-client) — Cross-server observation console and native subagent backend for OpenCode, packaged as a DSH plugin.
+- [abbaababa/dsh-workplan](https://github.com/abbaababa/dsh-workplan) — Plan-first multi-agent orchestration for DSH: a plan before dispatch, visible progress, prefix-shared KV-cache reuse, an anti-drift anchor, and auto-salvage with wake-up when a run stalls.
+- [AleixRocal/dsh-subagent-routing](https://github.com/AleixRocal/dsh-subagent-routing) — Routing table for DSH subagents: pick the model per task kind (flash / strong / premium) and serve it to the skill, the command and the subagent_route tool.
 
 
 ## UI / Clients
@@ -9482,6 +9494,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [xiaojiuop/dsh-wallpaper-studio](https://github.com/xiaojiuop/dsh-wallpaper-studio) — Fill the entire DSH interface with an image, video or built-in gradient, with adjustable theme colour and panel opacity.
 - [YaoZhang0224/dsh-slash-menu](https://github.com/YaoZhang0224/dsh-slash-menu) — Slash-command menu for DSH: a / button in the composer toolbar listing all eight official slash commands with second-level sub-option panels and a live skill catalogue.
 - [yincongcyincong/VA](https://github.com/yincongcyincong/VA) — Open-source desktop 3D avatar for macOS and Windows: bind Codex, Claude Code or DSH sessions, talk through the mic, and let the character show subtitles and speak replies (importable models, cloned voices, custom actions).
+- [APFSDS-Dog/dsh-limbs](https://github.com/APFSDS-Dog/dsh-limbs) — Model picker for DSH with search, keyboard navigation, provider grouping and live status indicators.
+- [Hanerson/dsh-promptor](https://github.com/Hanerson/dsh-promptor) — Prompt rewriting for the DSH Web GUI: one click turns a composer draft into a precise prompt, with every change shown before you adopt it.
+- [IQzhan/dsh-rebooter](https://github.com/IQzhan/dsh-rebooter) — Lightweight desktop shell for DSH: the web UI opens in its own window without a browser, and a panel starts, stops, restarts and updates the service; closing a window does not stop it.
 
 
 ## Skills
