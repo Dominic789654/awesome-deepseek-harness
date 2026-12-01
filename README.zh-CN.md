@@ -7075,7 +7075,7 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [keli-wen/cospan](https://github.com/keli-wen/cospan) —— 跨编码 Agent 的统一编排：用一个异步委派协议连接 Antigravity、Codex、Claude Code 与 DeepSeek Harness。
 - [renjiegod/godbot](https://github.com/renjiegod/godbot) —— 把 Claude Code、Codex、Antigravity 与 DSH 编成一支队伍：委派任务、审阅结果、接管原生 Agent 会话。
 - [yhuan416/dsh-opencode-client](https://github.com/yhuan416/dsh-opencode-client) —— 作为 DSH 插件的 OpenCode 跨服务器观测台与原生子代理后端。
-- [abbaababa/dsh-workplan](https://github.com/abbaababa/dsh-workplan) —— 面向 DSH 的计划优先多 Agent 编排：先出计划再派活、进度可看、90%+ KV-cache 复用省 Token、防跑偏锚点，以及卡住后自动打捞并唤醒。
+- [abbaababa/dsh-workplan](https://github.com/abbaababa/dsh-workplan) —— 面向 DSH 的计划优先多 Agent 编排：先出计划再派活、进度可看、跨子任务共享前缀复用 KV-cache 省 Token、防跑偏锚点，以及卡住后自动打捞并唤醒。
 - [AleixRocal/dsh-subagent-routing](https://github.com/AleixRocal/dsh-subagent-routing) —— DSH 子代理路由表：按任务类型（flash / strong / premium）选模型，并提供给 skill、命令与 subagent_route 工具使用。
 
 

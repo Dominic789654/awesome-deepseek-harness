@@ -7050,7 +7050,7 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [keli-wen/cospan](https://github.com/keli-wen/cospan) — Unified orchestration across coding agents: connect Antigravity, Codex, Claude Code and DeepSeek Harness through one async delegation protocol.
 - [renjiegod/godbot](https://github.com/renjiegod/godbot) — Run Claude Code, Codex, Antigravity and DSH as one team: delegate tasks, review results and take over native agent sessions.
 - [yhuan416/dsh-opencode-client](https://github.com/yhuan416/dsh-opencode-client) — Cross-server observation console and native subagent backend for OpenCode, packaged as a DSH plugin.
-- [abbaababa/dsh-workplan](https://github.com/abbaababa/dsh-workplan) — Plan-first multi-agent orchestration for DSH: a plan before dispatch, visible progress, 90%+ KV-cache token reuse, an anti-drift anchor, and auto-salvage with wake-up when a run stalls.
+- [abbaababa/dsh-workplan](https://github.com/abbaababa/dsh-workplan) — Plan-first multi-agent orchestration for DSH: a plan before dispatch, visible progress, prefix-shared KV-cache reuse, an anti-drift anchor, and auto-salvage with wake-up when a run stalls.
 - [AleixRocal/dsh-subagent-routing](https://github.com/AleixRocal/dsh-subagent-routing) — Routing table for DSH subagents: pick the model per task kind (flash / strong / premium) and serve it to the skill, the command and the subagent_route tool.
 
 
