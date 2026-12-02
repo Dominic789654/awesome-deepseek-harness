@@ -6873,7 +6873,7 @@ _Plugins that give the agent tools for external services (container registries, 
 - [todrinkcho/dsh-http](https://github.com/todrinkcho/dsh-http) — An http_request tool for DSH agents: structured method, headers and body so Chinese text and JSON bypass shell quoting, with a preview limit and optional save-to-file.
 - [ViCrack/dsh-effort-on-switch](https://github.com/ViCrack/dsh-effort-on-switch) — When switching models in DSH, automatically selects the highest thinking level the model supports and remembers the manual level per provider and model.
 - [xiaomanla2026/dsh-xiaoman-sing](https://github.com/xiaomanla2026/dsh-xiaoman-sing) — Learn to sing inside DSH: request a song in one line, Bilibili or local audio to separation to voice conversion into your timbre to mixdown; sets up the GPU environment (NVIDIA CUDA / AMD ROCm) and trains DDSP-SVC voices in the plugin.
-- [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — Styled motion video creation in DeepSeek Harness with a director preset and 9 tools: platform styles from lovideo.ai, local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline or cloud TTS/music, style distillation, and MP4/Jianying export.
+- [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — Styled motion video creation in DeepSeek Harness with a director preset and 9 tools: platform styles from [lovideo.ai](https://lovideo.ai), local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline or cloud TTS/music, style distillation, and MP4/Jianying export.
 
 ## Orchestrators & Aggregators
 
