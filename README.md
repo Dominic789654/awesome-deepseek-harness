@@ -7162,6 +7162,7 @@ _Multi-step / multi-agent schedulers and output aggregators._
 
 ## UI / Clients
 
+- [dlgrv/dsh-zoom-ui](https://github.com/dlgrv/dsh-zoom-ui) — Adds global UI zoom to the DSH web client: Cmd/Ctrl `=`/`-`/`0` (5% steps), persisted across restarts, with a browser-style percentage pill on change.
 - [axhani/dsh-gpt-sidebar](https://github.com/axhani/dsh-gpt-sidebar) — Open the official ChatGPT website in the DSH right sidebar beside your current conversation — no API key, no automatic conversation sync.
 - [DanMo661/DSH-Zui](https://github.com/DanMo661/DSH-Zui) — ZCode-style UI pack for DeepSeek Harness: two-pane model picker with a thought-effort slider, agent-team switch, status capsules with live subagent cards.
 - [devwangxiaogang/dsh-ink-landscape](https://github.com/devwangxiaogang/dsh-ink-landscape) — Immersive DSH skins: rice-paper ink landscape (Stream & Studio) and a real Milky Way starry skin.
