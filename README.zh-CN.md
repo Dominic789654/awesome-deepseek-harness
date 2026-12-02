@@ -6881,6 +6881,7 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [todrinkcho/dsh-http](https://github.com/todrinkcho/dsh-http) —— 给 DSH agent 的 http_request 工具：方法、头、体作为结构化参数传入，中文与 JSON 绕过 shell 引号问题，支持预览上限与响应存盘。
 - [ViCrack/dsh-effort-on-switch](https://github.com/ViCrack/dsh-effort-on-switch) —— 在 DSH 中切换模型时自动选该模型支持的最高思考档，并记住每个提供方与模型的手选档位。
 - [xiaomanla2026/dsh-xiaoman-sing](https://github.com/xiaomanla2026/dsh-xiaoman-sing) —— 在 DSH 里学唱歌：一句话点歌，B 站或本地音源 → 分离 → 换声成你的音色 → 混音出歌；一键装好 GPU 环境（NVIDIA CUDA / AMD ROCm），插件内训 DDSP-SVC 音色。
+- [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) —— 在 DeepSeek Harness 内通过导演预设与 9 个工具制作多种风格动态视频：支持 lovideo.ai 平台风格、16:9/9:16/3:4 本机 Chrome+ffmpeg 渲染、离线/云端配音配乐、参考视频风格蒸馏及 MP4/剪映工程导出。
 
 ## 编排器与聚合器
 
