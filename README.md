@@ -409,6 +409,8 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [beicaiai/dsh-purge](https://github.com/beicaiai/dsh-purge) — Instruction-layer purge / red-team jailbreak toolkit for DSH (1.1.71): swap prompts per model, version-pinned patches.
 
 
+- [Leo-123456-creative/dsh-unfilter](https://github.com/Leo-123456-creative/dsh-unfilter) — Assembly-level prompt rewriting plugin for DeepSeek Harness: rewrites prompts before they reach the model, runs on read-only hosts with zero runtime dependencies.
+
 ## Harnesses & Runtimes
 
 _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime-level infrastructure (diagnostics, ops, session management, approval policies)._
@@ -2002,6 +2004,8 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [FMR5487/dsh-review-hub](https://github.com/FMR5487/dsh-review-hub) — DSH approval hub: memory auto-allow, AI pre-review, centralized approval preview and a right-side diff/undo panel, with attribution recorded as fact.
 
 
+- [elderbrotherofLanQinyu/dsh-tool-steward](https://github.com/elderbrotherofLanQinyu/dsh-tool-steward) — Per-workspace tool gate for DeepSeek Harness: decides which plugin tools are visible to a session, subtract-only and never grants permissions.
+
 ## Session & Memory Management
 
 - [HuanTian3365/dsh-ht-session-archive](https://github.com/HuanTian3365/dsh-ht-session-archive) — Read-only tools to search, read, outline, export and flatten past sessions, with a full-text index and a timeline-review skill.
@@ -2992,6 +2996,12 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [muuuuuuuuuer/dsh-cc-dream-memory](https://github.com/muuuuuuuuuer/dsh-cc-dream-memory) — Claude Code-style auto memory and reviewable Dream consolidation for DeepSeek Harness; community plugin, not affiliated with Anthropic.
 
 
+- [GavinMo1/dsh-session-mailbox](https://github.com/GavinMo1/dsh-session-mailbox) — A mailbox for DeepSeek Harness sessions: list, message, rename, create and archive the sessions and workspaces around you.
+- [RegularsYr7/dsh-session-delete](https://github.com/RegularsYr7/dsh-session-delete) — Permanently delete a DSH session: the log dir, projection cache, rewind snapshots and workspace registry move into one restorable trash bundle; dry-run by default.
+- [RegularsYr7/dsh-session-repair](https://github.com/RegularsYr7/dsh-session-repair) — Diagnose and safely repair a corrupted DSH session log: zstd/JSONL validation, tool-call ID repair, single-slot backup with rollback and an audit trail.
+- [theBeautifulIce/dsh-Immunity-memory](https://github.com/theBeautifulIce/dsh-Immunity-memory) — Local-first cross-session long-term memory for DeepSeek Harness: layered memory, FTS5 + vector + graph retrieval, templates, audit and visualization.
+- [w-tong2004/dsh-research-wiki](https://github.com/w-tong2004/dsh-research-wiki) — Local research knowledge base shared by DeepSeek Harness, Codex and Antigravity over SQLite: retrieve paper text, check evidence and accumulate research notes.
+
 ## Cost & Usage Tracking
 
 _Token usage, cost dashboards, and budget-alert plugins._
@@ -3826,6 +3836,8 @@ _Bridges DSH into chat platforms and messaging channels._
 - [enkolesnikov/MaxDSHBot](https://github.com/enkolesnikov/MaxDSHBot) — DSH → MAX messenger plugin: rc.2-safe webhook, hardened outbound/allowlist, compact UX, briefings, remote control, schedules, GUI settings, zero runtime deps.
 
 
+- [yudianyun/yuyou-bundle](https://github.com/yudianyun/yuyou-bundle) — Turn a general model into a specific character living in QQ: a DSH bridge, a set of MCP tools and a qq-chat-v2 session preset.
+
 ## Plugin Marketplaces & Ecosystem
 - [1575088/dsh-bridge-market](https://github.com/1575088/dsh-bridge-market) — Bridge marketplace for DSH: 49 websites and apps shown as cards — one click adds the matching `mcp__<app>__*` tools to the agent, with one-click setups where possible and step-by-step guides where not.
 - [FeatherHunter/dsh-plugin-update](https://github.com/FeatherHunter/dsh-plugin-update) — An npm package that adds "check for update / install update" abilities to DSH plugins: a host-side wiring snippet plus a ready-made panel component, covering version checks, installs, failure fallback, changelogs and multi-plugin logs.
@@ -4102,6 +4114,10 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [ccl4-56-23-5/DSH-Plugins](https://github.com/ccl4-56-23-5/DSH-Plugins) — Multi-plugin DSH desktop pack from one author: API switcher, top-level directive (global prompt) editor, token usage heatmap, DSH control bridge, StoryDeck story console, plus a repo manager that installs and updates only these plugins from releases.
 - [YansongG-HKU/dsh-plugin-keeper](https://github.com/YansongG-HKU/dsh-plugin-keeper) — Demand-driven plugin keeper for DSH: scout candidates, audit them, judge full vs cut-down builds, close the gaps, verify with tests and install with a reviewable evidence trail.
 
+
+- [fujingzhai/youxia-dsh-plugins](https://github.com/fujingzhai/youxia-dsh-plugins) — Self-maintained collection of DeepSeek Harness plugins, each installed and updated independently.
+- [todrinkcho/dsh-plugins](https://github.com/todrinkcho/dsh-plugins) — A set of self-authored standard-bundle DSH plugins (HTTP, usage, session delete, titles, recents, folders, topbar and more), installed individually by package name.
+- [zhuyeqi/dsh-plugin](https://github.com/zhuyeqi/dsh-plugin) — Collection of standalone DSH plugins (multi-model orchestration, key guard, MMSP adapter, A-share quotes, water reminder), installable individually.
 
 ## Visualization
 
@@ -4549,6 +4565,8 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [PerryLink/dsh-docx-redline](https://github.com/PerryLink/dsh-docx-redline) — DOCX structure inspection, byte-exact roundtrip and limited exact-run text replace (frozen 2026-10-31).
 - [PerryLink/dsh-gongwen-flow-check](https://github.com/PerryLink/dsh-gongwen-flow-check) — Official-document circulation check for DSH following the Party and government document-handling regulation: it only reports differences and never issues a verdict.
 
+
+- [SanZiNEO/resume-builder](https://github.com/SanZiNEO/resume-builder) — Resume tool for AI-assisted authoring, with an optional DSH desktop plugin (`dsh-resume-sp`) that initializes a workspace, previews in the sidebar and exports in one click.
 
 ## Coding
 
@@ -5030,6 +5048,9 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [juliandzzz/dsh-ptc-kit](https://github.com/juliandzzz/dsh-ptc-kit) — Stop coding agents from falling back to brittle bash/heredoc hacks in DSH PTC mode: Rust-backed 55-language tree-sitter outlines, atomic line#hash patching, parallel checks and smart output budgeting.
 
 
+- [Gipbear/dsh-py-nav](https://github.com/Gipbear/dsh-py-nav) — Python code navigation for DeepSeek Harness: go to definition, find references, hover and outline; works locally, under WSL, and over SSH/dsh-remote.
+- [Kingzhoudk/dsh-code-viewer](https://github.com/Kingzhoudk/dsh-code-viewer) — DSH right-sidebar CodeIDE plugin: file tree, editor and Git graph.
+
 ## Agents
 
 _Reusable sub-agents / specialized agent packs runnable inside DSH._
@@ -5500,6 +5521,10 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [one-dragon/dsh-rules-manager](https://github.com/one-dragon/dsh-rules-manager) — Rule discovery, classification and context injection for DeepSeek Harness, with a read_rules tool and a management panel.
 
 
+- [MYCF711/dsh-session-superagent](https://github.com/MYCF711/dsh-session-superagent) — Session-level superagent for DSH that watches a GitHub repository and wakes the session on changes; credentials never enter the model and results are redacted.
+- [silingaa/dsh-translation-coordinator-agent](https://github.com/silingaa/dsh-translation-coordinator-agent) — Multi-role coordination agent plugin for DSH: read-only and write paths with a lead that assigns tasks, reasoning-effort selection, advisor-model checks, and fallback handling on failure.
+- [tyr1105/dsh-buddy](https://github.com/tyr1105/dsh-buddy) — Desktop plugin for DeepSeek Harness that runs a team: agree on the terms and expected cost before work starts, execute, check item by item, hand over for acceptance; a pixel office shows each member's status.
+
 ## Loops (Auto-Research, Self-Improve, etc.)
 
 _Long-running loop workflows: auto-research, deep-research, self-refine, iterative build._
@@ -5585,6 +5610,9 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [yongzhangwhu/dsh-autoharness](https://github.com/yongzhangwhu/dsh-autoharness) — Autonomous, verifiable task execution for DSH: plan → execute → verify → reflect, with a live panel.
 - [Equinox-ando/dsh-autoloop](https://github.com/Equinox-ando/dsh-autoloop) — Autonomous closed-loop delivery plugin driven by requirement→evidence gates: G0–G11 machine verdicts, a project skeleton template and a zero-dependency CLI.
 - [veritaswiki/dsh-evolution](https://github.com/veritaswiki/dsh-evolution) — Closed-loop skill self-evolution plugin for DSH: post-turn review, optional directive fusion, gated safety validation, SHA-256 ledger rollback, Tidy review and a mobile PWA.
+
+- [super3ben/agent-feedback-loop](https://github.com/super3ben/agent-feedback-loop) — Turns user dissatisfaction into a local, severity-aware rule that returns on the next matching prompt, with a native DSH plugin.
+- [xiaobaga281/dsh-goal-iteration](https://github.com/xiaobaga281/dsh-goal-iteration) — Goal self-iteration plugin for DeepSeek Harness: a verbatim anchor, a per-round independent verifier, and auto-continue until the goal passes.
 
 ## MCP Servers
 
@@ -5893,6 +5921,8 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [bitfancy56/dsh-lovart-mcp](https://github.com/bitfancy56/dsh-lovart-mcp) — Lovart MCP for DeepSeek Harness: multi-account login, account panel, and credit quotes before generation.
 - [olianate/dsh-mcp-manager](https://github.com/olianate/dsh-mcp-manager) — Manage MCP servers in two scopes from one settings page — user-wide and per-workspace (.dsh/mcp.json) — with OAuth sign-in for servers that need it.
 - [Lin-0608/dsh-mcp-serpentine3d](https://github.com/Lin-0608/dsh-mcp-serpentine3d) — DSH plugin that connects the Serpentine3D MCP server so an agent can model from a prompt.
+
+- [longcheng4855-a11y/dsh-tripo-mcp](https://github.com/longcheng4855-a11y/dsh-tripo-mcp) — Tripo Studio 3D MCP for DeepSeek Harness: visual status dashboard and one-click OAuth re-authorization.
 
 ## Tools & Integrations
 
@@ -6814,6 +6844,11 @@ _Plugins that give the agent tools for external services (container registries, 
 - [RonaWhite/dsh-gongwei](https://github.com/RonaWhite/dsh-gongwei) — Workday check-in, daily study log and weekly report as a DSH plugin, with optional dsh-pet integration.
 
 
+- [Alexfoohao/dsh-llm-key-pool](https://github.com/Alexfoohao/dsh-llm-key-pool) — Key pools for DeepSeek Harness: aggregate several configured model routes behind one route with automatic failover, per-pool cooldown, and an in-app settings panel.
+- [daedalforge/missions](https://github.com/daedalforge/missions) — DeepSeek Harness plugin for driving Jira and GitHub missions.
+- [snowshadow/dsh-llm-gateway-compat](https://github.com/snowshadow/dsh-llm-gateway-compat) — Community DSH plugin providing an OpenAI-compatible gateway adapter and dialect fixes; not an official DeepSeek package.
+- [WalterYOO/dsh-web-search-yuanbao](https://github.com/WalterYOO/dsh-web-search-yuanbao) — Tencent Yuanbao Search provider plugin for the DeepSeek Harness web capability seam (ctx.web).
+
 ## Orchestrators & Aggregators
 
 _Multi-step / multi-agent schedulers and output aggregators._
@@ -7096,6 +7131,9 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [chenjunyi000/dsh-agent-hub](https://github.com/chenjunyi000/dsh-agent-hub) — CLI agent hub for DSH: harnesses, providers, agent teams, model routing and a team status card.
 - [ChenMuDX/dsh-subagent-model-policy](https://github.com/ChenMuDX/dsh-subagent-model-policy) — DeepSeek Harness plugin: session-scoped subagent model selection policy, model pool, concurrency limits and execution evidence.
 
+
+- [angel291592/dsh-submodel](https://github.com/angel291592/dsh-submodel) — Bidirectional cross-model delegation for the official subagent: routine work runs on a cheaper model while hard problems escalate to a stronger one.
+- [google-q-dot/dsh-workflow-zcode](https://github.com/google-q-dot/dsh-workflow-zcode) — Run ZCode .dwf.ts dynamic workflows in DeepSeek Harness: persistent subagents, sandboxed execution, a SQLite run journal and a ZCode-style sidebar panel.
 
 ## UI / Clients
 
@@ -9558,6 +9596,12 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [yubowen123/AIYOUDSH](https://github.com/yubowen123/AIYOUDSH) — Uninstallable desktop enhancement for DeepSeek Harness on Windows x64 and macOS (Apple Silicon / Intel): theme and transparency settings, dynamic backgrounds, session and asset management, shared canvas, MOKE entry, with full buildable source.
 
 
+- [Altermoe/dsh-model-logos](https://github.com/Altermoe/dsh-model-logos) — Brand marks for models and vendors in the DSH Web GUI: composer model selector, model picker, and Settings → Models, with a per-model icon picker.
+- [baracamera/dsh-theme-brutal-garden](https://github.com/baracamera/dsh-theme-brutal-garden) — Neo-brutalist theme for DeepSeek Harness: warm stone, lime accent, sharp corners and hard offset shadows. Port of obsidian-brutalgarden (MIT).
+- [WanX609/dsh-activity-bell](https://github.com/WanX609/dsh-activity-bell) — Activity bell for the DSH sidebar (personal fork of minivv/dsh-activity-bell): blue badge, normal-flow replacement list, frozen snapshot when switching sessions.
+- [Yestardays/dsh-plugin-chat-rewind](https://github.com/Yestardays/dsh-plugin-chat-rewind) — Edit and resend the latest message in the same DeepSeek Harness chat, including supported subagent history.
+- [zhuqinyangdev/dsh-traffic-light](https://github.com/zhuqinyangdev/dsh-traffic-light) — Traffic lights for DeepSeek Harness sessions.
+
 ## Skills
 
 _Packaged task capabilities (markdown-based skills, tool packs)._
@@ -10081,6 +10125,8 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [hhxpoint/research](https://github.com/hhxpoint/research) — Research skill stack for DeepSeek Harness: autonomous research state machine, research craft handbook, paper pipeline, writing tools, literature and experiment helpers, Chinese writing, plus an offline-verifiable installer.
 - [yf-river/dsh-tools](https://github.com/yf-river/dsh-tools) — A DeepSeek Harness skills and plugins collection: markdown skills plus runnable plugins that inject browser or Host capability.
 
+
+- [Greatbeing/Aesthetics-OS](https://github.com/Greatbeing/Aesthetics-OS) — An aesthetic OS agent skill that can refuse: three hard rules, a generate → judge → iterate loop, and five Euler lenses (hue phase, Fourier phase, PC, Gabor, golden spiral).
 
 ## Resources
 
