@@ -3009,7 +3009,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [RegularsYr7/dsh-session-repair](https://github.com/RegularsYr7/dsh-session-repair) —— 诊断并安全修复损坏的 DSH 会话日志：zstd/JSONL 校验、工具调用 ID 修复、单槽备份与回滚、审计记录。
 - [theBeautifulIce/dsh-Immunity-memory](https://github.com/theBeautifulIce/dsh-Immunity-memory) —— DSH 的本地优先跨会话长期记忆：分层记忆、FTS5 + 向量 + 图谱检索、模板、审计与可视化。
 - [w-tong2004/dsh-research-wiki](https://github.com/w-tong2004/dsh-research-wiki) —— 本地研究经验库：DSH、Codex 与 Antigravity 共用 SQLite，检索论文原文、核对证据、沉淀研究经验。
-- [Ido1um/DeepSeek-memory-Ido1um](https://github.com/Ido1um/DeepSeek-memory-Ido1um) —— DeepSeek 记忆引擎独立投影版：可审计、会遗忘、能轮转的长期记忆引擎（窗口账本 / 情境段 / 主题树 / 事实卡），含测试与集成文档。
 - [pmmxd/dsh-session-create](https://github.com/pmmxd/dsh-session-create) —— 给 agent 一个 session_create 工具，可在指定工作区打开新会话，可选携带首条消息。
 - [psyduck25/dsh-session-manager](https://github.com/psyduck25/dsh-session-manager) —— 单个会话删除、锁定保护，以及带恢复的回收站缓冲。
 - [starnighter/dsh-rollback](https://github.com/starnighter/dsh-rollback) —— 按轮次就地回滚对话与工作区。
