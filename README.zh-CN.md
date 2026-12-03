@@ -10220,6 +10220,7 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [resec/dsh-openspec-flow](https://github.com/resec/dsh-openspec-flow) —— 把 OpenSpec 全流程做成 DSH 工具：propose、new、inspect、draft review、apply、archive、init 与 apply worktree 锁恢复，schema 与校验仍以 OpenSpec CLI 为准。
 - [just-liuyi/dsh-skills-center](https://github.com/just-liuyi/dsh-skills-center) —— 技能中心：在左侧栏统一管理 Skill、MCP 服务器与提示词注入。
 - [KafukaTree/dsh-skill-manager](https://github.com/KafukaTree/dsh-skill-manager) —— 侧边栏技能管理器：按工作区与模式浏览、导入和创建 agent 技能。
+- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) —— MIT 开源的规范驱动工作流，面向编程智能体：契约先行拆解任务、独立的只读对抗审查与机器校验的交付闸门，可在 DSH、Claude Code、Codex、OpenCode 之间共用。
 
 ## 资源
 

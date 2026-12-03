@@ -10223,6 +10223,7 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [resec/dsh-openspec-flow](https://github.com/resec/dsh-openspec-flow) — Full OpenSpec workflow as DSH tools: propose, new, inspect, draft review, apply, archive and init, plus apply-worktree lock recovery, with the OpenSpec CLI kept as the source of truth.
 - [just-liuyi/dsh-skills-center](https://github.com/just-liuyi/dsh-skills-center) — Skills center: manage skills, MCP servers and prompt injection from one sidebar panel.
 - [KafukaTree/dsh-skill-manager](https://github.com/KafukaTree/dsh-skill-manager) — Sidebar for browsing, importing and creating agent skills by workspace and mode.
+- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) — MIT-licensed spec-driven workflow for coding agents: contract-first task planning, independent read-only adversarial review and a machine-checked closeout gate, shared across DSH, Claude Code, Codex and OpenCode.
 
 ## Resources
 
