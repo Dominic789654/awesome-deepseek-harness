@@ -115,3 +115,4 @@ Keeping your diff to a **single added line** is the most reliable way to avoid c
 **官方推荐专栏（Official Picks / 官方推荐）**：置顶专栏，只收录 **DeepSeek Harness 团队负责人 @tianyi 在 X 的【DSH 社区插件推荐】系列中公开推荐** 的插件。由自动化每日跟进（`scripts`/cron），保证最新在前、附推荐日期与原推链接。该专栏**不接受外部投稿**——想让自己项目进专栏，唯一途径是被官方推荐。
 
 **校验**：所有条目链接会做存活检查；收录不代表安全审计，安装第三方插件等同在本机运行第三方代码，请自行阅读源码。
+
