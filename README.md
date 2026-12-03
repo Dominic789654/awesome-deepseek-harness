@@ -10189,6 +10189,7 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [Jason25417/studymate-dsh](https://github.com/Jason25417/studymate-dsh) — StudyMate for DeepSeek Harness: a maintained fork of the MIT Study-Mate with a clickable progress chip, lesson PDF export and layout fixes.
 - [LiGuanHongO/dsh-novel-valves](https://github.com/LiGuanHongO/dsh-novel-valves) — Long-novel writing pipeline as a DSH plugin: mechanical gates, ledger consistency, freezing published chapters, closure checks and delivery review.
 - [resec/dsh-openspec-flow](https://github.com/resec/dsh-openspec-flow) — Full OpenSpec workflow as DSH tools: propose, new, inspect, draft review, apply, archive and init, plus apply-worktree lock recovery, with the OpenSpec CLI kept as the source of truth.
+- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) — MIT-licensed cross-agent spec-driven workflow and 6-skill methodology pack (`AGENTS.md`, `.spec/`, contract-first planning, independent adversarial review, and machine `closeout-gate`) usable across DeepSeek Harness (DSH), Claude Code, Codex, and Cursor.
 
 ## Resources
 
