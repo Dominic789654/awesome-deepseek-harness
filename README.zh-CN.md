@@ -7227,7 +7227,6 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [google-q-dot/dsh-workflow-zcode](https://github.com/google-q-dot/dsh-workflow-zcode) —— 在 DSH 中运行 ZCode 的 .dwf.ts 动态工作流：持久子代理、沙箱执行、SQLite 运行日志与 ZCode 风格侧栏面板。
 - [lay-folk/dsh-dispatch-evidence](https://github.com/lay-folk/dsh-dispatch-evidence) —— 并行证据型派发：只读子智能体必须给出文件锚点引文，插件逐条回源比对。
 - [lingda-ai/dsh-plugin-tower](https://github.com/lingda-ai/dsh-plugin-tower) —— 任务塔：在 DSH 内可视化工作项、依赖关系与交付流程。
-- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) —— 规格驱动的多智能体开发与对抗审查框架，支持 DSH 及其他编程智能体。
 
 ## UI / 客户端
 

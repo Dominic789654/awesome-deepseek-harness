@@ -7202,7 +7202,6 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [google-q-dot/dsh-workflow-zcode](https://github.com/google-q-dot/dsh-workflow-zcode) — Run ZCode .dwf.ts dynamic workflows in DeepSeek Harness: persistent subagents, sandboxed execution, a SQLite run journal and a ZCode-style sidebar panel.
 - [lay-folk/dsh-dispatch-evidence](https://github.com/lay-folk/dsh-dispatch-evidence) — Parallel evidence-backed dispatch: read-only subagents must cite source files, and the plugin verifies every quotation against them.
 - [lingda-ai/dsh-plugin-tower](https://github.com/lingda-ai/dsh-plugin-tower) — Task tower that visualizes work items, dependencies and delivery flow inside DSH.
-- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) — Spec-driven multi-agent development and adversarial review framework for DSH and other coding agents.
 
 ## UI / Clients
 
