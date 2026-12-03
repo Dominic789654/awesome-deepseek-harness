@@ -10186,7 +10186,7 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Jason25417/studymate-dsh](https://github.com/Jason25417/studymate-dsh) —— DSH 学习伴侣 StudyMate 的维护分支（基于 MIT 的 Study-Mate），带可点击进度条、课程 PDF 导出与布局修正。
 - [LiGuanHongO/dsh-novel-valves](https://github.com/LiGuanHongO/dsh-novel-valves) —— 把长篇小说创作流程做成 DSH 插件：机械门、账本一致性、已发布章节冻结、补圆闭环与交付检查。
 - [resec/dsh-openspec-flow](https://github.com/resec/dsh-openspec-flow) —— 把 OpenSpec 全流程做成 DSH 工具：propose、new、inspect、draft review、apply、archive、init 与 apply worktree 锁恢复，schema 与校验仍以 OpenSpec CLI 为准。
-- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) —— MIT 开源的跨 Agent 规范驱动开发框架与 6 个方法论技能包（`AGENTS.md`、`.spec/` 上下文、契约先行拆解、独立对抗审查与机器 `closeout-gate` 验收），可在 DeepSeek Harness（DSH）、Claude Code、Codex、Cursor 之间共享同一份项目真值。
+- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) —— MIT 开源的规范驱动工作流，面向编程智能体：契约先行拆解任务、独立的只读对抗审查与机器校验的交付闸门，可在 DSH、Claude Code、Codex、OpenCode 之间共用。
 
 ## 资源
 
