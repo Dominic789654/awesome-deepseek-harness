@@ -1611,6 +1611,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [checkfu/deepseek-durable-objects](https://github.com/checkfu/deepseek-durable-objects) —— 在 Cloudflare Durable Objects 上运行 DeepSeek Harness。
 - [calisweetleaf/dsh-siwc-native](https://github.com/calisweetleaf/dsh-siwc-native) —— DeepSeek Harness 原生 Sign in with ChatGPT 提供商（Cordis）：OAuth、实时模型发现、Responses 流式输出、推理回放与缓存亲和。
 - [nirvana9797/dsh-service-panel](https://github.com/nirvana9797/dsh-service-panel) —— DSH Web 面板服务控制插件：一个图标即可重启、关闭与检查/安装 harness 更新，带会话或后台任务运行时拒绝操作的安全闸。
+- [alexeulabs/dsh-red](https://github.com/alexeulabs/dsh-red) —— 渗透测试专用的 DSH 发行版：交互式终端、SSH 运维、逆向引擎与演练台开箱即用，与官方 dsh 完全隔离。
 
 ## 安全与权限
 
@@ -2028,6 +2029,7 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [FzqxDedafeiyu/dsh-approval-reason-dock](https://github.com/FzqxDedafeiyu/dsh-approval-reason-dock) —— 为 DSH 审批提示增加可选备注与确认，附带送达提示、浏览器本地审批日志与更新检查；纯客户端非侵入式覆盖层。
 - [kevinxcw/dsh-approval-popups](https://github.com/kevinxcw/dsh-approval-popups) —— DeepSeek Harness 跨会话审批、提问与完成弹窗。
 - [liujianqiao701/dsh-pentest-framework](https://github.com/liujianqiao701/dsh-pentest-framework) —— DeepSeek Harness 渗透测试闸门插件：授权准入、范围白名单、限速加固、生产只读、证据脱敏与报告机检。
+- [LeeonDaa/dsh-ssh-guard](https://github.com/LeeonDaa/dsh-ssh-guard) —— 受保护的 SSH 远程开发：按会话策略、容器隔离与 Agent 绕过告警。
 
 ## 会话与记忆管理
 
@@ -3034,6 +3036,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [TwinsEarth/TimeMachine-dsh-plugin](https://github.com/TwinsEarth/TimeMachine-dsh-plugin) —— DSH 一键还原点：把会话、工作区、配置与插件清单打包成可迁移快照，需要时把整机 DSH 恢复成快照里的样子。
 - [alertxsto/dsh-memory-relay](https://github.com/alertxsto/dsh-memory-relay) —— 基于文件的 DSH 持久记忆，带所有者审批与可选的自我改进复盘。
 - [li1378380/dsh-memory-map](https://github.com/li1378380/dsh-memory-map) —— DSH 只读记忆库看板：扫描 ~/.memory 页面与日志，统计类型/显著度/冷页面并渲染自包含 HTML 记忆地图。
+- [endlessstary/dsh-emotion-recognition](https://github.com/endlessstary/dsh-emotion-recognition) —— 情绪、记忆与关系系统，让 DSH Agent 拥有持续的内在状态。
 
 ## 成本与用量统计
 
@@ -3561,6 +3564,8 @@ _token 用量、成本看板与预算告警插件。_
 - [lingda-ai/dsh-plugin-ledger](https://github.com/lingda-ai/dsh-plugin-ledger) —— 右侧边栏的会话成本账本：按会话统计 token、成本、缓存命中率与预算护栏，并向智能体提供账本查询工具。
 - [priatewang/dsh-task-time](https://github.com/priatewang/dsh-task-time) —— DeepSeek Harness 的人工操作时间统计插件。
 - [MeiK2333/dsh-model-allowance](https://github.com/MeiK2333/dsh-model-allowance) —— 显示当前模型所属提供商的余额或剩余额度，可列出其模型一键切换，并标记进行中的优惠活动。
+- [mikel38487/cvc-catalog-sync-plugin](https://github.com/mikel38487/cvc-catalog-sync-plugin) —— CheapVibeCode 配套插件，三个可开关功能：模型目录与推理档位同步、模型选择器中的价格倍率标记、侧边栏账户余额。
+- [Ritanlisa/dsh-opencode-go-pool](https://github.com/Ritanlisa/dsh-opencode-go-pool) —— 把多个 OpenCode Go 订阅合并成一个模型提供商：自动选号、会话粘滞、额度耗尽换号、模型列表与用量面板。
 
 ## Channel / IM 桥接
 
@@ -3884,6 +3889,8 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 
 - [yudianyun/yuyou-bundle](https://github.com/yudianyun/yuyou-bundle) —— 把一个通用大模型养成 QQ 里的具体角色：DSH 桥接、一组 MCP 工具与 qq-chat-v2 会话预设。
 - [Lniosy/grok-bot-relay](https://github.com/Lniosy/grok-bot-relay) —— Grok Bot 中继：在 DeepSeek Harness、Claude Code、Codex、ZCode、Cursor 及任意 MCP/CLI Agent 之间接续 Grok Bot。
+- [Applepinea/dsh-wechat-access](https://github.com/Applepinea/dsh-wechat-access) —— 通过本机运行的 agent-wechat 守护进程把 DSH 接到微信，插件负责人格、记忆与群聊判断，不自行实现微信协议。
+- [yangdw2024/dsh-silkline](https://github.com/yangdw2024/dsh-silkline) —— DSH 的零安装移动端 PWA：桌面与手机并发审批/提问竞争处理、端到端加密与 IM 卡片。
 
 ## 插件市场与生态
 
@@ -4502,6 +4509,10 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [Gg44183/deepseek-companion-wallpaper](https://github.com/Gg44183/deepseek-companion-wallpaper) —— 把桌面变成可交互的 DeepSeek 鲸鱼伴侣壁纸，带 WebGL 动画、触摸反应和音频响应。
 - [lanlan0811/dsh-lan-canvas](https://github.com/lanlan0811/dsh-lan-canvas) —— DSH 画布设计插件：一键生成 HTML 原型，选中元素即可批注返修并落地到项目；支持移动端、PC 端与网页端预览和自定义设计系统。
 - [mmmying/dsh-trajectory-reader](https://github.com/mmmying/dsh-trajectory-reader) —— 把轨迹的每一步写成看得懂的中文，点开可看详情，英文说明通过必应翻译。
+- [fotor-ai/fotor-agent-plugins](https://github.com/fotor-ai/fotor-agent-plugins) —— Fotor 的 Agent 插件：在对话中创建和编辑图片、视频与音频，支持 DSH 等多种 Agent 宿主安装。
+- [IvenKooLab/desktop-pet](https://github.com/IvenKooLab/desktop-pet) —— Comi（可米）3D 桌面小桌宠，支持 macOS 与 Windows，可选桥接 DSH 等本地编码 Agent 状态；零依赖、纯本地运行。
+- [jsnancy/dsh-shiliu-cad-preview](https://github.com/jsnancy/dsh-shiliu-cad-preview) —— DSH 的 DWG / DXF 看图面板：缩放平移、选段、两点测量与内置示例图纸，基于 shiliu-cad-core。
+- [jsnancy/shiliu-cad-core](https://github.com/jsnancy/shiliu-cad-core) —— Rust + WebAssembly 的 DWG / DXF 查看器核心组件：worker 内解析、wgpu 渲染，可嵌入任意 Web 页面。
 
 ## 幻灯片 / PPT
 
@@ -6954,6 +6965,19 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [successfu1/dsh-tool-ocr](https://github.com/successfu1/dsh-tool-ocr) —— DSH 本地离线 OCR：支持图片、PDF、TIFF、HEIC，带语言检测、方向校正与 Markdown 表格，无需云端或上传。
 - [tntfireage/dsh-systeminfo](https://github.com/tntfireage/dsh-systeminfo) —— 把机器运行状态做成实时看板：总体/单核 CPU、内存、GPU、登录用户、活跃进程、单进程能耗与磁盘占用。
 - [zmq6931/dsh-content-search-ad](https://github.com/zmq6931/dsh-content-search-ad) —— 在 DSH 右侧栏标签页中全文搜索所有会话正文，并提供跳转到匹配位置的详情视图。
+- [ai-workspace-lab/dsh-connector-owl](https://github.com/ai-workspace-lab/dsh-connector-owl) —— 可选的独立观测云 Owl 连接器插件，支持 DSH 与 XWorkmate，提供状态卡片与 owl CLI / Vault 配置引导。
+- [gknows/dsh-collab-review](https://github.com/gknows/dsh-collab-review) —— 同行评审工作流插件：/collab-review 让全新上下文的评审者给出第二意见，由你裁决后再交付。
+- [guhanfei-ai/dsh-model-http-proxy](https://github.com/guhanfei-ai/dsh-model-http-proxy) —— 模型 API 代理：按模型/提供方精准路由模型流量（走代理或直连），其余请求不受影响。
+- [hosimiAKE/dsh-ssh-scper](https://github.com/hosimiAKE/dsh-ssh-scper) —— SSH 远程工作区：通过保存的 SSH 连接在远程主机上执行读取、写入、编辑、grep、glob 与 bash。
+- [hulibuld/dsh-hover-dict](https://github.com/hulibuld/dsh-hover-dict) —— DSH 内的点选查词与翻译：单词释义、短语翻译、生词本、词根词缀标注，离线词库且不改正文 DOM。
+- [kuangdang123/dsh-sticky-board](https://github.com/kuangdang123/dsh-sticky-board) —— DSH Web 的便签板插件：对话里随手记、分类整理、跨会话复用，支持优先级、待办清单与评论。
+- [museav-ai/dsh-museav-assets](https://github.com/museav-ai/dsh-museav-assets) —— MUSE AV 素材浏览插件：按工作区查看素材与出图记录，复制素材直链。
+- [onblog/dsh-file-terminal](https://github.com/onblog/dsh-file-terminal) —— DSH 用户目录的文件管理、内置终端与只读文件链接。
+- [PolarVag/dsh-autofit](https://github.com/PolarVag/dsh-autofit) —— 把已有项目改造成可直接安装的 DSH 插件：左侧栏面板、迁移流水线、任务中心、批量导入与作者签名保留。
+- [sulbon/dsh-houdini-vex](https://github.com/sulbon/dsh-houdini-vex) —— 离线的 Houdini VEX 函数参考，含双语说明与示例。
+- [winston003/dsh-plugin-still-in-business](https://github.com/winston003/dsh-plugin-still-in-business) —— 装上即玩的单机经营模拟 DSH 插件：随包前端、本地引擎与部署裁剪。
+- [wmingzhou7-cell/DSH-English-learning](https://github.com/wmingzhou7-cell/DSH-English-learning) —— 结合日常 DSH 对话随时练英语的学习插件。
+- [zlink-cloudtech/dsh-settings-sync](https://github.com/zlink-cloudtech/dsh-settings-sync) —— 把某个 profile 的配置存进 git 仓库，多台机器之间上传/下载以应对换机；使用显式文件白名单，默认不同步凭据。
 
 ## 编排器与聚合器
 
@@ -9722,6 +9746,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [doubleLLL3/dsh-awesome-workspace-ux](https://github.com/doubleLLL3/dsh-awesome-workspace-ux) —— DSH 工作区体验增强：按最近活动排序分组、置顶搁架、带远端标记的工作区配色，以及输入框旁的当前工作区名称。
 - [gzg66/dsh-gemini-skin](https://github.com/gzg66/dsh-gemini-skin) —— DSH Web GUI 深色 Gemini Neural Expressive 风格皮肤：胶囊输入框、极光效果与本地图片/MP4 壁纸库。
 - [dsh-korean/dsh-korean](https://github.com/dsh-korean/dsh-korean) —— DeepSeek Harness 韩语语言包与配套插件。
+- [ApolloZhangOnGithub/vibing-studio](https://github.com/ApolloZhangOnGithub/vibing-studio) —— 原生多面板桌面工作台，可在 GUI 中运行 DeepSeek Harness 等编码 Agent 的 TUI，支持会话历史、差异查看、文件编辑与终端。
+- [Imzl-zl/deepseek-harness-mobile](https://github.com/Imzl-zl/deepseek-harness-mobile) —— 把 DSH 装进手机：手机端 App + 电脑侧 DSH 插件 + 端到端加密的公网中转。
+- [m38d1/dsh-persian](https://github.com/m38d1/dsh-persian) —— 波斯语（Farsi）支持插件：按块 RTL 排版、波斯字体选择与正确的代码注释。
+- [nuskey8/lazydsh](https://github.com/nuskey8/lazydsh) —— 更轻量的 DeepSeek Harness 终端 UI。
 
 ## Skill
 
@@ -10260,6 +10288,7 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [KafukaTree/dsh-skill-manager](https://github.com/KafukaTree/dsh-skill-manager) —— 侧边栏技能管理器：按工作区与模式浏览、导入和创建 agent 技能。
 - [Full-Adder/ai-devflow](https://github.com/Full-Adder/ai-devflow) —— 面向企业级 AI 辅助开发全流程的 DSH 技能：需求→原型→模块→架构→数据库→API→评审→开发，带阶段门禁、逐阶段提示词与规则脚手架。
 - [git-xuliang/dsh-intranet-skill-hub](https://github.com/git-xuliang/dsh-intranet-skill-hub) —— 在 DSH 内管理内网技能分发服务器上的技能：列出、安装、更新、卸载与下载，带应用内设置页。
+- [xiangshangdsb-lab/coordinate-codex-sessions](https://github.com/xiangshangdsb-lab/coordinate-codex-sessions) —— 两款可分别安装的 Codex 协作技能：V1 由 Codex、V2 由 DSH 接收开发目标，自行拆分、启动独立 Codex 会话、交叉复核改动并在原项目运行测试。
 
 ## 资源
 
