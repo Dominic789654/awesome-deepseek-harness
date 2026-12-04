@@ -83,7 +83,7 @@ dsh plugin --profile web add "github:owner/repo#main"
   - [工具与集成](docs/categories/tools-and-integrations.zh-CN.md) — 1095
   - [编排器与聚合器](docs/categories/orchestrators-and-aggregators.zh-CN.md) — 280
   - [UI / 客户端](docs/categories/ui-clients.zh-CN.md) — 2536
-  - [Skill](docs/categories/skills.zh-CN.md) — 520
+  - [Skill](docs/categories/skills.zh-CN.md) — 521
   - [资源](docs/categories/resources.zh-CN.md) — 44
 - [贡献指南](#贡献指南)
 - [Star 趋势](#star-趋势)
@@ -206,7 +206,7 @@ _每个分类一个文件。请编辑对应语言的文件；目录与站点都�
 
 ### Skill
 
-520 条 · [简体中文](docs/categories/skills.zh-CN.md) · [English](docs/categories/skills.md)
+521 条 · [简体中文](docs/categories/skills.zh-CN.md) · [English](docs/categories/skills.md)
 
 ### 资源
 

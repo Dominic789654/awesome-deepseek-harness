@@ -83,7 +83,7 @@ Before installing, confirm the target repo carries the **`#dsh`** GitHub topic s
   - [Tools & Integrations](docs/categories/tools-and-integrations.md) — 1095
   - [Orchestrators & Aggregators](docs/categories/orchestrators-and-aggregators.md) — 280
   - [UI / Clients](docs/categories/ui-clients.md) — 2536
-  - [Skills](docs/categories/skills.md) — 520
+  - [Skills](docs/categories/skills.md) — 521
   - [Resources](docs/categories/resources.md) — 44
 - [Contributing](#contributing)
 - [Star History](#star-history)
@@ -206,7 +206,7 @@ _Each category lives in its own file. Edit the file for your language; the catal
 
 ### Skills
 
-520 entries · [English](docs/categories/skills.md) · [简体中文](docs/categories/skills.zh-CN.md)
+521 entries · [English](docs/categories/skills.md) · [简体中文](docs/categories/skills.zh-CN.md)
 
 ### Resources
 
