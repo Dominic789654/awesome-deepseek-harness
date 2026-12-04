@@ -3048,6 +3048,9 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [fubai-fenzhi/dsh-procedures](https://github.com/fubai-fenzhi/dsh-procedures) — File-based experience cards for DSH and other agents: a matching tool error injects a one-line pointer to a local card, with hit stats, rarity, cross-machine sync and a portable kit.
 - [hydra-db/hydradb-deepseek-plugin](https://github.com/hydra-db/hydradb-deepseek-plugin) — Persistent long-term memory for DeepSeek Harness, powered by HydraDB.
 - [LukeYzb/dsh-planbox-dyb](https://github.com/LukeYzb/dsh-planbox-dyb) — PlanBox collects tasks that need a restart or were interrupted, pins each to its exact session turn, and turns the details plus a generated suggestion into a one-click decision.
+- [CCCAUCHY/Plastic-Memories](https://github.com/CCCAUCHY/Plastic-Memories) — Experimental context management for DSH with reversible editing of the model-facing session surface.
+- [runfali/dsh-fact-memory](https://github.com/runfali/dsh-fact-memory) — Cross-session fact memory for DSH: structured claims (subject, property, value) in one SQLite store with evidence levels, visible conflicts, tombstones and a token-budgeted directory injected into every request.
+- [Tkingxiao/dsh-memu-memory](https://github.com/Tkingxiao/dsh-memu-memory) — Memory plugin for long-form roleplay and companion chat in DSH: fading, uncertain memories limited to what the character should know; local-first with an optional MemU engine.
 
 ## Cost & Usage Tracking
 
@@ -4657,6 +4660,7 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [Fisfzy/dsh-typwriter](https://github.com/Fisfzy/dsh-typwriter) — Academic-writing and typesetting plugin for DSH, built around Typst/LaTeX with texpile and Zotero integration.
 - [Hits-pano/dsh-wechat-typeset](https://github.com/Hits-pano/dsh-wechat-typeset) — WeChat official-account typesetting for DSH: edit the article visually and copy it into the WeChat editor in one click.
 - [PengheLiu/DshContextFlow](https://github.com/PengheLiu/DshContextFlow) — Context Flow: in-place artifact review for DSH — annotations on Markdown, PDF, images, HTML, Word, PPT and Excel become agent context.
+- [ZzimaR/dsh-yanfield](https://github.com/ZzimaR/dsh-yanfield) — A long-form fiction writing desk for DSH: drafts, outlines, research and reviewable AI revisions.
 
 ## Coding
 
@@ -5146,6 +5150,8 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [LumioGames/LumioTemplate](https://github.com/LumioGames/LumioTemplate) — AI-coding game starter template for building and shipping H5/Web games with DSH or other coding agents.
 - [LeeonDaa/dsh-pr-northstar](https://github.com/LeeonDaa/dsh-pr-northstar) — Trajectory-aware PR review for GitHub and GitCode, delivered as a DeepSeek Harness plugin.
 - [xuanyuanchumo/dsh-plugin-git-dev-kb](https://github.com/xuanyuanchumo/dsh-plugin-git-dev-kb) — Team Git/GitHub engineering-standards knowledge base with read-only pre-checks and an optional commit gate; offline with zero runtime dependencies.
+- [API4ward/ClaudeWorkspaceDSH](https://github.com/API4ward/ClaudeWorkspaceDSH) — Claude Code workspace for developing DSH plugins: /create, /resume and /build skills, in-tree builds against a chosen DSH release, an annotated cheat sheet and a calculator demo.
+- [Rex16200513/codesight](https://github.com/Rex16200513/codesight) — Local-first GraphRAG code comprehension engine with a native DSH plugin: AST call graphs, regression checks and interactive architecture cards inside the harness.
 
 ## Agents
 
@@ -5632,6 +5638,7 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [hugefiver/dsmm](https://github.com/hugefiver/dsmm) — Native Deepwork roles, routing, profiles and permission controls for DeepSeek Harness.
 - [neuralsun/paper-claw](https://github.com/neuralsun/paper-claw) — A multi-model research crew for DeepSeek Harness: an advisor sets direction, a worker runs experiments, a reviewer audits and an image role draws; each role can use a different model and pipeline artifacts land on disk.
 - [Namiyau/dsh-execution-mode](https://github.com/Namiyau/dsh-execution-mode) — Five-mode execution control for DeepSeek Harness: live switching, mode revisions, Windows activity awareness and task-suitability routing.
+- [vibeinging/dsh-neigong](https://github.com/vibeinging/dsh-neigong) — Enterprise private AI agent system built on DSH: connects legacy ERP, expense-control and CRM systems without source changes, ships as a single offline binary and keeps keys inside the intranet.
 
 ## Loops (Auto-Research, Self-Improve, etc.)
 
@@ -6034,6 +6041,7 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [yangdw2024/local-browser-mcp](https://github.com/yangdw2024/local-browser-mcp) — Least-privilege MCP server and DSH bundle that connects AI agents to an isolated research profile or the local Chrome/Edge/Brave over CDP, with domain allowlists, write guards and prompt-injection defense.
 - [halcyon6669/dsh-db-mcp](https://github.com/halcyon6669/dsh-db-mcp) — Database MCP for DSH: import connections from DBeaver, tick the boxes and ask a question — no connection string to retype, no DSH file to edit, no Python to install.
 - [WoodSettler/dsh-claude-call](https://github.com/WoodSettler/dsh-claude-call) — DSH plugin plus a zero-dependency MCP server that lets Claude Code wake a DSH session, dispatch a task and read the answer back.
+- [DianLeida/dsh-dianleida-1688-ecommerce-product-selection](https://github.com/DianLeida/dsh-dianleida-1688-ecommerce-product-selection) — Bridges DianLeiDa's 1688 sourcing MCP into DSH as native tools: product search, rankings, categories, supplier insights and image sourcing.
 
 ## Tools & Integrations
 
@@ -7036,6 +7044,22 @@ _Plugins that give the agent tools for external services (container registries, 
 - [louke6572/dsh-Dfy](https://github.com/louke6572/dsh-Dfy) — All-in-one DSH plugin: balance-whale widget, transparent desktop pet, QQ message card, Bilibili interaction and local redacted memory.
 - [PUFFERFISHTNT/world-eye](https://github.com/PUFFERFISHTNT/world-eye) — World Eye: a self-hosted collaboration plugin and Linux/VPS service for DSH.
 - [superpenshine/dsh-openviking-su](https://github.com/superpenshine/dsh-openviking-su) — DSH plugin for several OpenViking accounts, one per conversation: messages and memory tools follow the account each conversation chooses.
+- [1158295269/dsh-serial-trigger](https://github.com/1158295269/dsh-serial-trigger) — Serial-port assistant for DSH: lossless capture, incremental tail, byte-level reverse lookup, scan marks and a live FSM middleware.
+- [Aj-LLY/dsh-relocate](https://github.com/Aj-LLY/dsh-relocate) — Moves DSH workspaces and sessions to a new path under another DSH home, with copy, verification and rollback.
+- [ayu-node/dsh-plugin-antigravity-acp](https://github.com/ayu-node/dsh-plugin-antigravity-acp) — Connects Google Antigravity models to DSH through the official agy acp: GUI multi-account switching, status-bar metrics and built-in agy-fast batch tools.
+- [ChenXY-dev/dsh-palm-plugin](https://github.com/ChenXY-dev/dsh-palm-plugin) — Phone and remote-access plugin for DSH: zero-config public tunnel, direct LAN HTTPS, custom public links and ports, plus a WeChat bot.
+- [Dclef/dsh-cursor-acp](https://github.com/Dclef/dsh-cursor-acp) — Native Cursor CLI ACP model provider for DSH: models grouped by family with real reasoning levels, a private loopback MCP tool bridge, multi-account and periodic quota handling, and its own HTTP settings panel.
+- [dongwq66631/dsh-model-watch](https://github.com/dongwq66631/dsh-model-watch) — Detects models a provider serves but DSH does not list, syncs them into the DSH model list and notifies you.
+- [Everglow28/dsh-chat-mode](https://github.com/Everglow28/dsh-chat-mode) — A Chat Mode toggle that keeps the agent out of your files unless you explicitly ask for file work.
+- [fred4g4in/dsh-video-fetch](https://github.com/fred4g4in/dsh-video-fetch) — Paste a video link in the DSH sidebar to download the best-quality file, using the Douyin gear picker and yt-dlp.
+- [he0119/dsh-settings-sync](https://github.com/he0119/dsh-settings-sync) — Syncs selected DSH settings between devices over WebDAV, with AES-256-GCM encryption for remote files.
+- [ironessi/codex-dsh_plugin](https://github.com/ironessi/codex-dsh_plugin) — Gives OpenAI Codex a DSH execution backend: a loopback bridge inside DSH plus a Codex MCP plugin, so Codex can launch, watch and steer real DSH sessions.
+- [liushutong123/dsh-choerodon-plugin](https://github.com/liushutong123/dsh-choerodon-plugin) — Choerodon (ZhuChiYu) integration for DSH: accounts, projects, task boards and project model access.
+- [RiverFlowsInUUU/Muse-Relay](https://github.com/RiverFlowsInUUU/Muse-Relay) — Relay service that connects a cloud agent (Muse) to a local DSH headless runtime: async jobs, session deltas, Tailscale Serve exposure and a watchdog.
+- [ryuuichi2000/dsh-character-profile](https://github.com/ryuuichi2000/dsh-character-profile) — Character dossier plugin for DSH: profile library, portrait library, background research and 1080x1440 portrait cards, with person-dossier and governance-portrait skills.
+- [wzqfwanj/dsh-session-comm](https://github.com/wzqfwanj/dsh-session-comm) — Adds a Session Comm entry to each session's input box, injecting a prompt or the current session context into a chosen session for execution.
+- [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) — Describe a small game in one sentence and play it in the DSH sidebar, swap in AI art and publish to GitHub Pages or Cloudflare in one click.
+- [ZSj925/dsh-plugin-memo-calendar](https://github.com/ZSj925/dsh-plugin-memo-calendar) — Calendar memo plugin for DSH: turns a month view into a daily memo board, each entry stored locally, plus a separate long-term list.
 
 ## Orchestrators & Aggregators
 
@@ -7330,6 +7354,7 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [lakii2982/aiws-next](https://github.com/lakii2982/aiws-next) — AIWS NEXT: independent office orchestration for DeepSeek Harness — delegation, review and delivery in one conversation.
 - [LittleChenLiya/teamlead](https://github.com/LittleChenLiya/teamlead) — DSH plugin that turns one goal into parallel task lines across sessions, keeps progress and artifacts in one conversation, and resumes a run after a host restart.
 - [Paroca72/dsh-maestro](https://github.com/Paroca72/dsh-maestro) — Per-session extra working directories and a relay between sessions of one workspace: the person grants directories and names a hub, and the model hands a task to a sibling session and gets the answer back.
+- [xiaobaijiadepugongyingpai-coder/dsh-crew-x](https://github.com/xiaobaijiadepugongyingpai-coder/dsh-crew-x) — Production-grade DSH worker orchestrator: persistent sessions, stall and approval resilience guards, five orthogonal primitives, a zero-polling watcher, per-task permissions, Windows worktree isolation and indexed report offload.
 
 ## UI / Clients
 
@@ -9840,6 +9865,15 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [9livewolf/dsh-think-bounce-pet](https://github.com/9livewolf/dsh-think-bounce-pet) — Think-bounce pet for the DSH Web UI: two fish bounce around the interface while the model is thinking.
 - [HASAWEIS/dsh-live-markdown](https://github.com/HASAWEIS/dsh-live-markdown) — Live Markdown page for the DSH right sidebar (a dsh-better-sidebar companion): WYSIWYG IR editor, workspace file picker, mtime-guarded save, offline.
 - [z908796-yazi/dsh-multi-wallpaper](https://github.com/z908796-yazi/dsh-multi-wallpaper) — Wallpaper plugin for DSH chat: several wallpaper sources, a light/dark toggle beside the topic, and settings for auto-switch interval, preload count and transparency.
+- [Cofallen/dsh-pet-adhere](https://github.com/Cofallen/dsh-pet-adhere) — A modified dsh-pet that adds window snapping and a notification task process.
+- [EoLW/dsh-selection-explainer](https://github.com/EoLW/dsh-selection-explainer) — Explains a selected term in a small card without writing to the conversation.
+- [GROWL-SNEER/dsh-thinking-sound](https://github.com/GROWL-SNEER/dsh-thinking-sound) — Plays a sound while the DSH agent is thinking.
+- [GYL521/dsh-idea-shell](https://github.com/GYL521/dsh-idea-shell) — IDEA-style three-pane shell for the DSH web UI: workspace tree, editable file and Markdown editor, Git status and a docked conversation.
+- [limin05030/dsh-ui-hide](https://github.com/limin05030/dsh-ui-hide) — Hides every DSH interface element behind one shortcut, leaving only the wallpaper; press again to restore. Restart persistence, unlock password and custom shortcut included.
+- [Mikasa1124/dsh-command](https://github.com/Mikasa1124/dsh-command) — Command palette for DSH: run built-in actions, invoke slash commands and jump to any message in the current session.
+- [poyarkoff/dsh-plugins.rightbar-notifications](https://github.com/poyarkoff/dsh-plugins.rightbar-notifications) — Right-sidebar notifications for DSH: pending approvals and questions, finished sessions, inline decisions and a left-sidebar bell.
+- [Sparrived/dsh-custom-theme](https://github.com/Sparrived/dsh-custom-theme) — User-editable CSS themes and background images for the DSH Web GUI and Desktop app, with pickers in Settings.
+- [wzqfwanj/dsh-sidebar-workspace-groups](https://github.com/wzqfwanj/dsh-sidebar-workspace-groups) — Manual workspace groups in the DSH web sidebar: drag workspaces into groups, collapse and expand whole groups.
 
 ## Skills
 
@@ -10382,6 +10416,7 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [carlslin/dsh-skill-eval](https://github.com/carlslin/dsh-skill-eval) — Skill execution telemetry, scoring and evidence-backed improvement advice for DeepSeek Harness.
 - [Fangx-AI/fanyi-fanyi](https://github.com/Fangx-AI/fanyi-fanyi) — Translation skill that rewrites plain-language requests into prompts an AI can follow, with a bundled prompt library and local BM25 retrieval.
 - [goolw374-arch/1.-historical-figures-skill](https://github.com/goolw374-arch/1.-historical-figures-skill) — Historical-figure Agent Skill: persona, knowledge and tool layers that turn a historical person into a conversational character.
+- [DuffyChenug/skillscan-dsh](https://github.com/DuffyChenug/skillscan-dsh) — Turns a DSH conversation into a reusable skill: finds recurring multi-step flows, writes the notes and generates an installable SKILL.md.
 
 ## Resources
 
