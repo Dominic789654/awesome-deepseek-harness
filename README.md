@@ -1617,6 +1617,7 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [nirvana9797/dsh-service-panel](https://github.com/nirvana9797/dsh-service-panel) — Service control panel for the DSH Web UI: restart, stop and update the harness from one icon, with a safety gate that refuses while sessions or jobs are running.
 - [alexeulabs/dsh-red](https://github.com/alexeulabs/dsh-red) — Pentest-focused DSH distribution: interactive terminal, SSH operations, reverse-engineering engine and drill bench, installed separately from the official dsh.
 - [czh869452912/deepseek-harness-win7](https://github.com/czh869452912/deepseek-harness-win7) — Unofficial Python port of DeepSeek Harness for Windows 7 SP1 and newer, with desktop installers, a portable Web GUI and a CLI.
+- [natgurlain/dsh-remote](https://github.com/natgurlain/dsh-remote) — Work on a remote machine over SSH from the DSH desktop app: `dsh-remote setup <host>` installs DSH and a companion on the host, the app's Add workspace then offers the host and its folders, and the agent's shell, files and tools run there.
 
 ## Security & Permissions
 

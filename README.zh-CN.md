@@ -1619,6 +1619,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [nirvana9797/dsh-service-panel](https://github.com/nirvana9797/dsh-service-panel) —— DSH Web 面板服务控制插件：一个图标即可重启、关闭与检查/安装 harness 更新，带会话或后台任务运行时拒绝操作的安全闸。
 - [alexeulabs/dsh-red](https://github.com/alexeulabs/dsh-red) —— 渗透测试专用的 DSH 发行版：交互式终端、SSH 运维、逆向引擎与演练台开箱即用，与官方 dsh 完全隔离。
 - [czh869452912/deepseek-harness-win7](https://github.com/czh869452912/deepseek-harness-win7) —— DeepSeek Harness 的非官方 Python 移植版，支持 Windows 7 SP1 及更新系统，附桌面安装包、便携 Web GUI 与 CLI。
+- [natgurlain/dsh-remote](https://github.com/natgurlain/dsh-remote) —— 在 DSH 桌面应用里通过 SSH 使用远程机器：`dsh-remote setup <host>` 会在主机上安装 DSH 和配套组件，之后“添加工作区”里会出现该主机及其文件夹，Agent 的 shell、文件和工具都在主机上运行。
 
 ## 安全与权限
 
