@@ -3633,6 +3633,7 @@ _token 用量、成本看板与预算告警插件。_
 - [MoYu-YYDS666/dsh-session-token-total](https://github.com/MoYu-YYDS666/dsh-session-token-total) —— 在 DSH 输入框下方显示当前会话的历史累计 token 用量；每会话独立、全局生效、零依赖。
 - [TechOtakuMeow/who-ate-my-rice](https://github.com/TechOtakuMeow/who-ate-my-rice) —— 白饭账本：统计本机 AI 编程工具的 token 用量、缓存命中率、积分与 API 花费，生成单文件离线看板；支持 WorkBuddy 与 DSH，不联网不上传。
 - [z693202090/dsh-cot-optimizer](https://github.com/z693202090/dsh-cot-optimizer) —— 记录不同思维链路径上的 token 消耗，并转化为可复核的执行规则。
+- [natgurlain/dsh-token-usage](https://github.com/natgurlain/dsh-token-usage) —— 直接读取 DSH 自身日志，按天、模型、工作区和会话统计所有会话的 Token：设置 → 用量页面带每日图表，任意对话里可用 `/usage`，Agent 可调用 `token_usage` 工具，另有命令行。未配置价格的模型（如本地模型）按 OpenRouter 上同一模型的标价估算。
 
 
 ## Channel / IM 桥接

@@ -3627,6 +3627,7 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [MoYu-YYDS666/dsh-session-token-total](https://github.com/MoYu-YYDS666/dsh-session-token-total) — Shows cumulative per-session token usage below the DSH composer; per-session, global effect, zero dependencies.
 - [TechOtakuMeow/who-ate-my-rice](https://github.com/TechOtakuMeow/who-ate-my-rice) — Offline dashboard for local AI coding tool token usage, cache hit rate, credits and API spend; supports WorkBuddy and DeepSeek Harness, no network, no uploads.
 - [z693202090/dsh-cot-optimizer](https://github.com/z693202090/dsh-cot-optimizer) — Records token usage along different CoT paths and turns it into reviewable execution rules.
+- [natgurlain/dsh-token-usage](https://github.com/natgurlain/dsh-token-usage) — Counts the tokens of every DSH session from its own logs, by day, model, workspace and session: a Settings → Usage page with a daily chart, `/usage` in any conversation, a `token_usage` tool for the agent and a CLI. Models without a configured price, such as local ones, are priced at OpenRouter's list price for the same model.
 
 
 ## Channel / IM Bridges
