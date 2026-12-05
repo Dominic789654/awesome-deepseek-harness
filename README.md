@@ -10669,3 +10669,5 @@ repositories the chart service does not collaborate on. Data collection starts 2
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work.
+
+- [xingzhen199186/dsh-everywhere](https://github.com/xingzhen199186/dsh-everywhere) - Use the DSH on your computer from a phone or another computer: QR pairing, sessions, messages, approvals, file uploads and images, read-aloud and voice input; LAN, Tailscale, Cloudflare tunnels, self-hosted and multi-user relays coexist; remote window, A/B collaboration and whole-setup migration; file writes, commands and folder management are off by default. (Formerly dsh-mini-remote.)
