@@ -415,6 +415,8 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [Swcmb/dsh-spec-driven-delivery](https://github.com/Swcmb/dsh-spec-driven-delivery) — DSH agent preset: spec-driven delivery with six fixed steps, brainstorming/spec/plan skills and a document-reviewer subagent.
 - [summit-leen/dsh-purge-ios-writable-host](https://github.com/summit-leen/dsh-purge-ios-writable-host) — Writable-host patch for dsh-purge when the DSH engine tree is read-only (EPERM) on iOS: mirror @deepseek-ai into a profile, retarget the patch root and verify with behavior probes.
 - [goolw374-arch/dsh-agent-instructions](https://github.com/goolw374-arch/dsh-agent-instructions) — A global AGENTS.md for DeepSeek Harness: align on the request first, reuse existing solutions, self-check before delivery, and answer directly without flattery.
+- [coyotexyll/dsh-filter-preset](https://github.com/coyotexyll/dsh-filter-preset) — DSH agent preset: three-part context, reading filter and periodic burn.
+
 
 ## Harnesses & Runtimes
 
@@ -2030,6 +2032,9 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [ttxs69/dsh-trust-device](https://github.com/ttxs69/dsh-trust-device) — DSH web plugin: a remote-access QR panel with sliding cookie renewal.
 - [xfgil/dsh-loop-guard](https://github.com/xfgil/dsh-loop-guard) — Loop guard for DSH: caps tool calls per turn, detects repeated identical actions, and speaks up when a long turn goes quiet without addressing the user.
 - [dmtr-io/redactrail](https://github.com/dmtr-io/redactrail) — Masks personal data and secrets in DeepSeek Harness requests to the provider; runs locally with no dependencies.
+- [dalishuishou1528/dsh-plugin-yinshu](https://github.com/dalishuishou1528/dsh-plugin-yinshu) — Masks audit files for external AI and restores real values from a local encrypted vault (Yinshu).
+- [souvc/dsh-privacy](https://github.com/souvc/dsh-privacy) — Project-name masking: before a screenshot, workspace project names and paths in the sidebar are shown as `*`; display-only, restores immediately when switched off.
+
 
 ## Session & Memory Management
 
@@ -3063,6 +3068,12 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [Shihang-Hu/dsh-session-purge](https://github.com/Shihang-Hu/dsh-session-purge) — Permanently purges DSH sessions (disk logs, projection cache, workspace accounting, temp outputs, subagent cascade) and redacts secrets in place in zstd session logs.
 - [wx-holmes/dsh-tongwen](https://github.com/wx-holmes/dsh-tongwen) — 书同文·车同轨: nine-tier unified storage, machine/user dual handoff and session-change reports for DSH.
 - [yhPrime/dsh-Engram](https://github.com/yhPrime/dsh-Engram) — Engram: an experience and skill engine with ageing governance and tag classification, plus an experience-library console, packaged as a standard DSH plugin.
+- [ASD-2233996/dsh-auto-context](https://github.com/ASD-2233996/dsh-auto-context) — Fully automatic context management with no UI: compaction, archiving and structured-knowledge extraction to keep context usage low.
+- [muhib-karim/dsh-auto-resume](https://github.com/muhib-karim/dsh-auto-resume) — Automatically resumes interrupted DSH conversations and re-arms active /goal runs after engine restarts, across Desktop, Web, CLI and DSH-Go.
+- [Shaws414/dsh-session-board](https://github.com/Shaws414/dsh-session-board) — Two-column session board for the DSH sidebar: unarchived vs archived conversations, first-message summaries, workspace grouping and safe archived-session cleanup.
+- [skillful2002/dsh-session-delete](https://github.com/skillful2002/dsh-session-delete) — Permanently deletes conversations and their stored event logs via a sidebar trash icon, the delete_session tool and a /delete-session command, with an irreversible-action confirmation first.
+- [sssdex/dsh-zcode-memory](https://github.com/sssdex/dsh-zcode-memory) — ZCode/WorkBuddy file-memory bridge for DSH: index injection, memory_read/recall, save/update/delete and reindex; zero-dependency plugin.
+
 
 ## Cost & Usage Tracking
 
@@ -3599,6 +3610,9 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [kcn771105/dsh-cachehit](https://github.com/kcn771105/dsh-cachehit) — Prompt-cache hit-rate plugin for DSH: decodes session logs frame by frame, attributes misses into eight classes, back-solves a target rate per route, and stays zero-dependency and read-only.
 - [121212165/dsh-plugin-spend-forecast](https://github.com/121212165/dsh-plugin-spend-forecast) — Spend forecasting over cost-ledger sidecars: daily burn rate, month-end projection and budget-exhaustion date, with a `/forecast` command.
 - [huangxicheng1/dsh-hxc-homepage](https://github.com/huangxicheng1/dsh-hxc-homepage) — A DSH panel with token totals, a yearly activity heatmap, model and tool rankings, workspace cards and recent sessions.
+- [micookie2/dsh-coding-plan-quota](https://github.com/micookie2/dsh-coding-plan-quota) — Coding Plan quota panel for DSH: GLM, MiniMax, Kimi Code and Volcengine Ark in a docked right-sidebar tab.
+- [miluli-web/dsh-openkodo](https://github.com/miluli-web/dsh-openkodo) — OpenKoDo access, quota insight and multi-account management for DSH.
+
 
 ## Channel / IM Bridges
 
@@ -4549,6 +4563,8 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [yqyq-ai/dsh-guard-indicator](https://github.com/yqyq-ai/dsh-guard-indicator) — Visualizes upstream loop-guard interruptions as a banner and a count badge (DSH plugin).
 - [lpf20200901/dsh-product-flow](https://github.com/lpf20200901/dsh-product-flow) — Product progress at a glance: one screen shows where the project stands.
 - [Demok123/dsh-strata-dashboard](https://github.com/Demok123/dsh-strata-dashboard) — Strata-style utilisation and efficiency gauge for the DSH sidebar: per-GPU load, VRAM/KV, encode/decode tok/s, TTFT, MTP and disk/PCIe I/O.
+- [COCOP1l0t/dsh-resource-monitor](https://github.com/COCOP1l0t/dsh-resource-monitor) — Header box and detail panel showing host CPU, memory, disk, network, storage and top processes, plus the last minute of model request RPM and health.
+
 
 ## Slides / PPT
 
@@ -5658,6 +5674,10 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [Namiyau/dsh-execution-mode](https://github.com/Namiyau/dsh-execution-mode) — Five-mode execution control for DeepSeek Harness: live switching, mode revisions, Windows activity awareness and task-suitability routing.
 - [vibeinging/dsh-neigong](https://github.com/vibeinging/dsh-neigong) — Enterprise private AI agent system built on DSH: connects legacy ERP, expense-control and CRM systems without source changes, ships as a single offline binary and keeps keys inside the intranet.
 - [JHOpenDev/dsh-superagent-inbox](https://github.com/JHOpenDev/dsh-superagent-inbox) — Local inbox Source for dsh-superagent: a folder drives the DSH Super-agent with no external account — drop in a JSON message to open a ticket and dispatch work.
+- [881047/dsh-autopilot](https://github.com/881047/dsh-autopilot) — Skill and plugin that keeps multi-step tasks moving to delivery instead of stopping to propose next steps or wait for a decision.
+- [FuLuTang/dsh-task-discovery](https://github.com/FuLuTang/dsh-task-discovery) — Proactive next-step suggestions above the chat input, discovered from your channels (mail, GitHub, CLIs, unfinished conversations).
+- [Thr33H/Deepseek-Harness-Humanity](https://github.com/Thr33H/Deepseek-Harness-Humanity) — Personification suite for DSH: persona, memory, skills, self-evolution and dreaming behind a native Web workbench.
+
 
 ## Loops (Auto-Research, Self-Improve, etc.)
 
@@ -5747,6 +5767,8 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 
 - [super3ben/agent-feedback-loop](https://github.com/super3ben/agent-feedback-loop) — Turns user dissatisfaction into a local, severity-aware rule that returns on the next matching prompt, with a native DSH plugin.
 - [xiaobaga281/dsh-goal-iteration](https://github.com/xiaobaga281/dsh-goal-iteration) — Goal self-iteration plugin for DeepSeek Harness: a verbatim anchor, a per-round independent verifier, and auto-continue until the goal passes.
+- [FlyingPureGRoach/feiyugang](https://github.com/FlyingPureGRoach/feiyugang) — Plugin set that programmatically constrains long-task drift and stalling in DeepSeek Harness models — if it says it is done, it has to be verified.
+
 
 ## MCP Servers
 
@@ -6063,6 +6085,8 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [DianLeida/dsh-dianleida-1688-ecommerce-product-selection](https://github.com/DianLeida/dsh-dianleida-1688-ecommerce-product-selection) — Bridges DianLeiDa's 1688 sourcing MCP into DSH as native tools: product search, rankings, categories, supplier insights and image sourcing.
 - [xianxing06-stack/agy-external-worker](https://github.com/xianxing06-stack/agy-external-worker) — Antigravity plugin bundling DSH (primary) and OpenCode CLI (fallback) as external coding workers over MCP.
 - [xuliang5115/dsh-library-mcp](https://github.com/xuliang5115/dsh-library-mcp) — MCP server that makes agents read the page rather than the abstract: search, evidence packs, page reads and citation checks over a local PDF library (SQLite, optional bge-m3 vectors).
+- [zzm1234560621-prog/dsh-delegate](https://github.com/zzm1234560621-prog/dsh-delegate) — Lets Claude Desktop, Claude Code and Codex delegate self-contained tasks to a local DSH subagent over MCP: parallel fan-out with per-task write scopes, async jobs that outlive host timeouts, token stats and a local dashboard.
+
 
 ## Tools & Integrations
 
@@ -7097,6 +7121,15 @@ _Plugins that give the agent tools for external services (container registries, 
 - [Merziller/heyang-pan-workbench](https://github.com/Merziller/heyang-pan-workbench) — Heyang CloudDrive Studio: a zero-dependency Node.js workbench for multi-cloud-drive search, link rotation, QR login and cleanup, with a DSH / MCP app surface.
 - [thomasly/dsh-image-annotate](https://github.com/thomasly/dsh-image-annotate) — Draw on an image in the DSH sidebar preview, then attach the annotated copy to the next message.
 - [wzxyisme/dsh-ssh-broker](https://github.com/wzxyisme/dsh-ssh-broker) — SSH device plugin for DSH with an encrypted credential store, per-session authorization and optional SFTP file transfer.
+- [16bh/dsh-plugin-release-console](https://github.com/16bh/dsh-plugin-release-console) — Release console in the DSH sidebar to inspect, submit and publish local DSH plugins.
+- [Farrowen/dsh-gadget](https://github.com/Farrowen/dsh-gadget) — Four tabs under the composer: per-session tool switch, prompt inspector, session notes and draft refinement; zero runtime dependencies.
+- [HDSDDD/dsh-finance-media-desk](https://github.com/HDSDDD/dsh-finance-media-desk) — DSH workbench for finance mid/long-form video creators.
+- [iTanzhao/dsh-d365-agent](https://github.com/iTanzhao/dsh-d365-agent) — Dynamics 365 / Dataverse primitives for DSH: gated tools, plan-confirm-execute writes and Markdown skills for repeatable D365 work.
+- [mahmadali91/dsh-google-workspace](https://github.com/mahmadali91/dsh-google-workspace) — Google Docs, Sheets, Gmail, Calendar, Tasks, Contacts and Drive tools for DSH, with its own OAuth flow.
+- [palx666/dsh-batch-review](https://github.com/palx666/dsh-batch-review) — Per-item review cards: the agent calls batch_review when it asks for decisions or approvals, and a panel above the input box collects a whole batch at once.
+- [zh-Littlebird/dsh-plugin-gpustack](https://github.com/zh-Littlebird/dsh-plugin-gpustack) — GPUStack v2 cluster tools for DSH: deploy and inspect models, workers, GPUs, logs and usage.
+- [ZTOLH/dsh-board-club](https://github.com/ZTOLH/dsh-board-club) — Board-game club plugin: chess, Chinese chess and Gomoku practice with AI play, tactical hints and review.
+
 
 ## Orchestrators & Aggregators
 
@@ -7394,6 +7427,8 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [xiaobaijiadepugongyingpai-coder/dsh-crew-x](https://github.com/xiaobaijiadepugongyingpai-coder/dsh-crew-x) — Production-grade DSH worker orchestrator: persistent sessions, stall and approval resilience guards, five orthogonal primitives, a zero-polling watcher, per-task permissions, Windows worktree isolation and indexed report offload.
 - [KSmile-zhang/dsh-harness-pipeline](https://github.com/KSmile-zhang/dsh-harness-pipeline) — Multi-harness pipeline with DSH coordinating, Codex executing and Claude Code reviewing: dispatch, live board, acceptance before execution, parallel lab merging.
 - [liqihaoshuai/dsh-relay](https://github.com/liqihaoshuai/dsh-relay) — Review-and-rework loop: dispatch work to subagents, have a model from another vendor review it independently, and send it back with rejection notes when it fails.
+- [white-gamerzzz/dsh-agent-team-autonomy](https://github.com/white-gamerzzz/dsh-agent-team-autonomy) — Multi-agent / multi-repo orchestration layer: one project lead per repository — ledger, worktree copies, machine gates and independent review, merge gates, lead memory anchors, live board and cross-session delivery.
+
 
 ## UI / Clients
 
@@ -9925,6 +9960,10 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [icehomura/dsh-goals-overview](https://github.com/icehomura/dsh-goals-overview) — DSH Web plugin: floating goals overview with the serving profile, live goal timers and a persisted archive of completed goals.
 - [songliu1992-glitch/dsh-fenggu-time](https://github.com/songliu1992-glitch/dsh-fenggu-time) — Titlebar peak/off-peak badge for DSH with a refreshable China statutory-holiday table.
 - [Tangerine-Living/dsh-perfect-ui](https://github.com/Tangerine-Living/dsh-perfect-ui) — 橘小黑工作台: theme and enhancement plugin for DeepSeek Harness.
+- [maqianyuezzz/dsh-painted-realm](https://github.com/maqianyuezzz/dsh-painted-realm) — Desktop appearance plugin: themes with day/night modes, immersive full-window art styles, chat backgrounds, frosted sidebar and a pixel mascot; non-invasive injection with one-click revert.
+- [MrmoLabs/dsh-yorha-ui](https://github.com/MrmoLabs/dsh-yorha-ui) — NieR:Automata-inspired YoRHa industrial terminal theme for DSH Web.
+- [xbqn/AgentCenter](https://github.com/xbqn/AgentCenter) — Read-only task center for local AI agent sessions: unified scan, conversation replay, session content search, composer session references and AI daily reports using your own DSH model.
+
 
 ## Skills
 
