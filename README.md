@@ -7159,6 +7159,7 @@ _Plugins that give the agent tools for external services (container registries, 
 - [greatColin/dsh-prompt-manager](https://github.com/greatColin/dsh-prompt-manager) — Settings page for DSH that browses and edits the AGENTS.md chain and the skills reaching the model context, per workspace.
 - [NONON01/dsh-multithread-downloader](https://github.com/NONON01/dsh-multithread-downloader) — Multithreaded HTTP/HTTPS downloader plugin for DeepSeek Harness.
 - [wangtianyi00001-pixel/dsh-go-caveman](https://github.com/wangtianyi00001-pixel/dsh-go-caveman) — DSH plugin that makes the agent say less and read less: folds tool output, restores originals on demand and shortens replies.
+- [natgurlain/dsh-free-web-search](https://github.com/natgurlain/dsh-free-web-search) — Search provider for DSH's built-in `web_search` that needs no paid API: Tavily, Exa and You.com in keyless mode, Stack Overflow for error messages and GitHub for repository queries, with Wikipedia and Hacker News as a fallback and `site:` and time filters taken from the query.
 
 
 ## Orchestrators & Aggregators

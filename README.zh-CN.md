@@ -7167,6 +7167,7 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [greatColin/dsh-prompt-manager](https://github.com/greatColin/dsh-prompt-manager) —— DSH 设置页：按工作区浏览和编辑进入模型上下文的 AGENTS.md 链与 skills。
 - [NONON01/dsh-multithread-downloader](https://github.com/NONON01/dsh-multithread-downloader) —— DSH 多线程 HTTP/HTTPS 下载插件。
 - [wangtianyi00001-pixel/dsh-go-caveman](https://github.com/wangtianyi00001-pixel/dsh-go-caveman) —— DSH 插件：让 Agent 少说少读——折叠工具输出、按需还原原文、缩短回复。
+- [natgurlain/dsh-free-web-search](https://github.com/natgurlain/dsh-free-web-search) —— 为 DSH 内置 `web_search` 提供无需付费 API 的搜索：免密钥模式的 Tavily、Exa 和 You.com，报错信息查 Stack Overflow、仓库类查询查 GitHub，以 Wikipedia 和 Hacker News 兜底，并从查询中识别 `site:` 和时间筛选。
 
 
 ## 编排器与聚合器
