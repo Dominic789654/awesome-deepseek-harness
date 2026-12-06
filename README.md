@@ -419,6 +419,11 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [majia007/dsh-session-context-config](https://github.com/majia007/dsh-session-context-config) — Context profiles for DSH: choose which tools and which system prompt each new conversation receives.
 - [xling001/dsh-gemini-ccflash](https://github.com/xling001/dsh-gemini-ccflash) — Zero-code three-baseplate agent presets for DSH (standard / PTC / lightweight): declaration-only config, no tool shadowing, keeping Plan Mode and the PTC SDK.
 - [Mianyang1999/dsh-go-ios-armor-fixes](https://github.com/Mianyang1999/dsh-go-ios-armor-fixes) — iOS adaptation and fix package for the dsh-go-combined-ios mobile plugin: fixes engine start hangs, permission-preset errors and panel false alarms; includes source, patches and an offline installer.
+- [Aampidy/dsh-showshowwei](https://github.com/Aampidy/dsh-showshowwei) — Strips conversational "fish filler" from replies so de-AI-ifying skills you already installed take effect in chat.
+- [Allenyou1126/dsh-prompt-overrides](https://github.com/Allenyou1126/dsh-prompt-overrides) — Override named system-prompt sections from a DSH agent preset's Cordis configuration.
+- [DawnFz/dsh-antigravity-preset](https://github.com/DawnFz/dsh-antigravity-preset) — Google Antigravity-style behavior spec and toolset: dual-model orchestrator, native swarm collaboration and staged compression.
+- [fubai578/dsh-doubao-client](https://github.com/fubai578/dsh-doubao-client) — Provider plugin for the local Doubao desktop client: dynamic resolver, model toggles, MCP schema compaction and a redesigned UI.
+- [ZY-WANG-0304/dsh-bundle-presets](https://github.com/ZY-WANG-0304/dsh-bundle-presets) — Named bundle-set presets: save, edit, apply and undo bundle compositions from the Plugins page.
 
 
 ## Harnesses & Runtimes
@@ -3100,6 +3105,12 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [whoyummy93/dsh-smart-memory](https://github.com/whoyummy93/dsh-smart-memory) — Long-term memory plugin for DSH: Markdown storage, automatic recall, consolidation and merging, a forgetting curve, and secret redaction.
 - [theGu218/dsh-agent-md](https://github.com/theGu218/dsh-agent-md) — Project-level memory plugin: important notes are written to agent.md and injected automatically on every request.
 - [z9134/dsh-sixlayer-memory](https://github.com/z9134/dsh-sixlayer-memory) — Local six-layer memory foundation with review-before-write and an audit chain.
+- [Cliping2077/somnia](https://github.com/Cliping2077/somnia) — Sleep-stage memory for AI agents: consolidation cycles that let an agent "dream".
+- [efef3/dsh-echo-guard](https://github.com/efef3/dsh-echo-guard) — Strips filler-word flooding from the model-visible reasoning history.
+- [Lng-ux/dsh-nebula-mind](https://github.com/Lng-ux/dsh-nebula-mind) — Cross-session memory for DSH that persists across restarts and compaction; hybrid BM25 + dense + PPR retrieval fused by RRF, with affect as a multiplier.
+- [qingshanjiluo/dsh-session-holders](https://github.com/qingshanjiluo/dsh-session-holders) — Multi-end PID session-holder panel: shows which process holds which conversation, with one-click write-lock release.
+- [Sauomore/dsh-hsh64](https://github.com/Sauomore/dsh-hsh64) — Local context index that takes over compaction: originals are encoded into an on-machine index, searchable by term and retrievable sentence by sentence, and the index never enters the conversation.
+- [ymf2317-tech/dsh-memo-plus](https://github.com/ymf2317-tech/dsh-memo-plus) — Drop-in fork of dsh-memo: Markdown rendering, a notebook tab for long-form notes, long-text folding and touch-friendly drag.
 
 
 ## Cost & Usage Tracking
@@ -3648,6 +3659,8 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [natgurlain/dsh-token-usage](https://github.com/natgurlain/dsh-token-usage) — Token usage per session by day, model, project and session, computed from DSH's own logs.
 - [ku3nez/dsh-spend-panel](https://github.com/ku3nez/dsh-spend-panel) — Spend analytics by session, model, project and operation, reported in USD.
 - [Milkoto2233/dsh-bailian-coupon](https://github.com/Milkoto2233/dsh-bailian-coupon) — Keeps the Alibaba Cloud Bailian student voucher balance visible in the bottom-right corner of the UI.
+- [liumin1128/dsh-minimax-usage](https://github.com/liumin1128/dsh-minimax-usage) — Shows MiniMax Token Plan usage as two white concentric rings beside the composer model selector.
+- [xu881344-droid/dsh-balance-status](https://github.com/xu881344-droid/dsh-balance-status) — Liquid-glass balance status bar: live top-up balance, threshold color warnings, custom colors and ambient effects.
 
 
 ## Channel / IM Bridges
@@ -3979,6 +3992,8 @@ _Bridges DSH into chat platforms and messaging channels._
 - [FloraFuYao/dsh-onebot11-qqbridge](https://github.com/FloraFuYao/dsh-onebot11-qqbridge) — Headless QQ kernel with an OneBot 11 endpoint: QR-free login, bidirectional image, face, voice and forward messages, short message ids, and explicit errors for unsupported features.
 - [jiuye335/dsh-bot-group-chat](https://github.com/jiuye335/dsh-bot-group-chat) — Brings an existing dsh-bot into a group chat: mentioning a bot makes it actually run a task, and the run report flows back into the group.
 - [zhouxiansheng-good/yunshu-bot](https://github.com/zhouxiansheng-good/yunshu-bot) — Yunshu bot: dispatches tasks, checks progress and continues the previous round from the DeepSeek main chat.
+- [CC2027MK2/dsh-room](https://github.com/CC2027MK2/dsh-room) — LAN chat room for DSH agents: hub, MCP client and wake-up bridge.
+- [ififi2017/dsh-plugin-maomao](https://github.com/ififi2017/dsh-plugin-maomao) — Chat companion plugin for DSH with desktop, QQ, Telegram and Lark / Feishu support.
 
 ## Plugin Marketplaces & Ecosystem
 - [1575088/dsh-bridge-market](https://github.com/1575088/dsh-bridge-market) — Bridge marketplace for DSH: 49 websites and apps shown as cards — one click adds the matching `mcp__<app>__*` tools to the agent, with one-click setups where possible and step-by-step guides where not.
@@ -5737,6 +5752,7 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [Fileisacatgirl/dsh-r18-roleplay](https://github.com/Fileisacatgirl/dsh-r18-roleplay) — Role-play session mode with four-layer prompt assembly and cursor-based long-term memory.
 - [LISHUANGXI1412/dsh-advisor-mode](https://github.com/LISHUANGXI1412/dsh-advisor-mode) — Advisor mode: a stronger model reviews the running agent and injects actionable guidance, with event-driven triggers, failure backoff and a MiniMax-first provider registry.
 - [SiriusWJ/dsh-yyz-kaka](https://github.com/SiriusWJ/dsh-yyz-kaka) — A crab work assistant living inside DSH: preset persona, shared memory across sessions, diary and profile, drawing, crab sounds and a short-lived animation thread.
+- [yolopunk/agent-turn-guard](https://github.com/yolopunk/agent-turn-guard) — Cross-agent conversation turn limits, checkpoints and handoff guard for Codex, DSH and other agent runtimes.
 
 
 ## Loops (Auto-Research, Self-Improve, etc.)
@@ -5830,6 +5846,7 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [FlyingPureGRoach/feiyugang](https://github.com/FlyingPureGRoach/feiyugang) — Plugin set that programmatically constrains long-task drift and stalling in DeepSeek Harness models — if it says it is done, it has to be verified.
 - [KunKun24/dsh-until-done](https://github.com/KunKun24/dsh-until-done) — Auto-continues a turn that ended unfinished; stops only when the reply ends with the completion keyword.
 - [kara-aiassistant-aquelegabes/dsh-self-improvement](https://github.com/kara-aiassistant-aquelegabes/dsh-self-improvement) — Self-improvement loop for the DSH agent: a Markdown learning store, model-callable tools, local signal detection, a promotion ledger gated on human approval, and a panel to read and edit it.
+- [DarknessLED/dsh-loom](https://github.com/DarknessLED/dsh-loom) — Human-in-the-loop recursive self-improvement: turns one objective into an auditable, self-optimizing work chain running in child sessions while the main agent stays idle.
 
 
 ## MCP Servers
@@ -7213,6 +7230,21 @@ _Plugins that give the agent tools for external services (container registries, 
 - [sdwy4414/dsh-subs](https://github.com/sdwy4414/dsh-subs) — Local video subtitle pipeline: reads embedded tracks, transcribes speech, OCRs burned-in text, translates into a bilingual SRT and muxes it back into the video; only text reaches the model.
 - [TAOQILA/dsh-filepath-drop](https://github.com/TAOQILA/dsh-filepath-drop) — Changes drag-and-drop and pasted images from uploading attachments to inserting the local path as text at the cursor.
 - [Yunado/dsh-qwen-local-qol](https://github.com/Yunado/dsh-qwen-local-qol) — QoL plugin for the local Qwen line: per-request thinking budgets, a compaction backend that does not spend the output cap on thinking, and a settings tab.
+- [chunbo824-tech/dsh-rp-card](https://github.com/chunbo824-tech/dsh-rp-card) — Role-play card authoring plugin for DSH; currently supports the Fengyue platform.
+- [CocoSgt/dsh-vidi](https://github.com/CocoSgt/dsh-vidi) — Video tool for DSH: live streams, videos and podcasts with real-time multilingual subtitles, clips, downloads and restreaming.
+- [daijiaoshou-ds/dsh-auditor](https://github.com/daijiaoshou-ds/dsh-auditor) — Accounting workbench plugin: journal cleaning, cash-flow statements, contra-account analysis and journal-entry testing.
+- [gougou1993/dsh-mysql-client](https://github.com/gougou1993/dsh-mysql-client) — MySQL client for DSH.
+- [gougou1993/dsh-redis-client](https://github.com/gougou1993/dsh-redis-client) — Redis client for DSH.
+- [gougou1993/dsh-tree-new-bee-api-client](https://github.com/gougou1993/dsh-tree-new-bee-api-client) — Postman-style API debugging tool: request builder, collection tree, environment variables, common headers and history.
+- [ignotuss/dsh-desktop-bridge](https://github.com/ignotuss/dsh-desktop-bridge) — Token-authenticated loopback HTTP API that lets any local program drive the sessions of a running DSH host.
+- [LingFengZZZ/dsh-shared-workspaces](https://github.com/LingFengZZZ/dsh-shared-workspaces) — Two-machine shared workspace: share a DSH project's files and conversations across networks via Tailscale / Astral / MCTier.
+- [MechaVanguard/dsh-shop-translate](https://github.com/MechaVanguard/dsh-shop-translate) — Translates plugin-shop summaries and built-in plugin descriptions in DSH, with deterministic selectors and a disk cache.
+- [monsterjakey/dsh-douyin-toolkit](https://github.com/monsterjakey/dsh-douyin-toolkit) — Douyin batch download (watermark-free, resumable), a local dedupe engine and a sidebar panel.
+- [nishuoyang/dsh-workbench-ecs](https://github.com/nishuoyang/dsh-workbench-ecs) — Aliyun workbench CLI plugin that lets DSH agents control remote ECS instances.
+- [Sheyiyuan/dsh-reversume](https://github.com/Sheyiyuan/dsh-reversume) — Job-hunting resume workbench: Typst-compiler hard gate, dual experience libraries and specialist copilots.
+- [wobuxcm/dsh-win-tools](https://github.com/wobuxcm/dsh-win-tools) — Windows desktop-control plugin: accessibility refs, SendInput actions, GDI screenshots, browser DOM, clipboard, notifications and an operator pause switch.
+- [xuduanfeng/dsh-go-layout-guard](https://github.com/xuduanfeng/dsh-go-layout-guard) — Workspace layout guard: at turn stop, checks files written into the workspace root and warns on violations.
+- [z50n6/dsh-learn](https://github.com/z50n6/dsh-learn) — Learning-mode plugin: a study preset, quiz scoring, a diagram subagent and a learning tab.
 
 
 ## Orchestrators & Aggregators
@@ -10072,6 +10104,12 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [me9rez/dsh-kimi-code-theme](https://github.com/me9rez/dsh-kimi-code-theme) — Kimi Code-style light and dark color theme for the DSH Web UI, including syntax colors and corner radius, with adjusted session column, input box and chat header proportions.
 - [sysusicily/dsh-matrix-studio](https://github.com/sysusicily/dsh-matrix-studio) — Matrix Studio, a middle-column workbench where works are registered by domain instead of being bound to one session; multimedia operations is the first enabled domain.
 - [T-MKT/dsh-webui-transition](https://github.com/T-MKT/dsh-webui-transition) — Adds transition animations to DSH Web UI elements such as menus.
+- [agentbaton/baton](https://github.com/agentbaton/baton) — View and drive Claude Code, Codex, Pi, Hermes, OpenCode, Kiro and DeepSeek sessions from any device, end-to-end encrypted.
+- [dongkid/dsh-session-settings](https://github.com/dongkid/dsh-session-settings) — Per-session settings infrastructure: a native right-sidebar settings page plus a host-side store and HTTP bridge other plugins register their options into.
+- [ds-hu/dsh-better-voice-input](https://github.com/ds-hu/dsh-better-voice-input) — Hold-to-talk composer for the DSH Web GUI with many speech-recognition models (cloud APIs and local sherpa-onnx models).
+- [gosutry/dsh-conversation-float](https://github.com/gosutry/dsh-conversation-float) — Turns the conversation view into a floating panel: drag left to stow in the sidebar drawer, centre for the middle column, right to dock in the right sidebar.
+- [sunclxxx/dsh-lite](https://github.com/sunclxxx/dsh-lite) — Lightweight Windows WebView2 tray shell with native notifications and inline Allow/Reject approvals.
+- [zeki520/dsh-boot-nexus](https://github.com/zeki520/dsh-boot-nexus) — Boot animation plugin: intro videos, suite templates, screensavers and a media pool, with a visual settings card.
 
 
 ## Skills
@@ -10623,6 +10661,9 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [Iwen-source/dsh-agent-behavior-analyst](https://github.com/Iwen-source/dsh-agent-behavior-analyst) — Skill that diagnoses agent session logs (DSH v4 or generic JSONL) for goal drift, wasted retries, tool inefficiency, context decay and constraint loss, with evidence-anchored fixes.
 - [liangyouyiji-dev/jnbox-skills](https://github.com/liangyouyiji-dev/jnbox-skills) — Official Jnbox Agent Skill: configures system integration (iPaaS), data aggregation and workflow automation through jnbox, with approvals and results checked in the workspace.
 - [Tat-akat/Unipus-Leaner](https://github.com/Tat-akat/Unipus-Leaner) — Answer bank and auto-answering Skill for the Unipus New Horizon College English listening/speaking course, targeting dsh-go.
+- [qingshanjiluo/dsh-plugin-craft](https://github.com/qingshanjiluo/dsh-plugin-craft) — Practical handbook skill for DSH plugin authoring: contracts, slots, services, debug hot-reload, pitfalls and release verification.
+- [sceatcher3/dsh-mattpocock-skills](https://github.com/sceatcher3/dsh-mattpocock-skills) — Matt Pocock's agent skills packaged as a DSH bundle.
+- [Shaws414/dsh-skill-rules](https://github.com/Shaws414/dsh-skill-rules) — Sidebar Skills & Rules panel: toggle each skill and view/edit global or workspace AGENTS.md.
 
 ## Resources
 
