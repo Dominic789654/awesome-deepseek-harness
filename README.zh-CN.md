@@ -425,6 +425,9 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [DawnFz/dsh-antigravity-preset](https://github.com/DawnFz/dsh-antigravity-preset) —— Google Antigravity 行为规范与工具集：双模型 Orchestrator、原生 Swarm 协作与分段压缩。
 - [fubai578/dsh-doubao-client](https://github.com/fubai578/dsh-doubao-client) —— 本地豆包桌面客户端 provider 插件：动态解析、模型开关、MCP schema 压缩与重做界面。
 - [ZY-WANG-0304/dsh-bundle-presets](https://github.com/ZY-WANG-0304/dsh-bundle-presets) —— 具名 bundle 组合预设：在插件页保存、编辑、应用并撤销 bundle 组合。
+- [chengzhouSAMA/dsh-v41-pro](https://github.com/chengzhouSAMA/dsh-v41-pro) —— 面向 DSH 的证据优先工程 bundle：完整推理、Reasoning Max 档位、验收/校准/复盘/收缩循环，以及全模态媒体工具。
+- [feiyu-whale-05/fusion-companion](https://github.com/feiyu-whale-05/fusion-companion) —— 把一组 DSH / AstrBot / QQ 陪伴插件融合成一套内核，提供 DSH、AstrBot、NapCat、SnowLuma、iOS 五种宿主，并带跨端共享状态服务。
+- [XuanFeiboss/dsh-split-mind](https://github.com/XuanFeiboss/dsh-split-mind) —— DSH 分模型思考/执行插件：由更强的模型负责思考，当前会话模型负责执行。
 
 
 ## Harness 与运行时
@@ -2061,6 +2064,8 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [qingweimahuadong/dsh-approval-brief](https://github.com/qingweimahuadong/dsh-approval-brief) —— 在 DSH 审批卡片里解释这次权限请求：用你选的模型生成五段式授权说明，讲清权限做什么、风险与后果。
 - [xiao-ye433/dsh-defender-kit](https://github.com/xiao-ye433/dsh-defender-kit) —— DeepSeek Harness 防御套件：审计 / 复审防线加审批卡片翻译。
 - [Cyclotrimethylenetrinitramine054/Parley](https://github.com/Cyclotrimethylenetrinitramine054/Parley) —— 让模型可见的 Auto review 插件：告知模型当前有审查者在工作，拒绝时把审查理由回传给模型，并允许模型发起一次有界追问。
+- [a3025sdf/dsh-pathmap-panel](https://github.com/a3025sdf/dsh-pathmap-panel) —— dsh-pathmap 治理的审批面板：查看被拦截的写入，并选择批准一次、始终允许或拒绝。
+- [suncat54/dsh-purge-guard](https://github.com/suncat54/dsh-purge-guard) —— DSH 的完整性守卫与提示词注入防御：检测、隔离并还原 dsh-purge、fujiang、moyun、dsh-armor-gen5 的篡改。
 
 
 ## 会话与记忆管理
@@ -3116,6 +3121,9 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [qingshanjiluo/dsh-session-holders](https://github.com/qingshanjiluo/dsh-session-holders) —— 多端 PID 会话持有面板：显示哪个进程持有哪些对话，一键释放写锁。
 - [Sauomore/dsh-hsh64](https://github.com/Sauomore/dsh-hsh64) —— 本地上下文索引：接管压缩，把原文编码进本机索引，可按词检索并取回原句，索引不进入对话。
 - [ymf2317-tech/dsh-memo-plus](https://github.com/ymf2317-tech/dsh-memo-plus) —— dsh-memo 的即插即用分支：Markdown 渲染、长文笔记标签页、长文本折叠与触屏拖拽。
+- [akslcw/negative-ledger](https://github.com/akslcw/negative-ledger) —— 面向编码 agent 的负知识账本：记录被证伪的路径及其证据，在证据变化前对重试给出警告或拒绝。DSH 插件。
+- [ChengjieLi28/dsh-conversation-actions](https://github.com/ChengjieLi28/dsh-conversation-actions) —— DSH 的消息级对话操作，首个功能是右键从任意消息分叉出新会话。
+- [jack-001-a/deepseek-harness-session-delete](https://github.com/jack-001-a/deepseek-harness-session-delete) —— 在侧边栏会话菜单中新增「删除对话」，永久清除该对话的本地记录。
 
 
 ## 成本与用量统计
@@ -3667,6 +3675,9 @@ _token 用量、成本看板与预算告警插件。_
 - [Milkoto2233/dsh-bailian-coupon](https://github.com/Milkoto2233/dsh-bailian-coupon) —— 在界面右下角常驻显示阿里云百炼学生代金券余额。
 - [liumin1128/dsh-minimax-usage](https://github.com/liumin1128/dsh-minimax-usage) —— 在输入框模型选择器旁以两个白色同心圆环显示 MiniMax Token Plan 用量。
 - [xu881344-droid/dsh-balance-status](https://github.com/xu881344-droid/dsh-balance-status) —— 液态玻璃余额状态条：实时充值余额、预警线变色、自定义配色与氛围特效。
+- [Dongyeeming/dsh-peak-pause](https://github.com/Dongyeeming/dsh-peak-pause) —— DeepSeek 处于高峰计价时暂缓下一步 agent 操作，低谷时自动恢复；输入框上方带可点击的高峰/低谷徽章。
+- [ignotuss/dsh-token-attrib](https://github.com/ignotuss/dsh-token-attrib) —— 按插件统计 DSH 会话的 token 归属。
+- [xiaoyangz233/dsh-account-balance-badge](https://github.com/xiaoyangz233/dsh-account-balance-badge) —— DSH 账户余额徽章：显示余额、余额变化与高峰/低谷时段。
 
 
 ## Channel / IM 桥接
@@ -4297,6 +4308,8 @@ _插件市场、安装管理器、索引与生态工具。_
 - [shiein/deepseek-harness-plugins](https://github.com/shiein/deepseek-harness-plugins) —— 一组 DSH 桌面版本地插件，每个都是独立 profile bundle：Agent 中心、业务流程分析、网盘备份、数据脱敏与页面预览。
 - [adsorgcn/DeepSeekHarness](https://github.com/adsorgcn/DeepSeekHarness) —— iLang DSH 工具包：提供本地持久记忆、新手教程、一键安装和技能库，并提供 Gitee 国内镜像。
 - [1447714306-sys/dsh-plugin-catalog](https://github.com/1447714306-sys/dsh-plugin-catalog) —— 已安装 DSH 插件的目录插件：显示用途、用法、挂载点与工具调用统计，支持启用/停用、原位更新/回滚、卸载与 Word/PDF 导出。
+- [qqiwei/dsh-plugins](https://github.com/qqiwei/dsh-plugins) —— DeepSeek Harness 插件，以 profile bundle 方式安装。
+- [Ruiming-cn/ruiming-dsh-plugins](https://github.com/Ruiming-cn/ruiming-dsh-plugins) —— Ruiming 的一组 DSH 插件，集中在同一个仓库。
 
 ## 可视化
 
@@ -4637,6 +4650,8 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [dake6767/dsh-excalidraw-canvas](https://github.com/dake6767/dsh-excalidraw-canvas) —— DSH 右侧栏内的 Excalidraw 画布：Agent 工具与你手绘编辑同一个场景。
 - [greatColin/dsh-inline-html](https://github.com/greatColin/dsh-inline-html) —— 在 DSH 聊天中把 html 代码块渲染成沙箱化的交互页面，并按块提供权限选择器。
 - [sysusicily/dsh-context-track](https://github.com/sysusicily/dsh-context-track) —— 上下文链路追踪：把一次 Agent 会话收成可展开的树。
+- [fitzyyf/dsh-genui](https://github.com/fitzyyf/dsh-genui) —— DSH 的生成式 UI：agent 直接在对话里用图表、示意图、地图、计划与表单作答。
+- [Morpho0610/dsh-media](https://github.com/Morpho0610/dsh-media) —— DSH 的图片与视频生成插件（Cloudflare Workers AI + 智谱 CogVideoX），带设置页。
 
 
 ## 幻灯片 / PPT
@@ -5263,6 +5278,8 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [godot42x/dsh-better-at](https://github.com/godot42x/dsh-better-at) —— 为 DSH 提供感知 .gitignore 的 @文件补全，并按 fzf 风格模糊排序。
 - [wangtianyi00001-pixel/dsh-go-codegraph](https://github.com/wangtianyi00001-pixel/dsh-go-codegraph) —— 面向 DSH Agent 的本地代码图谱：explore / node / impact 工具与手机面板，基于 codegraph 构建。
 - [QiNuoTu/dsh-codeidx](https://github.com/QiNuoTu/dsh-codeidx) —— 用 Rust 为项目建立索引：仓库地图、符号检索与调用链，只把命中的符号正文读入上下文。
+- [easonLiangWorldedtech/dsh-format-gate](https://github.com/easonLiangWorldedtech/dsh-format-gate) —— DSH bundle：对 Markdown、YAML 及可扩展格式做门禁与自动格式化，并检查隐藏字符。
+- [YMoose/dsh-seam](https://github.com/YMoose/dsh-seam) —— DSH 插件开发支持工具：自动发现插件与 DSH 之间的接口接触面，做编译期兼容性检查，并把破坏性变更定位到源码位置。
 
 ## Agent
 
@@ -5764,6 +5781,8 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [LISHUANGXI1412/dsh-advisor-mode](https://github.com/LISHUANGXI1412/dsh-advisor-mode) —— 顾问模式：由更强的模型审阅正在运行的 Agent 并注入可执行建议，支持事件触发、失败退避与 MiniMax 优先的 provider 注册表。
 - [SiriusWJ/dsh-yyz-kaka](https://github.com/SiriusWJ/dsh-yyz-kaka) —— 住在 DSH 里的小螃蟹工作助手：独立预设人格、跨会话共享记忆、日记与画像、画笔、螃蟹声与短生命周期动画线程。
 - [yolopunk/agent-turn-guard](https://github.com/yolopunk/agent-turn-guard) —— 跨智能体对话的回合上限、检查点与交接守卫，支持 Codex、DSH 等运行时。
+- [KeyboardPrince/dsh-agent-presets](https://github.com/KeyboardPrince/dsh-agent-presets) —— DSH 预定义子智能体插件：管理可复用的子智能体模板（系统提示词、模型、工具白名单），带图形化面板、一键派发与编排模式。
+- [Wodjess/explainer-video-agent](https://github.com/Wodjess/explainer-video-agent) —— 学习者提一个问题，DSH 上的 agent 负责调研、撰写并配音解说、生成与复核画面，最后剪成一段简短的科普视频；FastAPI、Redis 队列、MCP 工具与 LLM 评审。
 
 
 ## 循环（自动研究 / 自我改进等）
@@ -7253,6 +7272,19 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [wobuxcm/dsh-win-tools](https://github.com/wobuxcm/dsh-win-tools) —— Windows 桌面控制插件：无障碍引用、SendInput 操作、GDI 截图、浏览器 DOM、剪贴板、通知与操作员暂停开关。
 - [xuduanfeng/dsh-go-layout-guard](https://github.com/xuduanfeng/dsh-go-layout-guard) —— 工作区布局守卫：停止回合时检查写入工作区根目录的文件，违规即提示。
 - [z50n6/dsh-learn](https://github.com/z50n6/dsh-learn) —— 学习模式插件：学习模式预设、quiz 评分、图表子代理与学习标签页。
+- [a3025sdf/dsh-pathmap](https://github.com/a3025sdf/dsh-pathmap) —— DSH 的语义化目录地图：登记常用路径，让 agent 不再爬整块磁盘。
+- [bytedd/dsh-feishu-prompt-library](https://github.com/bytedd/dsh-feishu-prompt-library) —— DSH 提示词知识库：从网页、视频和图片链接提取提示词，本地优先管理，并自动同步飞书/Lark Base。
+- [dawn2766/dsh-plugin-notify](https://github.com/dawn2766/dsh-plugin-notify) —— DSH 的轻量级系统通知与提示音插件。
+- [ECHOUniverse/dsh-zoteroplugin](https://github.com/ECHOUniverse/dsh-zoteroplugin) —— 在右侧栏标签页里浏览与操作 Zotero 文库：搜索、条目详情、带批注与高亮的 PDF 阅读器、引用，以及一组 agent 工具。
+- [february2015/dsh-dingo](https://github.com/february2015/dsh-dingo) —— DSH 的声音提醒与对话直达插件：其他对话有回复时出声提醒，点右上角卡片直达该对话；切到其他应用时在 macOS / Windows 发送系统通知。
+- [Jestions-dev/dsh-download-server](https://github.com/Jestions-dev/dsh-download-server) —— DLS：面向 DSH 的全局、感知会话的持久下载队列。
+- [lambsouls/dsh-ssh-ops](https://github.com/lambsouls/dsh-ssh-ops) —— DSH 插件：保管 Linux 服务器凭证，通过 SSH 执行命令与管理应用，提供只读总览与实时彩色终端。
+- [LancelotBruce/dsh-sw-forge](https://github.com/LancelotBruce/dsh-sw-forge) —— 面向 DSH 的 SolidWorks 自动化插件套件，覆盖 core、surface、mesh、param 等工作流。
+- [mby2006/dsh-douyin](https://github.com/mby2006/dsh-douyin) —— DSH 的抖音 WebView2 集成插件。
+- [Ruskykot/radial-fan-selector-DSH](https://github.com/Ruskykot/radial-fan-selector-DSH) —— DSH 插件：按流量与压力选择 VR 86-77 / VR 280-46 离心风机，支持节流、变频与对比模式，可批量 CSV 选型。
+- [tefolium/dsh-music-composer](https://github.com/tefolium/dsh-music-composer) —— 音乐生成插件：需求 → 乐谱 → MIDI → WAV → FLAC/MP3/OGG，含分音色五线谱与可选音源。
+- [tingyulingfeng/dsh-soul-radar](https://github.com/tingyulingfeng/dsh-soul-radar) —— 灵魂雷达（原名情绪雷达）：DSH 的读者反应分析插件，把阅读反应变成可统计的数据，判断与建议留给 DSH。
+- [wzmstudio/dsh-comsol](https://github.com/wzmstudio/dsh-comsol) —— Windows 上面向 DeepSeek Harness 的 COMSOL Multiphysics 6.1 工作台。
 
 
 ## 编排器与聚合器
@@ -10106,6 +10138,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [gosutry/dsh-conversation-float](https://github.com/gosutry/dsh-conversation-float) —— 把对话视图变成可拖拽浮动面板：左拖收进侧栏抽屉，居中回中栏，右拖停靠右栏。
 - [sunclxxx/dsh-lite](https://github.com/sunclxxx/dsh-lite) —— 轻量 Windows WebView2 托盘外壳，原生通知与内联允许/拒绝审批。
 - [zeki520/dsh-boot-nexus](https://github.com/zeki520/dsh-boot-nexus) —— 开机动画插件：片头视频、suite 模板、屏保与素材池，带可视化设置卡。
+- [guguthecoder/dsh-tool-clipboard](https://github.com/guguthecoder/dsh-tool-clipboard) —— DSH Web UI 左侧栏的剪贴板暂存面板。
+- [MaximeMET/dsh-ui-font-scale](https://github.com/MaximeMET/dsh-ui-font-scale) —— 把 DSH 的界面文字、行高与小控件整体放大一档，支持 100%–120%，不改变会话正文。
+- [Panmax/dsh-next-step-suggestion](https://github.com/Panmax/dsh-next-step-suggestion) —— DeepSeek Harness Web 的 Codex 风格下一步提示词幽灵补全。
 
 
 ## Skill
@@ -10661,6 +10696,7 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [qingshanjiluo/dsh-plugin-craft](https://github.com/qingshanjiluo/dsh-plugin-craft) —— DSH 插件实战手册 skill：契约、槽位、服务、调试热重载、踩坑与验证发布。
 - [sceatcher3/dsh-mattpocock-skills](https://github.com/sceatcher3/dsh-mattpocock-skills) —— 把 Matt Pocock 的 agent skills 打包为 DSH bundle。
 - [Shaws414/dsh-skill-rules](https://github.com/Shaws414/dsh-skill-rules) —— 侧边栏「技能与规则」面板：逐项开关 skill，查看并编辑全局 / 工作区 AGENTS.md。
+- [slyr-eng/dsh-grill-me](https://github.com/slyr-eng/dsh-grill-me) —— DSH bundle：把 grill-me 的方案/设计访谈打包成批量提问技能；无代码、无依赖。
 
 ## 资源
 
