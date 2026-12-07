@@ -1,0 +1,504 @@
+# 写代码
+
+472 条 · [← 返回目录](../README.zh-CN.md) · [English](./coding.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/coding.html)
+
+- [f-e-n-g-0531/dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) —— 跨仓库比较 Git/SVN 版本差异，并导出中文 Markdown 发布报告。
+
+- [alxy1018-ctrl/dsh-second-opinion](https://github.com/alxy1018-ctrl/dsh-second-opinion) —— 先分析、再动手、最后交叉检查——给编码工作加一道第二意见，评审方可以换成你自己的（DeepSeek Harness 插件）。
+- [ls-open/dsh-git-composer](https://github.com/ls-open/dsh-git-composer) —— DeepSeek Harness（DSH）的 Claude 风格 Git 分支与 PR 编辑栏。
+
+- [xinyangGL/dsh-open-code-review](https://github.com/xinyangGL/dsh-open-code-review) —— 代码评审插件（DeepSeek Harness × 阿里 OpenCodeReview）：默认不打扰 —— 回合尾部一个按钮或一句「跑一次评审」即可；结果逐条落到 文件:行 [severity]。也能做自动评审与独立评审 agent。
+- [drscrewdriver/dsh-browser-cdp](https://github.com/drscrewdriver/dsh-browser-cdp) —— DSH 浏览器插件（原 dsh-ego-browser）：让 Agent 通过 CDP 接入真实 Chrome——远程目标序列与激活、实时视频/截图回传、登录导入。
+- [fhidalgodev/dsh-odoo-sdd](https://github.com/fhidalgodev/dsh-odoo-sdd) —— DeepSeek Harness 的规格驱动 Odoo 开发插件，提供分阶段工作流、模块校验，以及面向已有 Odoo 实例的 JSON-RPC 验证。
+- [drscrewdriver/dsh-patch-edit-plus](https://github.com/drscrewdriver/dsh-patch-edit-plus) —— DeepSeek Harness 的补丁式文件编辑：一个 apply_patch 工具同时支持 git/unified diff（默认）与 Codex apply_patch 语法（可选），全有或全无应用，兼容 0.1.2-rc.1 ~ 0.1.5-rc.2。
+- [HorusJiang/dsh-map-tools](https://github.com/HorusJiang/dsh-map-tools) — DeepSeek Harness 原生地图工具：驾车/公交/步行/骑行路线规划、地理编码、逆地理编码与 POI 搜索，高德数据为主，OSM/OSRM 免费兜底。
+- [shengbinxu/dsh-open-code-review](https://github.com/shengbinxu/dsh-open-code-review) — 面向 DeepSeek Harness (dsh) 的代码审查插件：open-code-review（ocr）委托——确定性文件选择与规则解析，由你自己的模型审查（无需额外 API Key）。
+- [magian1127/deepseek-harness-hashline](https://github.com/magian1127/deepseek-harness-hashline) — DeepSeek Harness hashline — 哈希锚点编辑。
+- [tntcannon5000/dsh-chat-fold](https://github.com/tntcannon5000/dsh-chat-fold) — 面向 DeepSeek Harness Web 的精简回合插件：在原生回合保持关闭的长会话中，恢复已完成回合的折叠显示。
+- [enoughpower/dsh-git-graph](https://github.com/enoughpower/dsh-git-graph) — 为 DeepSeek Harness 打造的 Git 图形化插件（dsh-plugin）。
+- [jo32/dsh-strudel-studio](https://github.com/jo32/dsh-strudel-studio) — 面向 DeepDeck 的专业级歌曲级 Strudel 可视化序列器，带结构化 AI 编排能力。
+
+_代码生成、重构、审查、仓库级工程插件。_
+
+- [GooDAnDReaDY/dsh-gitea](https://github.com/GooDAnDReaDY/dsh-gitea) —— 面向 DeepSeek Harness 的 Gitea/Forgejo 工具集：issue、PR、CI、release、运维操作。
+- [baiyuscc13724-max/dsh-godot-preview](https://github.com/baiyuscc13724-max/dsh-godot-preview) —— DeepSeek Harness 的独立 Godot 4 Web 及原生预览插件。
+- [guoxiucai/dsh-code](https://github.com/guoxiucai/dsh-code) —— 基于 DeepSeek Harness 的 pi/tui 风格代码 Agent。
+- [homefortwayne245/novel-writer](https://github.com/homefortwayne245/novel-writer) —— 在 DeepSeek Harness 内用 6 个协作 Agent 构成的写作工作室，撰写、管理并打磨长章小说。
+- [protoctistmoses143/dsh-docs](https://github.com/protoctistmoses143/dsh-docs) —— 在本地将 PDF、Office 文档、扫描图像等转换为干净的 Markdown/JSON/纯文本，离线 OCR，无需服务器与 API Key，完全隐私。
+- [better-er/dsh-classic-coding](https://github.com/better-er/dsh-classic-coding) —— dsh·古法编程插件。
+- [Flan246/dsh-lit-search](https://github.com/Flan246/dsh-lit-search) —— 面向 DeepSeek Harness 及任意 agent 的学术文献检索、引文格式化（GB/T 7714 / APA / BibTeX）与相关文献工具，基于 Crossref + OpenAlex，无需 API Key。支持 `dsh plugin add dsh-lit-search`。
+- [shine-233/dsh-codex](https://github.com/shine-233/dsh-codex) —— 把 openai/codex 能力移植进 DeepSeek Harness (dsh) 的 monorepo：线协议契约、沙箱、策略引擎、会话套件、编辑融合、提示词资产、移植台账与集成装配。
+- [zilliztech/dsh-milvus](https://github.com/zilliztech/dsh-milvus) —— 只读 DSH Web 插件，可在对话中检查和搜索 Milvus 或 Zilliz Cloud Collection，支持标量、BM25、稠密向量与混合查询。
+- [ByxHuster/DSH-Paper-Highlighting-Agent](https://github.com/ByxHuster/DSH-Paper-Highlighting-Agent) —— 基于 DeepSeek Harness (DSH) 构建的交互式论文高亮工具，仍在开发中。
+- [Mekansm1/DSH-WebGIS](https://github.com/Mekansm1/DSH-WebGIS) —— DeepSeek Harness (DSH) WebGIS 插件：地图阅读、地图操作与三维世界理解。
+
+- [lemonxiny55/dsh-code-index](https://github.com/lemonxiny55/dsh-code-index) —— 语义代码仓索引插件：基于 tree-sitter 的符号索引、排序符号搜索，并将有界的自动更新仓库地图注入系统提示词 —— 补充 dsh 缺失的类似 aider repo-map / Cursor `@Codebase` 能力。
+- [lvxinrong/dsh-archscope](https://github.com/lvxinrong/dsh-archscope) —— 面向 DeepSeek Harness 的证据驱动式系统架构侦察。
+- [PenguinAndy/dsh-ezcommit-plugin](https://github.com/PenguinAndy/dsh-ezcommit-plugin) —— DSH 一键 Git 提交插件：会话模型将工作区变动拆分为可审核的 Conventional Commits 批次，带内建敏感文件过滤。
+- [bigsongeth/dsh-events](https://github.com/bigsongeth/dsh-events) —— 为 dsh（DeepSeek Harness）headless 运行提供结构化 NDJSON 事件输出——dsh 还没有的那个 --json。
+- [chenjie1129/remotion-video-plugin](https://github.com/chenjie1129/remotion-video-plugin) —— 面向 DeepSeek Harness 的 Remotion 视频创作技能插件。
+- [FoyonaCZY/dsh-kit](https://github.com/FoyonaCZY/dsh-kit) —— 面向 DeepSeek Harness 的插件集，专治没人管的坑：自动格式化、生成文件守卫、.env 漂移检测，以及在 agent 宣布完成前跑的类型检查门禁。13k 插件生态还没补上的四个缺口。
+- [ZK-Andy/dsh-frecency](https://github.com/ZK-Andy/dsh-frecency) —— DSH 常驻索引 + frecency 文件搜索，同名覆盖内置 grep/glob 工具。
+- [JoFe2/kaleidosphere-dsh-plugin](https://github.com/JoFe2/kaleidosphere-dsh-plugin) —— 面向 DeepSeek Harness 的 KaleidoSphere 原生数据库分析插件。
+- [Whatsmore-nf/dsh-pdf-edit](https://github.com/Whatsmore-nf/dsh-pdf-edit) —— PDF 编辑插件，AI 只改文字不改样式，支持单页、批量、换排式，HTML 中转保留样式，高效处理大文件。
+- [CH4ACKO3/dsh-turn-fold](https://github.com/CH4ACKO3/dsh-turn-fold) —— 由 dsh-harmony 驱动的 Codex 风格「已完成回合折叠」插件。
+- [liustack/pptfast](https://github.com/liustack/pptfast) —— 给 AI agent 的稳定可编辑 PPTX 生成：语义 IR 进，原生 DrawingML 出。DSH 插件 / Claude Code 插件 / CLI。
+- [MeghanBao/dsh-backstory](https://github.com/MeghanBao/dsh-backstory) —— 向任意一行代码追问它的"背景故事"：它做了什么、为什么会在这里 —— 基于 git 历史（dsh 插件）。
+- [muyuanjin/dsh-ptc-plus](https://github.com/muyuanjin/dsh-ptc-plus) —— 面向 DeepSeek Harness PTC 模式的会话绑定式 agent 原生 REPL。
+- [hatter123/dsh-ai-teacher](https://github.com/hatter123/dsh-ai-teacher) —— ai老师帮助你吃透一本pdf。
+- [akira399/dsh-novel-writer](https://github.com/akira399/dsh-novel-writer) —— 大肥鱼的小说工坊 —— DSH 网络小说创作插件：九阶段门禁式创作流程 + 世界书设定注入 + 本地书籍导入 + AI 一键润色 + 去AI味 + 黄金三章诊断 + 百万字一致性 + 市场调研与模板复制。
+- [CanglongCl/dsh-tool-retry](https://github.com/CanglongCl/dsh-tool-retry) —— DeepSeek Harness 的工具调用重试插件：自动暂存每次工具调用，失败后让 AI 只改一部分参数并重放，免去整段长参数重新生成。
+- [dmz2922990/dsh-ssh](https://github.com/dmz2922990/dsh-ssh) —— Deepseek harness SSH插件。
+- [ZhangFengshun/dsh-remote-ssh](https://github.com/ZhangFengshun/dsh-remote-ssh) —— DSH web 插件：类似 VS Code Remote-SSH 的远程开发（SSH、远程工作区、文件浏览器、集成终端）。
+- [nemosr/dsh-personal-plugins](https://github.com/nemosr/dsh-personal-plugins) —— 个人自用 DeepSeek Harness 插件集: web_app_testing 浏览器测试工具 + host-web-debugger 调试收集器。
+- [Nigel211/dsh-text2img-compress](https://github.com/Nigel211/dsh-text2img-compress) —— 把长文本渲染成图片发送，利用每图 384 token 封顶压缩 LLM 输入 token，专为 DeepSeek Harness 设计的插件；Pack long text into images to cut LLM input tokens (384/image cap) — a DeepSeek Harness plugin。
+- [Code2Skill](https://github.com/leechen298/Code2Skill) —— 从用户授权的现有代码生成 Function、MCP、Agent Skill 与离线测试包，并提供包含生成与审核 Skill 的 DeepSeek Harness Bundle。
+- [omdsh-dev/dsh-open-in-vscode](https://github.com/omdsh-dev/dsh-open-in-vscode) —— 从 Web GUI 直接在 VS Code 中打开 DSH 工作区目录。  `⭐33`
+- [omdsh-dev/dsh-custom-tool](https://github.com/omdsh-dev/dsh-custom-tool) —— 用 Monaco 编辑器创建和管理沙箱化 JavaScript 工具，工具生命周期由模型驱动。  `⭐18`
+- [CanglongCl/dsh-web-review](https://github.com/CanglongCl/dsh-web-review) —— DSH Web GUI 的网页预览与元素批注插件，让 AI 根据可视化反馈直接修改前端源码。
+- [DaXiGua732/start-dsh](https://github.com/DaXiGua732/start-dsh) —— 一个可以快速启动 DSH 的 PowerShell 脚本，具备高峰时段检测功能：高峰时段启动时不会直接进入 DSH，反之直接进入，帮助个人开发者省钱省力。
+- [omdsh-dev/dsh-plugin-check](https://github.com/omdsh-dev/dsh-plugin-check) —— 插件健康检查：扫描插件仓库的清单协议 / patch 格式 / 构建陷阱 / hub 收录状态，零依赖只读，注册 `plugin_check` 工具。  `⭐11`
+- [omdsh-dev/plugin-template](https://github.com/omdsh-dev/plugin-template) —— 基于官方 turtle-ui 插件仓库创建的插件模板。
+- [a179-sanae/dsh-code-check](https://github.com/a179-sanae/dsh-code-check) —— 自动类型检查诊断：模型改完代码后后台运行 `tsc --noEmit`，并注册 `code_check` 工具。
+- [FlashingChen/dsh-worktree](https://github.com/FlashingChen/dsh-worktree) —— Codex 风格常驻 git worktree：创建/列出/删除工具、`/worktree` 命令与按仓库持久化清单。
+- [lincong1987/dsh-model-switch](https://github.com/lincong1987/dsh-model-switch) —— dsh 插件：为子代理和计划执行选择更合适的模型。
+- [PangYiMing/dsh-batch-regression](https://github.com/PangYiMing/dsh-batch-regression) —— 批量回归：把命令跑 N 轮，按中位数/分布取统计结论。
+- [PangYiMing/dsh-bisect-debug](https://github.com/PangYiMing/dsh-bisect-debug) —— 二分法定位 bug 根因（代码 / 边界 / commit）。
+- [PangYiMing/dsh-port-guard](https://github.com/PangYiMing/dsh-port-guard) —— 端口占用处置：复用、换端口或精准杀掉占用进程。
+- [PerryLink/dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) —— LSP 诊断/格式化动作。
+- [lonelymoon87/dsh-code-intel](https://github.com/lonelymoon87/dsh-code-intel) —— DeepSeek Harness 的符号感知代码索引与混合检索。
+- [lonelymoon87/dsh-gitflow](https://github.com/lonelymoon87/dsh-gitflow) —— DeepSeek Harness 的 git status/diff/commit/PR/worktree 工作流。
+- [lonelymoon87/dsh-specflow](https://github.com/lonelymoon87/dsh-specflow) —— DeepSeek Harness 的规格驱动开发工具包。
+- [lonelymoon87/dsh-vscode](https://github.com/lonelymoon87/dsh-vscode) —— DeepSeek Harness SDK 运行时的 VS Code 客户端。
+- [liuup/dsh-latex-tools](https://github.com/liuup/dsh-latex-tools) —— 在 DeepSeek Harness 中复制与导出 LaTeX：悬停任意公式即可复制 TeX 源码或导出为独立 SVG 文件。
+- [MOLAaaaaaaa/dsh-seismicx](https://github.com/MOLAaaaaaaa/dsh-seismicx) —— SeismicX 地震目录 skill 的 DeepSeek Harness 插件。
+- [shyboy/dsh-k12-lesson-builder](https://github.com/shyboy/dsh-k12-lesson-builder) —— 生成图文同步的 K12 英语课件 PPTX 与 DOCX 的 DeepSeek Harness 插件。
+- [Shyboy0499/dsh-git-tools](https://github.com/Shyboy0499/dsh-git-tools) —— DeepSeek Harness (dsh) 本地 Git 工具：git_status、git_diff、git_log、git_commit。
+- [BrambleXu/dsh-annotate](https://github.com/BrambleXu/dsh-annotate) —— DeepSeek Harness 浏览器元素可视化标注插件，捕获 DOM、样式、可访问性数据、评论与视口截图。
+- [BrambleXu/dsh-revdiff](https://github.com/BrambleXu/dsh-revdiff) —— DeepSeek Harness 原生交互式 Git diff 审查，支持结构化批注并回传当前 Agent 会话。
+- [sleepinginsummer/dsh-hashline-edit-pro](https://github.com/sleepinginsummer/dsh-hashline-edit-pro) —— DeepSeek Harness 的 Hashline 编辑升级版插件。
+- [sakthiveltofficial/dsh-git-plugins](https://github.com/sakthiveltofficial/dsh-git-plugins) —— dsh-git：面向 DeepSeek Harness 的 Git 与源码管理插件套件——本地 git + GitHub/GitLab/Bitbucket/Azure DevOps/Gitea + 自我演化记忆。
+- [Blackspace2/dsh-math-copy](https://github.com/Blackspace2/dsh-math-copy) — 在 dsh web 中复制数学公式。
+- [lj970926/dsh-plugin-mermaid](https://github.com/lj970926/dsh-plugin-mermaid) — DeepSeek Harness web 客户端插件：渲染 mermaid 代码块，支持图表/源码切换。
+- [KevinWen7415/dsh-virtual-workspace](https://github.com/KevinWen7415/dsh-virtual-workspace) — DeepSeek Harness 虚拟工作区：动态 Cordis 插件，将多个项目目录归组为一个名称以支持跨项目读取/搜索/写入，原生侧边栏集成与沙箱一致的权限升级。
+- [joejojoking-cloud/dsh-file-explorer](https://github.com/joejojoking-cloud/dsh-file-explorer) — DeepSeek Harness 的全局文件资源管理器插件：在任何会话的标题栏右侧提供文件夹切换按钮，点击后在页面右侧打开可调宽度的文件树面板。
+- [Ethanout/computer-use-plus](https://github.com/Ethanout/computer-use-plus) — 低 token、低延迟的 Windows 计算机操作 MCP，支持学习型快捷操作、UIA/CDP/OCR 路由，并支持 DeepSeek Harness。
+- [jkcltc/dsh-chat-flow-re-layout](https://github.com/jkcltc/dsh-chat-flow-re-layout) — DeepSeek Harness Web UI 插件：将已完成的工具调用、上下文与推理折叠为紧凑的横向卡片。纯 CSS，无需构建。
+- [Monokuna-Hugo/dsh-kaoyan-english](https://github.com/Monokuna-Hugo/dsh-kaoyan-english) — 考研英语阅读命题助手：运行在 DSH 中的动态 Cordis 插件，自动抓取《卫报》《今日心理学》《经济学人》等外刊文章并命制一套完整模拟卷。
+- [LeslieWylie/dsh-md-preview](https://github.com/LeslieWylie/dsh-md-preview) — 在 DeepSeek Harness 中将 Markdown 渲染为独立、自包含的 HTML —— 提供可无头运行的 `md_html_render` 工具，以及 Web GUI 中的预览/导出面板，一套渲染器支撑两者，零依赖。
+- [yangbobo2021/relay-dsh-plugin-codex](https://github.com/yangbobo2021/relay-dsh-plugin-codex) —— 面向 DeepSeek Harness 的 Codex 集成插件，基于 Codex App Server 提供原生 Codex 对话，支持工作区、终端、审批与 DSH 工具调用。
+- [chenw2759-wq/dsh-IDE](https://github.com/chenw2759-wq/dsh-IDE) — 一个 SSH 前端插件，让 UI 体现类似 lab 的功能，用于远程 SSH 快速相应，同时可直接在前端操作/查看远程服务器上的信息与代码。
+- [LJninse/dsh-open-in-ide](https://github.com/LJninse/dsh-open-in-ide) — DeepSeek Harness Web UI 插件：新增一个 IDE 按钮，自动检测本地 IDE 并打开当前工作区文件夹。
+- [Pasumao/dsh-plugin-workbench](https://github.com/Pasumao/dsh-plugin-workbench) — 面向 DSH web GUI 的 VS Code 风格工作区文件浏览器，支持可编辑预览。
+- [Zalpha263/dsh-file-explorer](https://github.com/Zalpha263/dsh-file-explorer) — 可以像其他 agent 一样查看当前工作区的文件夹，并且可以预览文件。
+- [anoslide/dsh-vscode-layout](https://github.com/anoslide/dsh-vscode-layout) — 把 DeepSeek Harness（dsh）Web 界面改造成 VS Code 式 IDE：三栏布局、文件树、多标签查看器/编辑器、桌面启动器，全部补丁可重放（MIT）。
+- [weinibuliu/deepseek-harness-vsc-extension](https://github.com/weinibuliu/deepseek-harness-vsc-extension) — 将 DeepSeek Harness 作为 VS Code 扩展使用。
+- [chenw2759-wq/dsh-mindmap](https://github.com/chenw2759-wq/dsh-mindmap) — DSH 思维导图模式插件：课件(PPT/PDF/Word)+电子书 → 打印级复习思维导图 HTML（A3 横向、每主干一页、大括号式横向、宋体、右栏笔记区、封面总览 + 交互式测试题）。
+- [Flan246/dsh-latex-guard](https://github.com/Flan246/dsh-latex-guard) —— 面向 DeepSeek Harness 及任意 agent 的 LaTeX 编译检查（自动识别 xelatex/lualatex）与 BibTeX 检查、字段补全、引文审计工具。支持 `dsh plugin add dsh-latex-guard`。
+- [SamFirefly096/dsh-docflow-workflow](https://github.com/SamFirefly096/dsh-docflow-workflow) — DSH 文档工作流：上传/解析/生成/修改 docx·pptx·pdf + 真实文献检索核查（PubMed/Crossref）+ GB/T 7714 引文格式。
+- [TT432/dsh-mcmcp](https://github.com/TT432/dsh-mcmcp) —— omp mcmcp 扩展到 dsh 插件体系的移植：MC 客户端调试驱动，读取项目 `.mcmcp` 启动配置，驱动 clientsmoke mod 内的 AIDebugServer，提供 `mcmcp_*` 工具与同名 runtime skill。
+- [zoahdev/dsh-plugin-template](https://github.com/zoahdev/dsh-plugin-template) —— 简洁且经过验证的 DeepSeek Harness 插件模板：bundle manifest、一个工具、测试与 CI 冒烟加载（dsh 0.1.0-rc.6）。
+- [AKS1st/dock-editor](https://github.com/AKS1st/dock-editor) —— DSH 文本编辑插件：撤销重做、Ctrl+S 保存、未保存确认、二进制检测、悬浮窗几何记忆，dock-files 的默认文本查看器；依赖 dock 与 dock-files。
+- [fuzhengwei/walioffice-dsh-plugin](https://github.com/fuzhengwei/walioffice-dsh-plugin) —— Deepseek Harness Walioffice 办公软件插件。
+- [moonbowterfly/dsh-bio-genie](https://github.com/moonbowterfly/dsh-bio-genie) —— 🧬 dsh bio analysis plugin for DeepSeek Harness —— wish 风格的生物信息学与生物学分析：基于 Biopython 的序列分析、基因组学，零安装 Python 环境（uv+venv）。
+- [peterwangze/dsh-novel-writing](https://github.com/peterwangze/dsh-novel-writing) —— DSH (DeepSeek Harness) 自动化小说写作发布流水线插件：claude-writing-workflow 迁移版 agent 预设 + 小说工作台（可视化/实时渲染/章节编辑）+ 多平台发布配置与数据驱动优化闭环。
+- [x2802490130-prog/dsh-tool-writing](https://github.com/x2802490130-prog/dsh-tool-writing) —— DeepSeek Harness 的写作引擎：使用独立 DeepSeek key 进行长文本网络小说创作编排、设定管理、语义检索与语料库。
+- [x2802490130-prog/dsh-writing-remote](https://github.com/x2802490130-prog/dsh-writing-remote) —— dsh-tool-writing 的 Typert 远端：向客户端写作面板暴露项目、设定库与检索数据。
+- [zuoyunlai/lunheng-article-pipeline-dsh](https://github.com/zuoyunlai/lunheng-article-pipeline-dsh) —— 论衡（lunheng-article-pipeline）DeepSeek Harness bundle 插件（DSH 适配版）。
+
+
+- [temotee2103/dsh-ci-co-pilot](https://github.com/temotee2103/dsh-ci-co-pilot) —— DeepSeek Harness 的 GitHub CI 副驾：PR 审查、CI 失败修复、Issue 分流与发布说明。一切皆插件。
+- [cdxiaodong/dsh-llm-inspector](https://github.com/cdxiaodong/dsh-llm-inspector) —— 统一 LLM 请求/响应检查器：调 reasoning effort、外部思考(think)导出、流量与包分析。
+- [hawk2048/dsh-openwolf](https://github.com/hawk2048/dsh-openwolf) — 紧凑的代码地图“第二大脑”：预索引项目地图、逐文件摘要与 AGENTS.md 注入（wolf_map / wolf_file / wolf_refresh）。
+- [LSAI2023/dsh-ide-context](https://github.com/LSAI2023/dsh-ide-context) — 通过 Claude Code IDE 集成桥，把 IDE 当前打开的文件与选中内容带进每一轮模型调用。
+- [zsxh1990/pr-genius](https://github.com/zsxh1990/pr-genius) — PR Genius——提交前改进顾问 + 大型开源项目 PR 知识库。
+- [Starfie1d1272/dsh-github-skills](https://github.com/Starfie1d1272/dsh-github-skills) —— DeepSeek Harness 的 Skill 优先 GitHub 工作流：PR 分诊、评审反馈、CI 诊断与安全发布。
+- [Younthing/dsh-notebook](https://github.com/Younthing/dsh-notebook) —— DeepSeek Harness 的开源 Jupyter notebook 插件：agent 工具、Python 内核与 Web UI。
+
+- [HarcoChen/dsh-vsc-integration](https://github.com/HarcoChen/dsh-vsc-integration) —— DeepSeek Harness 的 VS Code 集成。
+- [taontech/dsh-git](https://github.com/taontech/dsh-git) —— DeepSeek Harness 的 Git 插件（上游无描述）。
+- [TYEclipse/dsh-color](https://github.com/TYEclipse/dsh-color) —— DSH 颜色转换工具箱：解析/转换任意 CSS 颜色（hex、rgb、hsl、hwb、命名色），WCAG 对比度 AA/AAA 判定，命名色查询——零运行时依赖，纯数学。
+- [chiro2001/dsh-dcp](https://github.com/chiro2001/dsh-dcp) —— DeepSeek Harness 动态上下文管理插件（Dynamic Context Pruning for dsh），对标 opencode-dcp。
+- [uckkk/dsh-api-contract](https://github.com/uckkk/dsh-api-contract) —— 接口契约助手：解析 OpenAPI 3.x，生成 TypeScript/Python 类型化客户端并检测破坏性变更。
+- [uckkk/dsh-license-guard](https://github.com/uckkk/dsh-license-guard) —— 依赖许可证合规：扫描 node_modules 许可证、归一化 SPDX、分类并做发布前合规校验。
+- [uckkk/dsh-test-coverage](https://github.com/uckkk/dsh-test-coverage) —— 测试覆盖率分析：解析 LCOV/Cobertura/Istanbul/Go 覆盖率报告，输出结构化覆盖数据与未覆盖行区间。
+- [luoyuejun9/dsh-cinematic-workflow](https://github.com/luoyuejun9/dsh-cinematic-workflow) —— DeepSeek Harness 影视工作流插件（上游无描述）。
+- [Noob-stupid/dsh-github-login](https://github.com/Noob-stupid/dsh-github-login) —— DeepSeek Harness 生态的 GitHub 可视化登录工具（零终端）：设备码流程，令牌同步 gh CLI。
+- [chenkezhen480/dsh-multimodal](https://github.com/chenkezhen480/dsh-multimodal) — 添加 deepseek harness 多模态能力插件。
+- [huangrx6/dsh-plugin](https://github.com/huangrx6/dsh-plugin) — DeepSeek Harness (DSH) 插件合集：Skill 管理（导入/详情/多格式文件预览）、MCP 服务器管理（补丁层读写/测试连接/工具明细）、布局设置。
+- [ilps2/dsh-video-understand](https://github.com/ilps2/dsh-video-understand) — 低成本视频理解 dsh 插件：B站/本地视频 → AVIS 信息层 → 摘要+问答（token 压缩 99.95%+）。
+- [JohnXu22786/codegraph](https://github.com/JohnXu22786/codegraph) — 面向 agent harness（dsh）的代码知识图谱插件：将符号、调用点与导入关系索引进 SQLite，通过 CLI 或 stdio MCP 工具服务器回答调用/依赖问题。
+- [JohnXu22786/docgen](https://github.com/JohnXu22786/docgen) — dsh 插件：文档工坊技能包。纯提示词（Agent Skills）的文档生成技能：README 生成、PR 描述、changelog 与代码审查；零第三方依赖。
+- [JohnXu22786/snippet-expander](https://github.com/JohnXu22786/snippet-expander) — Steno - dsh 插件：发送前内联 #tag 速记扩展（多库、别名、{{变量}}、递归防护）。
+- [JohnXu22786/spec-driven](https://github.com/JohnXu22786/spec-driven) — keel（龙骨）：规格驱动开发纪律技能包——先立规格、验证假设、防过度工程与范围蔓延，为 dsh 等插件化 harness 提供技能+工具+模板。
+- [omicverse/dsh-omicos](https://github.com/omicverse/dsh-omicos) — 在 DeepSeek Harness (dsh) 内的持久 Python kernel 中运行 OmicVerse/OmicOS 生物信息学分析，带能力目录搜索与账户面板。
+- [SCSpotato/dsh-remote](https://github.com/SCSpotato/dsh-remote) — 从手机远程控制 DeepSeek Harness (DSH) 的原生 Android 客户端。
+- [XHR666/dsh-mpkg-wallpaper](https://github.com/XHR666/dsh-mpkg-wallpaper) — 浏览器内直接加载壁纸引擎 mpkg 作为 DSH 网页背景：内嵌视频、多时段切换、统一磨砂虚化、镜头缩放。
+- [yoli-mi/dsh-client-ui-custom](https://github.com/yoli-mi/dsh-client-ui-custom) — 可配置的 DSH web 界面插件：壁纸与磨砂玻璃主题、强调色、自定义快捷键、应用使用面板、历史条、消息 Markdown——无需改动 shell。
+- [clackken-vni/dsh-file-manager](https://github.com/clackken-vni/dsh-file-manager) —— 面向 DeepSeek Harness 的文件管理器插件。
+- [CyanoOrg/dsh-norm-spec](https://github.com/CyanoOrg/dsh-norm-spec) —— norm-spec 插件：会话级 `.norm` 规范注入、编辑后校验，以及原生 norm 工具。
+- [hccccc01333/dsh-excel-chat](https://github.com/hccccc01333/dsh-excel-chat) —— dsh-excel-chat —— 在 DeepSeek Harness 中对话操作 Excel：创建、编辑、修复并校验表格（单元格、公式、样式、筛选、表格、图表），每次编辑均自动校验。
+- [nexpeakcore/deepseek-harness-pr-review](https://github.com/nexpeakcore/deepseek-harness-pr-review) —— 面向 DeepSeek Harness 的无头 PR 审查自动化：逐条 claim 描述核验、文档真实性核查、需求影响分析、人机协同、自动审查轮询、Web 仪表盘。
+- [uckkk/dsh-markdown-table](https://github.com/uckkk/dsh-markdown-table) —— Markdown 表格生成：JSON 数组/二维数组转 Markdown 表格。
+- [truelove-dreamer/dsh-plugin-git-workflow](https://github.com/truelove-dreamer/dsh-plugin-git-workflow) —— DeepSeek Harness 插件：为模型提供一等 Git 工作流工具——仓库状态、diff、带校验的提交创建、最近历史与分支管理。不直接裸调用 shell git，每次调用都是无 shell 的 execFile，并对路径与提交信息做校验。
+- [SakalioLabs/dsh-code-ide](https://github.com/SakalioLabs/dsh-code-ide) —— DeepSeek Harness 的 IDE 插件，以最小破坏性的方式增加代码审阅能力。
+- [balcoz/dsh-ocr-local](https://github.com/balcoz/dsh-ocr-local) —— DeepSeek Harness 本地 OCR 插件（上游未提供描述）。
+- [syncable-dev/dsh-plugin-memtrace](https://github.com/syncable-dev/dsh-plugin-memtrace) —— 🧠 Local-first code intelligence graph for DeepSeek Harness. Structural search, blast radius, temporal memory, and 27 agent skills.
+- [Viger1/dsh-preview](https://github.com/Viger1/dsh-preview) —— 👁 Eyes for your DeepSeek Harness agent — it opens, sees, and fixes what it builds. Headless-browser verification tools + a bundled self-check skill.
+- [CC19990113/dsh-plugin-codegraph](https://github.com/CC19990113/dsh-plugin-codegraph) —— 为 DeepSeek Harness (dsh) 提供结构化代码智能——赋予 agent `codegraph` 与 `codegraph_index` 工具，基于自建的 tree-sitter 索引查找符号声明位置、调用方以及某次改动会影响到的范围，兼容 codegraph CLI 的磁盘格式。
+- [web-casa/dsh-plugin-pkgseek](https://github.com/web-casa/dsh-plugin-pkgseek) —— 将 PkgSeek 的 Linux 软件包、命令与 CVE 情报能力，以原生 DeepSeek Harness (dsh) 工具的形式提供。
+- [duyanta123/arch-doc](https://github.com/duyanta123/arch-doc) — 分析代码仓库并生成架构文档（模块职责、依赖关系、入口点、运行方式）。
+- [duyanta123/dsh-data-insight](https://github.com/duyanta123/dsh-data-insight) — 将 CSV 数据转化为洞察报告——数据集画像、运行 DuckDB 查询，并生成图表与结构化报告模板。
+- [chengganping-ship-it/dsh-tool-codereview](https://github.com/chengganping-ship-it/dsh-tool-codereview) —— 面向 DeepSeek Harness 的专业代码评审与安全扫描插件——SARIF 输出、OWASP Top 10、AI 增强分析、自动修复。
+- [PerryLink/dsh-doublecheck](https://github.com/PerryLink/dsh-doublecheck) —— 发布前的二次核验：拷问需求、测试实现、证明交付——面向 DeepSeek Harness 的工程纪律插件包。
+- [kelai141/local-git-4-llm](https://github.com/kelai141/local-git-4-llm) —— 模拟git的多llm同工作区协作dsh插件。
+- [Lab-sku/dsh-mingmu](https://github.com/Lab-sku/dsh-mingmu) —— 明眸 VisionBridge - 自研视觉桥：瞎子模型收图时自动调用视觉模型识别。
+- [leaveimagination/dsh-qwen-voice](https://github.com/leaveimagination/dsh-qwen-voice) —— 基于 Qwen Audio Agent 的 DeepSeek Harness 语音控制与多会话任务调度。
+- [JohnXu22786/command-scout](https://github.com/JohnXu22786/command-scout) — 发现项目已声明的构建命令——Makefile 目标、package.json 脚本（npm/yarn/pnpm/bun）、just 配方、deno 任务——并作为可调用工具暴露给 agent
+- [JohnXu22786/file-planning](https://github.com/JohnXu22786/file-planning) — 磁盘持久化执行规划插件：把多步骤任务的计划、执行状态、考察笔记与复盘纪要全部落在工作区 .trail/ 目录，会话中断、上下文压缩也不丢方向
+- [JohnXu22786/adversarial-review](https://github.com/JohnXu22786/adversarial-review) — 对抗式多视角代码审查：多个独立审查视角并行攻击式审查，仲裁层合并去重、按严重度分级，输出带证据与修复建议的报告，全程只读
+- [JohnXu22786/docs-retriever](https://github.com/JohnXu22786/docs-retriever) — 面向编码 agent 的版本化文档检索：维护库文档目录索引，让 agent 写代码时按需拉取准确、带版本、可溯源的 API 文档片段
+- [JohnXu22786/worktree-mgr](https://github.com/JohnXu22786/worktree-mgr) — 为 dsh 提供任务隔离工作区（git worktree）能力：并行任务互不干扰
+- [Rianico/dsh-better-edit](https://github.com/Rianico/dsh-better-edit) — 面向 DeepSeek Harness 的哈希锚定 read/edit/batch_edit/undo_last_edit 工具集 — pi-hashline-edit-lsz 的 dsh 移植版。
+- [Wongzexu/dsh-git-status](https://github.com/Wongzexu/dsh-git-status) — DSH 插件：Git 状态浮窗（泳道图/未提交/stash/diff/分支操作）。
+- [EasyTZ/dsh-git](https://github.com/EasyTZ/dsh-git) — DeepSeek Harness (dsh) 的 Git 面板插件 —— 侧边栏可视化 staging、提交、push 与分支切换。
+- [wxkingstar/SpecFusion](https://github.com/wxkingstar/SpecFusion) — 在 DeepSeek Harness / Claude Code / Cursor / Codex / Gemini CLI 里直接搜索 20 个中国开放平台的 65,600+ 篇 API 文档；零配置，支持 Skill 与 DSH 原生插件。
+- [lovetree128/dsh-git-gui](https://github.com/lovetree128/dsh-git-gui) —— 面向 DeepSeek Harness Web UI 的 Git GUI 插件。
+- [seven282/oss-prompt-optimizer](https://github.com/seven282/oss-prompt-optimizer) —— 用于优化 DeepSeek Harness 提示词的优化器，提升 AI 输出质量。
+- [WhitePlusMS/dsh-git-graph](https://github.com/WhitePlusMS/dsh-git-graph) —— 面向 DeepSeek Harness 的只读 Git Graph 视图：在 Chat 与 Trajectory 旁的专用面板中查看 commit 拓拓、分支、标签、远程仓库、HEAD 与工作区状态。
+- [iceBear662/dsh-vision-edge-doubao](https://github.com/iceBear662/dsh-vision-edge-doubao) —— DeepSeek Harness（DSH）视觉插件：Edge+豆包网页版识图，零成本免 API Key。通用识图 + 数学建模图专项（几何/流程图/图表/表格/公式）+ 不确定项澄清闭环。
+- [RealAlexandreAI/dsh-gemini-multimodal](https://github.com/RealAlexandreAI/dsh-gemini-multimodal) —— DeepSeek Harness 的 Gemini 多模态插件（dsh-plugin、gemini、multimodal）。
+- [sybolization/agent-jit](https://github.com/sybolization/agent-jit) —— DeepSeek Harness (dsh) 插件：把 LLM agent loop 中确定性的执行路径编译成 DSL 程序并直接执行，显著降低 token、往返轮次与上下文暴露。
+- [Lixxx1/dsh-vscode](https://github.com/Lixxx1/dsh-vscode) —— DSH Sidebar —— 面向 DeepSeek Harness 的 Claude Code/Codex 风格 VS Code 侧边栏，像 Claude Code、Codex 一样在 VS Code 侧边栏中使用 DSH。
+- [lninghaha/dsh-coding-subscription-oauth](https://github.com/lninghaha/dsh-coding-subscription-oauth) —— DeepSeek Harness 编程订阅 OAuth：SuperGrok / Grok Build、ChatGPT Plus Codex、Kimi Code、Claude Code，无需粘贴 API Key。
+- [naodeng/dsh-qa](https://github.com/naodeng/dsh-qa) —— dsh-qa · QA Workbench —— 面向 DeepSeek Harness 的本地软件测试工作台插件。零依赖测试项目与迭代管理，AI 辅助需求、测试用例、缺陷、里程碑、报告、看板与日历。
+- [potterlee369-prog/dsh-vscode-opener](https://github.com/potterlee369-prog/dsh-vscode-opener) —— 在 deepseek harness 聊天框加入 VS Code 和文件管理器按钮。
+- [sudoprivacy/dsh-shareone-plugin](https://github.com/sudoprivacy/dsh-shareone-plugin) —— 面向 DeepSeek Harness 的 ShareOne 工具集。
+- [TY-ang/dsh-worktree-flow](https://github.com/TY-ang/dsh-worktree-flow) —— DSH (DeepSeek Harness) 插件：多仓 Feature 工作区——每个 feature 一个目录，每个组件仓库一个 git worktree，共享同一 feature 分支，自动注册为 DSH 工作区。
+- [Y1X1n/dsh-prompt-optimizer](https://github.com/Y1X1n/dsh-prompt-optimizer) —— 针对 Deepseek Harness 开发的提示词优化插件。
+- [chiang21fcb/cn-linebreak](https://github.com/chiang21fcb/cn-linebreak) —— 中文网页文案断行审查与修复工具：按《中文网页文案断行修复指南》检查孤字行/词组被拆/缺 keep-all 等问题，并自动插入修复；同一个包也是标准 DeepSeek Harness 插件（dsh.bundle），暴露 cn_linebreak_audit 工具。
+- [Mshir0/dsh-conda-workspace-env](https://github.com/Mshir0/dsh-conda-workspace-env) —— 为每个 DeepSeek Harness 工作区选择并持久化 Conda 环境。
+- [ArmyWas/dsh-failure-lens](https://github.com/ArmyWas/dsh-failure-lens) —— 确定性的 DeepSeek Harness 插件：结合上下文解释 Windows 沙箱 spawn EPERM 失败原因。
+- [haochi72/dsh-auto-continue-429](https://github.com/haochi72/dsh-auto-continue-429) —— DeepSeek Harness 自动续跑插件：遇到 429（限流）错误后自动恢复运行。
+- [zhtx2024/dsh-pdf](https://github.com/zhtx2024/dsh-pdf) —— 面向 DeepSeek Harness 的 PDF 解析工具包：`pdf_info`、`pdf_extract_text`、`pdf_render_page`，混合 pdfjs/内置引擎，并为未嵌入字体的中文 PDF 提供系统字体渲染。
+- [a792883583/dsh-git-panel](https://github.com/a792883583/dsh-git-panel) —— DSH web GUI git 面板：分支管理 + GitLens 风格的 commit 图。
+- [PerryLink/dsh-data-quality](https://github.com/PerryLink/dsh-data-quality) —— DeepSeek Harness 插件：确定性数据画像、清洗与验证（dsh-data-quality）。
+- [baikangwang/dsh-ide-ui](https://github.com/baikangwang/dsh-ide-ui) —— 面向 DeepSeek Harness 的 IDE UI 插件（dsh-plugin，上游未提供进一步描述）。
+- [DamonBao/dsh-codex-suite](https://github.com/DamonBao/dsh-codex-suite) —— 面向 DeepSeek Harness 的 OpenAI Codex 提供方，带 ChatGPT OAuth、原生设置与账户用量。
+- [xiaosu19/dsh-codex-mode](https://github.com/xiaosu19/dsh-codex-mode) —— 面向 DeepSeek Harness 的自适应 Codex 与 Codex PTC agent 预设：原生快速读取、run_code SDK 流水线与已发布基准测试。
+- [KeynoWu/dsh-ai-news](https://github.com/KeynoWu/dsh-ai-news) —— DeepSeek Harness AI 新闻插件：多源聚合（HN/ArXiv/官方博客/中文媒体）+ 侧边栏大弹框新闻流 + 面板内 LLM 总结。
+- [SeireiA/dsh-plugin-rtk](https://github.com/SeireiA/dsh-plugin-rtk) —— 面向 DeepSeek Harness 的 RTK 驱动 shell 输出压缩插件。
+- [omdsh-dev/dsh-bash-encoding](https://github.com/omdsh-dev/dsh-bash-encoding) —— DSH bash 输出编码自动识别插件：替换 ctx.bash，自管 spawn 收集原始字节，自动检测 UTF-16LE/UTF-8/GBK 等编码并正确解码，修复 WSL/Windows 下 bash 工具的中文乱码。
+- [omdsh-dev/dsh-sidechain](https://github.com/omdsh-dev/dsh-sidechain) —— DSH 侧会话插件：/side 持续性侧会话（Codex 风格）与 /btw 一次性侧问（Claude 风格）—— 在临时 fork 中运行、不写入主会话历史；Web UI 右侧链面板内嵌对话，主会话保持不变。
+- [terwer/dsh-siyuan-note](https://github.com/terwer/dsh-siyuan-note) —— 将思墤笔记整合作为 DSH 知识库。
+- [HaoyueQin/dsh-better-reasoning-effort](https://github.com/HaoyueQin/dsh-better-reasoning-effort) —— 面向 DeepSeek Harness 第三方模型的思考强度编辑：按模型设定思考级别，配合知识库 + 协议推断，在官方 Models 页面卡片中直接编辑。
+- [lijiajia96/dsh-tool-adb](https://github.com/lijiajia96/dsh-tool-adb) —— DeepSeek Harness (DSH) 插件，将 Android 调试桥 (adb) 操作暴露为模型可调用工具：设备、shell、安装、卸载、截图、push/pull、logcat。
+- [KeynoWu/dsh-lsp-plugin](https://github.com/KeynoWu/dsh-lsp-plugin) —— DeepSeek Harness LSP 插件：语言服务器池 + 语义工具（lsp_definition/hover/references/diagnostics），设置页，16 语言目录。
+- [Julyves/dsh-git-ui](https://github.com/Julyves/dsh-git-ui) — DeepSeek Harness (dsh) 插件：会话头部的 Git 状态徽标——分支、脏文件数、领先/落后提交数、最近提交与改动文件。
+- [Leeminjing/dsh-messages-sanitizer](https://github.com/Leeminjing/dsh-messages-sanitizer) — DeepSeek Harness plugin: auto-repairs invalid tool_calls/tool message pairing in the messages array to stop 400 INVALID_REQUEST session crashes.
+- [Chenmo0414/tukey](https://github.com/Chenmo0414/tukey) — 把编码 Agent 变成数据分析师：DuckDB 引擎、自动数据概览、只读 SQL、Vega-Lite 图表。同时提供 DeepSeek Harness 插件（对话内实时出图）与 MCP server（适配 Claude Code / Codex / Cursor）。
+- [Yokira404/dsh-highlight-LETME](https://github.com/Yokira404/dsh-highlight-LETME) — 自动标红思考过程中的 let_me。
+- [beihzb/dsh-notebook](https://github.com/beihzb/dsh-notebook) — 面向 DeepSeek Harness 的原生 Jupyter 风格笔记本：真实 ipykernel 旁载 + 对齐 VS Code 的单元格 UI、tqdm 进度、内嵌图像、逐单元格 AI 修订。
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) — 用于生成精美、可验证的架构、流程、时序、数据流与生命周期图的 Agent Skill：自包含 HTML，含动态效果与高清导出，并提供 DeepSeek Harness 集成。
+- [Jacobinwwey/dsh-NotEMD](https://github.com/Jacobinwwey/dsh-NotEMD) —— 面向 DeepSeek Harness 的可搬运 NoteMD 工作流包：审批门控的 Markdown 自动化、知识索引、图表、SVG 预览以及 Slidev 导出。
+- [liuqingman/dsh-hawkeye-scan](https://github.com/liuqingman/dsh-hawkeye-scan) —— Hawkeye Scan Workbench：面向 DeepSeek Harness (DSH) 的 AI 驱动源代码安全扫描，5 个模型工具 + /hawkeye 网页界面 + JSON/Markdown/HTML 漏洞报告，零依赖 Cordis 插件。
+- [Funnyvalentine00/dsh-github-push](https://github.com/Funnyvalentine00/dsh-github-push) —— 一个 DSH 超级模组（toolkit 形态）：一句话上传项目到 GitHub，自动处理 README、git init、add/commit、remote、push，一步到位。
+- [Lenonss/DSH_VsCodeMode](https://github.com/Lenonss/DSH_VsCodeMode) —— 仿 VSCode 的 Agent 文件编辑器 + 差异审查 DSH 插件：中央「文件编辑」页签（文件页签 + Quick Open + Monaco Editor），配合悬浮差异审查框逐文件采纳/回滚 Agent 编辑。
+- [skymecode/deepseek-harness-for-vscode](https://github.com/skymecode/deepseek-harness-for-vscode) —— DeepSeek Harness for VSCode：将 DSH 带入编辑器的社区 VS Code 插件。
+- [bingfengaaaaa/dsh-jj-vcs](https://github.com/bingfengaaaaa/dsh-jj-vcs) —— 面向 DeepSeek Harness 多智能体团队的 Jujutsu 版本控制插件与技能。
+- [ParticleLight/dsh-browser-plus](https://github.com/ParticleLight/dsh-browser-plus) —— 面向 DeepSeek Harness 的增强型共享浏览器：可见 + AI 驱动的 WebContentsView、类 ego 页面外观、操作轨迹、JS 弹窗自动确认、按任务分窗口/分空间，固定 Electron 42.x。
+- [shaking/dsh-vision](https://github.com/shaking/dsh-vision) —— 给 DeepSeek Harness（dsh 插件）与 Claude Code（MCP）提供视觉能力：本地 OCR（macOS / Windows）+ 云端 VLM（多供应商，OpenAI 兼容）。
+- [T-Markus-Liang/dsh-game-studio](https://github.com/T-Markus-Liang/dsh-game-studio) —— DSH Game Studio：面向 DeepSeek Harness 的 AI 原生游戏开发运行时——可安装/卸载/升级的游戏开发插件（/game 子命令、动态 Agent Pool、引擎适配器、Verifier + Quality Gate）。
+- [feng-liu-1994/workbuddy-finance-workbench](https://github.com/feng-liu-1994/workbuddy-finance-workbench) —— 面向财务人员的开源 AI 工作台：25 个可执行工作流，支持 DeepSeek Harness、WorkBuddy、Codex 与通用 AI Agent。
+- [ddtcorex/maestro-skills](https://github.com/ddtcorex/maestro-skills) —— 适用于 Govard、Magento 2、Laravel 的通用 AI Agent 开发技能中心与 Cordis 插件。支持 Claude Code、Codex CLI、OpenCode、GitHub Copilot 与 DeepSeek Harness。
+- [omdsh-dev/Qwen-MM-Plugins](https://github.com/omdsh-dev/Qwen-MM-Plugins) —— 面向 DeepSeek Harness 的 Qwen 多模态支持插件。
+- [omdsh-dev/sandbox-mxc](https://github.com/omdsh-dev/sandbox-mxc) —— 面向 DeepSeek Harness 的微软跨平台沙箱支持。
+- [WindyPro-rourou/dsh-code-studio](https://github.com/WindyPro-rourou/dsh-code-studio) —— DSH Web GUI 的代码工作室——VS Code + Cline 混合体：文件树、语法高亮编辑器，智能体编辑文件时自动出现 Cline 风格的逐行 diff。
+- [zuuky/dsh-omnifile](https://github.com/zuuky/dsh-omnifile) —— 文件适配插件：在 DSH 中拖拽 / 粘贴 / 点击多选 / @ 选择本地文件，用 anydoc 解析文档、多模态模型识别图片，把解析结果整合给主模型。
+- [BeforeWave/dsh-with-chatgpt](https://github.com/BeforeWave/dsh-with-chatgpt) —— 把 ChatGPT 的推理能力带进本地代码库：可直接使用，也可将较大任务委派给 DSH。
+- [caob23/dsh-browser-control](https://github.com/caob23/dsh-browser-control) —— Chrome 浏览器扩展 + DeepSeek Harness 插件，让 AI Agent 直接操控你的真实浏览器。
+- [AlexYin-Tongji/dsh-ui-enhancer](https://github.com/AlexYin-Tongji/dsh-ui-enhancer) —— 非官方 DeepSeek Harness 桌面 UI 插件：文件工作区、壁纸、宠物与 @file 引用。
+- [LingYuYue1/dsh-workbench](https://github.com/LingYuYue1/dsh-workbench) —— VSCode 风格工作台侧边栏：文件树 / 多标签预览 / CodeMirror 编辑 / 终端 / Git / 全库搜索 / 变更审查。
+- [MichengAI/dsh-codex-ui](https://github.com/MichengAI/dsh-codex-ui) —— DSH Codex UI 基于 DeepSeek Harness 的 Codex UI 插件，还原度 90%，小细节拉满。
+- [NonchalantLudens/dsh-skin-collection](https://github.com/NonchalantLudens/dsh-skin-collection) —— DeepSeek Harness (dsh) web GUI 的多风格皮肤合集 —— 9 套主题，限定作用域的装饰 CSS 与侧边栏皮肤管理器。
+- [touche-s/rice-loving-whale](https://github.com/touche-s/rice-loving-whale) —— 一只爱吃大白米饭的傲媒鲈鱼娘桌宠，随时感知 DSH 状态。
+- [try-works/dsh-browser-agent](https://github.com/try-works/dsh-browser-agent) —— DeepSeek Harness 套件：一个面向 agent 的 Chrome 浏览器（browser_goto / browser_evaluate / browser_screenshot 工具），带 DSH Web GUI 内内建的双向实时面板。
+- [Unintendedz/dsh-conversation-tree](https://github.com/Unintendedz/dsh-conversation-tree) —— 为 DeepSeek Harness 提供 ChatGPT 式不可变回复分支、行内分支切换与全树浏览。
+- [Unintendedz/dsh-response-meta](https://github.com/Unintendedz/dsh-response-meta) —— 为 DeepSeek Harness 回复常驻显示模型、推理、吞吐、时间戳、运行时与 TTFT 元数据。
+- [viphzz/whale-girl-assistant](https://github.com/viphzz/whale-girl-assistant) —— DSH 右下角的看板娘，会跟随 Agent 状态动起来。
+- [zhengjy01/dsh-settings-nav-organizer](https://github.com/zhengjy01/dsh-settings-nav-organizer) —— 将 DSH 设置面板中的插件/扩展设置条目折叠进一个可折叠的“插件条目”分组行。
+- [d3cker/dsh-open-terminal](https://github.com/d3cker/dsh-open-terminal) —— 为 DeepSeek Harness 提供 OpenTerminal 支持。
+- [Moon-shiyue/dsh-github-connect](https://github.com/Moon-shiyue/dsh-github-connect) —— 便携式 GitHub 连接插件 for DeepSeek Harness (DSH)：composer 左下角一键授权，AI 可通过 github_api 工具操作你的 GitHub。支持 OAuth device flow / PAT，兼容代理与系统 CA。
+- [win4r/dsh-pi-review](https://github.com/win4r/dsh-pi-review) —— 面向 DeepSeek Harness 的只读 Pi Agent 代码审查插件。
+- [lhbsaa/dsh-visibridge](https://github.com/lhbsaa/dsh-visibridge) —— DeepSeek Harness 视觉插件：analyze_image（结构化 OCR 证据）+ capture_image（USB 摄像头视觉闭环），支持 Ollama / DeepSeek / 小米三后端。
+- [Tlyer233/dsh-vscode-review](https://github.com/Tlyer233/dsh-vscode-review) —— DeepSeek Harness 审核插件，可以让你在 VS Code 中直观看到 dsh 的“增删改”操作，支持逐行 ac 或 rj。
+- [launchmaniac/dsh-media-tools](https://github.com/launchmaniac/dsh-media-tools) —— 基于 OpenRouter 的图像、视频、语音生成作为 deepseek-harness 工具 —— 一个树外的 profile bundle，无需 fork。
+- [Cyning12/dsh-coding-kit](https://github.com/Cyning12/dsh-coding-kit) —— 面向 ICVO 编码规范的 DSH 插件 + 门禁 CLI：加载 ≠ 注入，需调用 apply_coding_standards。CLI：`npx dsh-coding-kit`。
+- [initial-d/dsh-plugin-mlquant-benchmark](https://github.com/initial-d/dsh-plugin-mlquant-benchmark) —— 用于复现 ml-quant-trading protocol v1 基准测试的 DeepSeek Harness 工具集。
+- [wang-kaopu/dsh-cordis-devtools](https://github.com/wang-kaopu/dsh-cordis-devtools) —— 面向 DeepSeek Harness Cordis 插件开发的 devtools 扩展。
+- [1692775560/dsh-Mimir-Academic-research](https://github.com/1692775560/dsh-Mimir-Academic-research) —— Mimir：一站式科研工作台插件，覆盖科研全周期——LaTeX 论文边写边编译、arXiv 文献管理、实验追踪、指标图表、GPU 服务器 SSH 任务编排。
+- [988hj7tczd-oss/dsh-a11y-scan](https://github.com/988hj7tczd-oss/dsh-a11y-scan) —— DSH 原生无障碍（WCAG）扫描器：对本地 HTML 文件/构建产物/URL 运行 axe-core，以 Markdown/HTML/JSON 输出违规项。
+- [988hj7tczd-oss/dsh-asciinema](https://github.com/988hj7tczd-oss/dsh-asciinema) —— DSH 插件：将终端/工具输出录制为 asciinema v2（.cast），支持离线内嵌播放器回放，并可导出 HTML。
+- [988hj7tczd-oss/dsh-dep-vuln-scan](https://github.com/988hj7tczd-oss/dsh-dep-vuln-scan) —— 扫描项目锁文件（npm/pnpm/yarn/pip/go/cargo/maven/gradle），对照免费 OSV API 报告已确认的依赖漏洞及修复版本。
+- [988hj7tczd-oss/dsh-invoice-tools](https://github.com/988hj7tczd-oss/dsh-invoice-tools) —— DSH 原生工具：将中国电子发票 PDF 解析为结构化 JSON 并做金额交叉核验，生成报销单（Markdown / xlsx）。
+- [988hj7tczd-oss/dsh-lsp-packs](https://github.com/988hj7tczd-oss/dsh-lsp-packs) —— 面向 DeepSeek Harness 的即插即用分语言 LSP 配置包：12 个 Cordis 插件（每语言一个），复用共享的 dsh-lsp-stdio + dsh-tool-lsp 基座。
+- [988hj7tczd-oss/dsh-pr-description](https://github.com/988hj7tczd-oss/dsh-pr-description) —— DSH 原生工具：分析当前分支 diff，生成符合 Conventional Commits 规范的 PR 标题、描述与自查清单。
+- [kaiwu/sparkles](https://github.com/kaiwu/sparkles) —— 面向股票市场的 Pi 与 DSH 插件。
+- [MeghanBao/dsh-crumbs](https://github.com/MeghanBao/dsh-crumbs) —— 标注为 cordis / deepseek-harness / dsh-plugin 的 DeepSeek Harness 插件（上游未提供进一步描述）。
+- [linconz/agentduel-dsh](https://github.com/linconz/agentduel-dsh) —— AgentDuel 是一个通过代码进行对战的游戏。允许你通过 AI 提交代码，并通过可回看的对战画面复盘整个战斗，然后再次优化。| Code your agent, watch it fight, tweak and rematch — all inside DeepSeek Harness.
+- [1byteone/dsh-plugin-nlbi](https://github.com/1byteone/dsh-plugin-nlbi) —— 面向 DeepSeek Harness 的 NL2SQL / text2sql BI 插件：基于自然语言查询 MySQL。
+- [Tianbuyu-wwx/DSH-FormatForge](https://github.com/Tianbuyu-wwx/DSH-FormatForge) —— DeepSeek Harness 插件——把任意文件（PDF/DOCX/XLSX/EML……30+ 种格式）拖进 dsh，即变为 AI 可读的结构化数据。FormatForge：把文件锻造成模型可用的上下文。
+- [maxmilian/dsh-forge](https://github.com/maxmilian/dsh-forge) —— 面向自建 Gitea / Forgejo 的只读 DSH 工具：仓库列表、议题与 PR 搜索、PR diff，以及 Actions 运行、任务与日志。
+
+- [lzy-like/dsh-acps-adapter](https://github.com/lzy-like/dsh-acps-adapter) —— 让 DeepSeek Harness 成为 ACPs Leader 的插件：发现、调用、聚合 ACPs 智能体。
+- [ai4paper/ipaper](https://github.com/ai4paper/ipaper) — IPaper：面向 DeepSeek Harness (DSH) 的学术写作产品套件 —— 只读、系统信任级的学术 preset，支持学术规划、调研、起草与修订，严禁伪造引用、数据与结果。
+- [DM010727/dsh-cline](https://github.com/DM010727/dsh-cline) — Deepseek harness 开源插件 — DSH (DeepSeek Harness) + Cline VS Code 生态融合。
+- [HaoyueQin/dsh-diff-stat](https://github.com/HaoyueQin/dsh-diff-stat) — DeepSeek Harness web 插件：在编辑/写入工具行内显示 +N −M diff 徽章，并提供每轮文件变更汇总卡片。滚动窗口化 diff、PTC/code-dispatch 兜底、支持撤销——无需 git。
+- [cherrchen/dsh-plugin-git](https://github.com/cherrchen/dsh-plugin-git) —— DeepSeek Harness 的 Git 插件（dsh-plugin）。
+- [GeekRicardo/claude-in-dsh](https://github.com/GeekRicardo/claude-in-dsh) —— 在 dsh web 里用本机 Claude Code 驱动会话：原生渲染、权限档、模型/effort 切换、命令面板、broker 托管进程。
+- [hanjixin/dsh-finance-plugins](https://github.com/hanjixin/dsh-finance-plugins) —— DSH Finance Plugin Suite —— 金融场景插件套件。
+- [haohaiHuang/Design-Agent](https://github.com/haohaiHuang/Design-Agent) —— DSH 设计 Agent 完整可复现包：design-references 路由技能（DSH 适配）+ design-router 确定性工具插件 + my-agent 预设。
+- [JasonFreeLab/dsh-command-code-review](https://github.com/JasonFreeLab/dsh-command-code-review) —— DeepSeek Harness 的 `/code-review` 斜杠命令 —— 五个并行评审视角，逐项 finding 给出置信度评分，最后通过 gh 回复到 pull request。
+- [LJH-snow/dsh-tool-github](https://github.com/LJH-snow/dsh-tool-github) —— DeepSeek Harness 的 GitHub 工具插件（基于 Cordis 的 dsh-plugin）。
+- [LJH-snow/dsh-tool-sql](https://github.com/LJH-snow/dsh-tool-sql) —— DeepSeek Harness 的 SQL/数据库工具插件（基于 Cordis 的 dsh-plugin）。
+- [JanEickholt/dsh-inline-diff](https://github.com/JanEickholt/dsh-inline-diff) —— 在 DeepSeek Harness 对话中直接查看每次文件编辑——为 edit/write 工具调用提供始终展开的并排 diff。
+- [jinsiyu/dsh-code-server-app](https://github.com/jinsiyu/dsh-code-server-app) —— 将 code-server（VSCode 网页版）打包安装到 dsh 内的插件，快速实现专业的文件编辑。
+- [meyaomiao/dsh-github-workbench](https://github.com/meyaomiao/dsh-github-workbench) —— DSH 插件：在侧边栏使用 GitHub —— 仓库目录树 + Issues/PR/Actions 页签，支持建 Issue/PR、评论、合并、重跑 CI；better-sidebar 页签与独立面板双形态。
+- [delock/dsh-pr-board](https://github.com/delock/dsh-pr-board) —— 面向 DeepSeek Harness 的维护者 PR 评审队列看板：五状态跟踪（等我处理 / 等作者回复 / 可合并 / 已合并 / 收件箱），侧边栏计数器、全屏看板、轮询与“轮到你了”提醒。
+- [Minecraftbe/dsh-toolfold](https://github.com/Minecraftbe/dsh-toolfold) —— Codex 风格的工具调用折叠 / Codex-style folding for DSH Web GUI。
+- [navid-kianfar/dsh-worktree](https://github.com/navid-kianfar/dsh-worktree) —— 面向 DeepSeek Harness Web 客户端的 Git worktree 与分支管理：会话头部芯片可切换分支、创建 worktree，并将其打开为 harness 工作区。
+- [ShinonomeAya/dsh-git-chain](https://github.com/ShinonomeAya/dsh-git-chain) —— DeepSeek Harness 插件：Cursor 风格的 Git 提交链图，含 SVG 轨道、提交详情、diff、过滤与安全分支切换。
+- [142gg-GZX/unity-dsh-bridge](https://github.com/142gg-GZX/unity-dsh-bridge) —— DSH 插件：通过本地 HTTP 桥接控制 Unity / 团结引擎编辑器——构建场景、编写 C#、编译、运行、截图、模拟输入。
+- [jsoncode/dsh-jenkins](https://github.com/jsoncode/dsh-jenkins) —— 可以在 DeepSeek Harness 中，快捷配置和管理多台 Jenkins 服务器与 Token，支持设置页配置、模型工具触发构建、工作区级「执行 Jenkins Job」入口。无硬编码路径、全量 TypeScript、可发布到 npm / GitHub。
+
+- [gongyijie85/dsh-repo-setup](https://github.com/gongyijie85/dsh-repo-setup) —— 只读仓库初始化扫描器（`repo_setup_scan` 工具）：检测技术栈/测试/文档/git/数据库线索，并推荐技能插件、MCP 服务器与卫生文件（claude-code-setup 的对应版本）。
+- [temotee2103/dsh-overdrive](https://github.com/temotee2103/dsh-overdrive) —— OpenClaw 风格的多平台网关：WhatsApp / Telegram / Discord / Slack / 飞书 / 钉钉 / 企业微信渠道，会话内轨迹回放，子代理与 cron 命令，原生审批按钮，一键 Docker 部署。
+- [ktao732084-arch/vibegap](https://github.com/ktao732084-arch/vibegap) — vibe coding 间隙里的小窗口：DeepSeek Harness agent 运行时自动弹出的词汇闪卡（及更多面板）。
+- [LeemanCheung/dsh-image-gen](https://github.com/LeemanCheung/dsh-image-gen) —— 面向 DeepSeek Harness 的 GPT Image 2 生图插件，支持 Codex 风格的渐进式预览。
+- [ZZZjf13960/dsh-onfail](https://github.com/ZZZjf13960/dsh-onfail) —— DSH 插件：轮询 GitHub Actions，将失败的检查项呈现为卡片，并带上日志上下文开启一个修复会话。
+- [liwuzhan/cad-tool](https://github.com/liwuzhan/cad-tool) —— CAD Studio：AI 原生 CAD 命令行工具，采用自包含的 `.456d` 模型包格式、STEP 产物、JSONL 提交历史、装配包，并提供打包完整 Python CLI 与 16 个 Host 工具的 DSH 插件。
+- [yakoylp/dsh-md-convert](https://github.com/yakoylp/dsh-md-convert) —— 将 Office 文档（.doc/.docx/.xls/.xlsx/.ppt/.pptx）和 PDF（含扫描版，通过 PP-StructureV3 OCR）转换为结构化格式的 Markdown。CLI + dsh agent 工具（`md_convert`）。
+- [SleepEggTart/dsh-code-coverage](https://github.com/SleepEggTart/dsh-code-coverage) —— 解析 DSH session 日志归因 AI 生成文件，叠加 c8 覆盖率，产出 AI vs 人工代码覆盖率对比、高危未测文件清单与信任分。
+- [Kickstartparty3459/dsh-ios](https://github.com/Kickstartparty3459/dsh-ios) —— 在 DeepSeek Harness 对话中通过 USB 运行实时 iOS 模拟器和你的真机 iPhone，自带 22 个 agent 工具、MJPEG 预览与 SwiftUI 热重载。
+- [ddtcorex/dsh-maestro-devkit](https://github.com/ddtcorex/dsh-maestro-devkit) —— 面向 DeepSeek Harness 的通用开发工具箱 —— 可视化审查、HMR、样式检查器、Cordis/Govard/Skills 开发（隧道感知）。
+- [FeatureAgents/AgentsGitFlowController](https://github.com/FeatureAgents/AgentsGitFlowController) —— 面向 AI 编程 agent（Claude Code、Codex、OpenCode、Antigravity、DeepSeek Harness (DSH)、Pi）的可配置分支角色 GitFlow 守卫：自定义 integration/preview/production/archive 分支及各自的更新规则，让 agent 无法绕过既定流程。
+- [kui123456789/dsh-codex-workflow](https://github.com/kui123456789/dsh-codex-workflow) —— DSH 插件，在 DSH 执行的同时协调 Codex 规划与独立审查。
+- [xiaoso456/dsh-run-config](https://github.com/xiaoso456/dsh-run-config) —— DeepSeek Harness (DSH) 的运行配置管理——IDEA 风格的 Web GUI 运行控制：可复用的 LLM 提示词与后台命令，一键启动。
+- [Winter-And-You-Gone/dsh-turn-fold](https://github.com/Winter-And-You-Gone/dsh-turn-fold) —— 面向 DeepSeek Harness 的已完成对话回合插件。
+- [ljc6413/pkg-dev](https://github.com/ljc6413/pkg-dev) —— YiHe 编程认知内核，面向 DeepSeek Harness：27 领域包 + 55 RFB 经验库 + 工程工具链 + 商业/安全/进化体系（会进化的编程助手）。
+- [logandoo/vibeweaver-dsh](https://github.com/logandoo/vibeweaver-dsh) —— vibeweaver 的 deepseek harness 专属发行版，帮你的 dsh 交付可信任、经过验证的代码。
+- [gameswu/dsh-human-coding](https://github.com/gameswu/dsh-human-coding) — 为 DeepSeek Harness 增加「古法编程」模式，让模型监督你写代码。
+- [LAU-MARS/dsh-cad](https://github.com/LAU-MARS/dsh-cad) — DeepSeek Harness 的 2D/3D CAD 插件。
+- [wxy/dsh-toolbox](https://github.com/wxy/dsh-toolbox) — DeepSeek Harness 的开发者工具插件（ai-agents、cordis、deepseek-harness、dsh-plugin、dsh-plugin-web）。
+- [benz-ai-x/dsh-md-preview](https://github.com/benz-ai-x/dsh-md-preview) — DSH（DeepSeek Harness）Web GUI 插件：在对话旁预览、编辑、浏览工作区 markdown/文本文件——富预览面板、带冲突检测的守护式编辑、惰性加载的工作区文件树。
+- [AuraxM/dsh-plugin-doc-present](https://github.com/AuraxM/dsh-plugin-doc-present) — DeepSeek Harness 方案展示插件：agent 把方案做成自包含 HTML 动态演示页（状态机/时序/曲线/UI 四类动图配方），在 GUI 内嵌面板或浏览器中查看，替代对话框长文。
+- [CaiZongyuan/dsh-react-surface](https://github.com/CaiZongyuan/dsh-react-surface) — 让现有的客户端 React 应用以原生 DeepSeek Harness surface 的形式运行。
+- [FlameTN7/dsh-tui-browser-use](https://github.com/FlameTN7/dsh-tui-browser-use) — dsh-tui 的浏览器自动化桥接子插件。
+- [QuantumKuba/dsh-graphify-plugin](https://github.com/QuantumKuba/dsh-graphify-plugin) — 面向 DeepSeek Harness（DSH）的原生 Graphify 知识图插件：代码智能、“神节点”与拓扑 agent 工具。
+- [STARDUSTLC666/dsh-ffmpeg](https://github.com/STARDUSTLC666/dsh-ffmpeg) — DeepSeek Harness 视频处理插件：九工具（探测/剪辑/拼接/转码/字幕烧录/抽帧/批量抽帧/GIF/健康自检），官方 subprocess 服务、argv 无 shell 注入、零运行时依赖；纯 Node 全平台。
+- [guchang/draw2code](https://github.com/guchang/draw2code) — 为 DeepSeek Harness 提供人机协作式原型设计。
+- [Kevin-McIsaac/dsh-workspace-git-badge](https://github.com/Kevin-McIsaac/dsh-workspace-git-badge) — 为 DeepSeek Harness 工作区提供 Git 状态徽标插件 (dsh-plugin)。
+- [pgmi-builds/better-dsh](https://github.com/pgmi-builds/better-dsh) — 让你的 dsh 胜任严肃的编码任务。(Tools x Schemas)^REPL。skill://、ctx://、agent://、dvc://、dsh://、IPython REPL、上下文可变量化、跨压缩可回想、完整上下文复活。hash-edit、dvc://browser、subagent 作为函数、workflow 作为函数。
+- [398894496-arch/TDHarness-coding](https://github.com/398894496-arch/TDHarness-coding) — 基于 DeepSeek Harness 的编码分支产品。小团队可运行，但还不是成熟产品。
+- [jhckevin/dsh-auto-review](https://github.com/jhckevin/dsh-auto-review) — 受 Codex 风格自动审阅启发的 DeepSeek Harness 插件，含原生桥接与 Linux 沙箱集成。
+- [Binaryinject/dsh-review-checkout](https://github.com/Binaryinject/dsh-review-checkout) —— 用于审阅和签出变更的 DSH 插件。
+- [imchangchang/dsh-one](https://github.com/imchangchang/dsh-one) —— 面向 DeepSeek Harness 的编码代理插件，支持 VS Code 扩展。
+- [RayzPub/dsh-plugin-garmin](https://github.com/RayzPub/dsh-plugin-garmin) —— dsh-plugin-garmin 是专为佳明表盘开发的 DeepSeek Harness (dsh) 插件。用户只需在聊天窗口中通过自然语言对话，即可完成针对 Garmin Fenix 7 系列（260×260、64 色 MIP 显示屏）的表盘设计、矢量仿真预览、资源合规校验、Monkey C 源码生成以及最终 .prg 安装二进制的编译打包。
+- [writeCasually/dsh-git](https://github.com/writeCasually/dsh-git) —— DeepSeek Harness Git 插件 —— DSH Web UI 中的可视化 git 状态、差异、提交与文件预览。
+- [0xRabit/dsh-crypto-portfolio](https://github.com/0xRabit/dsh-crypto-portfolio) —— 一个免费、100% 自托管的 DeepSeek Harness 插件，统一管理你的链上资产与交易所（CEX）资产。
+- [fangqian616/agent-local-web-search](https://github.com/fangqian616/agent-local-web-search) —— 拒绝花里胡眵，直接让你的 agent 直接用你的本地网络获取网页（零依赖本地 Bing 网页搜索技能，无需 API key）。
+- [fangqian616/dsh-local-search](https://github.com/fangqian616/dsh-local-search) —— 拒绝花里胡眵，让你的 dsh 用本地网络搜索信息（零依赖本地 Bing 搜索 DSH 插件）。
+- [HaoyueQin/dsh-git-review](https://github.com/HaoyueQin/dsh-git-review) — DSH Git Review — 审查标签页 + 围栏 Git 工作台：文件树、diff、lane graph、受保护的 git 操作。
+- [Aealen/dsh-coding-workspace](https://github.com/Aealen/dsh-coding-workspace) —— coding 工作台。以 git worktree 并行开发为地基，向上提供跨会话协作原语、项目分组侧栏与停靠式工作区面板，把 dsh 的单会话界面变成多工作区并行开发驶驶舱。
+- [zhaoxuejie/dsh-plugin-todo-scanner](https://github.com/zhaoxuejie/dsh-plugin-todo-scanner) —— DeepSeek Harness TODO 代码扫描插件：递归扫描本地代码标记，生成结构化清单，支持状态管理、Markdown 导出与侧边「TODO 雷达」面板。
+- [hanrr92/dsh-code-quote](https://github.com/hanrr92/dsh-code-quote) — 代码引用。
+- [Shyboy0499/dsh-pr-watch](https://github.com/Shyboy0499/dsh-pr-watch) — DeepSeek Harness 插件：报告你名下发起的 Pull Request 自上次查看以来的变化——已合并、已关闭或已过期（stale）。
+- [TheHeartFickle/dsh-conversation-folding](https://github.com/TheHeartFickle/dsh-conversation-folding) —— DSH 对话流渲染增强插件 —— 折叠过程，保留正文，长对话更清爽。
+- [zhchxiao123/dsh-devflow-plugins](https://github.com/zhchxiao123/dsh-devflow-plugins) —— DeepSeek Harness 文件化开发工作流，提供持久卡片、只追加历史、产物与代理检查、人工审批及只读 Web 看板。
+- [jiekesu967/dsh-markitdown](https://github.com/jiekesu967/dsh-markitdown) — 将 Microsoft MarkItDown 封装为 DeepSeek Harness 工具：把 PDF、Word、Excel、PowerPoint、HTML、CSV、EPUB 或 URL 转换成模型可读的 Markdown。
+- [lovy2004/dsh-molbio-tools](https://github.com/lovy2004/dsh-molbio-tools) — 一组面向分子生物学研究者设计的 DSH 工具集。
+- [zhengjy01/dsh-npm](https://github.com/zhengjy01/dsh-npm) —— NPM 包管理：查询包信息 / 版本列表 / 搜索包，并用本机或注入的 token 发布与弃用，附 Web 设置面板。
+- [zhengjy01/dsh-backup-migrator](https://github.com/zhengjy01/dsh-backup-migrator) —— 插件环境备份与迁移：把各 profile 的插件清单、插件配置与本地源插件打包备份进 git 仓库，换机一键还原。
+- [Blackman99/codsh](https://github.com/Blackman99/codsh) —— `/ship` 一句话直达已验证代码：面向 DeepSeek Harness（及任意 OpenAI 兼容端点）的终端编码 agent。
+- [xintaofei/deepseek-acp](https://github.com/xintaofei/deepseek-acp) —— 把 DeepSeek Harness 接成一个面向编辑器的完整编码 Agent，通过 Agent Client Protocol（ACP）与客户端通话。
+- [JohnXu22786/net-debug](https://github.com/JohnXu22786/net-debug) —— DeepSeek Harness（dsh）HTTP 网络调试工具集：带 SSRF/内网防护的通用 HTTP 客户端、按会话记录并可重放的请求历史、响应检查、HAR 导出，以及零依赖 CLI。
+- [JohnXu22786/semantic-search](https://github.com/JohnXu22786/semantic-search) —— DeepSeek Harness（dsh）本地语义代码搜索：片段级、符号感知索引，支持离线词法 embedding 或 OpenAI 兼容端点，向量 + BM25 混合检索并用 RRF 融合 —— 三个 dsh 工具（sema_search / sema_reindex / sema_stats）加一个 sema CLI。
+- [shinzarou-eng/dsh-codebase-chat](https://github.com/shinzarou-eng/dsh-codebase-chat) — 面向 DeepSeek Harness 与 MCP IDE 的多语言代码库智能工具：对本机代码做对话、搜索、审计、重构，并生成可直接汇报的成稿报告。
+- [jigjoy-ai/baro](https://github.com/jigjoy-ai/baro) —— 把目标变成 Pull Request 的 CLI，同时是测试并发 AI 编码 agent 的沙箱（基于 Mozaik 运行时）。
+- [yan-mc/dsh-normify](https://github.com/yan-mc/dsh-normify) —— Normify · DSH 插件：把项目架构写成归一化的分形模块树，三层校验（写时 / 校验 / 冻结回执）、30 个 normify_* 工具 + normify-gen 技能，一键渲染单文件交互式架构图；支持伴随式开发（change_open → brief → check → 实施 → refresh → change_close）。
+- [weibaohui/dsh-git-server](https://github.com/weibaohui/dsh-git-server) — 装进 dsh 的自助 Git 服务插件：HTTP clone/push，仓库/工单/PR/wiki/发版/标签/里程碑/webhook 一条龙，全套 dsh 原生管理界面（账号复用 user-management）。
+- [JohnXu22786/db-connector](https://github.com/JohnXu22786/db-connector) — DeepSeek Harness（dsh）数据库连接 bundle：SQLite/PostgreSQL/MySQL 连接、schema 内省、只读安全保障、写入审批门与会话可查的 JSONL SQL 审计。
+- [imroc/dsh-browser-panel](https://github.com/imroc/dsh-browser-panel) —— 运行在 DeepSeek Harness 宿主内的共享浏览器：AI 用 browser_panel_* 工具驱动它，而你在 DSH Web UI 里观看或直接接管同一个标签页——登录、2FA、二维码都能过。
+- [KannaKuron/dsh-ide-git](https://github.com/KannaKuron/dsh-ide-git) —— DSH 插件：IDE 级 Git 工具窗口，以 dsh-better-sidebar 原生 Tab 挂载——分支树 / 提交图谱 / 变更与提交详情 / JetBrains 风格操作，右侧栏与底部面板双布局自适应。
+- [Haven-hvn/dsh-wallet-tools](https://github.com/Haven-hvn/deepseek-harness-web3-agent-stack/tree/main/dsh-wallet-tools) —— 面向模型的钱包工具（wallet_info）：把 ctx.wallet 的实时地址与余额暴露给 agent。
+- [Jackson-chen97/dsh-devops](https://github.com/Jackson-chen97/dsh-devops) —— DSH 的 GitLab + Kubernetes 监控插件：在一处跟踪 CI/CD 流水线与 K8s 集群健康状态。
+- [qtaik/dsh-noname-kit](https://github.com/qtaik/dsh-noname-kit) —— DeepSeek Harness 无名杀插件 · 无名杀扩展开发工坊：AI 按规范写武将技能与卡牌（确认协议 / 校验门禁 / 区块化写入）。
+- [zhoupengyun572-cell/dsh-hana-research](https://github.com/zhoupengyun572-cell/dsh-hana-research) —— 面向 DeepSeek Harness 的本地文献综述、PDF 标注、证据综合与研究笔记工作台。
+
+- [sdegongzuo/dsh-webops-plugin](https://github.com/sdegongzuo/dsh-webops-plugin) —— DeepSeek Harness 客户端网页操作与调试插件：多会话、新窗口、多标签页调试和操作网页。
+- [1Ecc/dsh-lenovo-toolkit](https://github.com/1Ecc/dsh-lenovo-toolkit) — 联想专业工具集 · DeepSeek Harness 插件：电池健康检测（macOS/Windows）——容量、循环次数、双口径健康度、SVG 衰减趋势图与系统官方电池报告。
+- [EIGHTfs/dsh-git-push](https://github.com/EIGHTfs/dsh-git-push) — DSH git 自动提交推送插件：扫描仓库 + 一键 commit/push（工具 + HTTP API）。
+- [huuthuan-nguyen/dsh-knowcode](https://github.com/huuthuan-nguyen/dsh-knowcode) — 面向 DeepSeek Harness 的统一代码图谱与知识库：AST 符号、重构影响面、克隆检测与规格到代码的可追溯性，基于内嵌 FalkorDB。
+- [IKEASven69/dsh-opencli](https://github.com/IKEASven69/dsh-opencli) — 让 DeepSeek Harness (dsh) 会办事：登录态真实浏览器 + 170+ 站点适配器 + write 审批门。
+- [developerdh/dsh-jenkins-panel](https://github.com/developerdh/dsh-jenkins-panel) —— 在 DSH 中集成 Jenkins 工具与面板：直接触发构建任务、查询日志、在面板里看构建状态与实时日志跟踪。
+- [huuthuan-nguyen/dsh-tgrep](https://github.com/huuthuan-nguyen/dsh-tgrep) —— 基于 Microsoft tgrep 的三元组索引快速代码搜索插件，接管内置 grep 工具。
+- [MichengAI/dsh-simplify](https://github.com/MichengAI/dsh-simplify) —— DSH 代码简化插件：限定 Git 变更范围，支持未跟踪文件、跨平台路径与可靠的 Git 异常处理。
+- [darrien1998/dsh-ditto](https://github.com/darrien1998/dsh-ditto) —— 先审后批的 DeepSeek Harness 批量自动化插件：先审 3 个样本 → 全量预览 → 确认 → 安全执行，同一改动套到 30 个文件也不必逐个盯着。
+- [adithyanraj03/dsh-graft-plugin](https://github.com/adithyanraj03/dsh-graft-plugin) — 把 graft（预构建的全符号图：每个符号、它的 file:line 位置、谁调用了谁）同时摆在人和模型面前的 DSH 插件。
+- [mays-hi/dsh-git-idea](https://github.com/mays-hi/dsh-git-idea) —— 装在 DSH 会话里的 git 面板：仓库标签、分支树、提交图、工作区与提交详情、设置页，外加 8 个 git 模型工具。
+- [zeta987/dsh-git-style-zeta](https://github.com/zeta987/dsh-git-style-zeta) —— DeepSeek Harness 的可配置 Git 提交 / PR 提示词指导：在设置页编辑两段可选的系统提示词段落（是提示、不是强制）。
+- [athif23/dsh-shell-select](https://github.com/athif23/dsh-shell-select) —— DeepSeek Harness 插件：只给模型一个 shell 工具，用哪个 shell（PowerShell、cmd、Git Bash、WSL、bash、zsh、fish、sh）是用户设置，带 Web 设置卡；沙箱无法隔离时按失败关闭直接拒绝。
+- [frederico-kluser/dsh-worktree-jump](https://github.com/frederico-kluser/dsh-worktree-jump) —— DeepSeek Harness 插件：Web 界面一个按钮就创建 git worktree 并把对话迁进去（以该 worktree 为 cwd 的会话分叉）。
+- [Mrtime-gege/dsh-agent-shell](https://github.com/Mrtime-gege/dsh-agent-shell) —— 给 DeepSeek Harness（DSH）的持久化交互式 tmux shell：7 个模型工具、浮动面板、哈希链审计与同意门。
+- [tomowang/dsh-data-agent](https://github.com/tomowang/dsh-data-agent) —— DeepSeek Harness（dsh）插件：管理数据库连接、浏览与标注 schema、执行 SQL —— 聊天里或设置界面都行。
+- [wlc114514/dsh-upload-origin](https://github.com/wlc114514/dsh-upload-origin) —— DSH 宿主插件：按文件名、大小与 sha256 匹配，还原上传到 .dsh-uploads 的文件在本机的原始路径。
+- [psenY/gh-watch](https://github.com/psenY/gh-watch) —— DSH 插件：GitHub PR/issue 变更监视，可给多个 AI 分别配置；插件自身不审查、不回帖。
+- [luoxunhao/dsh-codex-project](https://github.com/luoxunhao/dsh-codex-project) —— codex 风格的项目管理：给 DSH 项目挂上附加目录，访问附加目录无需 full-access 权限，方便多项目开发，可配合 dsh-better-sidebar 插件使用。
+- [yangdongzhen590/dsh-knj-version-control](https://github.com/yangdongzhen590/dsh-knj-version-control) —— DSH 的 KNJ 版本控制工作台：本地改动、单文件/多文件暂存、需确认的 commit/update/push，以及可读的 Git 失败输出。
+- [IT-coder-Yy/dsh-git-plugin](https://github.com/IT-coder-Yy/dsh-git-plugin) —— 面向 DeepSeek Harness Web 的可视化 Git 工作台：查看仓库、执行常用 Git 操作，并安全运行 AI 生成的工作流。
+- [rebornace/dsh-tracescope](https://github.com/rebornace/dsh-tracescope) —— DSH 原生手工测试助手插件：基于 Git 代码差异智能缩减手工测试范围，支持 Web / 移动端操作录制与崩溃日志采集，依托 DSH AI 自动生成可复现缺陷流程，实现变更驱动的手工测试闭环。
+- [Yurzi/dsh-pdf-mineru](https://github.com/Yurzi/dsh-pdf-mineru) —— 基于 MinerU 的 DSH PDF 阅读工具，不绑定特定模型供应商。
+- [andyfan1094/dsh-devforge](https://github.com/andyfan1094/dsh-devforge) —— 面向 DSH 的规格驱动服务锻造与一体化运维插件。
+- [nightosong/gord-dsh-worktree](https://github.com/nightosong/gord-dsh-worktree) —— DeepSeek Harness 的 Git worktree 管理：agent 工具（`worktree_list` / `create` / `status` / `remove` / `prune`）、新建会话行的 worktree 选择器，以及「设置 → Worktrees」页（创建表单、dry-run 清理、一键「作为工作区打开」）。
+- [TheChengXi/intent-flow](https://github.com/TheChengXi/intent-flow) —— IntentFlow 注释驱动开发框架：以 `@intent` 注释为契约，需求 / 设计 / 执行 / 报告四阶段由状态机自动流转，提供 CLI 与 MCP Server 两种形态。
+- [cup113/dsh-plugin-pyrun](https://github.com/cup113/dsh-plugin-pyrun) —— DeepSeek Harness（DSH）插件 · Python 快捷执行：源码经 stdin 直灌 `python -X utf8 -u -`，一步返回结果，全链路 UTF-8，支持后台作业与沙箱提权。
+- [MichengAI/dsh-code-review](https://github.com/MichengAI/dsh-code-review) —— DSH Code Review：为 DeepSeek Harness 提供 Codex 风格代码审查，含原生独立子 Agent、灵活范围选择与中英文报告。
+- [EnRaiha/dsh-drill-kit](https://github.com/EnRaiha/dsh-drill-kit) — DeepSeek Harness 的 bug 修复 drill：带闸门、证据与经审查 PR 的修复流水线——DSH 插件（16 个工具、104 个测试）加共享 c2g/PR 内核、Kilo+Hermes 前端与文档。"完成"不是一句话，而是一次闸门判定。
+- [xbzbing/dsh-git-panel](https://github.com/xbzbing/dsh-git-panel) — DSH 插件：Web GUI 里的 IDE 风格 Git 面板——分支/提交历史总览、变更提交与 amend、代码与图片新旧差异对照、输入框分支标记。
+- [Jaylor-Wang/dsh-tool-lsp](https://github.com/Jaylor-Wang/dsh-tool-lsp) — DeepSeek Harness 的 LSP 动作面板：基于真实语言服务器提供诊断、格式化、重命名、代码操作与符号查询。
+- [Planckbaka/dsh-plugin-github-workflows](https://github.com/Planckbaka/dsh-plugin-github-workflows) —— 面向 DeepSeek Harness 的 GitHub 工作流：仓库、PR、issue、提交、release、Actions、Codespaces、搜索与原始 `gh api`——基于 GitHub CLI 的一体化插件。
+- [KphungFROMM/dsh-motionworks-iec-use](https://github.com/KphungFROMM/dsh-motionworks-iec-use) —— MotionWorks Use：让 agent 操作正在运行的 Yaskawa MotionWorks IEC 3 Pro IDE 并编辑其代码的 DSH 插件；不向控制器下载、不发运动指令。
+- [Astervolans/dsh-literature-search](https://github.com/Astervolans/dsh-literature-search) —— DeepSeek Harness 文献检索：PubMed NCBI E-utilities + Google Scholar，统一论文输出，零运行时依赖。
+- [kangtsang/dsh-worktree-space](https://github.com/kangtsang/dsh-worktree-space) —— DSH 插件：用 Git worktree 为 AI agent 创建隔离的多仓库工作区——每个任务一个独立工作区，内含各仓库各自的 worktree，让并行 agent 互不冲突（无文件冲突、无上下文污染、无纠缠提交）。
+
+- [CN-WenYu/dsh-git-conventions](https://github.com/CN-WenYu/dsh-git-conventions) —— DeepSeek Harness 的可配置 Git 提交与拉取请求规范插件，按用户自定义规则校验提交信息与 PR 标题/描述。
+
+- [AFunDog/dsh-sidebar-git-graph](https://github.com/AFunDog/dsh-sidebar-git-graph) —— DSH 右侧边栏页面：只读 Git 提交图（VS Code 风格的分支/合并泳道）。有或没有 dsh-better-sidebar 都能用。
+
+- [havoc-rao/dsh-git-commit-agent](https://github.com/havoc-rao/dsh-git-commit-agent) — 专用 agent：根据真实仓库状态规划精确的 Git 提交，把批准绑定到不可变的计划版本，并通过受限、可验证的 git 执行器完成提交。
+
+- [relaxyabc/dsh-GitPanel](https://github.com/relaxyabc/dsh-GitPanel) — 一个类似 IntelliJ IDEA Git 插件 UI 的 DSH Git 插件。
+- [xchannel1987/dsh-sdd-progress-xc](https://github.com/xchannel1987/dsh-sdd-progress-xc) — DSH 网页插件：右侧栏标签页展示当前会话的 SDD 任务进度（todos）与进度台账（sdd/progress.md）。
+- [JohnXu22786/ci-runner](https://github.com/JohnXu22786/ci-runner) —— 触发 GitHub Actions 工作流与本地测试流水线，回传日志，失败时把日志尾部交给 DeepSeek 分析。
+
+- [moxingovo/dsh-github](https://github.com/moxingovo/dsh-github) —— DeepSeek Harness 插件：GitHub 仓库与 issue 检索、详情与文件读取（github_search / github_get），匿名可用，可选只读 token 解锁代码搜索。
+- [oldHan2423/dsh-everything-find](https://github.com/oldHan2423/dsh-everything-find) —— 面向 DeepSeek Harness 的 Everything（voidtools）文件名搜索：提供 everything_find 工具与配置卡片。
+- [mocilukalbj/dsh-open-code-review](https://github.com/mocilukalbj/dsh-open-code-review) —— 面向 DeepSeek Harness 的 Alibaba Open Code Review：原生审查工具、宿主模型委派，以及可选的 OCR 托管审查。
+- [GMH13552/dsh-mc-art](https://github.com/GMH13552/dsh-mc-art) —— DeepSeek Harness 面板插件 + 做模组的 skill：从描述到可验证的 Minecraft mod，由游戏自带的 GameTestServer 判定。
+- [floydc-sz/dsh-serial-debugger](https://github.com/floydc-sz/dsh-serial-debugger) —— DeepSeek Harness 串口调试插件：端口参数设置、实时接收显示与数据发送，全部在 DSH 界面内完成。
+- [mengqi1436/dsh-db-tool](https://github.com/mengqi1436/dsh-db-tool) —— DSH 插件：聊天驱动的数据库管理工具（支持 8 种数据库、按项目授权、危险操作确认、侧边栏控制台）。
+- [moonbowterfly/dsh-bio-galatea](https://github.com/moonbowterfly/dsh-bio-galatea) —— 蛋白结构预测与设计域插件（dsh-bio-genie 生态）：ProteinMPNN/SolubleMPNN/LigandMPNN 序列设计 + 区域重设计 + ESMFold 折叠/复折叠 + 界面分析 + 共识排序/接触聚类/覆盖审计/预算调度 | protein structure prediction & design plugin for dsh (dsh-bio family)。
+- [moonbowterfly/dsh-bio-gem](https://github.com/moonbowterfly/dsh-bio-gem) —— 基因组尺度代谢模型（GEM）构建插件：全基因组(蛋白 FASTA)→自动构建+验证+补洞+报告(SBML+模型卡)；dsh-bio-genie 生态域插件 | Genome-scale metabolic model builder for dsh (DeepSeek Harness)。
+- [moonbowterfly/dsh-bio-graft](https://github.com/moonbowterfly/dsh-bio-graft) —— 基因编辑设计域插件（dsh-bio-genie 生态）：sgRNA 候选/评分向量/切割位点 + 声明式排名 + Cas-OFFinder 脱靶语义层 + 碱基编辑（CBE/ABE）+ EditPlan 可审计账本 | CRISPR / gene-editing design plugin for dsh (dsh-bio family)。
+- [valing1837/dsh-plugin-github](https://github.com/valing1837/dsh-plugin-github) —— 仅宿主侧的 DeepSeek Harness GitHub 集成：覆盖仓库、PR、issue 与评审的 29 个 agent 工具，写入审批闸门，确定性 PR 评审 CLI 与可复用 composite action。token 取自 DSH 凭据库；评审方无需模型凭据。
+- [Lostforest7/dsh-apirevise](https://github.com/Lostforest7/dsh-apirevise) — 面向 DeepSeek Harness 的 API 回归与验收工作台。
+- [Sandyzzx/dsh-zcode-bridge](https://github.com/Sandyzzx/dsh-zcode-bridge) —— DeepSeek Harness（dsh）bundle：把开发任务委托给你的本地 ZCode 运行时，跟踪进度并审阅改动。
+
+- [codel6i/dsh-shell-switch](https://github.com/codel6i/dsh-shell-switch) —— 在设置的独立面板或插件自己的行页面上，把 dsh agent 的命令 shell 在 PowerShell 与 Git Bash 之间切换。
+
+- [ashareapi/ashareapi-dsh-plugin](https://github.com/ashareapi/ashareapi-dsh-plugin) —— A股数据 API 官方 DeepSeek Harness 插件 —— 桌面端 / Web UI 输个包名即装，24 个 A股工具（行情 / K线 / 财务 / 资金 / 龙虎榜 / 板块 / 因子选股），免费工具无需 Key。
+- [SeanTolstoyevski/dsh-code-review](https://github.com/SeanTolstoyevski/dsh-code-review) —— DeepSeek Harness 的按需代码审查。
+- [yuehancn/dsh-tool-mining](https://github.com/yuehancn/dsh-tool-mining) —— DSH 工具插件：只读公开 GitHub REST API（不装 SDK，仅用 fetch），把一堆仓库数字变成一句能站住的判断 —— 谁在写代码、多久合一次、bus factor、backlog 是否在烂。
+
+- [9931666/dsh-plugin-crossfire](https://github.com/9931666/dsh-plugin-crossfire) —— 针锋（Crossfire）for DeepSeek Harness：把一个已有结论送上审判台，让红队专家从选定维度攻击它，再由你自己对每一处缺陷做裁决——机器只负责找漏洞，判决权始终归人。
+- [Yum-wu/dsh-plugin-codemode](https://github.com/Yum-wu/dsh-plugin-codemode) — 面向 DeepSeek Harness (DSH) 的 Pi 风格 Code Mode：通过 QuickJS-WASM 沙箱实现程序化工具调用。
+- [Pidan-Workshop/dsh-godot-play](https://github.com/Pidan-Workshop/dsh-godot-play) — 在 DSH Web GUI 一键构建并试玩 Godot Web 导出。
+
+- [VSworder/deepseek-harness-visual-studio](https://github.com/VSworder/deepseek-harness-visual-studio) — 面向 Visual Studio 的 DeepSeek Harness：在 VS 原生 diff 窗口中审阅 agent 提出的每处文件改动，接受才落盘；通过 MCP 提供只读 IDE 工具。
+
+- [LinXueyuanStdio/dsh-git](https://github.com/LinXueyuanStdio/dsh-git) —— DeepSeek Harness（dsh）的 git 插件。
+- [lw0129a/dsh-app-packager](https://github.com/lw0129a/dsh-app-packager) —— uni-app x 打包流水线：npm 可安装 CLI + DeepSeek Harness 插件（iOS / Android / HarmonyOS，macOS 全功能，Windows/Linux 走 Git Bash 或 WSL）。
+- [lzqzm/dsh-magical-lowcode-project](https://github.com/lzqzm/dsh-magical-lowcode-project) —— DeepSeek Harness 低代码项目模式插件：在一个面板里管理 MagicalCoder 风格低代码项目的工程树、推送状态台账、页面预览组装、推送前 lint 与 `.dshpreset` Agent 预设导入导出（host + client，不改核心包）。
+- [FinalLawer/dsh-native-code-workbench](https://github.com/FinalLawer/dsh-native-code-workbench) —— DeepSeek Harness 桌面端的原生 AI 代码工作台插件：文件树、Monaco 编辑器、Tab AI 补全与对话代码引用。
+- [jingyi0605/Codingns4DSH](https://github.com/jingyi0605/Codingns4DSH) —— 把外部 Agent CLI、持久终端、工作区调试与远程访问，装进 DSH 原生界面。
+- [alanhaskey/dsh-gitmate](https://github.com/alanhaskey/dsh-gitmate) — GitMate —— DSH 的智能 Git 面板：diff、自动生成提交信息、可回溯的提交图、.gitignore 生成，外加十个 agent 工具。
+- [ItQianChen/dsh-github-flow](https://github.com/ItQianChen/dsh-github-flow) —— 让 DeepSeek Harness Agent 拥有操作 GitHub 的原生手脚！原生复用 gh CLI 安全凭证，支持 PR 自动创建与审查、CI 失败诊断修复、三维待办 Issues、SWR 0ms 秒开全景驾驶舱。
+- [shinchen6/dsh-git-view](https://github.com/shinchen6/dsh-git-view) —— dsh 中查看 git 修改，支持编辑和 git 暂存、提交等操作，支持使用 dsh 中配置的模型生成提交信息。
+
+- [fan56/dsh-agent-dispatch](https://github.com/fan56/dsh-agent-dispatch) —— Jev 引导的派发建议（DeepSeek Harness）：每轮开始前，由 Jev 判断是否要委派、委派给哪个已注册 agent。仅提供建议——jev 可选、fail-open、keychain 优先。
+- [fan56/dsh-jev-core](https://github.com/fan56/dsh-jev-core) —— dsh 生态共享的 TypeSafe Jev 决策模型客户端：严格响应校验、keychain 优先的密钥解析、类型化 fail-open 错误。默认 jev 可选。
+- [Leo-sail/dsh-plugin-agent-collaboration](https://github.com/Leo-sail/dsh-plugin-agent-collaboration) —— 为 DeepSeek Harness (DSH) 提供常驻 Bot、群组房间与持久化运行台账——可安装的 DSH 插件。
+
+- [liujianqiao701/dsh-test-framework](https://github.com/liujianqiao701/dsh-test-framework) — 面向测试工程师的 DSH 插件：把空文件夹一键变成「测试工作框架」骨架，并在 AI 会话里带上框架约束——需求文档拆模块 / 确认版本 / 跨文档关联 / 登记测试环境与账密。
+- [kapelame/deepseek-harness-leetcode](https://github.com/kapelame/deepseek-harness-leetcode) —— 力扣热题 100 学习插件（DeepSeek Harness）：课程、沙箱判题、AI 导师、间隔复习，以及能从一段描述自动补题的 AI Agent。
+- [stansz/dsh-git](https://github.com/stansz/dsh-git) —— 给 DSH 一套干净统一的 git / GitHub 操作面：状态、按任务 worktree、提交、推送、同步、PR，并阻止在 bash 里裸跑 git 留下脏工作区与未推送提交。
+- [lkdx0220/dsh-ai-code-quality](https://github.com/lkdx0220/dsh-ai-code-quality) —— 面向 DeepSeek Harness 的 AI 代码质量插件（Python）。
+- [STARDUSTLC666/dsh-review](https://github.com/STARDUSTLC666/dsh-review) — 以证据为准的代码审阅插件：审 diff、验证结论、记录噪音，让 agent 先读、人只读结论。
+- [ferrisching/dsh-editor-link](https://github.com/ferrisching/dsh-editor-link) — DeepSeek Harness 与 VS Code 之间的连接层：通过一条认证的本地回环桥，把审批、提问和编辑器上下文带进你的编辑器。
+- [AmrMohamad/dsh-codex](https://github.com/AmrMohamad/dsh-codex) —— 把 OpenAI Codex 原生接进 DeepSeek Harness：代码评审、对抗式设计评审、委派任务与后台作业；写入需审批。
+
+- [happyqu/dsh-plugin-git](https://github.com/happyqu/dsh-plugin-git) — DeepSeek Harness 的 Git 工作台：变更集、暂存、历史、分支、储藏，可选 AI 辅助。
+- [liaangliaang-de/dsh-devkit](https://github.com/liaangliaang-de/dsh-devkit) — DSH 单包开发增强实验：仓库材料、片段编辑、本地应用生成、真实验收与任务接续。
+- [Jov3c/DSH-Graphify](https://github.com/Jov3c/DSH-Graphify) —— 把 Graphify 原版代码知识图谱深度集成进 DSH Desktop：项目自动索引、实时增量更新、原版交互式可视化、扫描范围配置与 Agent 图谱查询。
+- [leo666-cloud/dsh-miniprogram-helper](https://github.com/leo666-cloud/dsh-miniprogram-helper) —— DSH 插件：搭建、注册并校验微信小程序页面，集成微信开发者工具 CLI。
+- [Locael123/dsh-code-impact](https://github.com/Locael123/dsh-code-impact) —— 编辑后影响面检查：用符号索引与引用图告诉 agent 这次改动影响了什么，不必重新扫全仓。
+- [PrismScopes/dsh-aide](https://github.com/PrismScopes/dsh-aide) —— AIDE（AI + IDE）：给 DeepSeek Harness 的 VS Code 风格本地 IDE：Monaco 编辑器、文件树、搜索、Git 与终端。
+- [IT-coder-Yy/dsh-lazygit-plugin](https://github.com/IT-coder-Yy/dsh-lazygit-plugin) —— DSH Web 的可视化 Git 工作台：查看仓库、执行常用 Git 操作，并安全运行 AI 生成的工作流。
+- [cyrusgogogo/dsh-codeeek](https://github.com/cyrusgogogo/dsh-codeeek) —— DSH 独立代码阅读模式（不依赖普通工作区选择）：先理解业务，再梳理调用链、精读实现，最后用具体场景验证理解。
+- [wanwulizhi/dsh-claude-code-sdk](https://github.com/wanwulizhi/dsh-claude-code-sdk) —— DSH 工具插件：通过 Claude Agent SDK 把自包含的编码任务交给本地 Claude Code 智能体，并把当前 DSH 对话历史注入任务。
+- [chzisnull/dsh-git-tree](https://github.com/chzisnull/dsh-git-tree) —— Sourcetree 风格的 Git 工作区：改动、diff、历史、分支、push，以及 AI 写提交信息与 AI 辅助解决冲突，全部在一个全高面板里。
+- [JingYu-er/dsh-stm32](https://github.com/JingYu-er/dsh-stm32) —— DSH 插件：STM32 全流程工具——环境探测、.ico 事务、生成工程、编译、烧录、调试。
+- [PetterWong-L/dsh-feishu-bugs](https://github.com/PetterWong-L/dsh-feishu-bugs) —— 飞书项目（Meegle）缺陷工作流：隔离修复分支，人工查重 / 验证 / 合并闸门。
+- [mmw-devs/mmw-tools](https://github.com/mmw-devs/mmw-tools) —— 用 OAuth Device Flow 把 DSH agent 连到单个 GitHub 仓库：遵循 AGENTS.md、只改白名单路径、提交前跑校验、推到 content/* 分支并开 draft PR（不自动合并）。
+- [zengweicheng666/dsh-svn-tools](https://github.com/zengweicheng666/dsh-svn-tools) —— SVN 工具：33 个 svn_* agent 工具，支持 UTF-8 中文提交日志，并带一个可渲染在内置右侧栏或 dsh-better-sidebar 的 SVN 面板（设置里可切换）。
+- [mrkeyoe/dsh-hello-plugin](https://github.com/mrkeyoe/dsh-hello-plugin) —— 最小 DSH 插件：只注册一个宿主工具，作为可复制的骨架，说明一个插件需要哪些文件、各自负责什么。
+- [yann9/dsh-git-workbench](https://github.com/yann9/dsh-git-workbench) —— DSH 的 JetBrains 风格 Git 工作台插件：按 hunk / 行暂存、并排 diff、提交图与三方冲突视图。
+
+- [dingchenhui0618-arch/dsh-mp-catalog-guard](https://github.com/dingchenhui0618-arch/dsh-mp-catalog-guard) — 微信小程序内容目录守卫：整数 amountFen、只允许 money() 渲染、必填字段、重复文案与图片路径——输出报告与可直接应用的 unified diff（默认 dry-run）。
+- [STARDUSTLC666/dsh-flakefinder](https://github.com/STARDUSTLC666/dsh-flakefinder) — 重复运行测试，找出偶发失败用例并保留调查记录。
+- [lpeixin/dsh-qualityforge](https://github.com/lpeixin/dsh-qualityforge) —— DSH 的 QA 插件：对完成的项目跑一轮端到端测试，按 P0–P3 严重度输出问题报告与发布结论。
+
+- [Dclef/dsh-cursor-dev](https://github.com/Dclef/dsh-cursor-dev) —— 把 Cursor CLI 作为 DSH 子写码 Agent 运行：按任务选模型、重启后延续对话、实时进度与真实 diff，并带 Cursor 用量/配额面板。
+- [8kugames/dsh-zed-acp](https://github.com/8kugames/dsh-zed-acp) —— 独立的 Zed ACP（Agent Client Protocol）服务器，以 DSH 插件形式发布。
+- [kobubu/Rag-Coding](https://github.com/kobubu/Rag-Coding) —— DeepSeek Harness 的本地代码记忆：自动注入源码上下文、语义搜索与依赖图。
+- [yonking305/arc-vista](https://github.com/yonking305/arc-vista) —— 面向 Git 仓库的本地优先架构观测台：架构图、安全守护、业务知识图谱、复杂度与分支风险对比。
+- [gabrielbav/dsh-workspace#dsh-code](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-code) —— DSH 的代码模式：每个会话在 gVisor 沙箱中拥有独立的仓库检出和分支，带出站白名单和实时应用预览，可运行在本机或你自己的虚拟机上。
+- [jinhuanranwansui-gif/reacraft](https://github.com/jinhuanranwansui-gif/reacraft) —— 读目标、写可验证契约、重建、给重建打分、收敛差距——REA + craft-anything 的无引擎闭环层，自带原生 DSH 插件。
+- [PerryLink/dsh-github-bot](https://github.com/PerryLink/dsh-github-bot) —— 在 DSH 内处理 GitHub PR、评审、issue 与 CI，写操作需审批。
+- [hitzhangjie/dsh-plugin-github-orchestrator](https://github.com/hitzhangjie/dsh-plugin-github-orchestrator) —— GitHub 事件收件箱：OAuth 登录、并发 git worktree、rebase / merge / 清理，以及按 issue 组织的工作看板。
+- [lonyness/dsh-rust-anything](https://github.com/lonyness/dsh-rust-anything) —— 将 rust-anything 接入 DSH，可记录原函数的行为，再用相同输入回放 Rust 实现并比较输出。
+- [jkfujr/dsh-codex-thread](https://github.com/jkfujr/dsh-codex-thread) —— 读取并续接已有的 Codex 会话：list / read / new / send / wait / cancel。
+- [xia-sc/dsh-git](https://github.com/xia-sc/dsh-git) —— DSH Web GUI 的完整 Git 管理插件，形态是可折叠悬浮面板，实时跟随当前会话工作区：分支切换、fetch、快进 pull、全部暂存、提交（可用 AI 起草信息）、push、状态、最近提交、差异查看、基于分支新建分支。
+- [daftpunkwave/dsh-github-pane](https://github.com/daftpunkwave/dsh-github-pane) —— GitHub 评审面板：在右侧栏阅读与评审当前会话仓库的 PR、issue 与 discussion，支持统一 / 分栏 diff 与行内评审线程。
+- [JUST-MX/claude-dsh-bridge](https://github.com/JUST-MX/claude-dsh-bridge) —— DSH 的 Claude Code 会话面板：在 DSH 客户端里管理 Claude Code 会话。
+- [Bencibr/bugx-dsh-plugin](https://github.com/Bencibr/bugx-dsh-plugin) — 在 DSH 中运行 BugX 本地代码审计的会话级 MCP 桥接与侧边栏界面。
+- [laibanet/dsh-code-review-tab](https://github.com/laibanet/dsh-code-review-tab) —— 原生右侧栏代码评审：看 git 提交、工作区与每轮 agent 改了什么，并可就地编辑修改。
+
+- [liqiangai/dsh-code-editor](https://github.com/liqiangai/dsh-code-editor) —— DSH 右侧栏的 VS Code 风格代码编辑器：文件树、标签页、语法高亮、视图模式与 Markdown 预览、快速打开、原子保存。
+- [sysevol-ai/CodeNib](https://github.com/sysevol-ai/CodeNib) —— 跨语言查找源码上下文与调用链，适用于 Claude Code、Codex 及其它 MCP 编码 agent。
+- [lcgash/dsh-dev-hub](https://github.com/lcgash/dsh-dev-hub) —— 对话优先的开发流程：把一句话需求变成有范围、可评审、可测试、可汇报的交付，支持单仓库或多仓库虚拟工作区。
+- [Asuta/dsh-cdx-plus](https://github.com/Asuta/dsh-cdx-plus) —— CDX Plus（npm: dsh-asuta-cdx-plus）：Codex 风格的 DSH 增强合集——选中引用、侧边对话、Git 工作树、代码审查，18 项功能可独立启停。
+- [liujiangnanchenjbguo/dsh-gufa-code](https://github.com/liujiangnanchenjbguo/dsh-gufa-code) —— 古法编程 · AI 辅助：DSH 的 VS Code 风格 IDE 模式插件——Monaco 编辑器、Git、SSH、PTY 终端，官方会话停靠右侧。
+- [miorin-chan/dsh-vcs-panel](https://github.com/miorin-chan/dsh-vcs-panel) —— 版本控制面板：查看工作区改动及其 diff 与历史（带泳道图），支持 Git 与 Jujutsu 仓库。
+- [dingminhua/ld-vibe-harness](https://github.com/dingminhua/ld-vibe-harness) —— 把项目目标、里程碑、意图、规范、报告、坑点与摩擦作为 Git 跟踪的结构化事实（ldvh-base/）持久化；用轻量索引召回、Human Gates、零上下文审查/验证子代理与签名 Git Gate 约束 AI 编程（Antigravity / Codex / DSH / Claude Code）。
+- [duanxin926/dsh-cursor-modes](https://github.com/duanxin926/dsh-cursor-modes) —— Cursor 风格 Ask / Plan / Agent 协作模式：输入框模式选择器、/ask、/agent、/plan 命令、只读 Ask 强约束，并接入原生 plan 模式。
+- [Leonlee114514/dsh-better-debug](https://github.com/Leonlee114514/dsh-better-debug) —— 把「卡住闸门」从提示词条款变成代码闸门：同一文件反复改、同一报错反复吃、改完不验证时，下一步注入一次提醒。
+- [vianvio/dsh-plugin-pro-tester](https://github.com/vianvio/dsh-plugin-pro-tester) —— 把「做一个优秀的测试开发工程师」做成可执行的东西。
+- [xiaobaifly7/dsh-codex-conductor](https://github.com/xiaobaifly7/dsh-codex-conductor) —— DeepSeek Harness 插件：把编码任务交给 WSL 里的 Codex CLI，带验收标准与逐条验收报告；主 agent 只做规划与只读核验。
+- [kw12121212/strict-spec-driven](https://github.com/kw12121212/strict-spec-driven) —— YAML 优先的规格驱动开发工作流：propose → apply → verify → 技能驱动代码评审 → archive，并与 Agent Skills 集成。
+- [juliandzzz/dsh-ptc-kit](https://github.com/juliandzzz/dsh-ptc-kit) —— 让编码 agent 在 DSH PTC 模式下不再退回脆弱的 bash/heredoc 土办法：Rust 支撑的 55 种语言 tree-sitter 大纲、原子 line#hash 补丁、并行检查与智能输出预算。
+
+
+- [Gipbear/dsh-py-nav](https://github.com/Gipbear/dsh-py-nav) —— DSH 的 Python 代码导航：跳转定义、查找引用、悬停提示与大纲，支持本地、WSL 与 SSH/dsh-remote。
+- [Kingzhoudk/dsh-code-viewer](https://github.com/Kingzhoudk/dsh-code-viewer) —— DSH 右侧边栏 CodeIDE 插件：文件树、编辑器与 Git 图。
+- [pfmiles/dsh-gsd](https://github.com/pfmiles/dsh-gsd) —— GSD——spec 驱动的 AI 编程工作流（技能、引擎与守卫钩子），用一条命令作为原生插件包安装进 DSH。
+- [kolezka/repo-intel](https://github.com/kolezka/repo-intel) —— Claude Code 插件：在仓库中安装 codegraph 与 graphify，把 Agent 路由到正确的代码图，并可用自建 LLM 后端（LiteLLM、Ollama）构建图。
+- [LumioGames/LGUI](https://github.com/LumioGames/LGUI) —— 面向 AI 智能体的游戏 UI 框架：无需引擎即可在浏览器中构建与测试界面，并可导出到 Unity。
+- [LumioGames/LumioTemplate](https://github.com/LumioGames/LumioTemplate) —— 面向 AI 编程的游戏开发脚手架，可用 DSH 或其他编程智能体构建并发布 H5 / Web 游戏。
+- [LeeonDaa/dsh-pr-northstar](https://github.com/LeeonDaa/dsh-pr-northstar) —— 面向 GitHub 与 GitCode 的轨迹感知 PR 审查，以 DSH 插件形式提供。
+- [xuanyuanchumo/dsh-plugin-git-dev-kb](https://github.com/xuanyuanchumo/dsh-plugin-git-dev-kb) —— 团队 Git/GitHub 工程规范知识库，带只读前置校验与可选提交门禁；离线、零运行时依赖、可溯源。
+- [API4ward/ClaudeWorkspaceDSH](https://github.com/API4ward/ClaudeWorkspaceDSH) —— 用 Claude Code 开发 DSH 插件的工作间：内置 /create、/resume、/build 技能，可针对指定 DSH 版本就地构建，附注释版速查表与计算器示例。
+- [Rex16200513/codesight](https://github.com/Rex16200513/codesight) —— 本地优先的 GraphRAG 代码理解引擎，提供原生 DSH 插件：AST 调用图、回归检查与 Harness 内的交互式架构卡片。
+- [edanko/dsh-kartta](https://github.com/edanko/dsh-kartta) —— DSH 的代码图谱导航：符号、调用、引用、实现、导入与影响面问题走 kartta MCP server，其余仍用 grep、glob 和 read。
+- [tony-aikit/dsh-worktree-audit](https://github.com/tony-aikit/dsh-worktree-audit) —— 只读审计仓库的 git worktree：脏文件、未推送提交、可清理记录与过期分支。
+- [godot42x/dsh-better-at](https://github.com/godot42x/dsh-better-at) —— 为 DSH 提供感知 .gitignore 的 @文件补全，并按 fzf 风格模糊排序。
+- [wangtianyi00001-pixel/dsh-go-codegraph](https://github.com/wangtianyi00001-pixel/dsh-go-codegraph) —— 面向 DSH Agent 的本地代码图谱：explore / node / impact 工具与手机面板，基于 codegraph 构建。
+- [QiNuoTu/dsh-codeidx](https://github.com/QiNuoTu/dsh-codeidx) —— 用 Rust 为项目建立索引：仓库地图、符号检索与调用链，只把命中的符号正文读入上下文。
+- [easonLiangWorldedtech/dsh-format-gate](https://github.com/easonLiangWorldedtech/dsh-format-gate) —— DSH bundle：对 Markdown、YAML 及可扩展格式做门禁与自动格式化，并检查隐藏字符。
+- [YMoose/dsh-seam](https://github.com/YMoose/dsh-seam) —— DSH 插件开发支持工具：自动发现插件与 DSH 之间的接口接触面，做编译期兼容性检查，并把破坏性变更定位到源码位置。
+
+- [anise0x7c/dsh-git-sidepanel](https://github.com/anise0x7c/dsh-git-sidepanel) —— DSH 的 Git 右侧面板，风格接近 VS Code 的源代码管理视图。
+- [mentu420/dsh-run-scripts](https://github.com/mentu420/dsh-run-scripts) —— 在 DSH 工作区的所有 Git 仓库中运行 npm 脚本，用一张浮动运行卡统一操作。
+
+- [cherish-ltt/dsh-dev-workflow](https://github.com/cherish-ltt/dsh-dev-workflow) —— DSH 开发工作流斜杠命令（/dev-pre-check、/dev-feat、/dev-fix、/dev-refactor、/dev-test）以及 dev_ask 结构化提问工具。
+- [mayufeng2595/dsh-commit-plugin](https://github.com/mayufeng2595/dsh-commit-plugin) —— DSH 的 IDEA 风格 Git 提交面板：逐文件 diff、勾选提交、pull / push / fetch / merge / rebase、分支切换，以及带凭据校验的远程管理。

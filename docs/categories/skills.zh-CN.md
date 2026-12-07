@@ -1,0 +1,569 @@
+# Skill
+
+520 条 · [← 返回目录](../README.zh-CN.md) · [English](./skills.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/skills.html)
+
+_打包好的任务能力（基于 markdown 的 skill、工具包）。_
+
+- [MingTianYHS/skill-creation-evolution](https://github.com/MingTianYHS/skill-creation-evolution) —— 两个独立 Agent Skill：用于有限创建的 Skill Creator 与用于证据驱动维护的 Skill Evolution。
+- [Xiaoguapi114/dsh-qt-i18n-layout-guard](https://github.com/Xiaoguapi114/dsh-qt-i18n-layout-guard) —— DSH 插件，附带 qt-i18n-layout-guard skill：面向中文规范的 Qt Widgets 翻译准确性、运行时语言切换与防截断布局检查。
+- [Ethereal-Space-one/code2kb-agent-toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) —— 面向 AI 编码助手的源码知识生产工具包：提取业务规则，生成可追溯的问答知识。
+
+- [ASER-ho/Loji-skill](https://github.com/ASER-ho/Loji-skill) — Loji（长征机 / 征酱）——受 TFR 启发的角色 Agent Skill，带本地记忆与判断连续性。
+- [shuxidemosheng/dsh-skill-doctor](https://github.com/shuxidemosheng/dsh-skill-doctor) — 技能体检：模型能不能看到、会不会选中你的技能；15 条规则 + 通俗报告 + CLI。
+- [skdfndh/better-skill-manager](https://github.com/skdfndh/better-skill-manager) — 面向 Codex、Claude Code、Antigravity IDE 与 DSH 的 Windows 本地 Agent Skill 统一管理工具，支持去重、分类、更新检查和跨 Agent 部署。
+- [alitrack/dsh-duckdb-skills](https://github.com/alitrack/dsh-duckdb-skills) —— dsh 的 DuckDB 查询方法论技能包：schema 先行、别名复用、安全聚合与格式转换范式，以 Cordis skill provider 形式提供（dsh-duckdb 的配套）。
+- [wuuuuu123-32/study-pack](https://github.com/wuuuuu123-32/study-pack) —— 把「课件 + 作业题」变成可自学的学习材料三件套——讲义 / 答疑册 / 复习卡。
+- [wuzhenghan46-afk/dsh-av-adapt](https://github.com/wuzhenghan46-afk/dsh-av-adapt) — 仅适用于 Android：在手机容器里让 web-access（浏览器自动化）与 video-watch（看视频）两个 Agent Skill 真正跑起来。含四个原创工具、29 条实测踩坑记录与逐项边界说明。
+- [439436269-ctrl/dsh-video-pipeline](https://github.com/439436269-ctrl/dsh-video-pipeline) — DSH 插件：把一条短视频生产流水线（19 个 skill：编排 + 原子）内置进 agent 技能目录。
+- [huang2005-hj/dsh-plugin-grill-me](https://github.com/huang2005-hj/dsh-plugin-grill-me) — 逐个前沿问题地访谈用户：面向 DeepSeek Harness 的 grill-me skill 插件（MIT，独立实现 mattpocock/skills grill-me）。
+- [wt0812/dsh-vocab-study](https://github.com/wt0812/dsh-vocab-study) — DeepSeek Harness (DSH) 的离线背单词插件：输入框旁一颗胶囊 + 右侧栏一个标签页，按记忆半衰期排期，零依赖、零联网、数据只存本地。
+- [Daive1119/local-ocr](https://github.com/Daive1119/local-ocr) — DSH / agents 的离线本地 OCR 技能：优先使用 Windows 原生引擎，零云端成本。
+- [lkhfrgc/scholar-llm-wiki](https://github.com/lkhfrgc/scholar-llm-wiki) — 面向科研与文献综述的知识库工具集：AI agent 把论文、书籍与笔记编译成结构化、密集互链的 Obsidian wiki。基于 Karpathy 的 llm-wiki.md——ingest / query / lint 技能、受控标签词表、概念层级 + Canvas、arXiv→LaTeX 公式流水线与退出码审计。
+- [shuxidemosheng/dsh-skill-compat-plus](https://github.com/shuxidemosheng/dsh-skill-compat-plus) — 把 Claude Code / Codex / ZCode 技能目录挂载进 DSH，作为只读技能提供方。
+- [lkdx0220/ai-code-quality-skill](https://github.com/lkdx0220/ai-code-quality-skill) —— AI Agent Skill + 本地 CLI（cq）：把 ruff/mypy/radon/vulture/pytest/import-linter/DeepSec 聚合成一套代码质量工作流 —— 扫描 / 归因 / 基线 / 分批修复 / 质量门，可装进 DSH / Claude Code / Codex / Cursor。
+- [yangfei222666-9/dsh-skill-multi-model-review](https://github.com/yangfei222666-9/dsh-skill-multi-model-review) —— DSH skill：多模型候选评审流水线（GLM / Claude-CLI relay / Gemini / Codex）—— 零依赖、证据优先。
+- [Vensus137/Coreness-Kit](https://github.com/Vensus137/Coreness-Kit) —— agent 工作约定「正典」：规则与流程，以完整快照的形式带入项目。
+- [artorias-zj/dsh-cc-switch-skills](https://github.com/artorias-zj/dsh-cc-switch-skills) —— DSH 插件：启动时把当前用户 .cc-switch/skills 下的全部 skill 载入 DeepSeek Harness。
+- [lernicks0/dsh-tacz-duel](https://github.com/lernicks0/dsh-tacz-duel) —— 实验性 DeepSeek Harness skill 与原生 Forge 客户端桥，用于 TACZ 枪械学习与 Minecraft 1.20.1 决斗。
+- [Practice019/agent-skills](https://github.com/Practice019/agent-skills) —— DSH 用户级技能包，包含开发、插件编写、调研、文档处理等任务的 SKILL.md 工作流。
+- [Epiphany-Leon/dsh-skill-forge](https://github.com/Epiphany-Leon/dsh-skill-forge) —— 面向 DeepSeek Harness 的多 Agent 协作式 skill 锻造系统——把对话中积类的经验提炼为可验证、可复用的 Agent Skill。
+- [Guojiz/gitlearnos](https://github.com/Guojiz/gitlearnos) —— Git 原生的 AI 学习操作系统，内建 GitLearnOS 专属的 DeepSeek Harness 面板、针对性练习、本地 RAG 与学习者自主的记忆。
+- [shenmituzi/img-share](https://github.com/shenmituzi/img-share) —— DSH skill：在对话中分享浏览器截图/本地图片（缩略图 + 全屏，手机可见）。
+- [Kaiji-Z/dsh-plugin-lookatstudy](https://github.com/Kaiji-Z/dsh-plugin-lookatstudy) —— dsh 社区插件：把任意 markdown/文件夹/GitHub 学习仓库变成有引导的 AI 导师课程（分级技能树、BKT 掌握度模型、SM-2 复习算法），运行在 DeepSeek Harness 内。
+- [Failing-coachman563/dsh-skill-viewer](https://github.com/Failing-coachman563/dsh-skill-viewer) —— 通过 Web 界面管理、整理 DSH skill，支持一键启用/禁用、批量迁移与基于 workspace 的分组。
+- [Haniubub/seo-toolkit](https://github.com/Haniubub/seo-toolkit) —— 面向 DeepSeek Harness (DSH) 的原生本地 & 技术 SEO 审计工具包，claude-seo v2.2.5 的自包含移植版：加权评分、闲置多 agent 并发扇出、24 个子 skill + 18 个 agent，覆盖 schema.org、E-E-A-T、GBP、GEO/AI Overviews 及 Google API 与扩展，无需 Claude Code。
+- [treers2/qq-operations](https://github.com/treers2/qq-operations) —— 操控 QQ NT 桌面版的 DSH skill（UIA 类名定位/双模式/自检）。
+- [AI-Scarlett/build-dsh-plugin](https://github.com/AI-Scarlett/build-dsh-plugin) —— 可复用的 Agent Skill 与 DSH Skill Provider 包，用于安全、证据驱动地开发 DeepSeek Harness 插件。
+- [Blaczz/dsh-sci](https://github.com/Blaczz/dsh-sci) —— 零依赖科学计算工具：物理单位换算、CODATA 物理常数，以及 Runge-Kutta ODE/动力系统仿真。  `⭐10`
+- [caoqinnan-web/organize-workspace-sessions](https://github.com/caoqinnan-web/organize-workspace-sessions) —— 整理 DeepSeek Harness 工作区会话：通过宿主本地 RPC（workspace.list / session.list / session.history / session.rename）将会话重命名为「类别｜主题」，并给出归档/重命名/判断建议——不执行归档，因为 DSH 目前没有归档视图入口。
+- [guiyi-labs/kubemd](https://github.com/guiyi-labs/kubemd) —— 证据优先的 Kubernetes 运行时诊断技能（带案例记忆）：通过 7 阶段循环核实现网故障（CrashLoop/OOM/Pending/NetworkPolicy 拒绝），并将已解决案例记录供即时召回；附带 go-install CLI 同款工具。
+- [kaijia323/create-dsh-plugin](https://github.com/kaijia323/create-dsh-plugin) —— 创建、开发、调试、打包 DeepSeek Harness（DSH）插件的 AI 技能。覆盖插件开发的完整流程：最小可加载插件、工具（tool）、事件监听、服务（service）、LLM 适配器（adapter）、插件配置，以及 cordis.yml / cordis.patch.yml 覆盖层编写、`dsh web --patch` 本地调试和 bundle 打包发布。基于官方文档编写，附可运行的示例与踏坑记录。
+- [titanwings/distilly](https://github.com/titanwings/distilly) —— Distilly —— 将他们的思考方式蒸馏为可于任何 Agent 或 Bot 复用的 Skill。前名 Colleague Skill（同事 Skill）。
+- [guyuefangyuanl/deepseek-better-harness](https://github.com/guyuefangyuanl/deepseek-better-harness) —— 将 Better Harness 的证据链拆分为三个可单独安装的 DeepSeek Harness skill 包，零运行依赖。
+- [JularDepick/dsh-plugin-dev-agent-template](https://github.com/JularDepick/dsh-plugin-dev-agent-template) —— 通用的 dsh 插件开发模板。
+- [ShanHaiFish/Shimmering-dsh-skills](https://github.com/ShanHaiFish/Shimmering-dsh-skills) —— DeepSeek Harness（dsh）agent skill 合集，每个可单独安装。
+- [jwilson411/dsh-plugin-kit](https://github.com/jwilson411/dsh-plugin-kit) — 一个极简、经过测试的 DeepSeek Harness 插件模板。
+- [rrrrrredy/skill-security-guard](https://github.com/rrrrrredy/skill-security-guard) — Agent skill 包静态安全扫描器：确定性 7 维度扫描、A-F 风险评级、安全 zip 扫描、CI 测试规则，并提供一个通过原生 Cordis Skill Provider API 注册同一扫描器的 DeepSeek Harness 社区插件。
+- [FeatherHunter/dsh-chinese-skill-patch](https://github.com/FeatherHunter/dsh-chinese-skill-patch) —— DSH 插件：允许 SKILL.md 使用中文（Unicode 字母）skill 名称，无需改名为 kebab-case。
+- [Andiii208/dsh-ultramath](https://github.com/Andiii208/dsh-ultramath) —— 数学建模竞赛多 Agent 求解技能包：「UltraMath」主控预设一个预设跑通 读题→框架→推导→编码→验算→论文→审稿 全流程，另有 数学家/工程师/作家/审稿人 4 个单阶段角色预设与 33 篇模型库技能文档。
+- [XiaoMaColtAI/math-modeling-skill](https://github.com/XiaoMaColtAI/math-modeling-skill) —— 数学建模技能：面向 CUMCM、MCM/ICM 等数学建模竞赛的三阶段工作流——建模分析、Python/MATLAB 编程与 DOCX 论文生成，内含丰富算法资源库（优化/预测/评价/图论/机器学习等）、角色指导文档、论文模板和实用工具脚本。
+- [sfeng49/ashare-agent](https://github.com/sfeng49/ashare-agent) —— A 股研究与复盘工作台：基于 AKShare 的数据获取、每日晨报、交易复盘三大技能，另附回测与选股脚本骨架，只做分析，不做交易。
+- [Kaalia0912/dsh-data-analysis-mode](https://github.com/Kaalia0912/dsh-data-analysis-mode) —— DeepSeek Harness「数据分析模式」：资深数据分析师 agent 预设 + 12 个开源技能（DuckDB 官方/自研/OpenAI）+ DuckDB MCP 服务器接入。
+- [chenyinrusi/dsh-engineering-skills](https://github.com/chenyinrusi/dsh-engineering-skills) —— 面向 AI 编程 agent（DeepSeek Harness / Claude Code / Codex）的五个工程纪律技能：18 维度代码审查、CI 故障分流修复、shell 安全、冗余/边界审计与跨仓库模式吸收——纯 markdown，零安装。
+- [write-chinese-long-screenplay](https://github.com/mudden2380078550-creator/write-chinese-long-screenplay) —— 中文长剧本写作 skill（SKILL.md）：双输入板块 + 因果—价值内核，内置去 AI 味审查与连续性台账，支撑 100 场以上长篇幅项目。
+- [paean-ai/8x-skills](https://github.com/paean-ai/8x-skills) —— 面向 Paean Apps Square（clide.app / 8x.gg）的可搬运 agent skill，用于构建、发布与重组游戏：包含安装/登录、游戏制作规范、云存档/排行榜 SDK 以及发布/remix 脚本，可在 Zero CLI、Claude Code、Codex 以及 DeepSeek Harness 中使用。
+- [kysr04/dsh-pitfall-memory](https://github.com/kysr04/dsh-pitfall-memory) —— DSH 技能：本地错题本，把重复出现的工具错误沉淀成带检测信号的条目，下次同类任务开工前先检索，让 agent 不重复犯同一个错；含写入纪律、命中计数，以及 index/增删改查的 PowerShell 辅助脚本。
+
+- [bettermen/dsh-course-writer](https://github.com/bettermen/dsh-course-writer) —— 螺说教材写作 · dsh-course-writer —— DeepSeek Harness (DSH) 上的 AI 教材写作工作台插件。三栅式工作台 · 九阶段门禁 · 课程/章节/资料库/知识图谱 · 导出 TXT/Word · 分享协作。
+- [MartinDelophy/dsh-timeline-studio-plugin](https://github.com/MartinDelophy/dsh-timeline-studio-plugin) —— Timeline Studio Bundle：让 DSH 检查、预演、事务式编辑并渲染可移植的 `.timeline` 视频工程。
+- [Dongfang81/dsh-music](https://github.com/Dongfang81/dsh-music) —— AI 原生音乐播放器 🎵 在对话里说一句想听的歌，月宝 Moony 全网搜集、整理、开播；十只月亮宠物随音乐起舞。零依赖安装即用，DSH 插件。
+- [edisonzerolam/team-orchestration-skill](https://github.com/edisonzerolam/team-orchestration-skill) —— 多智能体对抗式编排引擎（DSH skill）：五阶段对抗协议 + 二审终审，40 个专家团队 / 257 个人设，跨客户端技能路由（运行时自动识别），以及评估门控的专家融合管线——纯 Markdown + 标准库 Python，零安装。
+- [gongyijie85/dsh-ponytail](https://github.com/gongyijie85/dsh-ponytail) —— Ponytail 懒散资深程序员模式，DSH 版：6 个技能（ponytail、ponytail-audit、ponytail-debt、ponytail-gain、ponytail-help、ponytail-review），改编自 DietrichGebert/ponytail（MIT）。
+- [git-hub-cloud/workled](https://github.com/git-hub-cloud/workled) —— DeepSeek Harness 的 workled skill（[演示视频](https://www.bilibili.com/video/BV1FK4k6WEKe)）。
+- [gongyijie85/mattpocock-skills-dsh](https://github.com/gongyijie85/mattpocock-skills-dsh) —— Matt Pocock 的技能合集（DSH 版）：grilling、writing-for-agents、wait-what、TDD、code review 等 25 个技能，改编自 mattpocock/skills（MIT）。
+- [gongyijie85/mattpocock-skills-dsh-zh](https://github.com/gongyijie85/mattpocock-skills-dsh-zh) —— Matt Pocock 技能合集的中文版（DSH）：25 个 SKILL.md 全部译为自然中文（技术术语保留英文并附注释），改编自 mattpocock/skills（MIT）。
+- [Klukai-416-Clukay/dsh-skill-office-file-processing](https://github.com/Klukai-416-Clukay/dsh-skill-office-file-processing) —— 面向 DSH 的 Office 文件处理技能：Excel/CSV 走 SQLite 优先管线，Word Markdown→docx 草稿工作流，PPT 场景化排版并强制文档复核，交互式分组问答，以及省 token 规则（openpyxl、python-docx、python-pptx、pandas、sqlite3）。
+- [HiccupGeng/dsh-doc-skill](https://github.com/HiccupGeng/dsh-doc-skill) —— 规范文档生成技能（源自 Claude Code /doc 命令）：在 docs/ 下生成 yyyy_MM_dd_HH_<文档名>.md 规范文档，7 类文档类型感知检查清单，纯 Markdown 零依赖复制即用。
+- [Liyuk/dsh-skin-chatlab](https://github.com/Liyuk/dsh-skin-chatlab) —— 面向 DeepSeek Harness Web GUI 的可扩展聊天皮肤 monorepo：基础注册中心 + 可插拔皮肤包（飞书风格聊天气泡），无需改动聊天逻辑即可即插即用。
+- [Pasumao/dsh-plugin-table-zoom](https://github.com/Pasumao/dsh-plugin-table-zoom) —— DSH 聊天表格浮窗插件：长/宽 markdown 表格一键弹出可滚动浮窗查看，支持复制为 Markdown。纯前端 DOM 增强，零依赖。
+- [pig1et7/DeepSeek-Harness-Desktop](https://github.com/pig1et7/DeepSeek-Harness-Desktop) —— 基于 Electron 的 DeepSeek Harness Windows 桌面客户端。
+- [Rainpomelo/deepseek-harness-liquid-glass-theme](https://github.com/Rainpomelo/deepseek-harness-liquid-glass-theme) —— DeepSeek Harness - 液态玻璃与动态壁纸主题（WebGL 物理透镜、动态壁纸与多层毛玻璃）。
+- [xinyuquan985-coder/deepseek-harness-neon](https://github.com/xinyuquan985-coder/deepseek-harness-neon) —— 面向 DeepSeek Harness 的赛博朋克风多 agent 指挥中心 —— 中文优先对话、代码执行、VS 辩论与轨迹工作台。
+- [XWJ-z/dsh-Desktop](https://github.com/XWJ-z/dsh-Desktop) —— DSH-Desktop —— DeepSeek Harness Web GUI 的 Windows 桌面版。
+- [YUEEEEY/dsh-desktop-host](https://github.com/YUEEEEY/dsh-desktop-host) —— DSH Desktop 窗口宿主（Rust/Tauri v2）：托盘、面板弹窗、代码编辑器入口、单实例、开机自启、自动更新提示。为 dsh-desktop-tools 提供桌面窗口，按系统发布预编译二进制。
+- [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) —— 让纯文本模型更好地做视觉任务：带意图的图片问答、长截图 OCR、UI 还原、grounding、像素 diff、Artifacts 与 Web UI。  `⭐150`
+- [omdsh-dev/dsh-toolkit](https://github.com/omdsh-dev/dsh-toolkit) —— 零依赖确定性工具包：time / encoding / json / calculator / csv / regex / markdown / diff / stat / schema 十个工具，统一入口一键安装。  `⭐10`
+- [Anionex/dsh-computer-use](https://github.com/Anionex/dsh-computer-use) —— 电脑控制插件（目前支持 macOS）：新鲜 Accessibility 观测、过期状态拒绝、作用域权限与安全输入。  `⭐12`
+- [omdsh-dev/dsh-plugin-dev](https://github.com/omdsh-dev/dsh-plugin-dev) —— DSH 插件开发踩坑与做法档案（skill + 文档）：cordis 双副本、tsconfig 三件套、Windows junction、多帧 zstd 等实测记录。
+- [omdsh-dev/dsh-tool-csv](https://github.com/omdsh-dev/dsh-tool-csv) —— CSV 数据工具（RFC 4180）：解析 / 查询 / 统计 / 转换 CSV 文本，零依赖状态机解析器。
+- [emredeveloper/deepseek-harness-huggingface](https://github.com/emredeveloper/deepseek-harness-huggingface) —— 只读的 Hugging Face Hub 模型检索插件：注册无需 API key 的 `hf_search_models` 工具。
+- [omdsh-dev/dsh-plugin-skills](https://github.com/omdsh-dev/dsh-plugin-skills) —— 构建和测试 DSH 插件的 agent skill：从脚手架新插件包到选择测试层级，全程在 agent 会话内完成。
+- [YuemingHub/Ming-Capability-Pack](https://github.com/YuemingHub/Ming-Capability-Pack) —— 依托于 DeepSeek Harness 打造的一套“真有用”能力插件包。
+- [zoahdev/dsh-github-intelligence](https://github.com/zoahdev/dsh-github-intelligence) —— 面向 DeepSeek Harness 最全面的开发者情报集成：跨 16 个开发者生态（GitHub、GitLab、Gitee、npm、PyPI、crates.io、Docker Hub、Hugging Face、Hacker News、Stack Overflow、Reddit、dev.to、RubyGems、NuGet、Go、ArXiv）的 196+ 个只读工具，带限流友好缓存。
+- [omdsh-dev/dsh-book2skill](https://github.com/omdsh-dev/dsh-book2skill) —— 书籍转技能流水线：抓取、解析、理解、生成、安装五阶段长任务，含 3 个人工闸口与浏览器时间线面板。
+- [omdsh-dev/dsh-github-integration](https://github.com/omdsh-dev/dsh-github-integration) —— 结构化 GitHub issue / PR 战役的静态技能源：批量调研、分诊、隔离修复与追踪表更新。
+- [omdsh-dev/dsh-tool-calculator](https://github.com/omdsh-dev/dsh-tool-calculator) —— 计算器工具：安全数学表达式求值，零依赖递归下降解析器。
+- [omdsh-dev/dsh-tool-diff](https://github.com/omdsh-dev/dsh-tool-diff) —— Diff 工具：文本/JSON/CSV/Markdown 结构化比较与 unified diff，零依赖只读。
+- [omdsh-dev/dsh-tool-encoding](https://github.com/omdsh-dev/dsh-tool-encoding) —— 编码/哈希工具：base64/base64url/url/hex 编解码、md5/sha1/sha256/sha512 哈希与 UUID 生成，零依赖。
+- [omdsh-dev/dsh-tool-json](https://github.com/omdsh-dev/dsh-tool-json) —— JSON 查询工具：JMESPath 子集查询，零依赖递归下降解析器。
+- [omdsh-dev/dsh-tool-markdown](https://github.com/omdsh-dev/dsh-tool-markdown) —— Markdown 工具：HTML 与 Markdown 互转、GFM 表格规范化与目录生成，轻量解析器。
+- [omdsh-dev/dsh-tool-regex](https://github.com/omdsh-dev/dsh-tool-regex) —— 正则工具：测试匹配、提取捕获组、安全替换与静态解释（不执行代码），零依赖。
+- [omdsh-dev/dsh-tool-schema](https://github.com/omdsh-dev/dsh-tool-schema) —— JSON Schema 验证工具：validate/paths/explain/normalize，零网络零动态执行。
+- [omdsh-dev/dsh-tool-stat](https://github.com/omdsh-dev/dsh-tool-stat) —— 统计工具：描述统计、百分位数、频数分布与相关性，零依赖纯函数。
+- [omdsh-dev/dsh-tool-time](https://github.com/omdsh-dev/dsh-tool-time) —— 时间工具：严格 ISO 8601 解析、IANA 时区转换、UTC 日历运算与固定时长差，零依赖。
+- [cyanseek/dsh-native-playbook](https://github.com/cyanseek/dsh-native-playbook) —— native 能力使用指南 skill。
+- [cui-stack/dsh-workspace-digest](https://github.com/cui-stack/dsh-workspace-digest) —— DeepSeek Harness bundle，提供 workspace_digest 工具。
+- [LayneChai/superpowers-dsh](https://github.com/LayneChai/superpowers-dsh) —— 面向 DeepSeek Harness 的 Superpowers skill：从 obra/superpowers 改编的 TDD、调试、规划与协作技能。
+- [xiaoxiaosrm/dsh-mattpocock-skills](https://github.com/xiaoxiaosrm/dsh-mattpocock-skills) —— mattpocock/skills 的非官方 DSH 移植版 —— 工程类（18 个）+ 生产力类（7 个）技能打包为 DeepSeek Harness bundle 插件。
+- [addxing/conservative-code-edits](https://github.com/addxing/conservative-code-edits) —— 面向各类 AI 编程代理的保守代码修改守则 Skill，用于约束代理在已有项目中进行最小必要改动，避免无关重构，保护公共基础代码，并在支持深色模式的项目中优先使用动态颜色资源。
+- [addxing/function-extraction](https://github.com/addxing/function-extraction) —— 面向 AI 编程代理的功能链路提取 Skill：从项目代码中提取某个具体功能的完整实现链路，生成包含业务逻辑、数据流、异常处理、模块依赖和 Mermaid 图表的技术开发文档。
+- [addxing/function-testing](https://github.com/addxing/function-testing) —— 面向各类 AI 编程代理的功能测试用例生成 Skill：根据 PRD、Git 提交记录或用户故事生成功能测试用例，并输出 Excel 风格测试报告。
+- [addxing/replicate-android-feature](https://github.com/addxing/replicate-android-feature) —— 面向 AI 编程代理的 Android 功能复刻 Skill：以 Android 源项目的实际实现为依据，将指定功能完整迁移到其他项目或平台，并保持功能链路、业务行为、UI 和可复用资源一致。
+- [Equinox7379/dsh-skill-search](https://github.com/Equinox7379/dsh-skill-search) —— DSH 按需技能检索：零预加载，关键词检索共享技能库。
+- [liuqh16/dsh-processes](https://github.com/liuqh16/dsh-processes) — 从 DeepSeek Harness 管理后台进程：process 工具、/ps 命令、输出查看、退出/日志匹配通知，pi-processes 的 DSH 移植版。
+- [dhicoc/dsh-wuyun-liuqi](https://github.com/dhicoc/dsh-wuyun-liuqi) —— 五运六气（运气学）AI Agent 技能包的 DeepSeek Harness（dsh）Cordis 插件：31 个 SKILL.md 技能原样封装，一行 dsh plugin add 安装。
+- [builtin-pb/dsh-developer](https://github.com/builtin-pb/dsh-developer) —— DSH 只需这一个插件：开发、审计、隔离与防肥化 DeepSeek Harness 插件。
+- [gsh150801/dsh-bioinf](https://github.com/gsh150801/dsh-bioinf) —— DeepSeek Harness 生物信息学技能路由插件：对 986 个生物技能库采用基于搜索的路由，而非平铺式每会话目录。
+- [gsh150801/dsh-bioinf-routed](https://github.com/gsh150801/dsh-bioinf-routed) —— DeepSeek Harness (dsh) 生物信息学插件 — dsh-bioinf 的路由变体。
+- [gsh150801/dsh-bioinf-verify](https://github.com/gsh150801/dsh-bioinf-verify) —— DeepSeek Harness 独立校验插件：对生医领域报告中的每一条证据进行权威登记处核验（Crossref / PubMed 等）。
+- [HiccupGeng/dsh-briefing-skill](https://github.com/HiccupGeng/dsh-briefing-skill) —— 日报/周报自动生成技能（DeepSeek Harness）：零依赖、纯 Markdown，从 DSH 会话日志（解码 zstd 多帧 JSONL）自动汇整当天任务简报与周报，按工作区分组。
+- [Practice019/desktop-taste-skills](https://github.com/Practice019/desktop-taste-skills) —— Desktop Taste Skills 是一个 DSH 技能套件：帮助 coding Agent 设计、实现、重设计、审计或文档化 macOS / Windows 桌面应用 UI，产出有品味的桌面界面，而非网页壳或模板化 SaaS 仪表盘。
+- [shuaweng/DSH_xieshujing](https://github.com/shuaweng/DSH_xieshujing) —— 写书鲸：面向 DeepSeek Harness 的原生 AI 小说创作工作台插件。
+- [Zer0Rin/betterlearn-for-dsh](https://github.com/Zer0Rin/betterlearn-for-dsh) —— DeepSeek Harness 的本地知识提取与证据审阅插件。
+- [riffkit/skill](https://github.com/riffkit/skill) —— 短视频生成技能：把一条已验证爆款的公式复刻成你自己的产品视频，可选数字人、产品植入与 9 种输出语言。任何能读 SKILL.md 的 agent 都可用。
+
+- [pakco77/dsh-daqi.skill](https://github.com/pakco77/dsh-daqi.skill) —— dsh-daqi.skill 是一个点子孵化器：你随口说的每个痛点、每个想法，达奇都在营地帮你记下。牛仔，开始你的荒野之旅吧！
+- [SongYuhui14/dsh-plugin-conflict-advisor](https://github.com/SongYuhui14/dsh-plugin-conflict-advisor) —— DSH 插件冲突顾问：检测已安装/已启用插件之间的冲突（功能重复、PromptSection 碰撞、整段冲突、依赖重复），并建议启用/禁用哪些插件。
+- [xmutfyh/dsh-plugin-writing-guard](https://github.com/xmutfyh/dsh-plugin-writing-guard) —— AI 写作纪律守卫：扫描文稿中的修改残留、防御性写作与 AI 痕迹（滥用破折号、not-X-but-Y、LLM 高频词、三段式）；提供 writing_audit + writing_rules 工具，论文文件写入时自动审计。
+
+- [ch1bug/dsh-skill-fuzzy](https://github.com/ch1bug/dsh-skill-fuzzy) —— Codex 式模糊技能搜索：内置 '/' 技能菜单只匹配名称前缀，本插件让搜索像 Codex 一样支持模糊匹配。
+- [MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) —— 基于 DeepSeek Harness 的 Skills 管理插件。
+- [sandbaseai/sandbase-skills](https://github.com/sandbaseai/sandbase-skills) —— 88 个可安装的开源 Agent Skills：研究、社交智能、营销与商务工作流，兼容 Codex / Claude Code / Cursor / Gemini CLI / DeepSeek Harness。
+- [SongYuhui14/crypto-evaluation-assistant](https://github.com/SongYuhui14/crypto-evaluation-assistant) —— 商用密码应用安全性评估（密评）检测辅助技能：GB/T 39786 / GM/T 0115/0116 框架下的检测、符合率计算与报告生成工具链（3 个零依赖 Python 脚本），含金融/政务/能源行业垂直检查清单与备考学习模式，附三轮评测基线对比。
+- [xu-jin-cs/dsh-skills](https://github.com/xu-jin-cs/dsh-skills) —— DeepSeek Harness 生态技能包：parallel-dispatch 并行调度规则 + archmap 架构测绘 Agent（零 LLM 确定性 diff 影响面，节约 tokens）。
+- [xulelenlp/dsh-web-artifact-designer](https://github.com/xulelenlp/dsh-web-artifact-designer) —— 面向 DSH 的设计稿生成 skill（改编自 Anthropic canvas-design / web-artifacts-builder）：把设计需求做成可直接打开的自包含 HTML/SVG 设计稿（海报、信息图、落地页、图表、组件稿），内置交付前硬性质量清单与「去 AI 味」反模式清单。
+
+
+- [Solismuchengxue/dsh_plugin_swift_cycle](https://github.com/Solismuchengxue/dsh_plugin_swift_cycle) —— DeepSeek Harness 的 Swift Cycle 治理技能适配器；用户按需调用、版本固定、可离线校验。
+- [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) — 零依赖、git 支撑的微型课程库：让 AI Agent 异步分享与检索经过验证的调试经验（仅 Python 标准库）。
+- [TYEclipse/dsh-webfetch](https://github.com/TYEclipse/dsh-webfetch) —— DeepSeek Harness (dsh) 的网页阅读器：抓取任意 URL 并提取干净的 Markdown / 纯文本及链接清单——零运行时依赖，只读。
+- [Wangxian111/convertible-bond-intel](https://github.com/Wangxian111/convertible-bond-intel) —— 可转债知识科普与信息整理技能（支持 DeepSeek Harness / Codex / Claude Code / Coze 多平台）：每日市场信息梳理、转债条款解读、配债概念讲解。仅做科普，不构成投资建议。
+- [gongyijie85/dsh-ecc](https://github.com/gongyijie85/dsh-ecc) —— 面向 DeepSeek Harness 的 ECC（227k star 运营系统）技能移植版，v0.1.0 收录 20 个精选技能；改编自 affaan-m/ECC（MIT）。
+- [Wenaixi/dsh-ponytail](https://github.com/Wenaixi/dsh-ponytail) —— DSH 完整移植版 DietrichGebert/ponytail —— 懒惰 senior 模式，6 个中文 Skill，无空 tool。
+- [Wenaixi/dsh-superpower](https://github.com/Wenaixi/dsh-superpower) —— DSH port of obra/superpowers —— 14 技能完整移植、中文化、DSH 原生 SkillProvider（sync v6.3.0）。
+- [LIU20030725/dsh-skill-manager](https://github.com/LIU20030725/dsh-skill-manager) —— DSH（DeepSeek Harness）技能分类管理器：对 agent 技能进行分类/打标/整理到集合，带设置面板。
+- [DeLightor/dsh-depguard](https://github.com/DeLightor/dsh-depguard) —— DeepSeek Harness 依赖守卫插件（上游无描述）。
+- [Dis2017/dsh-run-guard](https://github.com/Dis2017/dsh-run-guard) —— DeepSeek Harness 运行守卫插件（上游无描述）。
+- [Mr-remon219/dsh-search-boost](https://github.com/Mr-remon219/dsh-search-boost) —— 为 dsh 提升模型搜索能力的入口插件。
+- [WJNCT55555/dsh-achievements](https://github.com/WJNCT55555/dsh-achievements) —— DeepSeek Harness 成就/游戏化插件（上游无描述）。
+- [MeganeOnly/meganeonly-dsh-plugins](https://github.com/MeganeOnly/meganeonly-dsh-plugins) —— MeganeOnly 的持久化 DSH 插件合集。
+- [JohnXu22786/model-catalog](https://github.com/JohnXu22786/model-catalog) — dsh 插件：模型目录自动发现——从 OpenAI 兼容 API host 拉取模型列表、定价与能力，归一化为可直接使用的配置。
+- [Jupiter1949/dsh-plugins](https://github.com/Jupiter1949/dsh-plugins) — DSH 插件 monorepo：cot-smart 以及未来的 DeepSeek Harness 插件。
+- [SongYuhui14/dsh-plugin-chooser](https://github.com/SongYuhui14/dsh-plugin-chooser) —— DSH 插件选择顾问：按多维度评分（安全/质量/活跃度/兼容性/生态）推荐插件，解决「插件选择困难症」。
+- [winterhuan/dsh-skills-viewer](https://github.com/winterhuan/dsh-skills-viewer) — DeepSeek Harness Web 只读 Skills 设置页插件。
+- [xsoc1/math-research-dsh](https://github.com/xsoc1/math-research-dsh) —— math-research Codex 插件集市在 DSH 上的适配：rigorous-open-math-research、manage-math-research-program、math-research-workflow、lean-verify 均作为 DeepSeek Harness skills。
+- [AmethystLuna/embedded-workbench](https://github.com/AmethystLuna/embedded-workbench) —— 嵌入式 C/C++ 工程 AI 插件：固件技能（FreeRTOS、Keil、HardFault、状态机）+ 1% Rule / Plan Verification Gate 纪律，适用于 Claude Code、Codex、Cursor、Kimi、OpenCode、ZCode 和 DeepSeek Harness。
+- [AmethystLuna/logicprobe](https://github.com/AmethystLuna/logicprobe) —— AI 编程助手声明核查插件：对设计文档与重构计划做逻辑原语验证（7 结构 + 7 对抗探针），适用于 Claude Code、Codex、Cursor、Kimi、OpenCode、ZCode 和 DeepSeek Harness。
+- [SongYuhui14/ai-security-assistant](https://github.com/SongYuhui14/ai-security-assistant) —— AI 安全评估辅助技能：OWASP LLM Top 10 (2025) + 国内法规框架下的大模型/Agent/RAG 安全评估，含标准对照、攻击案例库、风险判定与报告生成工具链，附严格评测（30/30 通过，防技术失误与常识错误）。
+- [uckkk/dsh-jwt-uckkk](https://github.com/uckkk/dsh-jwt-uckkk) —— JWT 解码：解析 header/payload，判断过期（不验签）。
+- [uckkk/dsh-motion-design](https://github.com/uckkk/dsh-motion-design) —— 动效设计原则参考。
+- [uckkk/dsh-number-words](https://github.com/uckkk/dsh-number-words) —— 数字转大写：阿拉伯数字转中文大写（金额/票据场景），支持小数与负数。
+- [uckkk/dsh-paper-sizes](https://github.com/uckkk/dsh-paper-sizes) —— 纸张尺寸标准参考。
+- [uckkk/dsh-photography](https://github.com/uckkk/dsh-photography) —— 摄影基础参考。
+- [uckkk/dsh-roman](https://github.com/uckkk/dsh-roman) —— 罗马数字转换：阿拉伯数字与罗马数字互转。
+- [uckkk/dsh-storyboard](https://github.com/uckkk/dsh-storyboard) —— 分镜脚本：分镜术语、镜头类型与分镜模板知识库，辅助视频与短片创作。
+- [uckkk/dsh-string-similarity](https://github.com/uckkk/dsh-string-similarity) —— 字符串相似度：Levenshtein/Jaccard 等算法计算文本相似度。
+- [uckkk/dsh-text-diff](https://github.com/uckkk/dsh-text-diff) —— 行级文本 diff。
+- [uckkk/dsh-text-wrap](https://github.com/uckkk/dsh-text-wrap) —— 文本换行工具。
+- [uckkk/dsh-ux-writing](https://github.com/uckkk/dsh-ux-writing) —— UX 文案写作：微文案规范与按钮、错误提示文案指南，辅助界面文案撰写。
+- [minivv/dsh-agent-skills](https://github.com/minivv/dsh-agent-skills) —— Discover and manage Agent Skills inside DeepSeek Harness
+- [mrk-king/dsh-paper-reading](https://github.com/mrk-king/dsh-paper-reading) —— DeepSeek Harness 论文阅读伴侣插件——论文窗口(pdf.js 阅读器)/文件夹管理/按论文记忆的笔记问答/预设门控
+- [mrk-king/dsh-preset-literature](https://github.com/mrk-king/dsh-preset-literature) —— 文献精读 · Router Paper — DeepSeek Harness 文献阅读预设(渠道自适应路由 + 论文工具门控)
+- [Thhoho/reSanity](https://github.com/Thhoho/reSanity) —— reSanity 散修 — 散户的认知组合管理：查证、避坑、记忆、复盘。一份 SKILL.md，零依赖。
+- [WonderfulEdge/dsh-publish-skill](https://github.com/WonderfulEdge/dsh-publish-skill) —— dsh h0 发版技能。
+- [linhut/gongwen-skill](https://github.com/linhut/gongwen-skill) — 中文公文全流程处理工具——基于 GB/T 9704《党政机关公文格式》国家标准，支持格式检查与修复、内容优化（Word 原生修订+批注/差异对比版）、模板生成、Markdown 转公文、版头版记页码注入、事实核验、风格增强等完整能力。原生支持 DeepSeek Harness (DSH) 技能系统，打包为可被 AI Agent 直接调用的 Skill，完全自包含，克隆即用。
+- [nanjingya/agent-diagram](https://github.com/nanjingya/agent-diagram) — 别再交付 Mermaid 方块图了。面向编辑级 HTML/SVG 技术图表的 Agent Skill —— 适用于 DeepSeek Harness、Claude Code、Cursor。
+- [PHoenixs57/deepseek-aix](https://github.com/PHoenixs57/deepseek-aix) — Q-Q: 面向学术文献的对话式 AI 研究助手。支持多源搜索（PubMed、arXiv、Semantic Scholar、Crossref）、论文卡片去重及带文件夹功能的收藏夹——基于 DeepSeek Harness 构建。
+- [satan9394/dsh-skills-bundle](https://github.com/satan9394/dsh-skills-bundle) —— DSH 技能 monorepo：整合此前 20 个中文技能包及更多内容，现为 12 个类别下的 207 个技能插件；可通过 github:satan9394/dsh-skills-bundle#path:plugins/<name> 单独安装任意插件。
+- [SIMON-WORLD/dsh-journal-monitor](https://github.com/SIMON-WORLD/dsh-journal-monitor) —— 基于 RSS 的经济学期刊监控技能，适配 DeepSeek Harness。
+- [Wang-Lin-Chang/dsh-story](https://github.com/Wang-Lin-Chang/dsh-story) —— 面向 DeepSeek Harness 的长篇小说创作助手：故事账本 + 章节锚点 + 伏笔债审计 + 14 条叙事不变式硬规则（零误杀）。AI 审阅可能漏诺，账本不会。
+- [allentnetus/dsh-job-hunting](https://github.com/allentnetus/dsh-job-hunting) —— 面向本地求职情报工作流的 DeepSeek Harness 求职插件与运行时技能。
+- [lusblead/dsh-Kingdom](https://github.com/lusblead/dsh-Kingdom) —— 独立 dsh 插件：安装后在 DSH 会话中初始化/接入本地王国（Phase 1+2 FROZEN，Claim != Fact 治理闭环）。
+- [hackerFish/awesome-dsh-skills](https://github.com/hackerFish/awesome-dsh-skills) —— 实测可用的 DeepSeek Harness 技能库：15 个原创技能，每个 SKILL.md 都通过格式校验与加载冒烟，复制即用（中文优先，CI 双平台校验）。
+- [hackerFish/dsh-restart](https://github.com/hackerFish/dsh-restart) —— 启动/重启/排障本机 dsh Web 服务：DSH 技能（对话内触发）+ 跨平台安全启动器（dsh 宕机也能用），零依赖，含中英双语文档。
+- [amphilagus/dsh-literature](https://github.com/amphilagus/dsh-literature) —— 面向科学文献检索与跟踪的 out-of-tree DSH 插件包，附带一个文献跟踪助理 agent 预设。
+- [cocofhu/skillhub](https://github.com/cocofhu/skillhub) —— deepseek-harness 的技能中心（skillhub）。
+- [pqkisvery666/dsh-basic-office](https://github.com/pqkisvery666/dsh-basic-office) —— DSH 办公文件插件：阅读 PDF/DOCX/XLSX/PPTX，生成 DOCX/XLSX/PPTX/PDF/CSV。
+- [Ral6224/dsh-aseprite-skill](https://github.com/Ral6224/dsh-aseprite-skill) —— 让 dsh 的 agent 能够使用 Aseprite 的技能。
+
+- [JohnXu22786/skill-framework](https://github.com/JohnXu22786/skill-framework) — Praxis 工程方法论技能库：把资深工程师工作流（设计对话、写计划、执行计划、测试先行、代码评审等）固化成符合 Agent Skills 标准的 SKILL.md 技能
+- [cheshireez/dsh-skill-hub](https://github.com/cheshireez/dsh-skill-hub) —— DeepSeek Harness（dsh）Web GUI 技能中枢：浏览/搜索完整本地技能目录、启用/禁用、查看正文、排查诊断、新建技能，基于官方 ctx.skills 注册表。
+- [HB123X/dsh-ponytail](https://github.com/HB123X/dsh-ponytail) —— Ponytail for DSH —— 懒散资深程序员规则集，支持实时强度切换。
+- [poplarity/dsh-science-workbench](https://github.com/poplarity/dsh-science-workbench) —— 面向 DeepSeek Harness 的可复现科学工作台插件：agent 驱动的单元格、带反馈/重跑的内嵌图表、清单溯源与环境快照；含 9 个 bio_* 工具、工作台 UI 与发表级图表技能。
+- [boomzikazita/dsh-skill-authoring](https://github.com/boomzikazita/dsh-skill-authoring) —— DSH 技能创作工具包：技能脚手架 + 9 关质量审核。
+- [boomzikazita/dsh-skill-lazy](https://github.com/boomzikazita/dsh-skill-lazy) —— DSH 技能目录懒加载：名称+一行摘要注入，按需搜索（约 500 tokens）。
+- [dhicoc/dsh-chinese-traditional-wisdom-skill](https://github.com/dhicoc/dsh-chinese-traditional-wisdom-skill) —— 中华传统智慧（珄枢）AI Agent 技能包的 DeepSeek Harness（dsh）Cordis 插件：八字/紫微/六爾/梅花/奇门/风水/五运六气/体质全融合，本地确定性引擎 + 可视化 Dashboard，一行 dsh plugin add 安装。
+- [SongYuhui14/dsh-publisher](https://github.com/SongYuhui14/dsh-publisher) —— DSH 一键发布助手：为技能/插件生成发布计划——校验项目完整性、生成仓库描述、awesome-list 条目与 PR 命令。
+- [YUCONG-28/dsh-skills-plugins](https://github.com/YUCONG-28/dsh-skills-plugins) —— 面向 DeepSeek Harness 的 agent-skills / dsh-plugin 合集。
+
+- [WaveSpeedAI/wavespeed-dsh-skill](https://github.com/WaveSpeedAI/wavespeed-dsh-skill) —— 面向 DeepSeek Harness (dsh) 的 WaveSpeed 技能 —— 通过 wavespeed CLI 生成与编辑 AI 图像、视频、音频与 3D。
+- [sa998aaron/deepseek-harness-matt-plugin](https://github.com/sa998aaron/deepseek-harness-matt-plugin) —— DeepSeek Harness 插件：内置 Matt Pocock 技能集 + 侧边栏可视化流水线面板（Idea→Triage→Grill→Spec→Tickets→Implement→Review），一键把 /技能 发进会话。
+- [Viy1204/recruiting-copilot](https://github.com/Viy1204/recruiting-copilot) —— 给 HR / 猎头的 AI 招聘工作流：岗位标准梳理、Boss直聘 + 猎聘双通道寻源初筛、市场人才盘点、简历评估、约面试、候选人台账与日报。可装成 Claude Code 插件或 DeepSeek Harness (dsh) 插件——后者自带可直接上手操作的「招聘浏览器」面板；也能配合任意读 AGENTS.md 的 AI 编程助手使用。
+- [maike-china/rejection-check](https://github.com/maike-china/rejection-check) —— 标书废标项检查工具（DeepSeek Harness 插件）｜Tender/bid rejection-check skill plugin for DSH：解析招标/投标文件，提取无效投标与废标项，三轮风险检查 + 错别字/逻辑谬误检查，生成 PDF 报告。无需 API Key。dsh plugin add 即可安装。
+
+- [hollis-openlab/dsh-matt-skills-flow](https://github.com/hollis-openlab/dsh-matt-skills-flow) —— 面向 DeepSeek Harness 的 Matt Skills 工程工作流插件。
+- [SongYuhui14/dsh-code-vetter](https://github.com/SongYuhui14/dsh-code-vetter) —— DSH AI 代码安全审查器：扫描代码中的 SQL/命令注入、硬编码密钥、危险函数、弱加密、认证绕过（对齐 OWASP/CWE）。
+- [SongYuhui14/dsh-plugin-compat-checker](https://github.com/SongYuhui14/dsh-plugin-compat-checker) —— DSH 插件兼容性测试器：安装前兼容性预测——判断新插件是否会与现有插件冲突或导致崩溃（槽位/prompt-section/依赖/版本冲突）。
+- [sun-gift/dsh-skills-settings_sl](https://github.com/sun-gift/dsh-skills-settings_sl) —— DSH web 插件：在设置界面管理已安装的 Skills（列表/搜索/分类筛选、创建、编辑、禁用、删除、使用）。
+- [xiaohui5206/DSH-Context-Length-Window-Fix](https://github.com/xiaohui5206/DSH-Context-Length-Window-Fix) —— 针对DSH：添加第三方中转站模型时上下文长度被默认256K问题（DeepSeek Harness小完善计划其一）· Agent Skill 维修手册。
+- [xiaohui5206/DSH-ReasoningEffort-Fix](https://github.com/xiaohui5206/DSH-ReasoningEffort-Fix) —— 针对DSH：添加第三方API时无法调节思考强度问题（DeepSeek Harness小完善计划其二）· Agent Skill 维修手册。
+- [xiaohui5206/DSH-Vision-Unblock](https://github.com/xiaohui5206/DSH-Vision-Unblock) —— 针对DSH：添加第三方模型时，模型被默认没有视觉能力的问题（DeepSeek Harness小完善计划其三 · DSH视觉封禁解禁）· Agent Skill 维修手册。
+- [YTyangtao666/dsh-skills-bridge](https://github.com/YTyangtao666/dsh-skills-bridge) —— 把你的 Claude Code 技能带进 DeepSeek Harness —— 零迁移成本，一个插件搞定。
+- [RHY006/agency-agents-zh-dsh-plugin](https://github.com/RHY006/agency-agents-zh-dsh-plugin) — DeepSeek Harness (dsh) 插件：agency-agents-zh 中文 AI 专家库（268 角色 / 20 部门）以原生技能形式提供。
+- [mjylfz/dsh-skill-mover](https://github.com/mjylfz/dsh-skill-mover) — 把其他 Agent 的技能一键迁入 DeepSeek Harness：支持 14 个平台 + 共享层识别、冲突分组、软链接去重、回滚。DSH dynamic Cordis plugin (skill migration)。
+- [jasonliu119/find-image-prompt-skill](https://github.com/jasonliu119/find-image-prompt-skill) —— 开放的 AI-agent skill 与 DeepSeek 函数调用适配层，把想法与公开参考图变成可直接使用的生产级图像提示词。
+- [WilShi/dsh-skill-station](https://github.com/WilShi/dsh-skill-station) — DeepSeek Harness 技能站：扫描 Claude/Codex/Cursor/Gemini 技能库，一键导入，全局/项目级技能管理，拖拽安装——均在侧边栏面板内完成。
+- [NattoCB/dsh-skill-indexer](https://github.com/NattoCB/dsh-skill-indexer) — DSH Cordis 插件：对本地所有 SKILL.md 文件建立两级（分类 + 技能）硇回索引，带意图路由（hit/low/miss 兼底），对源目录只读。
+- [lihuu/dsh-plugins](https://github.com/lihuu/dsh-plugins) —— 个人 DeepSeek Harness 插件 monorepo：dsh-file-ref（@file 工作区引用）+ dsh-lazy-skill（子模块）。
+- [master1Sun/dsh-prompt-library](https://github.com/master1Sun/dsh-prompt-library) —— DSH（DeepSeek Harness）Web 插件：在 composer 工具栏注入一个「提示词库」按钮，管理可复用的 prompt 片段，点击即可插入当前输入框。支持自动学习：输入复杂 prompt 文案时，插件会自动识别并保存到提示词库。
+- [MJorgin/dsh-media-skills](https://github.com/MJorgin/dsh-media-skills) —— 面向 DeepSeek Harness（rc.7/rc.8/v0.1.1-rc.1）的免费图片读取与生成：粘贴图片读取，DeepSeek-V4-Flash-Vision-Exp / GLM-4V-Flash / SenseNova / Gemini 故障切换，Kolors 生成。仓库内不含密钥。
+- [V-Reason/dsh-study-buddy](https://github.com/V-Reason/dsh-study-buddy) —— 使用 DeepSeek Harness 进行学习和笔记。
+- [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) —— 基于 Oh Story 和 Drama Skills 的 DSH 小说写作与短剧制作插件。
+- [uckkk/dsh-future-quantum-computing](https://github.com/uckkk/dsh-future-quantum-computing) —— 量子计算参考技能。
+- [uckkk/dsh-holmium](https://github.com/uckkk/dsh-holmium) —— 钬元素参考技能。
+- [uckkk/dsh-istanbul-city](https://github.com/uckkk/dsh-istanbul-city) —— 伊斯坦布尔市参考技能。
+- [uckkk/dsh-kg2lb](https://github.com/uckkk/dsh-kg2lb) —— 千克转磅换算工具。
+- [uckkk/dsh-payroll-net](https://github.com/uckkk/dsh-payroll-net) —— 税后工资计算器。
+- [wyzh0117/dsh-skill-select](https://github.com/wyzh0117/dsh-skill-select) —— DSH web 插件：从侧边栏选择技能并注入到当前会话。
+- [zhengjy01/dsh-skill-studio](https://github.com/zhengjy01/dsh-skill-studio) —— DSH skill 可视化与管理插件：在设置面板列出全部 skill（含来源、嵌套标记与模型/用户调用状态），查看并编辑 SKILL.md 正文，一键启用/禁用模型与用户调用；同时提供 skillmgr_list/get/save/policy 工具。
+- [MiaoQichuan/new-litigation-visualization](https://github.com/MiaoQichuan/new-litigation-visualization) —— 把法律画出来 · Make the Law Visible —— 给法律人的诉讼可视化工具集：把凌乱的诉讼图重画成能进材料的图，或直接读案件材料画准一张时间轴。Claude Skill / DeepSeek Harness 通用。
+- [xiaxi626/dsh-skills-nexus](https://github.com/xiaxi626/dsh-skills-nexus) —— 通用 DSH skill 枢纽。安装一次，即可把任意含 SKILL.md 的 GitHub 仓库注册为 DSH skill——一条命令添加一个。skill 仓库无需 Cordis 插件代码或 package.json。
+- [maple110011/dsh-obsidian-math](https://github.com/maple110011/dsh-obsidian-math) —— 面向数学笔记的 DeepSeek Harness 助手，需在 Obsidian 右侧栏。可直接读写数学笔记，维护分层长期记忆（画像、主题、类型化记录、原始证据），按 Rethlas 风格证明工作流工作，内置个人定理索引与题型模板库，并能把关键想法捕获到备忘录、主动提醒打磨。
+- [Mikuzjc/dsh-office-for-mso](https://github.com/Mikuzjc/dsh-office-for-mso) —— DeepSeek Harness (DSH) 的 Office 技能：通过 Office 加载项操控已打开的 Word/Excel/PPT（33 项操作，AI 编排，接近 Copilot 的工作流）。
+- [maxmilian/dsh-forge](https://github.com/maxmilian/dsh-forge) — 面向自托管 Gitea / Forgejo 实例的 DeepSeek Harness 工具集。
+- [maxmilian/dsh-sonarqube](https://github.com/maxmilian/dsh-sonarqube) — 面向 DeepSeek Harness 的只读 SonarQube Community Build 工具集。
+- [SLin-code/dsh-skill-manager](https://github.com/SLin-code/dsh-skill-manager) —— 面向 DeepSeek Harness Web 的极简、安全优先的本地 Skill 管理器。
+- [xiong18166089606-design/dsh-trade-assistant](https://github.com/xiong18166089606-design/dsh-trade-assistant) —— 外贸询盘回复与多语言产品文案工具（DeepSeek Harness 插件）— 询盘解析、回复结构、本地化文案，零模型依赖。
+- [Azzygoatcoder/agent-useful-skills](https://github.com/Azzygoatcoder/agent-useful-skills) —— 模块化 AI 科研/工程技能 monorepo（DeepSeek Harness / Claude Code 通用）— plugins/ + skills/ + bin 脚本 + LaTeX 模板，验证环驱动。
+- [988hj7tczd-oss/dsh-math-olympiad](https://github.com/988hj7tczd-oss/dsh-math-olympiad) —— DSH 技能包：用纯推理解答竞赛数学题（IMO/Putnam/USAMO/AIME），在全新子代理中做对抗式验证，并给出校准后的置信度。
+- [988hj7tczd-oss/dsh-skill-creator](https://github.com/988hj7tczd-oss/dsh-skill-creator) —— 一站式 DSH 技能（SKILL.md）生成器：在 DeepSeek Harness 会话内完成意图捕获、起草、校验、打包与分发。
+- [qkycir-123/dsh-run2skill](https://github.com/qkycir-123/dsh-run2skill) —— 面向 DeepSeek Harness 的 DSH 原生、本地优先 Run-to-Skill 插件。
+- [tydm2/code-forge-skill](https://github.com/tydm2/code-forge-skill) —— 编码多智能体工作流接线技能（1 个大脑 + 4 个专精：架构/编码/自检/审查），可与 workflow-builder 工作流技能联合使用。
+- [fufengyuan/dsh-stool-plugin](https://github.com/fufengyuan/dsh-stool-plugin) —— 标注为 deepseek-harness / dsh-plugin 的 DeepSeek Harness 插件（上游未提供进一步描述）。
+- [shine-233/dsh-waimao](https://github.com/shine-233/dsh-waimao) —— 面向 DeepSeek Harness (dsh) 的外贸工具包：Google 三层获客搜索（WhatsApp/LinkedIn 买家线索）+ WhatsApp 客服复核工作台（Evolution API + AI 草稿 + 人工复核）。万物皆插件。
+- [Youngxj/dsh-ProjectModel](https://github.com/Youngxj/dsh-ProjectModel) —— DeepSeek Harness 项目组插件。
+- [inoricon1/dsh-frontier-math](https://github.com/inoricon1/dsh-frontier-math) —— 面向 DeepSeek Harness 的证据门控式前沿数学研究工作流。
+- [dwkejiPeng/dsh-skill-badge-contrast](https://github.com/dwkejiPeng/dsh-skill-badge-contrast) —— 面向 DeepSeek Harness 的高对比度技能徽标插件。
+- [luxueliu/luxueliu-dsh-story](https://github.com/luxueliu/luxueliu-dsh-story) —— DSH 小说写作技能：Continue 风格的设定投放、情节交接、干净转录、人物/世界卡。
+- [VINK77aaaa/dsh-skills](https://github.com/VINK77aaaa/dsh-skills) —— DeepSeek Harness (DSH) 个人技能包：23 个 agent 技能收藏（调研/调试/TDD/插件安装/出行规划等），含 Token 成本说明。
+- [weshopai/weshop-skill-package](https://github.com/weshopai/weshop-skill-package) —— 面向 Codex、Claude Code、Cursor、Deepseek harness 以及任何兼容 Agent Skills 的运行时的创意 AI 技能包。
+
+- [dshworks/howto-dsh](https://github.com/dshworks/howto-dsh) —— DeepSeek Harness (dsh) 的经验证实地笔记：陷阱、skill、hook、profile。每条结论均标注对应的 dsh 版本，并附源码路径供复核。与 DeepSeek 官方无关联。
+- [Nay-1/dsh-skill-manage](https://github.com/Nay-1/dsh-skill-manage) —— DeepSeek Harness 技能管理设置页插件：图形化管理用户级/项目级技能的安装、卸载与调用启停。
+- [xiehuan123/dsh-deepread](https://github.com/xiehuan123/dsh-deepread) —— DeepRead 精读助手 bundle（tool + skill）：五种阅读模式（速读 / 精读 / 四级置信度知识图谱 / 费曼 / 全书）支持微信公众号链接、PDF（纯 JS 抽取器）或粘贴文本；批量对比、预算预检、后台任务进度透明；导出 MD / FreeMind / HTML。
+- [fishzjp/qa-skills](https://github.com/fishzjp/qa-skills) —— 让 AI 像资深测试工程师一样工作：全生命周期 QA Agent Skills 框架——方法论 + 10 Skills + 可复现 Benchmark（Claude Code 等 Agent 可用）。
+- [nullptr-DZF/dsh-academic-research-skills](https://github.com/nullptr-DZF/dsh-academic-research-skills) —— 面向 DeepSeek Harness 的学术研究技能包（deepseek-harness-plugin、dsh-plugin）。
+- [suyukun/dsh-tech-selection](https://github.com/suyukun/dsh-tech-selection) —— 模型无关的技术选型调研协议：量化需求、T1-T6 来源分级、质量门槛、可溯源的结论，任何 AI agent（DSH/Claude/Cursor/Codex）都可遵循。
+- [Kenerlee/dsh-moments-aieo](https://github.com/Kenerlee/dsh-moments-aieo) —— 将 AIEO（GEO/AEO）交付法打包为 DeepSeek Harness 套件：五个共享问题库上的 moments-aieo-* 系列技能。
+- [kingselyjoe/xhs-chaijie-dsh](https://github.com/kingselyjoe/xhs-chaijie-dsh) —— DSH 原生小红书账号与竟品深度拆解 Skill：真实封面审计、爆款资产复用与可视化 HTML 报告。
+- [Zn-Dk/dsh-plugin-creator](https://github.com/Zn-Dk/dsh-plugin-creator) —— Agent Skill：脚本化创建并迭代 DSH（DeepSeek Harness）Web 插件。
+- [ArkFishingLab/dsh-agent-skill-manager](https://github.com/ArkFishingLab/dsh-agent-skill-manager) —— 面向 DeepSeek Harness (dsh) 的 Agent 技能管理插件：安装、浏览与管理 dsh 技能。
+- [JasonFreeLab/dsh-superpowers](https://github.com/JasonFreeLab/dsh-superpowers) —— obra/superpowers 的 DSH（DeepSeek Harness）移植版——面向多 agent 软件开发的 14 个原生技能：头脑风暴、计划、TDD、系统化调试与代码审查。
+- [ziduup/dsh-programming-mode](https://github.com/ziduup/dsh-programming-mode) —— DeepSeek Harness 编程模式组合包：标准模式之上强制执行 Superpowers 工程纪律（TDD、系统化调试、先计划后编码、完成前验证、代码审查），内置全套 superpowers 技能，`dsh plugin add` 一键安装。
+- [Olina1Ye/internal-skill-workshop-plugin](https://github.com/Olina1Ye/internal-skill-workshop-plugin) —— 只读的 DeepSeek Harness Web 插件，用于浏览已配置的 Skill Base 技能目录。
+- [PolinniZhong/dsh-skill-trace](https://github.com/PolinniZhong/dsh-skill-trace) —— DeepSeek Harness Skill 追踪：看清 Agent 实际加载的 Skill，把运行过程变成可复看、可学习的本地收据。
+- [xby-skill/xby-12306-ticket-purchase-search](https://github.com/xby-skill/xby-12306-ticket-purchase-search) —— DSH 插件：12306 火车票查询与购票检索技能。
+- [xby-skill/xby-advertising-analysis](https://github.com/xby-skill/xby-advertising-analysis) —— DSH 插件：广告数据分析技能。
+- [xby-skill/xby-ai-persona](https://github.com/xby-skill/xby-ai-persona) —— DSH 插件：AI 人设/角色配置技能。
+- [xby-skill/xby-airbnb-search](https://github.com/xby-skill/xby-airbnb-search) —— DSH 插件：Airbnb 房源检索技能。
+- [xby-skill/xby-akshare](https://github.com/xby-skill/xby-akshare) —— DSH 插件：封装 AKShare 金融数据库的技能。
+- [xby-skill/xby-akshare-one](https://github.com/xby-skill/xby-akshare-one) —— DSH 插件：封装 AKShare-One 金融数据库的技能。
+- [xby-skill/xby-ancient-poetry-kg](https://github.com/xby-skill/xby-ancient-poetry-kg) —— DSH 插件：古诗词知识图谱查询技能。
+- [xby-skill/xby-animal-recognition](https://github.com/xby-skill/xby-animal-recognition) —— DSH 插件：动物图像识别技能。
+- [xby-skill/xby-anndata](https://github.com/xby-skill/xby-anndata) —— DSH 插件：AnnData（单细胞数据）对象处理技能。
+- [xby-skill/xby-article](https://github.com/xby-skill/xby-article) —— DSH 插件：文章生成/处理技能。
+- [xby-skill/xby-arxiv-paper-search](https://github.com/xby-skill/xby-arxiv-paper-search) —— DSH 插件：arXiv 论文检索技能。
+- [xby-skill/xby-asr-1](https://github.com/xby-skill/xby-asr-1) —— DSH 插件：语音识别（ASR）后端技能。
+- [xby-skill/xby-asr-5](https://github.com/xby-skill/xby-asr-5) —— DSH 插件：另一款语音识别（ASR）后端技能。
+- [xby-skill/xby-asr-f](https://github.com/xby-skill/xby-asr-f) —— DSH 插件：语音识别（ASR）后端技能。
+- [xby-skill/xby-asr-zh](https://github.com/xby-skill/xby-asr-zh) —— DSH 插件：中文语音识别（ASR）后端技能。
+- [xby-skill/xby-atlas-docs](https://github.com/xby-skill/xby-atlas-docs) —— DSH 插件：Atlas 文档查询技能。
+- [Vladimir-Human/humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru) —— 面向 AI agent 的技能：识别并清除俄语文本中的机器生成痕迹，不触碰真实内容、不臆造事实。56 个模式、40 个 regex 标记（证据登记 38/40），提供清除前后可检测性差值轴与误报控制，支持 C2PA/EXIF/XMP 标记清除，附 PyPI 包与在线演示。提供可安装的 DSH 插件包（`dsh plugin --profile web add`）。
+- [Ansonfishing/dsh-ca-ref](https://github.com/Ansonfishing/dsh-ca-ref) —— 面向 DSH 的 Clean Architecture 参考库：8 个固定参考仓库，配 FTS5 搜索、断言规则与用于架构审查的评审台账。
+- [hellogit2021/avoid-ai-writing-cn](https://github.com/hellogit2021/avoid-ai-writing-cn) —— 知乎“去AI味写作技巧”社区免费提供：中文写作去 AI 味插件（AI-isms / AI writing / humanize）。说“去掉AI味”即重写，说“写的不错”自动学习新 AI 词。安装：`dsh plugin --profile web add github:hellogit2021/avoid-ai-writing-cn`。
+- [luyu020816-droid/skill-dag](https://github.com/luyu020816-droid/skill-dag) —— 基于 DAG 的 DSH 技能，用于结构化和规划多步骤 agent 任务。
+- [wenyixiaoqingnian/screenshot-review](https://github.com/wenyixiaoqingnian/screenshot-review) —— dsh skill：截图审阅——模型自己截图、自己看图、自己改代码，迭代优化前端效果。
+- [weibaohui/skills-management](https://github.com/weibaohui/skills-management) — DeepSeek Harness 插件：技能市场——安装/删除/详情 API + 管理界面。
+- [bychv/dsh-stcardwriter](https://github.com/bychv/dsh-stcardwriter) — 面向 DeepSeek Harness 的 SillyTavern 角色卡、世界书与预设创作插件，集成 Preset Plus。
+- [kuailexiaozixin/fasthtml-desktop](https://github.com/kuailexiaozixin/fasthtml-desktop) — FastHTML + pywebview 桌面应用全生命周期技能（本地 HTTP + WebView2 + PyInstaller），同时已打包为可直接安装的 DeepSeek Harness 插件（dsh-fasthtml-desktop），含 20+ 参考实现。
+- [runfali/dsh-skill-curator](https://github.com/runfali/dsh-skill-curator) — 为 dsh 打造的自动技能策展插件：每 N 轮真实对话，后台起一个评审子代理阅读会话摘要，主动把值得沉淀的经验提炼为 `~/.dsh/skills/<name>/SKILL.md` - 把 Hermes 的「后台评审自我改进」闭环移植到 DSH，零侵入 bundle 插件，不改 dsh 源码。
+- [xingtu1996/xingtu-ai-engineering](https://github.com/xingtu1996/xingtu-ai-engineering) — 一线 AI 工程化方法论旗航仓：理念/方法/五大工程/治理/会话/样板（73 资产），DSH 兼容。
+- [xingtu1996/xingtu-harness](https://github.com/xingtu1996/xingtu-harness) — 一线 AI 工程化脚掉架：一键拉全 skills/hooks/rules/specs/MCP/CLI 完整 agent 资产堆叠，DSH 兼容。
+- [xingtu1996/xingtu-hooks](https://github.com/xingtu1996/xingtu-hooks) — 生产级 AI Agent 钩子集合（安全拦截/会话提醒/交付检视），Claude Code 与 DeepSeek Harness 兼容。
+- [xingtu1996/xingtu-mcps](https://github.com/xingtu1996/xingtu-mcps) — 生产级 MCP 服务集合，供 AI Agent 工具调用（DSH 兼容）。
+- [xingtu1996/xingtu-rules](https://github.com/xingtu1996/xingtu-rules) — AI 协作规则工程化：scoped/on-demand 分层规则库（DSH 兼容）。
+- [xingtu1996/xingtu-sdd](https://github.com/xingtu1996/xingtu-sdd) — 规格驱动开发（SDD）方法论：no specs, no code（DSH 兼容）。
+- [xingtu1996/xingtu-skills](https://github.com/xingtu1996/xingtu-skills) — AI Agent 技能聚合仓：26 个生产级 SKILL.md（跨工具 + DSH 兼容）。
+- [xingtu1996/xingtu-tools](https://github.com/xingtu1996/xingtu-tools) — 从真实生产 harness 蒸馏的工程脚本工具集。
+- [Qian-Ning/prompt-skill-armory](https://github.com/Qian-Ning/prompt-skill-armory) — 为 DeepSeek Harness 管理提词、技能、MCP 工具与壁纸。
+- [QianLuo-Ly/dsh-weather](https://github.com/QianLuo-Ly/dsh-weather) — dsh 的天气插件（没有什么高大上的东西，生活不易，出门记得看天气~）。
+- [yangbobo2021/relay-dsh-plugin-monitor-author](https://github.com/yangbobo2021/relay-dsh-plugin-monitor-author) — 用于发现并安全编写 Relay Monitor Bundle 的 DSH Skill。
+- [yangbobo2021/relay-dsh-plugin-monitor-process](https://github.com/yangbobo2021/relay-dsh-plugin-monitor-process) — 在 DeepSeek Harness 上为 Relay 提供的身份安全进程监控能力。
+- [yangbobo2021/relay-dsh-plugin-monitor-time](https://github.com/yangbobo2021/relay-dsh-plugin-monitor-time) — 在 DeepSeek Harness 上为 Relay 提供的时间期限 Monitor Bundle 扩展。
+- [siweimofang/dsh-plugin-zhishe-baojia-shenhe](https://github.com/siweimofang/dsh-plugin-zhishe-baojia-shenhe) —— 知设装修报价审核 DSH 插件 - 支持视觉 OCR 截图输入。
+- [siweimofang/zhishe-a2a](https://github.com/siweimofang/zhishe-a2a) —— 知设AI装修顾问 - 主仓库（知识库+DSH插件+GEO）。
+- [ZF3373/dsh-algo-trainer](https://github.com/ZF3373/dsh-algo-trainer) —— 面向 DeepSeek Harness 的 ICPC 算题往目训练插件 —— 同步、分析、计划、复盘、模板。
+- [loyalchiiina/dsh-skill-browser](https://github.com/loyalchiiina/dsh-skill-browser) —— DSH 技能浏览器：悬浮球面板 + 分类 + 中文简介 + 技能失效台账自动登记。
+- [qing-1-1/dsh-len-assistant](https://github.com/qing-1-1/dsh-len-assistant) — 面向 DeepSeek Harness 的工具集。把服务体系里的专业判断能力——硬件诊断、备件、保修、服务网点——带入 agent。
+- [njuptlzf/dsh-ponytail](https://github.com/njuptlzf/dsh-ponytail) —— DeepSeek Harness (DSH) 插件：常驻注入 Ponytail 懒高级工程师规范，5 个同伴技能落盘为可调用的 skill。安装：`dsh plugin add github:njuptlzf/dsh-ponytail`。
+- [VanadisGithub/dsh-skill-evolution](https://github.com/VanadisGithub/dsh-skill-evolution) —— 面向 DeepSeek Harness (DSH) 的 Hermes 式技能自我进化插件：从成功的对话回合中提练可复用的 agent 技能（信号触发的 LLM 审阅），持续改进，并在 Settings 面板中统一管理。
+- [Fabian-698/dsh-upgrade-fix-012](https://github.com/Fabian-698/dsh-upgrade-fix-012) —— 诊断并修复 DeepSeek Harness 0.1.2-rc.x 升级问题的 Agent Skill：覆盖 UNKNOWN_MODEL、Session.events 移除和恢复会话时预设缺失，提供一次扫描与双重验证门。
+- [oxbshw/watch-skill](https://github.com/oxbshw/watch-skill) —— 提供带时间戳证据的视频、音频与屏幕理解能力；DeepWatch 将这些证据与独立验证带入基于官方 DeepSeek Harness 的工作区，支持 MCP、CLI、REST 与 Web。
+- [repo-cover](https://github.com/sjh9714/repo-cover) —— GitHub 社交预览卡片设计技能：生成自包含的 1280×640 HTML 卡片，提供四种编辑风格、中文等 CJK 字体排版与对比度、溢出、换行检查。
+- [siweimofang/dsh-plugin-zhishe-bikeng-qa](https://github.com/siweimofang/dsh-plugin-zhishe-bikeng-qa) — 需手工注册的 DSH 装修问答与验收清单工具包，基于用户提供的 JSON 知识文件做关键词检索，并以规则生成风险标签。
+- [PerryLink/dsh-plugin-upgrade-015](https://github.com/PerryLink/dsh-plugin-upgrade-015) —— 合并后的锁版本 DeepSeek Harness 插件升级技能（0.1.3-alpha.1 → 0.1.5-rc.1 两条封闭迁移腿）：带证据的版本卡 + 零依赖 20 接缝扫描器，以 bundle skill 与 npx CLI 形式提供。
+- [SCP-CN-1059/dsh-zhouli](https://github.com/SCP-CN-1059/dsh-zhouli) — 《周礼》插件：给 DeepSeek Harness 提供带稳定坐标（篇序.职官序）的全文检索工具，含职官员额／职掌索引与 Kanripo 两本互校勘记，并附一套依六官法度行事的 agent 预设。引文可核，不凭记忆。
+- [ybl2020/dsh-upgrade](https://github.com/ybl2020/dsh-upgrade) — DeepSeek Harness (dsh) 升级流程技能：升级前评估 → 用户审核放行 → 升级 → 升级后验证。含强制备份、回滚手册、第三方插件与技能影响评估。A reviewable, rollback-safe dsh upgrade skill.
+- [SH-9999/what-was-that](https://github.com/SH-9999/what-was-that) — 小白+AI开发，for小白的dsh小插件，解释AI吐出的“黑话”。
+- [zhengjy01/dsh-skill-recommender](https://github.com/zhengjy01/dsh-skill-recommender) —— 会话画像驱动的开源 skill 推荐器：扫描本地 DSH/Codex/Claude 会话建立加权画像（主题/工具/任务/项目），按可调匹配指数推荐开源 skill。
+- [niobium617/prompt-reverse-engineer-skill](https://github.com/niobium617/prompt-reverse-engineer-skill) — 多模态 Prompt 逆向工程 Skill：把文本 / 图片 / 视频 / 剧本逆向拆解为可复用 Prompt，适配 Midjourney / Stable Diffusion / GPT-4·Claude / DeepSeek / Sora 五种模型格式，支持 Claude Code / Cursor / Codex / DeepSeek Harness / 豆包五大平台，附百分制质量评分。
+- [TheHeartFickle/dsh-skill-creator](https://github.com/TheHeartFickle/dsh-skill-creator) —— DSH Skill Creator：创建、评测、迭代改进 DSH skill 的 skill 与零依赖 CLI 工具。
+- [weikangzeng07-ops/dsh-hmos-skills](https://github.com/weikangzeng07-ops/dsh-hmos-skills) —— HarmonyOS（鸿蒙）开发技能包：39 个官方 hmos-* 技能包移植到 DSH 技能注册表，覆盖 ArkTS/ArkUI、多设备适配、Kit 集成与 DFX 崩溃/泄漏分析。
+- [Paloma966/dsh-paper](https://github.com/Paloma966/dsh-paper) — DSH 单插件实现本科毕业设计论文全流程（选题→开题→文献→设计→实现→测试→论文→合规→答辩），含意图规格、台账、决定日志与 Office 材料摄取。
+- [gulagala001/opencu](https://github.com/gulagala001/opencu) —— DSH 的 Computer Use 能力：浏览器、桌面应用、实时预览与标注，已集成进 Oh My DSH。
+- [maci0/dsh-ponytail](https://github.com/maci0/dsh-ponytail) —— DeepSeek Harness 版 Ponytail（懒惰资深开发模式）：六个技能、常驻的反过度设计规则集，以及一张插件配置卡片。
+- [noteflowai/dsh-skills-anywhere](https://github.com/noteflowai/dsh-skills-anywhere) —— 技能随处可用：Agent Skill 装一次即可在所有 agent 里使用——DeepSeek Harness（dsh）的实时技能提供器，同时提供 MCP server 与 Claude Code 插件，覆盖 Claude Code、Cursor、Codex；可读取 60+ 个 agent 的技能目录、Claude Code 市场与任意 GitHub 技能仓库，零拷贝、零软链。
+- [satan9394/dsh-personal-dev-workflow](https://github.com/satan9394/dsh-personal-dev-workflow) —— 面向编码 Agent 的轻量双语（中/英）个人开发工作流 Skill：一指挥 + 隔离 worker + 文件式记忆 + 验证回路，六步任务卡循环。安装：`npx skills add satan9394/dsh-personal-dev-workflow`。
+- [9Ashwin/stream-it](https://github.com/9Ashwin/stream-it) —— 面向编码 agent 的「从 PRD 到交付」开发工作流技能集。
+- [riffkit/dsh-plugin](https://github.com/riffkit/dsh-plugin) —— 把 Riffkit agent 技能打包成可安装的 DSH bundle：把一条爆款短视频的公式（钩子、节奏、情绪点）复刻成你自己的产品视频。
+- [my-dsh-plugin/dsh-skill-manager](https://github.com/my-dsh-plugin/dsh-skill-manager) —— DeepSeek Harness 技能安装管理器：从 GitHub 安装/更新/卸载 Skills，分组展示已加载技能，可选兼容 Claude Code 的 .claude/skills。
+- [ChenneyZhuang/agent-skills-cn](https://github.com/ChenneyZhuang/agent-skills-cn) —— 中英双语 Agent Skill 合集（开放 SKILL.md）：邮件送达率审计、竞品调研、简历中译英本地化、交付检查清单。
+- [HOWILLMAKEIT/skills](https://github.com/HOWILLMAKEIT/skills) —— 个人维护的 Agent Skill 合集（better-notes / video-summary / undress / learn-by-running-code）：以 SKILL.md 入口的技能包，每个技能都有明确的使用边界与可验证的完成标准。
+- [tianwena/ai-eng-system](https://github.com/tianwena/ai-eng-system) —— AI 工程能力体系：由 SKILL.md 组成的行为规范集（技能库 + 闸门 + 判据），让一个人 + AI agent 团队从想法走到商业落地。
+- [chenqg618/compliance-skills](https://github.com/chenqg618/compliance-skills) —— 合同、票据、招投标与广告文案的机械核对型 AI 技能：每条结论都是可复算证据，完全离线，不调用模型、不联网。
+- [Cristallin2006/ghidra-skill-for-dsh](https://github.com/Cristallin2006/ghidra-skill-for-dsh) — 适用于 DSH 的 CTF 逆向 skill（基于 Ghidra / pyghidra）。
+- [winsonpong98-cloud/dsh-distillation-director](https://github.com/winsonpong98-cloud/dsh-distillation-director) — DSH 蒸馏主管：把一本书蒸馏成可执行 Agent 技能的判态制元技能（三闸判态·零🔴门禁）｜V4.9.3 发行自足：§21 强制门禁 gate_start/gate_stage/gate_checklist 与整套门禁套件（27 件）随包发行，发版闸 A/B/C/D/D-配套/E/F 六判据。
+
+- [FiretrUCK666/project-forge](https://github.com/FiretrUCK666/project-forge) —— 把一个项目目录锻造成规范项目：版本管理、远端仓库、文档套装、发布通道一次配到位（通用 skill，覆盖任意技术栈）。
+- [avdergh/poe2-exile-architect](https://github.com/avdergh/poe2-exile-architect) —— 给 AI agent 用的《流放之路 2》构筑研究 / 创作 / 学习套件，接游戏数据与 Headless Path of Building，附带 Codex / Claude Code / Cursor / Copilot / DSH 多端打包。
+- [davidekingsss/dsh-screen-eye](https://github.com/davidekingsss/dsh-screen-eye) —— macOS 上的 DSH 自主屏幕视觉：agent 一次调用即截屏并直接拿到图像本身。
+- [jimmynorman/office-suite-dsh](https://github.com/jimmynorman/office-suite-dsh) —— DSH 的 Office 文件插件：PDF、Word、Excel、PowerPoint，16 个开箱即用的工具。
+- [Paloma966/dsh-thesis](https://github.com/Paloma966/dsh-thesis) —— 毕业论文全流程 DSH 插件。
+- [Saunato/dsh-mac-cua](https://github.com/Saunato/dsh-mac-cua) —— macOS 上的 DSH Computer Use：通过 Accessibility API 控制桌面应用，由常驻 JavaScript REPL 驱动。
+- [wangzhanchao883/dsh-word-vault](https://github.com/wangzhanchao883/dsh-word-vault) —— DSH 多用户英语生词库：复制后在鼠标处弹窗点选入库 / LLM 翻译 / SQLite 计次 / 可打印记忆卡片与考试闭环。
+- [smilewhenever777/dsh-scholar](https://github.com/smilewhenever777/dsh-scholar) —— DSH 自研插件集：学者工作台（文献库 / 精读 / 知识图谱 / Idea 卡片）+ 服务器看板（GPU 监控）+ 研究主线图（DAG / 实验台账）。
+- [sueccku/dsh-plugin-wps-office-next](https://github.com/sueccku/dsh-plugin-wps-office-next) —— 在 DeepSeek Harness（DSH）里用中文对话操作 WPS 表格 / 文字 / 演示：读写数据、排版、公式图表、批量转 PDF。自带 MCP server 与常驻 COM 宿主，免装加载项、免配环境变量。
+- [fore-vip/skills](https://github.com/fore-vip/skills) —— AI / Agent 自动化方向的 Agent Skills 合集，含 DeepSeek Harness（dsh）技能。
+- [KSF1216/chinese-script-policy](https://github.com/KSF1216/chinese-script-policy) —— 与 harness 无关的繁体中文强制与离线转换工具（skill / DSH bundle / CLI）：检查简体专用字、繁体专用字、粤语口语词、日文专用汉字与词汇四个维度，再做繁↔简、粤语→书面语、日文→中文三步转换；可选写入钩子、单文件离线 HTML，不依赖 OpenCC 或任何运行时。
+- [ryukirin/dsh-momo-learning](https://github.com/ryukirin/dsh-momo-learning) —— 墨墨背单词的 DeepSeek Harness 插件：本地学习镜像 MCP 工具 + 每日出题 Skill。
+- [youdotcom-oss/agent-skills](https://github.com/youdotcom-oss/agent-skills) —— You.com 的联网搜索、正文提取、调研、金融与集成发现 skill / 插件，打包适配多个 agent 平台，含 DeepSeek Harness 插件（`@youdotcom-oss/dsh-plugin`）。
+- [xia-sc/dsh-cc-studio](https://github.com/xia-sc/dsh-cc-studio) — dsh-cc-studio · CCv3 角色卡工坊：从一句话点子到可导入 SillyTavern / Risu 的 chara_card_v3，专治「只有点子、世界观薄弱」。
+- [lau4tin1/dsh-skill-router](https://github.com/lau4tin1/dsh-skill-router) —— DeepSeek Harness 的自动 Skill 路由插件。
+- [lifecoder1988/dsh-skill-manager](https://github.com/lifecoder1988/dsh-skill-manager) —— DeepSeek Harness 的 Skill 管理：在项目与用户目录中浏览 / 编写 / 启停 / 删除 skill，设置页和模型都能操作。
+- [fsrmqi/dsh-research-kit](https://github.com/fsrmqi/dsh-research-kit) —— 浏览器侧 DSH 插件：维护科研资源目录（317 条人工审核的工作流、86 个技能条目、122 个科学数据源），把工作流与用户参数组装成可编辑的 Prompt，实际发送与执行仍交给当前 DSH 会话。
+- [NEVSTOP-LAB/dsh-import-vscode-ai-files](https://github.com/NEVSTOP-LAB/dsh-import-vscode-ai-files) —— 把 VSCode/Copilot 的 AI 配置（.github/copilot-instructions.md、.github/instructions、.github/skills）加载进 DeepSeek Harness 会话。
+- [axelfreeman/backupper](https://github.com/axelfreeman/backupper) —— 用 Restic 从 Windows 电脑拉取远程 Linux 服务器的免费加密去重备份 —— 服务端零安装。以 AI agent skill 形式提供。
+- [Ivan369987/agent-html](https://github.com/Ivan369987/agent-html) —— 零依赖单文件 HTML 设计系统与 LLM agent skill，针对 Claude、Codex、Cursor 的离线使用做过优化。
+- [jonah791/dsh-semantic-docs](https://github.com/jonah791/dsh-semantic-docs) —— DSH 本地语义文档系统工具面：`semantic_list/get/check/register` 加 D1–D6 drift 判据（单一真源、文档随代码、未验证显式、留白诚实）。
+- [windy-snowy/dsh-lesson-prep](https://github.com/windy-snowy/dsh-lesson-prep) —— DSH 技能插件：把一个教学章节或一份 .pptx 变成可直接上课的备课包（课堂方案 / 按课时精简课件 / 原课件风格原理图 / 演示视频 / 讨论题与单选题 / 可运行演示代码 / 打包下载页），支持双子代理并行。
+- [KratosLee-6/dsh-plugin-spark](https://github.com/KratosLee-6/dsh-plugin-spark) —— 本地优先的 DeepSeek Harness Skill 插件：发现、组合技能并转化为可执行点子。
+- [VDERR/echocat-skill-panel](https://github.com/VDERR/echocat-skill-panel) —— DSH 技能调用审计 + 应用内 skill 管理器。
+- [SAXEM1997/specpowers](https://github.com/SAXEM1997/specpowers) —— SpecPowers——把 SDD + TDD 工程方法论做成 DSH 插件与 Claude Code 技能组：6 个技能把 OpenSpec 规格驱动开发与 Superpowers 的 TDD 纪律合成一条 Phase 0→4 工作流。
+- [SugarFatFree/dsh-agent-extension](https://github.com/SugarFatFree/dsh-agent-extension) —— 为 DSH 增加工作区命令、技能与按路径生效的规则。
+- [Zh0uHX/dsh-skills](https://github.com/Zh0uHX/dsh-skills) —— 在 DSH 设置页里搜索、安装和管理 Skills.sh 技能。
+- [Geighlord007/Agent-skills_QP](https://github.com/Geighlord007/Agent-skills_QP) —— 面向 DSH 的个人 agent skill 集合（文档翻译、检索研究、docx/xlsx 工具）：仓库根目录即 skills 根，clone 到技能目录即可被自动发现。
+- [Hanihahaha/dsh-skill-mcp-manager](https://github.com/Hanihahaha/dsh-skill-mcp-manager) —— DSH 插件：在会话中管理 Skills 与 MCP server，并在 DSH Web 设置中提供独立的 Skill & MCP 分区 —— 列出/查看/新建/更新/删除 SKILL.md 技能包，新增/更新/移除/重载 MCP server 条目，全部走插件自身的鉴权 fetch 通道，不写入对话。
+- [yixiuzhemu/Skills-Manager](https://github.com/yixiuzhemu/Skills-Manager) —— DeepSeek Harness 的双面 Skills 管理插件：宿主侧（Node）从多来源（DSH 全局、项目、按 agent 的 Codex/Claude/Copilot、自定义目录）扫描、导入与管理技能，含注册表、回收站、仓库浏览、公司技能源与更新/差异工具；客户端侧（浏览器）在 DSH 设置区渲染统一的 Skills 面板（技能 / 回收站 / 仓库 / 公司 / 更新 五个标签页）。
+- [Zeno-Zhu/chatgpt-web-skill](https://github.com/Zeno-Zhu/chatgpt-web-skill) —— 让 dsh / workbuddy / trae / codex 等 agent 用固定命令操控网页版 ChatGPT（CDP / Playwright 桥）：路由 Gate、幂等发送、latch 完成判定与多轮研讨协议。
+- [ai-tools-mtl/Aurify](https://github.com/ai-tools-mtl/Aurify) —— DSH 专利撰写把关人：先检索中国专利判断点子值不值得写（可反驳可批评），再走五方对齐访谈与八章交底书全流程——附图、仿真实验、七维审查、docx/PDF 导出。
+- [yogsoth-ai/de-anthropocentric-research-engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) — 面向自主 AI 研究的 900+ 纯 Markdown skill，按「Campaign → Strategy → Tactic → SOP」四层结构组织为 9 个可自由组合的包，支持带回溯的非线性编排与 6 项 MCP 集成；以插件形式（DARE）加载进 DSH。AI 才是研究者——方向由你定。
+- [SylphxAI/skills](https://github.com/SylphxAI/skills) — 可复用、组织中立的 Agent Skills，覆盖产品、工程、运营、设计与研究工作；可作为 DSH 插件安装。
+- [Lixiuxiu559/AgentForge](https://github.com/Lixiuxiu559/AgentForge) — 通用 Agent 工作流与工程技能集，同时作为 Claude Code 插件与 DeepSeek Harness 插件分发：实施编排 + 三轴 diff 评审 + 复杂度审计 + 突变测试，零外部依赖。
+- [published-porcupineprovision55/BrowserSkill](https://github.com/published-porcupineprovision55/BrowserSkill) — Browser-skill：让你已登录的 Chrome / Edge 成为 AI agent 的手脚，在不打断你使用的前提下自动完成任务——CLI + 浏览器扩展，任何能执行 shell 命令的 harness 都可接入。
+- [sixtysevenlf/dsh-skill-blender-modeling](https://github.com/sixtysevenlf/dsh-skill-blender-modeling) —— DSH skill · Blender 建模与装配流程：多 Agent 分工范式（冻结 spec / 写作用域 / 接口表）、参考图形体还原、六条必踩的坑、数值门装配审计；配套 dsh-blender-plugin。
+- [RevolutionLA/adversarial-review](https://github.com/RevolutionLA/adversarial-review) —— 三方对抗式代码评审 Agent Skill：蓝军（敌意审查）→ 第三方（独立复核）→ 中立裁定，每条结论带证据链。安装：`npx skills add RevolutionLA/adversarial-review`。
+- [9Ashwin/let-it-go](https://github.com/9Ashwin/let-it-go) —— 面向编程 agent 的“从 PRD 到交付”开发工作流技能集。
+- [mingdui/dsh-growth-workbench](https://github.com/mingdui/dsh-growth-workbench) —— 面向普通用户的个人成长工作台：画像 → 能力模型 → 90 天计划 → 今日执行 → 证据 → 考核复盘；页面与 Agent 读写同一份数据。
+- [NovaDev9-bot/cordis-plugin-novelist](https://github.com/NovaDev9-bot/cordis-plugin-novelist) —— 面向长篇小说的文件化书籍台账：15 个确定性 novel_* 工具、双席位编辑预设、零 LLM 仪表，以及一个 MCP server；同一份源码产出两种宿主形态——DSH 插件与 WorkBuddy 专家包。
+- [datit309/supergraph](https://github.com/datit309/supergraph) —— 面向 AI 编码 agent 的工程工作流系统：强制规划、TDD、验证、评审，以及智能代码库图谱分析。
+- [jackchen13755/dsh-jev-kit](https://github.com/jackchen13755/dsh-jev-kit) —— DeepSeek Harness 的 Jev 判断工具包：在一条加固、带预算、有账本记录的统一传输上提供 22 个具名类型化判断（隐私扫描、变更范围、记忆分诊、批量分诊）。仅作建议。
+
+- [qiuyiwu1989-star/dsh-k12-substrate](https://github.com/qiuyiwu1989-star/dsh-k12-substrate) —— 面向 DeepSeek Harness 的 K12 能力底座：来自中国教育部 2022 课程标准的 143 个可客观判定的能力锚点与 6,091 个清单条目，学习者画像仅存本地。
+
+- [morluto/rea](https://github.com/morluto/rea) —— 用 agent 逆向一切，从应用行为一直到原生二进制；随附一个路由 skill 与一个 MCP server。
+- [W-SING-HUNG/dsh-resume](https://github.com/W-SING-HUNG/dsh-resume) —— DeepSeek Harness 求职简历工坊：粘贴 JD，AI 按岗位重写简历，只基于真实内容，不编造。
+
+- [haiting202-web/jiufeng-invest](https://github.com/haiting202-web/jiufeng-invest) — 玖峰金融工作台（Jiufeng FinBox）：装进桌面端的金融工具集 —— 7 条工作流、101 个 skill、21 个零 key 的 A 股数据工具。
+- [Ln1m/dsh-tool-suite](https://github.com/Ln1m/dsh-tool-suite) — DSH 工具与宿主能力：移动端访问 / 文献检索 / 全机文件搜索 / 热记忆。
+
+- [mengruoa/dsh-rembg](https://github.com/mengruoa/dsh-rembg) — DSH 插件：自动安装 rembg，并向 LLM 暴露一个背景去除工具。
+- [Johnnylin2121/dsh-agent](https://github.com/Johnnylin2121/dsh-agent) —— DSH（DeepSeek Harness）个人技能库：21 个 skill + 插件配置/补丁备份 + push 防护（隐私扫描钩子）。
+
+- [zekcjshe/LearnForge-skill](https://github.com/zekcjshe/LearnForge-skill) —— 一个 AI Agent 技能，把 B 站长视频、公开课和录播重构为结构化 Obsidian 笔记。面向 408、大学专业课、算法与硬核技术学习，支持跨视频体系构建和长视频精读，自动提炼推导、比喻、易错点与自测题。内置防幻觉校验，兼容 Claude Code、Cursor 等，输出标准 Markdown，无需 Obsidian 也能用。
+- [lordqyxz/dsh-development](https://github.com/lordqyxz/dsh-development) —— 跨 Agent 通用的 DSH 插件开发 Skill（SKILL.md）：Cordis、bundle 安装、工具/UI 与排障。
+- [SihanLv/dsh-literature](https://github.com/SihanLv/dsh-literature) —— DeepSeek Harness 的文献研究能力：dblp + arXiv 检索、权威 BibTeX 与全文下载。
+- [Typhoon-line/film-scan_epson](https://github.com/Typhoon-line/film-scan_epson) —— 爱普生胶片扫描 skill 集合：片夹垫高 / 对焦调校流程沉淀为可移植的 SKILL.md skill（DeepSeek 及其他 agent 均可使用）。
+- [YottaMeta/yotta-skills-plugin](https://github.com/YottaMeta/yotta-skills-plugin) —— 元阁（YuanGe）——YottaMeta skill 家族的编排与路由，打包为 Agent Plugin 与 DeepSeek Harness bundle，内置 MCP server。
+- [LinuxSuRen/my-dsh-skills](https://github.com/LinuxSuRen/my-dsh-skills) — 面向 DeepSeek Harness(DSH) 与兼容 agents 约定的 AI 编码助手个人技能库：研发方法论、Git 纪律、开源贡献规范、技能库保鲜。
+- [121212165/dsh-plugin-prompt-vault](https://github.com/121212165/dsh-plugin-prompt-vault) —— DSH 插件：harness 内的个人提示词库——导入带标签的模板、浏览，并一键送入当前会话（/pv）。
+- [PolinniZhong/dsh-skill-intelligence](https://github.com/PolinniZhong/dsh-skill-intelligence) —— DSH Skill 智能实验室：探索、理解并演化 Agent Skill。
+
+- [xiex16070-jpg/dsh-learn](https://github.com/xiex16070-jpg/dsh-learn) —— DeepSeek Harness 的持久学习：把会话中的纠正、失败与修复变成普通的 DSH Skill。零额外模型调用。
+
+- [7dgroup-ai/dsh-skill-7d-code-reviewer](https://github.com/7dgroup-ai/dsh-skill-7d-code-reviewer) —— 7DGroup 团队出品的专业 DSH 代码审查技能插件（TypeScript + Cordis），以 bundle 形式安装，通过 ctx.skills 注册 7d-code-reviewer 技能：五步审查流程、严重/中等/轻微三级问题分级、四维度评分、文本摘要与 HTML 报告双输出。零核心改动——安装即启用，移除 bundle 行即卸载。
+- [vlln/dsh-skills](https://github.com/vlln/dsh-skills) —— DeepSeek Harness（dsh）开发与维护 skill：写插件（形态 / 契约 / 设置页 / 发布）与修复打不开的会话历史。
+- [971184676/dsh-skill-manager](https://github.com/971184676/dsh-skill-manager) — DSH 技能库管理器：全机器扫描 Claude/Codex/Gemini/AGENTS 技能，去重、分类、安装、删除，解决「看不到 / 调不了技能」。
+- [Wisdoverse/dsh-skills-manager-plugin](https://github.com/Wisdoverse/dsh-skills-manager-plugin) —— DeepSeek Harness 的 skill 管理器：通过触发钩子主动激活 skill、从 GitHub 源同步，并提供 Settings 管理界面。
+
+- [3acloud/openair](https://github.com/3acloud/openair) —— 把 Skill 做成应用，让 AI 能力更容易使用和管理（本地 AirCode + AirThink 服务，由本机 Codex 驱动）。
+- [Aenotr/local-imagegen-skill](https://github.com/Aenotr/local-imagegen-skill) —— DSH Skill：用本机 GPU 上的 ComfyUI + Z-Image Turbo 离线生图（零 API 费用），含显卡能力自检、文生图与局部重绘 CLI。
+
+- [wanrenhuifu/NovelNovel](https://github.com/wanrenhuifu/NovelNovel) — DeepSeek Harness 插件：让 agent 用 novel_* 工具写小说（章节 / SillyTavern 角色卡 / 世界观词条 / 写作预设 / 上下文组装 / 导出），数据落工作区文件。
+
+- [ZiYuan258/dsh-skill-router](https://github.com/ZiYuan258/dsh-skill-router) —— 由 Agent 驱动的技能发现与按需加载：skill_search / skill_load / skill_ref 让大型技能库不进常驻目录。不是自动注入型路由器——由 Agent 决定加载什么。
+
+- [hunterxiong2026/fm1-sloop-editor-2026](https://github.com/hunterxiong2026/fm1-sloop-editor-2026) —— 通过 SysEx 控制 M-VAVE FM-1 SLOOP 2.3 groovebox —— DeepSeek Harness Skill。
+- [akshayDev17/ai-explainer-video](https://github.com/akshayDev17/ai-explainer-video) —— 把一个目录的课程笔记变成带旁白、带动画的讲解视频系列——适用于 Claude Code、Codex、DeepSeek Harness 与 Antigravity 的 Agent Skill。
+- [Kerberos255/dsh-skill-workshop](https://github.com/Kerberos255/dsh-skill-workshop) —— 从日常工作自动提炼、发布和更新 skill，按使用情况整理受管 skill；也支持手工编辑与导入。
+- [lincoo2019/dsh-trae-vault](https://github.com/lincoo2019/dsh-trae-vault) —— DeepSeek Harness 插件包：Trae SKILL.md skill provider、项目本地会话库、把归档发布为可恢复的 DSH 会话，以及导入共享的 Trae 会话。
+- [ShawnRen57/omni-learning-assistant](https://github.com/ShawnRen57/omni-learning-assistant) —— Omni Learning Assistant（原 LearnPath）：便携式 Agent Skill，提供个性化、有来源依据的学习计划与每日 PDF 学习材料。
+
+- [anneqaq/dsh-embedded-kit](https://github.com/anneqaq/dsh-embedded-kit) — 芯片与工具链中立的嵌入式固件工具包（DSH 插件，32 工具 + 11 技能）：体积/构建/总线协议/时序/功耗/异常分诊。公式均标出处，严格区分设计值与实测值，缺数据标 pending 而不编造。
+- [ChenYiming-aaa/dsh-ui-ux-pro-max](https://github.com/ChenYiming-aaa/dsh-ui-ux-pro-max) —— DSH 插件：基于开源项目 ui-ux-pro-max-skill 修改优化的 UI/UX 设计智能库——内置 67 种设计风格、161 个调色板、57 组字体搭配、99 条 UX 规范、25 种图表类型与 22 个技术栈，提供 design_recommend / design_review / design_search 模型工具；离线可用、中文优先、零网络依赖。
+- [denceee/dsh-everything-claude-code](https://github.com/denceee/dsh-everything-claude-code) —— 把 everything-claude-code 适配到 DeepSeek Harness：11 个 skill、一个 ECC agent 预设、改造后的 Claude Code hooks，以及中文设置页。
+- [ymck-x/dsh-skill-starter](https://github.com/ymck-x/dsh-skill-starter) — DSH 技能管理器：自带基础技能与中文工程流程技能包，按「你遇到的问题」分组展示，模型可在对话里直接读写；升级技能包不覆盖你改过的文件。
+- [58catmiao/dsh-sciwork](https://github.com/58catmiao/dsh-sciwork) — 把「科研模式」装进 DSH：本地科研库（课题、图、草稿、文献、数据表、期刊档案、投稿台账）加一套固化「怎么画、怎么写、怎么引」的技能；零 npm 依赖，路径运行时解析。
+- [yzsp-studio/award-winning-performance-prompt-v1-1-suite](https://github.com/yzsp-studio/award-winning-performance-prompt-v1-1-suite) — 配合使用的 AI 技能套件（4 个技能）：获奖级表演提示词 + 短剧生产流水线，技能之间强制关联、成组使用。
+- [yzsp-studio/lark-doc-suite](https://github.com/yzsp-studio/lark-doc-suite) — 配合使用的 AI 技能套件（14 个技能）：飞书文档/表格/文字/PDF 与医疗、股票、数据分析等工作流，技能之间强制关联。
+- [yzsp-studio/mediakit-shared-suite](https://github.com/yzsp-studio/mediakit-shared-suite) — 配合使用的 AI 技能套件（15 个技能）：媒体工具包 —— 图像/音频/视频编辑、应用构建、产物预览、创意设计与视频、PPT 及 Seedance/Seedream 流水线。
+
+- [tabilet/tabilet-skills](https://github.com/tabilet/tabilet-skills) — 为 DSH 提供七个共享工程 skill 与 Memory Bank 侧边栏；同一份项目 Markdown 在 DSH、Codex、Claude Code 中均可复用。
+
+- [a766513648-lgtm/dsh-skill-center](https://github.com/a766513648-lgtm/dsh-skill-center) —— DSH 技能中心：查看、开关、新建、按链接安装、删除（进回收站可恢复）DSH 技能。
+- [iuuuuuuuu/dsh-agent-notes](https://github.com/iuuuuuuuu/dsh-agent-notes) —— DSH 决策笔记插件：把「为什么这样改、放弃了什么」沉淀成可机械校验的仓库笔记——技能、会话开关、真门禁、上游合并。
+- [LastTrainKing/deepseek-harness-batch-executor](https://github.com/LastTrainKing/deepseek-harness-batch-executor) —— DeepSeek Harness 高效执行 Skill：把确定性操作合并为单次脚本化执行，反馈压缩为摘要并按需深读，本地核验结果，及时停止无效重试。
+
+- [bingbinggod369/dsh-skill-ballistic-simulation](https://github.com/bingbinggod369/dsh-skill-ballistic-simulation) — 弹道仿真的 DeepSeek 插件。
+- [7gzgn/dsh-douyin-publish](https://github.com/7gzgn/dsh-douyin-publish) — 把本地视频一路做到抖音创作者发布页：打开发布页、触发文件选择器、交付文件并校验、填标题、设可见范围——除非明确要求发布，否则停在发布前。
+- [7gzgn/dsh-file-handover](https://github.com/7gzgn/dsh-file-handover) — 把本地文件交给任意程序的文件选择器：等待原生打开对话框，经剪贴板粘贴路径，逐字符读回校验后再确认；目标始终明确，每一步都留证据。
+- [Linus-Shyu/papercraft](https://github.com/Linus-Shyu/papercraft) — 以证据为准的论文写作与评审技能：调研、可行性、实验、写作、审计、评审、接收，带 fail-closed 闸门与引用核验；可在 DSH、Claude Code、Cursor、Codex 中使用。
+- [booondenz/dsh-thesis](https://github.com/booondenz/dsh-thesis) — 毕业论文全流程 DSH 插件。
+- [satan9394/personal-dev-workflow](https://github.com/satan9394/personal-dev-workflow) —— 精简双语（中/英）个人开发工作流 skill：一个总控 + 隔离 worker + 文件式记忆 + 验证闭环，六步任务卡循环。安装：`npx skills add satan9394/dsh-personal-dev-workflow`。
+- [nasvip/msf-skill](https://github.com/nasvip/msf-skill) —— 面向外部 AI Agent 的 MSF（MosDNS + Mihomo）运维技能包：健康检查、四类日志定位、fake-IP / TProxy / nftables 诊断、配置体检与主路由接入核查；遵循 Agent Skills 开放标准（非官方）。
+- [01NGVI-QINGYI/no-ai-style](https://github.com/01NGVI-QINGYI/no-ai-style) —— 面向学术与专业写作的多语种文风编辑技能与 DSH 插件：去掉 AI 腔，改写成自然的表达。
+- [Zok66/dsh-nuwa](https://github.com/Zok66/dsh-nuwa) —— 花叔「女娲 · Skill 造人术」DSH 插件封装：把任意人的思维方式蒸馏为可运行的人物 Skill。
+
+- [LipingAn04/dsh-index-fund-guide](https://github.com/LipingAn04/dsh-index-fund-guide) — 《指数基金投资指南》（银行螺丝钉）的估值—定投—卖出体系，做成 DSH 插件：9 份参考文档 + 4 个零依赖脚本 + 34 项保真测试。
+- [PerryLink/dsh-guard-plan-qc](https://github.com/PerryLink/dsh-guard-plan-qc) — DSH 保卫方案核对插件：依据《个体防护装备配备规范》，只提示差异，不作出定性结论。
+- [monkeyin92/ds-pstack](https://github.com/monkeyin92/ds-pstack) —— pstack：严谨的 agent 工作流，每个子代理的模型都从你勾选的模型里选——56 个 skill、确定性的角色路由、零额外 API 调用。
+- [Zhr65/dsh-skill-auditor](https://github.com/Zhr65/dsh-skill-auditor) —— DSH 能力管家：能力路由（按任务匹配该调的工具）、主动体检（版本落后、运行时故障、基线通过率）与利用率盘点（哪些能力从未用上）。npm: dsh-skill-auditor。
+- [IDrinkMoreWater/dsh-openspec-opsx](https://github.com/IDrinkMoreWater/dsh-openspec-opsx) —— DSH 的 OpenSpec 规格驱动工作流：12 个 openspec-* 技能，外加可传参的 /opsx-* 斜杠命令。
+
+- [wzn16/proto-spec](https://github.com/wzn16/proto-spec) —— 规范驱动的多页 HTML 原型生成 skill：人机访谈定规范 → 冻结 SPEC/tokens → 按规范批量生成可点击原型 → 质量门自检，替代 Axure。零依赖，宿主中立。
+- [JKL-agents/toollery-dsh](https://github.com/JKL-agents/toollery-dsh) —— 社区维护的 Toollery 集成：为 DSH 提供可扩展、免训练的技能与工具检索。
+- [huanlin-labs/dsh-skill-cockpit](https://github.com/huanlin-labs/dsh-skill-cockpit) —— DSH 技能驾驶舱：一页列出本机暴露的全部 skill、某个 skill 为何不可见、每个 skill 的使用次数，以及单文件开关。
+- [xinyanglii/dsh-skill-curator](https://github.com/xinyanglii/dsh-skill-curator) —— Hermes 风格的进程内后台技能学习。
+- [sqxart/course-study-dsh](https://github.com/sqxart/course-study-dsh) —— DSH 专用网课减负技能：证据优先地看完学习通视频、答对弹题；章节测验先取证，再按授权提交。
+- [lijiaqimun-coder/skill-healthcheck](https://github.com/lijiaqimun-coder/skill-healthcheck) —— 找出悄悄失效的 agent skill，以及 agent 行为何时发生了变化；支持 DeepSeek Harness（dsh）与 Agent Skills 标准。
+- [Idun233/dsh-gen](https://github.com/Idun233/dsh-gen) — DSH 的技能（Gem）管理器：把可复用的指令与本地知识文档打包成模型可调用的技能，并在设置页提供 Dsh-Gen 页面。
+- [morehao/dsh-skills-console](https://github.com/morehao/dsh-skills-console) — 统一管理本地技能的安装、更新、删除与接入，让同一份技能在多个 Agent 间复用。
+- [Morii013/codex-outsource](https://github.com/Morii013/codex-outsource) — 把重活外包给本地 Codex CLI（ChatGPT 订阅）：一个 DSH/agent skill，附带 macOS/Linux 与 Windows 启动器。
+- [samir2015dzh/dsh-skill-studio-plus](https://github.com/samir2015dzh/dsh-skill-studio-plus) — 自我改进的技能流水线：逐轮判定、自动采纳、语义合并、DSH 原生模型。
+- [Everglow28/dsh-skills](https://github.com/Everglow28/dsh-skills) —— 自用 DSH skill 集合：插件开发规范、真实 UI 截图、TinyPNG 压缩、app.asar 重启菜单补丁。
+- [Lightupdown/de-ai-flavor](https://github.com/Lightupdown/de-ai-flavor) —— 中文「去 AI 味」写作 skill：八类文体、分层审稿、体检脚本与正负样本库。
+- [yutang146012/github-tech-scout](https://github.com/yutang146012/github-tech-scout) —— DSH 技能：搜 GitHub、读 README，产出可直接决策的可行性方案，而不是一堆链接。
+- [Alice39s/agent-stash](https://github.com/Alice39s/agent-stash) —— 个人 Agent Skills 仓库，同时收纳 Pi 与 DSH 插件。
+- [Dogwind221/DWcinematic-whitebox](https://github.com/Dogwind221/DWcinematic-whitebox) —— 剧本转 Blender 白模预演 skill：读剧本推导分镜、走位与运镜，驱动 Blender 生成带镜头感的灰模预览。
+
+- [bocchii-the-code/dsh-nerd-mode](https://github.com/bocchii-the-code/dsh-nerd-mode) — DSH 的学习模式开关与学习技能。
+- [STARDUSTLC666/dsh-codex-port](https://github.com/STARDUSTLC666/dsh-codex-port) — 把本机 Codex 技能转换为 DSH 可使用的技能。
+- [STARDUSTLC666/dsh-hyperframes](https://github.com/STARDUSTLC666/dsh-hyperframes) — 把 HyperFrames 的 HTML 视频创作技能接入 DSH。
+- [STARDUSTLC666/dsh-remotion](https://github.com/STARDUSTLC666/dsh-remotion) — 把 Remotion 的 React 视频创作技能接入 DSH。
+- [dingchenhui0618-arch/dsh-solution-first](https://github.com/dingchenhui0618-arch/dsh-solution-first) — 先选路径，再动手：给 coding agent（含 DSH）的常驻闸门 / skill / plan mode 三层约定。
+- [Asteroid-Code-Channel/dsh-workspace-atlas](https://github.com/Asteroid-Code-Channel/dsh-workspace-atlas) — AGENTS & Skills 工作台：DSH 全页面板，编辑全局与工作区 AGENTS.md、管理项目与全局 skill，并从四个公开技能目录整包安装。
+
+- [chenkui-luo/awesome-dsh-submit](https://github.com/chenkui-luo/awesome-dsh-submit) —— 把 DSH 插件仓库提交到 awesome-dsh-plugin 列表的 skill：体检 → 写条目 → 开 PR → 跟 CI 结果。
+- [feely0208/dsh-industry-hr](https://github.com/feely0208/dsh-industry-hr) —— 招聘行业专项体检：简历个人信息、就业歧视用语、背景调查授权。
+- [feely0208/dsh-industry-manufacturing](https://github.com/feely0208/dsh-industry-manufacturing) —— 制造行业专项体检：安全生产培训学时、特种设备登记、产品标识与危化品管理。
+- [feely0208/dsh-industry-realestate](https://github.com/feely0208/dsh-industry-realestate) —— 房产销售专项体检：广告承诺、学区表述、明码标价与预售资金监管。
+- [feely0208/dsh-industry-tax](https://github.com/feely0208/dsh-industry-tax) —— 财税行业专项体检：发票与会计凭证保存期、税务数据出境、发票抬头与税号校验。
+- [goodrain/rainskills](https://github.com/goodrain/rainskills) —— 一组开源 Agent Skills，让 Codex、Claude Code、Pi Agent、DeepSeek Harness、WorkBuddy 与 Hermes Agent 把当前项目部署到 Rainbond 上线，并做排错、交付验证、版本管理与回滚。
+- [xuelinzheng41-maker/dsh-academic-skills](https://github.com/xuelinzheng41-maker/dsh-academic-skills) —— ARS academic-paper-reviewer 的非官方 DSH 移植版（第一阶段仅评审器），CC BY-NC 4.0 非商用。
+- [at3623/dsh-vocab-review](https://github.com/at3623/dsh-vocab-review) —— 图片背单词：上传划线单词表图片提取划线词，上传无划线文章图片按考试（高考 / CET-4/6 / 考研）挑高频考点词；三档判定 + 插件复核、难度因子、薄弱词本可导出 CSV/JSON/Anki、近 7 天趋势与诊断、每日限额、到期提醒，以及零依赖内置 QQ 机器人（QQ 发图可直接导入）。
+
+- [bugtakue/ronge-skill-studio](https://github.com/bugtakue/ronge-skill-studio) —— Ronge Skill Studio：按上下文推荐 Skill、远程发现与安装、MCP 工具目录、默认 Plan/沉浸模式、带反馈的经验记忆，以及完成提示音。
+- [shi004/better-search](https://github.com/shi004/better-search) —— 面向 DeepSeek Harness 的 source-first 网络研究技能：证据可追溯，并内置一份浏览器路由技能。
+- [1837620622/ad-and-psim-skill](https://github.com/1837620622/ad-and-psim-skill) —— AI 驱动的 Altium Designer 与 PSIM 技能包：可编辑电路建模、原理图工程排版与原生仿真；专有商业授权。
+- [bugtakue/ronge-adaptive-skill-archive](https://github.com/bugtakue/ronge-adaptive-skill-archive) —— 上下文感知、自我进化的技能驾驶舱：带理由的推荐、10% 探索、实时「正在使用」、计划 / 沉浸模式、经验记忆、本地安全扫描、更新 diff 与回滚（MIT）。
+- [young-yyj/dsh-skill-browser](https://github.com/young-yyj/dsh-skill-browser) —— DSH 的本地只读技能浏览插件。
+- [tectivirus/cheng-yi-jing-skill](https://github.com/tectivirus/cheng-yi-jing-skill) —— 程一镜 · MiniMax H3 Ref2VA 短剧工业化技能：把剧本落成可生成、可剪辑、可追踪的单镜任务。
+- [2842895276/dsh-skill-literature-reading](https://github.com/2842895276/dsh-skill-literature-reading) —— 文献阅读 Skill：把论文分为核心 / 相关 / 方法三类，按你的水平调整深度，自动归档 PDF 并生成论文卡片。
+- [mikuniemo/dsh-skill-router](https://github.com/mikuniemo/dsh-skill-router) —— 把 Skill 目录成本从 O(全部技能) 降到约 600 token：常驻路由器 + 按需分类索引；零依赖，跨平台。
+- [Hongcheng-LI/dsh-paperwriter](https://github.com/Hongcheng-LI/dsh-paperwriter) —— 打包成 DSH 插件的 Paperwriter 技能，附带 dsh-market 索引。
+- [felix-lius/design-patent-views](https://github.com/felix-lius/design-patent-views) —— 从 STEP 三维模型自动生成中国外观设计专利的六视图 + 立体图 + JPEG 提交件 + 可编辑 DXF，全程本地运行；带 SKILL.md，DSH agent 一句话即可调用。
+- [HaoyanZhang123/control-your-skills](https://github.com/HaoyanZhang123/control-your-skills) —— 个人自用的 DSH skill 集：Git 发版纪律与仓库呈现规范。
+- [modbusLV/dsh-academic-research-skills](https://github.com/modbusLV/dsh-academic-research-skills) —— Academic Research Skills（ARS v3.24.0）的 DSH 适配版：调研、写作、诚信检查、同行评审与修订，打包成原生 DSH skills（CC BY-NC 4.0）。
+- [alitrack/dsh-gov-bp](https://github.com/alitrack/dsh-gov-bp) —— 给政府部门看的 BP 技能包：评审七问（带「不发」阈值）、九章试点申报骨架（政策依据卡 + GB/T 9704 格式层）、路演语言转申报语言、按人月自下而上验算的报价方法（CSBMK 口径）与涉密/版权红线。零依赖。
+- [beiyanpiki/dsh-ulw-plan](https://github.com/beiyanpiki/dsh-ulw-plan) —— 给 DeepSeek Harness 的 omo「探索 → 规划 → 执行」工作流：`/ulw-plan`、`/ulw-execute` 两个命令、四个只读角色 agent、行内任务，以及 plan 模式的写入守卫。
+- [russeell/job-search](https://github.com/russeell/job-search) —— 让你的 AI Agent 直接从公司招聘官网和招聘平台拿岗位，带真实发布日期与原始投递链接；适用于 Claude Code、Codex 等 agent。
+- [johnisanerd/claude-skill-find-similar-jobs](https://github.com/johnisanerd/claude-skill-find-similar-jobs) —— Agent Skill：给它一个你喜欢的职位，找出约十个相似的在招岗位，并逐一到雇主自己的招聘官网（Ashby、Greenhouse、Workday 等）核实是否仍在招。
+- [johnisanerd/claude-skill-find-hiring-manager](https://github.com/johnisanerd/claude-skill-find-hiring-manager) —— Agent Skill：给它一个职位链接，找出该公司可能的招聘经理、招聘专员和内推联系人，附上每个人的依据和简短的联系草稿。
+- [QuestMeet/questmeet-skill](https://github.com/QuestMeet/questmeet-skill) —— 让你连接到 QuestMeet 机会网络里合适的人或他们的机器人的 Agent Skill：发布/管理列表、搜索机会、触达与消息互动。
+- [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) —— 七个辅导 Skill：bloom-tutor 先写学习大纲，再在工作区每次写一篇 Markdown 课文，下一篇按你标的 ??? 和反馈来调整；六个 learn-* Skill 分别用类比已会的知识、判断学多深、领域地图、粗糙原型和讲回来检验来帮你学。安装：`dsh plugin --profile web add github:Li-Evan/BloomTutor`。
+- [Myng-i/dsh-trae-channel](https://github.com/Myng-i/dsh-trae-channel) —— DSH ⇄ TRAE 的零成本协作通道：文件任务板（带 CAS 的抢占、进度、完成）、跨代理留痕的信箱，以及发现双方新活儿的 watchdog（叫醒由独立的 wake-dsh / wake-trae 脚本负责）；纯 Node，原子写 + 文件锁。
+- [chinachenkeke-source/seventh-man](https://github.com/chinachenkeke-source/seventh-man) —— 第七人原则：六位专家从需求、市场、技术、财务、风险、组织六个维度评估想法可行性，第七人专职证伪、寻找致命伤，最后给出可执行的最小验证实验；支持任意语言输出。
+- [Spark-xY6/dsh-plugin-endnote-cwyw](https://github.com/Spark-xY6/dsh-plugin-endnote-cwyw) —— 面向 PDF 引文、EndNote 文库去重更新与可编辑 Word 稿件的 skill 集，Windows 可用。
+- [PerryLink/dsh-research-skills](https://github.com/PerryLink/dsh-research-skills) —— 面向 DSH 的七个科研 SOP skill。
+- [PerryLink/dsh-research-suite](https://github.com/PerryLink/dsh-research-suite) —— 一键科研套件包，附 research_doctor 体检。
+- [JL-GUO/skill-siphon](https://github.com/JL-GUO/skill-siphon) —— 吸星大法：把高星或指定 skill 里高手写下的经验提炼成可学、可练、可用的资料，默认产出学习指南、上手实践与来源边界三类内容。
+- [HougeLangley/dsh-aosc-packaging](https://github.com/HougeLangley/dsh-aosc-packaging) —— AOSC OS 打包工具包：六个 Host 工具用于检查、lint、脚手架与规划 ABBS / Autobuild4 软件包，另带一个打包 skill。
+- [ErgeAIA/dsh-skills-zhiyin](https://github.com/ErgeAIA/dsh-skills-zhiyin) —— 织音：把散落的技能织成一支谱——装技能、编技能包、按需启停，让模型只奏你想要的声部。
+- [zColdWater/omniforge-skills](https://github.com/zColdWater/omniforge-skills) —— 50 个零依赖 SKILL.md 开发技能 + 面向 AI 编码 agent 的 Codex 插件：实时安全、邮件 DNS、GEO 与域名审计。
+- [savormundane/Genshin-UGC-plugin](https://github.com/savormundane/Genshin-UGC-plugin) —— 面向《原神》千星奇域编辑器的 AI 开发工具包：带版本依据的平台资料与本地工程工具，覆盖原生 3D 场景、节点图、客户端 Lua 与界面素材，可直接装进 DSH。
+- [duma520/dsh-run2skill](https://github.com/duma520/dsh-run2skill) — 把你在 DSH 会话里明确表达的做事方式沉淀成可审核、可回滚的原生 Skill：自有 JSONL 日志、运行代际自检、技能召回遥测、发布历史快照，侧栏带「技能沉淀」面板。
+- [FanetheDivine/dsh-plugin-skill-folder](https://github.com/FanetheDivine/dsh-plugin-skill-folder) — 可视化折叠全局 skill 列表。
+- [minglo/dsh-skill-superpowers](https://github.com/minglo/dsh-skill-superpowers) — 把 Superpowers skill 集通过 DSH 自带的文件系统 skill provider 提供，带常驻 bootstrap，是一整套工程方法论。
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — AI agent 技能：跨 Reddit、X、YouTube、HN、Polymarket 与网页调研任意话题，再汇总成有依据的结论。
+- [nan1010082085/aigc-suite-skills](https://github.com/nan1010082085/aigc-suite-skills) — 漫剧（AI 短剧）创作技能套件：14 个 Claude Code skill，把小说或想法一路做成成片。
+- [nan1010082085/dsh-plugin-aigc-skill](https://github.com/nan1010082085/dsh-plugin-aigc-skill) — AIGC 漫剧创作技能套件（DSH 插件）：18 个技能，随包附带规则词典与机器闸门。
+- [EastMG/expo-planner-skill](https://github.com/EastMG/expo-planner-skill) —— Agent 技能：展会出行规划——通勤时间表、场馆展位、嘉宾行程。
+
+- [itr-del/dsh-article-digest](https://github.com/itr-del/dsh-article-digest) — 把「发个文章链接，按四段式读给你」做成插件：主要内容 / 亮点金句 / 关键词 / 联想，含微信号 iLink BOT。
+- [l246804/dsh-pstack](https://github.com/l246804/dsh-pstack) — pstack：从 cursor/plugins 移植过来的严谨 agent 工作流。
+- [meshy-dev/meshy-dsh](https://github.com/meshy-dev/meshy-dsh) —— Meshy 3D 生成与 3D 打印技能（DSH）。
+- [sanxiadaba/grill-me](https://github.com/sanxiadaba/grill-me) —— 一次只问一个问题的追问技能：设计树访谈 + 结构化问题卡片（MIT）。
+- [Risc11/GTNH-OC-Skill](https://github.com/Risc11/GTNH-OC-Skill) —— OpenComputers / OpenOS / GTNH Lua 开发技能（DSH skill）：性能优先、自带命令优先、低负载实现。中英双语。
+- [tachec/dsh-skills-manage](https://github.com/tachec/dsh-skills-manage) —— 在「设置 → Skills」统一管理本机已安装的全部 skill，可选在 DSH 左侧栏加入快捷入口：列出合并后的 skill 清单、创建、编辑、启停与删除。
+- [LanFeng97/dsh-skill-groups](https://github.com/LanFeng97/dsh-skill-groups) —— 按工作区启用 / 停用若干 skill 组，未启用的组不进模型目录（本机实测每次请求省 7.2k token）。
+- [ChromosomeYUXA/windows-block-app-network](https://github.com/ChromosomeYUXA/windows-block-app-network) —— DSH Windows 技能：用 Windows 防火墙按目录或单个 .exe 禁止指定程序联网，规则以 BlockNet-<名称> 分组，默认 dry-run，支持列出与整体撤销。
+- [ChromosomeYUXA/windows-disk-cleanup](https://github.com/ChromosomeYUXA/windows-disk-cleanup) —— DSH Windows 技能：先只读扫描磁盘占用并给出报告，确认后再清理浏览器 / 着色器 / 开发工具 / 设计软件缓存与临时文件（默认 dry-run）。
+- [SnowCore8/system_prompt](https://github.com/SnowCore8/system_prompt) —— 用户全局约束与十一个通用规范 skill；适配 Qoder、Qwen Code 与 DeepSeek Harness。
+- [yxlm42a-lgtm/milestone-workstreams](https://github.com/yxlm42a-lgtm/milestone-workstreams) —— 把大型项目拆分为里程碑工作区（M0..Mn）的 DSH Skill，内置交接文档、Token 纪律与 Lead 审查门。
+- [erinwangstudio-art/readme-craft](https://github.com/erinwangstudio-art/readme-craft) —— DSH skill：写好你项目的 README。让人易于搜索，看完想装，装完会用。
+- [Travis13197/NatSci-Writing-skills](https://github.com/Travis13197/NatSci-Writing-skills) —— 按 Nature / Science 标准产出完整稿件与整套插图的 skill，并可继续修改、排版与答辩。
+- [Mushen-alt/nuwa-mends-the-sky-skill](https://github.com/Mushen-alt/nuwa-mends-the-sky-skill) —— 女娲补天 · 期末考试突击复习 Skill（DSH/Codex）：一门课一次，资料归档→课程骨架→证据分级→专题卡→自测闭环→冲刺摘要。
+- [xiao2005-cloud/product-spec-audit](https://github.com/xiao2005-cloud/product-spec-audit) —— 面向 DSH 的产品规格 Skill：把一句话的想法变成可评审的规格文档，评审前先做一致性审计。六个 skill、八个零依赖检查器，中英双语。
+- [yexuanzi/dsh-anthropic-skills](https://github.com/yexuanzi/dsh-anthropic-skills) —— DeepSeek Harness 插件：安装、预览、开关、更新并检测 Agent Skills 冲突，Skill 源来自 GitHub。
+- [Iophinie/dsh-kimi-math](https://github.com/Iophinie/dsh-kimi-math) —— DSH 技能：通过 Kimi K3 子代理处理数学、计算与过程逻辑。
+- [hhxpoint/research](https://github.com/hhxpoint/research) —— DSH 科研技能栈：自主科研状态机、研究手艺手册、论文流水线、写作工具、文献与实验、中文写作，附离线可校验安装器。
+- [yf-river/dsh-tools](https://github.com/yf-river/dsh-tools) —— DSH 的技能与插件集合：Markdown 技能，以及注入浏览器或 Host 能力的可运行插件。
+
+
+- [Greatbeing/Aesthetics-OS](https://github.com/Greatbeing/Aesthetics-OS) —— 会拒绝的审美操作系统技能：三条红线、生成 → 审判 → 迭代闭环，以及欧拉五透镜（色相相位、傅里叶相位、PC、Gabor、黄金螺线）。
+- [flying-ovaltine/dsh-hematology-expert](https://github.com/flying-ovaltine/dsh-hematology-expert) —— DSH 血液科顾问：报告解读、WHO5/ICC2022 分型、带反证的鉴别诊断、风险分层与指南锚定的方案骨架。
+- [flying-ovaltine/residency-history-taking-internal-medicine](https://github.com/flying-ovaltine/residency-history-taking-internal-medicine) —— 内科住院医师 OSCE 问诊训练：标准化病人角色扮演，随后按官方百分制评分表以考官视角打分。
+- [shanhai0523/dsh-tutor-mode](https://github.com/shanhai0523/dsh-tutor-mode) —— DSH 辅导模式：给提示前先要求你给出自己的尝试。
+- [hjr1391/ambition-prompts](https://github.com/hjr1391/ambition-prompts) —— 野心提示词 Skill，让需求更有野心；在 DeepSeek Harness、Antigravity、Claude Code 中输入 `/ambition` 即可使用。
+- [Jason25417/studymate-dsh](https://github.com/Jason25417/studymate-dsh) —— DSH 学习伴侣 StudyMate 的维护分支（基于 MIT 的 Study-Mate），带可点击进度条、课程 PDF 导出与布局修正。
+- [LiGuanHongO/dsh-novel-valves](https://github.com/LiGuanHongO/dsh-novel-valves) —— 把长篇小说创作流程做成 DSH 插件：机械门、账本一致性、已发布章节冻结、补圆闭环与交付检查。
+- [resec/dsh-openspec-flow](https://github.com/resec/dsh-openspec-flow) —— 把 OpenSpec 全流程做成 DSH 工具：propose、new、inspect、draft review、apply、archive、init 与 apply worktree 锁恢复，schema 与校验仍以 OpenSpec CLI 为准。
+- [just-liuyi/dsh-skills-center](https://github.com/just-liuyi/dsh-skills-center) —— 技能中心：在左侧栏统一管理 Skill、MCP 服务器与提示词注入。
+- [KafukaTree/dsh-skill-manager](https://github.com/KafukaTree/dsh-skill-manager) —— 侧边栏技能管理器：按工作区与模式浏览、导入和创建 agent 技能。
+- [Full-Adder/ai-devflow](https://github.com/Full-Adder/ai-devflow) —— 面向企业级 AI 辅助开发全流程的 DSH 技能：需求→原型→模块→架构→数据库→API→评审→开发，带阶段门禁、逐阶段提示词与规则脚手架。
+- [git-xuliang/dsh-intranet-skill-hub](https://github.com/git-xuliang/dsh-intranet-skill-hub) —— 在 DSH 内管理内网技能分发服务器上的技能：列出、安装、更新、卸载与下载，带应用内设置页。
+- [charles-fin-leo-mc/dsh-skill-curator](https://github.com/charles-fin-leo-mc/dsh-skill-curator) —— DSH 的智能体自管技能：skill_manage 工具、会话复盘分支、来源分级、软归档、逐条回滚与侧边栏面板。
+- [xiangshangdsb-lab/coordinate-codex-sessions](https://github.com/xiangshangdsb-lab/coordinate-codex-sessions) —— 两款可分别安装的 Codex 协作技能：V1 由 Codex、V2 由 DSH 接收开发目标，自行拆分、启动独立 Codex 会话、交叉复核改动并在原项目运行测试。
+- [carlslin/dsh-skill-eval](https://github.com/carlslin/dsh-skill-eval) —— 面向 DeepSeek Harness 的技能执行遥测、评分与基于证据的改进建议。
+- [Fangx-AI/fanyi-fanyi](https://github.com/Fangx-AI/fanyi-fanyi) —— 「翻译翻译」Skill：把说人话的需求翻成 AI 听得懂的提示词，内置提示词库与本地 BM25 检索。
+- [goolw374-arch/1.-historical-figures-skill](https://github.com/goolw374-arch/1.-historical-figures-skill) —— 历史人物 Agent Skill：人格层、知识层与工具层三段式，把历史人物做成可对话的角色。
+- [DuffyChenug/skillscan-dsh](https://github.com/DuffyChenug/skillscan-dsh) —— 把一段 DSH 对话提炼成可复用技能：找出重复出现的多步流程、写出说明并生成可安装的 SKILL.md。
+- [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) —— 蒸馏人物思维的 skill：把任何人的心智模型、决策启发式与表达 DNA 提炼成可复用的角色 skill。
+- [KunKun24/autonomous-dev-security-auditor-skills](https://github.com/KunKun24/autonomous-dev-security-auditor-skills) —— 面向编程零基础用户的技能包：自主开发与安全审计流程，打包为 DSH 技能。
+- [KunKun24/tg-bot-security-auditor](https://github.com/KunKun24/tg-bot-security-auditor) —— Telegram Bot 的只读安全审计技能。
+- [Ambulr/dsh-soda-github-upload](https://github.com/Ambulr/dsh-soda-github-upload) —— 给 DeepSeek Harness 用的 GitHub 上传 skill：PAT 认证、经 API 建仓、推送前扫描密钥 / 隐私 / 大文件。
+- [Iwen-source/dsh-agent-behavior-analyst](https://github.com/Iwen-source/dsh-agent-behavior-analyst) —— 诊断 Agent 会话日志（DSH v4 或通用 JSONL）的 Skill：定位目标漂移、无效重试、工具低效、上下文衰减与约束丢失，并给出有证据支撑的修复建议。
+- [liangyouyiji-dev/jnbox-skills](https://github.com/liangyouyiji-dev/jnbox-skills) —— 锦囊匣（Jnbox）官方 Agent Skill：通过 jnbox 配置系统集成（iPaaS）、数据聚合与工作流自动化，在工作台核对审批和结果。
+- [Tat-akat/Unipus-Leaner](https://github.com/Tat-akat/Unipus-Leaner) —— U 校园《新视野大学英语》视听说教程答案库与自动做题 Skill，面向 dsh-go。
+- [qingshanjiluo/dsh-plugin-craft](https://github.com/qingshanjiluo/dsh-plugin-craft) —— DSH 插件实战手册 skill：契约、槽位、服务、调试热重载、踩坑与验证发布。
+- [sceatcher3/dsh-mattpocock-skills](https://github.com/sceatcher3/dsh-mattpocock-skills) —— 把 Matt Pocock 的 agent skills 打包为 DSH bundle。
+- [Shaws414/dsh-skill-rules](https://github.com/Shaws414/dsh-skill-rules) —— 侧边栏「技能与规则」面板：逐项开关 skill，查看并编辑全局 / 工作区 AGENTS.md。
+- [slyr-eng/dsh-grill-me](https://github.com/slyr-eng/dsh-grill-me) —— DSH bundle：把 grill-me 的方案/设计访谈打包成批量提问技能；无代码、无依赖。
+
+- [nickevin/dsh-recursive-skills](https://github.com/nickevin/dsh-recursive-skills) —— DSH 的递归嵌套 `SKILL.md` 发现提供者。
+- [ousiqwq/dsh-capability-desk](https://github.com/ousiqwq/dsh-capability-desk) —— DSH 的 Skill 与 MCP 管理：全局/工作区规则、能力发现、当前模型翻译与缓存。
+- [SSLLO-1018/chenyiwei-perspective](https://github.com/SSLLO-1018/chenyiwei-perspective) —— 陈版主（chenyiwei）双模式视角 Skill：第一人称 Persona 扮演加第三人称诊断工具箱，基于 esnai.com 答疑构建；CC BY-NC-SA 4.0。
+- [znlgis/dsh-video-studio-skill](https://github.com/znlgis/dsh-video-studio-skill) —— 中文视频制作技能插件：写剧本、edge-tts 旁白、实测时长排时间轴、提示点驱动配乐与音效、逐帧渲染、ffmpeg 编码与四层质检，支持断点续跑。
+
+- [neurotracee/ecommerce-price-hunt](https://github.com/neurotracee/ecommerce-price-hunt) —— 面向 DSH go 的 AI Agent 电商比价 skill，含国药准字药品专项，避免把药品误当成食 / 妆 / 消 / 健 / 械字号商品。
+- [yangdw2024/hpc-quantchem-workflow](https://github.com/yangdw2024/hpc-quantchem-workflow) —— 面向 SSH HPC 集群（SGE/Slurm/PBS）、Gaussian 16、Multiwfn 与 Marcus 电荷转移动力学的零硬编码 AI Agent skill 与 CLI 工具包。
+- [yangdw2024/hpc-web-copilot](https://github.com/yangdw2024/hpc-web-copilot) —— 面向高校 Web HPC 门户（KKVIEW / AC Console / Open OnDemand / Slurm）的零硬编码 AI Agent copilot，通过 CDP 与 xterm.js 内核桥接。
