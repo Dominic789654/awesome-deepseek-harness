@@ -17,7 +17,7 @@ Anything that extends or works with **DeepSeek Harness**:
 ## How to add an entry
 
 1. **Tag your repo** with the **`#dsh`** GitHub topic (DeepSeek's discovery convention).
-2. Fork this repo and edit **both** `README.md` and `README.zh-CN.md` (keep the two in sync).
+2. Fork this repo and edit the category file under **`docs/categories/`** — both `<category>.md` and `<category>.zh-CN.md` (keep the two in sync).
 3. Add your entry under the most fitting category, using this exact format:
 
    ```
@@ -101,7 +101,7 @@ It only inspects the lines **you added** (existing rows are grandfathered in), a
 | Description | Non-empty (a trailing `` `⭐N` `` badge alone doesn't count) |
 | Link | Resolves — a `404` / `410` / unreachable URL fails the check |
 | Topic | GitHub repos must carry a `dsh` / `dsh-plugin` / `dsh-skill` / `deepseek-harness` topic |
-| Scope | The PR touches only the two README files |
+| Scope | The PR touches only `README.md`, `README.zh-CN.md` or `docs/categories/*.md` |
 | Insert-only | Your diff adds lines without modifying or deleting existing entries |
 
 If something fails, the bot posts a comment listing exactly what to fix.
