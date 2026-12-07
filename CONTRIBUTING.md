@@ -63,6 +63,17 @@ Anything that extends or works with **DeepSeek Harness**:
 - Prefer the canonical source repo over mirrors or blog posts.
 - Dead links / abandoned projects may be removed.
 
+## If your project is listed
+
+You can add the “Listed on Awesome DSH” badge — it means “in the list”, not an
+endorsement or a security review:
+
+```markdown
+[![Listed on Awesome DeepSeek Harness](https://raw.githubusercontent.com/Dominic789654/awesome-deepseek-harness/main/assets/badge-listed.svg)](https://github.com/Dominic789654/awesome-deepseek-harness)
+```
+
+See [docs/badge.md](./docs/badge.md) for the HTML version and the rules.
+
 ## Not sure which category?
 
 Open a [listing request](https://github.com/Dominic789654/awesome-deepseek-harness/issues/new?template=listing-request.yml) and ask, or pick the closest fit — a maintainer can recategorize during review.
