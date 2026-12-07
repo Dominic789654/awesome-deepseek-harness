@@ -241,10 +241,17 @@ def item_html(e):
 
 
 def build():
-    if DIST.exists():
-        shutil.rmtree(DIST)
-    (DIST / "assets").mkdir(parents=True)
-    (DIST / "c").mkdir()
+    DIST.mkdir(parents=True, exist_ok=True)
+    for name in ("index.html", "sponsor.html", "sitemap.xml", "robots.txt"):
+        p = DIST / name
+        if p.exists():
+            p.unlink()
+    for name in ("c", "assets"):
+        p = DIST / name
+        if p.is_dir():
+            shutil.rmtree(p)
+    (DIST / "assets").mkdir(parents=True, exist_ok=True)
+    (DIST / "c").mkdir(exist_ok=True)
     (DIST / "assets" / "style.css").write_text(CSS, encoding="utf-8")
     (DIST / "assets" / "app.js").write_text(JS.replace("SEARCH_JSON", "/awesome-deepseek-harness/assets/search.json"), encoding="utf-8")
     shutil.copy(ROOT / "assets" / "logo-256.png", DIST / "assets" / "logo-256.png")
@@ -252,6 +259,8 @@ def build():
     stats = DATA["stats"]
     sections = DATA["sections"]
     picks = next((s for s in sections if s["name"] == "Official Picks"), {"entries": []})["entries"]
+    digest_path = ROOT / "data" / "digest.json"
+    digest = json.loads(digest_path.read_text(encoding="utf-8")) if digest_path.exists() else {"count": 0, "items": []}
 
     search = [[e["name"], e["url"], e["desc"][:120], zh_name(s["name"]), (e["name"] + " " + e["desc"]).lower()]
               for s in sections for e in s["entries"]]
@@ -266,6 +275,10 @@ def build():
         f'<a class="pick" href="{esc(e["url"])}" target="_blank" rel="noopener"><span class="tag">Team pick</span>'
         f'<b>{esc(e["name"])}</b><p>{esc(e["desc"][:220])}</p></a>' for e in picks[:6]
     )
+    new_cards = "".join(
+        f'<a class="pick" href="{esc(i["url"])}" target="_blank" rel="noopener"><span class="tag">New · {esc(i["date"])}</span>'
+        f'<b>{esc(i["name"])}</b><p>{esc(i["desc"][:180])}</p></a>' for i in digest["items"][:6]
+    )
     body = f"""<main class="wrap">
 <section class="hero">
   <div class="kicker">Model + Harness = Agent</div>
@@ -278,6 +291,12 @@ def build():
     <div class="stat"><b>daily</b><span>updates</span></div>
   </div>
   <div class="search"><input id="hero-q" placeholder="Search by name or capability — try “memory”, “slides”, “proxy”…" autocomplete="off"><button class="btn primary" data-search>Search</button></div>
+</section>
+
+<section class="section" id="new-this-week">
+  <h2>🆕 New this week <span style="color:#66707d;font-size:14px;font-weight:400">({digest['count']})</span></h2>
+  <p class="sub">Added in the last 7 days · <a href="/awesome-deepseek-harness/new.html" style="color:#9fb2ff">see all</a> · <a href="/awesome-deepseek-harness/feed.xml" style="color:#9fb2ff">RSS</a></p>
+  <div class="picks">{new_cards}</div>
 </section>
 
 <section class="section">
