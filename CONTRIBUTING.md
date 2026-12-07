@@ -65,7 +65,19 @@ Anything that extends or works with **DeepSeek Harness**:
 
 ## Not sure which category?
 
-Open an issue and ask, or pick the closest fit — a maintainer can recategorize during review.
+Open a [listing request](https://github.com/Dominic789654/awesome-deepseek-harness/issues/new?template=listing-request.yml) and ask, or pick the closest fit — a maintainer can recategorize during review.
+
+## Issues vs pull requests
+
+- **Pull request** — fastest path. CI checks the format, the link and the `dsh` topic in minutes.
+- **Listing request issue** — use the issue form only if you cannot edit the files. These are triaged in batches, usually within 7 days; if one is still open after that, a ping is welcome.
+- **Metadata correction** — use the correction form for an entry that is already listed. Do not open a second listing request for the same project.
+
+Anything that falls outside the scope below is closed with a reason, not ignored.
+
+## Licenses
+
+Listed projects do not have to be OSI open source, but the license must be stated in the entry — `MIT`, `Apache-2.0`, `source-available`, `non-commercial`, `proprietary`, and so on. Closed-source or source-available plugins are accepted **with an explicit label**, because installing a plugin runs third-party code with agent privileges; readers should see that before they install.
 
 ## Automated checks
 

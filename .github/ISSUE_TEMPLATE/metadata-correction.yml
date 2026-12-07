@@ -1,0 +1,40 @@
+name: Metadata correction
+description: Fix or refresh an entry that is already listed
+title: "[Metadata] <project name>: <what changes>"
+labels: ["type/metadata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for an entry that is **already listed** — stale compatibility,
+        a wrong description, a renamed repo, or a dead link. Do not open a second
+        listing request for the same project.
+  - type: input
+    id: entry
+    attributes:
+      label: Existing entry
+      description: Link to the row, or paste the current line from README.md.
+      placeholder: https://github.com/Dominic789654/awesome-deepseek-harness/blob/main/README.md#...
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+      description: The exact replacement text for the English and Chinese rows, if you have it.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Release notes, repo URL, or a compatibility matrix that supports the change.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: This is a correction to an existing entry, not a new listing.
+          required: true
