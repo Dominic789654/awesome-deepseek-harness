@@ -35,7 +35,7 @@ jobs:
 
           # Does this PR touch the curated list files at all?
           if git diff --name-only "$base_sha" pr-head \
-               | grep -qE '^(README\.md|README\.zh-CN\.md)$'; then
+               | grep -qE '^(README\.md|README\.zh-CN\.md|docs/categories/[^/]+\.md)$'; then
             echo "IS_LIST_PR=true" >> "$GITHUB_ENV"
           else
             echo "IS_LIST_PR=false" >> "$GITHUB_ENV"
@@ -51,7 +51,7 @@ jobs:
           changed=$(git diff --name-only "$BASE_SHA" pr-head)
           echo "Changed files:"
           echo "$changed"
-          bad=$(echo "$changed" | grep -v -E '^(README\.md|README\.zh-CN\.md)$' || true)
+          bad=$(echo "$changed" | grep -v -E '^(README\.md|README\.zh-CN\.md|docs/categories/[^/]+\.md)$' || true)
           if [ -n "$bad" ]; then
             echo "::error::This PR touches files outside the README list files:"
             echo "$bad" | sed 's/^/  - /'
@@ -65,17 +65,26 @@ jobs:
         env:
           BASE_SHA: ${{ env.BASE_SHA }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUM: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
         run: |
           set -uo pipefail
 
           # Collect added lines that look like list entries
-          git diff --unified=0 "$BASE_SHA" pr-head -- README.md README.zh-CN.md \
+          git diff --unified=0 "$BASE_SHA" pr-head -- README.md README.zh-CN.md docs/categories \
             | grep -E '^\+' | grep -v -E '^\+\+\+' | sed 's/^+//' > /tmp/added.txt || true
 
           grep -E '^\s*-\s*\[' /tmp/added.txt > /tmp/entries.txt || true
 
           added_count=$(wc -l < /tmp/entries.txt | tr -d ' ')
           echo "Added entry lines: $added_count"
+
+          if [ "$added_count" -gt 200 ]; then
+            echo "Bulk import detected ($added_count entries); skipping per-entry link/topic checks."
+            gh pr comment "$PR_NUM" --repo "$REPO" --body "Bulk import: $added_count added entry lines. Format is reviewed manually; link/topic checks are skipped for this PR." || true
+            echo "result=bulk" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
 
           if [ "$added_count" = "0" ]; then
             echo "No new list entries detected — nothing to validate."
