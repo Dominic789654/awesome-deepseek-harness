@@ -435,6 +435,8 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [ArstraOBY/dsh-claude-preset-turbo](https://github.com/ArstraOBY/dsh-claude-preset-turbo) — Enhancement overlay for dsh-claude-preset: per-sentence toggles for refusal-prone lines, appended routing sections and skills, plus a Claude Turbo settings page.
 - [Jensen0925/dsh-codearts-dock](https://github.com/Jensen0925/dsh-codearts-dock) — Unofficial Huawei Cloud CodeArts model plugin for DSH: multiple accounts, credit reminders, model presets and encrypted backup.
 
+- [Angel-Hair/dsh-instructions-policy](https://github.com/Angel-Hair/dsh-instructions-policy) — Session-level policy layer for DSH workspace instruction files (AGENTS.md / CLAUDE.md): switch the root file, disable user-level instructions and disable subdirectory traversal, without copying any preset files.
+- [liangsiweiethan-wq/promptkeel](https://github.com/liangsiweiethan-wq/promptkeel) — Prompt and policy compiler with transactional rollback and adaptive delivery sessions, supporting Claude Code, Codex CLI, OpenCode and DSH; no runtime dependencies.
 
 ## Harnesses & Runtimes
 
@@ -3146,6 +3148,9 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [lujfsd/dsh-waystone](https://github.com/lujfsd/dsh-waystone) — Working-memory plugin for DSH: keeps context that would be lost on compression or a window switch on disk, and puts it back in front of the model on the next turn.
 - [54638546381/dsh-delete](https://github.com/54638546381/dsh-delete) — Permanently delete sessions and their stored logs, from the sidebar or through a `delete_session` tool.
 
+- [tao1020/dsh-global-pins](https://github.com/tao1020/dsh-global-pins) — Global pinned conversations across DSH workspaces, with drag ordering and recent-first sorting.
+- [Ultroncn/dsh-archived-chats](https://github.com/Ultroncn/dsh-archived-chats) — Searches archived and unarchived chats in separate scopes, previews conversations, manages tags and notes, archives by workspace, imports and exports ZIP backups, explores conversation lineage, confirms permanent deletion with retry, and checks for updates.
+- [xin505/dsh-task-shelf](https://github.com/xin505/dsh-task-shelf) — DSH Task Shelf: organize tasks across workspaces and sessions, and compress them into handoffs.
 
 ## Cost & Usage Tracking
 
@@ -3705,6 +3710,8 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [SparkforDream/dsh-powertoys](https://github.com/SparkforDream/dsh-powertoys) — AI working-time tracking (approval and question waits excluded), explorer shortcut, in-conversation find and repeating approval alert.
 - [ztyfeibi/dsh-go-quota-minimal](https://github.com/ztyfeibi/dsh-go-quota-minimal) — Minimal OpenCode GO quota ring for the DSH sidebar.
 
+- [winrey/dsh-api-spend](https://github.com/winrey/dsh-api-spend) — Per-session API spend for DSH: composer pill, cost curve, editable CNY/USD prices, per-message estimates and a right-sidebar panel.
+- [yxl826/dsh-tokenrs](https://github.com/yxl826/dsh-tokenrs) — DSH plugin for tokenrs usage statistics, daily token-claim automation, model provider management and QQ-based queries.
 
 ## Channel / IM Bridges
 
@@ -4042,6 +4049,8 @@ _Bridges DSH into chat platforms and messaging channels._
 
 - [GnaneshKunal/dsh-duet](https://github.com/GnaneshKunal/dsh-duet) — Messaging-style app served by the dsh web host at `/duet`: channels, tasks, routines, dictation and voice.
 
+- [ugk-feishu-plugins/ds-feishu-plugin](https://github.com/ugk-feishu-plugins/ds-feishu-plugin) — Binds each DSH session to its own Feishu bot and answers group @ mentions in threads.
+
 ## Plugin Marketplaces & Ecosystem
 - [fanyingnie2163663/dsh-plugin-slim](https://github.com/fanyingnie2163663/dsh-plugin-slim) — Plugin Slim: finds installed DSH plugins that are unused but still consume context, puts them to sleep in one click and restores them later; adds no agent tools.
 
@@ -4332,6 +4341,8 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [1447714306-sys/dsh-plugin-catalog](https://github.com/1447714306-sys/dsh-plugin-catalog) — Catalog plugin for locally installed DSH plugins: purpose, usage, mount points and tool-call stats, with enable/disable, update/rollback, uninstall and Word/PDF export.
 - [qqiwei/dsh-plugins](https://github.com/qqiwei/dsh-plugins) — Plugins for DeepSeek Harness, installed as profile bundles.
 - [Ruiming-cn/ruiming-dsh-plugins](https://github.com/Ruiming-cn/ruiming-dsh-plugins) — A set of Ruiming's DSH plugins kept in one repository.
+
+- [Seramys/dshq](https://github.com/Seramys/dshq) — Plugin quality and governance platform for the DSH ecosystem: plugin doctor checks, compatibility matrix, quality gates and CI integration.
 
 ## Visualization
 
@@ -4686,6 +4697,9 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [food211/chubby-fish-studio](https://github.com/food211/chubby-fish-studio) — Pigment-mixing painting canvas plugin: the agent can see the canvas, paint on it and read exact pixels.
 - [yhjes2019/dsh-pulsewright](https://github.com/yhjes2019/dsh-pulsewright) — Read-only writing-pulse panel for an Obsidian vault: tabs of stats, heatmaps, strata, moon calendar, year portrait and review; never writes your notes.
 
+- [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) — Intent and compaction audit workflow tree for DSH: a screen-wide floating pop-out window with one-click fullscreen, automatic mainline/side-branch tree, compaction fidelity audit and quote recall.
+- [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) — Output gallery for DSH: images, files and audio/video are visible in real time and verified on the spot; output tags can be edited manually and persist; annotation selections collect into a review basket and are sent only after human approval; supports capturing the current video frame and exporting a ComfyUI-compatible RGBA mask.
+- [huasheng-labs/dsh-huasheng](https://github.com/huasheng-labs/dsh-huasheng) — DSH plugin for making videos with Huasheng.
 
 ## Slides / PPT
 
@@ -5316,6 +5330,9 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 
 - [anise0x7c/dsh-git-sidepanel](https://github.com/anise0x7c/dsh-git-sidepanel) — Git side panel for DSH, styled after the VS Code source-control view.
 - [mentu420/dsh-run-scripts](https://github.com/mentu420/dsh-run-scripts) — Run npm scripts across every Git repository in the DSH workspace from a single floating run card.
+
+- [cherish-ltt/dsh-dev-workflow](https://github.com/cherish-ltt/dsh-dev-workflow) — Slash-command dev workflow for DSH (/dev-pre-check, /dev-feat, /dev-fix, /dev-refactor, /dev-test) plus the dev_ask structured-question tool.
+- [mayufeng2595/dsh-commit-plugin](https://github.com/mayufeng2595/dsh-commit-plugin) — IDEA-style Git commit panel for DSH: per-file diffs, selective commits, pull/push/fetch/merge/rebase, branch switching and credential-checked remote management.
 
 ## Agents
 
@@ -6240,6 +6257,9 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [zzm1234560621-prog/dsh-delegate](https://github.com/zzm1234560621-prog/dsh-delegate) — Lets Claude Desktop, Claude Code and Codex delegate self-contained tasks to a local DSH subagent over MCP: parallel fan-out with per-task write scopes, async jobs that outlive host timeouts, token stats and a local dashboard.
 - [Fanqi89/dsh-xerj](https://github.com/Fanqi89/dsh-xerj) — XERJ search engine for DSH: MCP tools for BM25, vector and hybrid search, code search and agent memory, plus install, status, node and CLI tools.
 
+- [Arienax/dsh-gxworks](https://github.com/Arienax/dsh-gxworks) — DSH bundle that connects the GXWorks Agent MCP server and ships its PLC task-routing skill.
+- [rukazax/deepseek_harness](https://github.com/rukazax/deepseek_harness) — DSH plugins: an MCP client plus Sarex and Yandex Mail MCP servers, with bilingual RU/EN docs and DSH-compatible packaging.
+- [yangdw2024/omni-desktop-mcp](https://github.com/yangdw2024/omni-desktop-mcp) — MCP server for desktop automation: compact UIA tree diffs, Windows OCR (zh/en), background-first input and safety guardrails; Windows supported, macOS/Linux experimental.
 
 ## Tools & Integrations
 
@@ -7354,6 +7374,20 @@ _Plugins that give the agent tools for external services (container registries, 
 - [Refreshing-CZQ/dsh-text-polish](https://github.com/Refreshing-CZQ/dsh-text-polish) — Sidebar message-polishing panel: paste Chinese text you are about to send and get a revised version from a text-polish rule library, with optional expectation and background fields.
 - [MorseWayne/dsh-paste-as-file](https://github.com/MorseWayne/dsh-paste-as-file) — Web plugin that turns long pastes into read-only file attachments, with undo, Shift-bypass, smart extensions and visual settings.
 
+- [alexanderbjm/dsh-ofm-csm](https://github.com/alexanderbjm/dsh-ofm-csm) — Windows installer for the Our Free Model setup in dsh-tui: exit-IP options, model readiness labels, real-prompt model tests and ranked model combinations.
+- [KnellKnave/dsh-jade-tips](https://github.com/KnellKnave/dsh-jade-tips) — Windows desktop icon hover cards in Jade style: file information, folder contents, a program's real identity and trust level, with optional AI-generated usage summaries.
+- [liuhange789/dsh-ar-chaser](https://github.com/liuhange789/dsh-ar-chaser) — Accounts-receivable follow-up assistant: import receivable details, rank aging and generate daily collection targets and talking points for each customer.
+- [liuhange789/dsh-customer-margin](https://github.com/liuhange789/dsh-customer-margin) — Per-customer and per-order gross-margin analysis: import orders, material costs and labor hours, then output customer margin rankings, order red/black lists and loss-source breakdowns.
+- [liuhange789/dsh-payroll-suggest](https://github.com/liuhange789/dsh-payroll-suggest) — Salary-adjustment suggestion generator: proposes ranges by role, tenure, performance and city/industry percentile references; the final decision stays with the owner.
+- [liuhange789/dsh-private-payment-sorter](https://github.com/liuhange789/dsh-private-payment-sorter) — Separates business and personal payments: imports bank/WeChat/Alipay statements and classifies suspected business receipts, personal transfers and items needing confirmation.
+- [liuhange789/dsh-wechat-deal-logger](https://github.com/liuhange789/dsh-wechat-deal-logger) — Records informal WeChat deals: paste chat excerpts to extract counterparty, item, amount and agreed time, stored in a local SQLite database with keyword search.
+- [LumioGames/LGHotfix](https://github.com/LumioGames/LGHotfix) — Cross-platform TypeScript game hot-update and signed asset-bundle kit (@lumiogames/update-kit, Apache-2.0) for AI coding agents including DSH; supports version locking at startup, Ed25519-signed bundles and dual-zone CDN publishing.
+- [lzymellk/dsh-term](https://github.com/lzymellk/dsh-term) — Multi-tab SSH terminal plugin for DSH, WindTerm-style: multiple connections, groups, private-key/password auth and encoding switching.
+- [WmjXiaoJun/dsh-vox](https://github.com/WmjXiaoJun/dsh-vox) — Voice terminal plugin for DSH that turns an ESP32 voice chip into the harness's microphone and speaker: push-to-talk, wake words, on-device menu and image push.
+- [xinghe-labs/dsh-easysearch](https://github.com/xinghe-labs/dsh-easysearch) — Native DSH plugin powered by easy-websearch: zero-key multi-engine RRF web search, code-preserving web fetch and deep research.
+- [yangdw2024/dsh-net-hub](https://github.com/yangdw2024/dsh-net-hub) — Cross-platform network X-ray for DSH: live port radar, multi-line local port sharer, AI TTFT lab, dev-tool proxy sync and a live Mihomo/Clash cockpit.
+- [yangdw2024/wbot-lab](https://github.com/yangdw2024/wbot-lab) — Local-first Windows WeChat group analytics, calendar reports and MCP.
+- [yangpeng366/dsh-patrol](https://github.com/yangpeng366/dsh-patrol) — DSH source plugin that turns a Feishu Bitable direction table into an agent task source, with a closed action vocabulary, fail-closed writes, four-state cell stats and local JSON support.
 
 ## Orchestrators & Aggregators
 
@@ -10244,6 +10278,15 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [XuYui/dsh-plugin-claude-code-skin](https://github.com/XuYui/dsh-plugin-claude-code-skin) — Claude Code-style skin for the DSH web GUI: warm paper tones, serif headings, a live local usage card and a hoverable token heatmap.
 - [HandsYe/dsh-12306-countdown](https://github.com/HandsYe/dsh-12306-countdown) — 12306 holiday ticket-sale countdown for DSH: station sale times from 12306, verified holiday dates and a draggable countdown card.
 
+- [bigfatdsh/dsh-task-progress](https://github.com/bigfatdsh/dsh-task-progress) — Shows an estimated completion progress bar above the input box for each request in the DSH web UI.
+- [CAI991108/omarchy-NTE](https://github.com/CAI991108/omarchy-NTE) — Catppuccin Mocha Omarchy desktop bundle that includes a matching DSH skin pack: a theme-following fcitx5 hook, local DSH plugins and a DSH-WakaTime bridge.
+- [HarmlessFunny/dsh-background-by-model](https://github.com/HarmlessFunny/dsh-background-by-model) — Switches the DSH background image according to the current model.
+- [Harry-FXH/dsh-music-widget](https://github.com/Harry-FXH/dsh-music-widget) — Transparent DSH sidebar music widget for Windows, with dsh-music-panel and system-media support.
+- [markyongvip/ds-bot-obsidian-prism](https://github.com/markyongvip/ds-bot-obsidian-prism) — Obsidian Prism optical theme and composer suite ported natively to DS Bot Desktop (ui-plugins drop-in and DSH Web GUI): multiple themes, squircle geometry, 2D fluid backdrop, starfield effort slider, winter snowfall and pixel companions.
+- [Rayle8/dsh-aside-note](https://github.com/Rayle8/dsh-aside-note) — AsideNote: a quick scratch-note panel for DSH.
+- [xiaochouxia11/dsh-input-assistant](https://github.com/xiaochouxia11/dsh-input-assistant) — Input Assistant for DSH: native references, input history and local completion.
+- [yangdw2024/dsh-omni-find](https://github.com/yangdw2024/dsh-omni-find) — Non-destructive Ctrl+F Spotlight search plugin for DSH, with a userscript and a Chrome/Edge MV3 extension.
+- [yangdw2024/dsh-plugin-marginalia](https://github.com/yangdw2024/dsh-plugin-marginalia) — Marginalia: a right-sidebar side-channel Q&A plugin for DSH.
 
 ## Skills
 
@@ -10807,6 +10850,10 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [ousiqwq/dsh-capability-desk](https://github.com/ousiqwq/dsh-capability-desk) — Skill and MCP management for DSH: global/workspace rules, capability discovery, current-model translations and caching.
 - [SSLLO-1018/chenyiwei-perspective](https://github.com/SSLLO-1018/chenyiwei-perspective) — Dual-mode chenyiwei perspective skill: first-person persona role-play plus a third-person diagnostic toolkit, built from esnai.com Q&A; CC BY-NC-SA 4.0.
 - [znlgis/dsh-video-studio-skill](https://github.com/znlgis/dsh-video-studio-skill) — Video-production skill plugin for Chinese videos: script, edge-tts narration, a measured timeline, cue-driven music and sound effects, frame rendering, ffmpeg encoding and layered QA, with resumable runs.
+
+- [neurotracee/ecommerce-price-hunt](https://github.com/neurotracee/ecommerce-price-hunt) — AI agent e-commerce price-comparison skill for DSH go, including a dedicated mode for Chinese medicine approval numbers so products are not mistaken for food, cosmetic, disinfectant, health or medical-device registrations.
+- [yangdw2024/hpc-quantchem-workflow](https://github.com/yangdw2024/hpc-quantchem-workflow) — Zero-hardcoding AI agent skill and CLI toolkit for SSH HPC clusters (SGE/Slurm/PBS), Gaussian 16, Multiwfn and Marcus charge-transfer kinetics.
+- [yangdw2024/hpc-web-copilot](https://github.com/yangdw2024/hpc-web-copilot) — Zero-hardcoding AI agent copilot for university web HPC portals (KKVIEW / AC Console / Open OnDemand / Slurm) via CDP and xterm.js kernel bridging.
 
 ## Resources
 
