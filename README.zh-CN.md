@@ -21,6 +21,8 @@ DeepSeek Harness（简称 "DSH"）是 DeepSeek 的 agent 运行框架 / harness 
 
 本清单收录这个生态里最好的项目。欢迎贡献 —— 见 [贡献指南](#贡献指南)。
 
+> 🔎 **可搜索的网页版：** [dominic789654.github.io/awesome-deepseek-harness](https://dominic789654.github.io/awesome-deepseek-harness/) —— 按分类筛选、搜索全部 10,201 条、中英切换。
+
 > **给作者的提示：** DeepSeek 要求插件仓库带上 **`#dsh`** GitHub topic 以便被发现。给你的仓库加上它，然后来这里提 PR。
 
 ![DeepSeek Harness 生态地图](https://raw.githubusercontent.com/Dominic789654/awesome-deepseek-harness/main/assets/dsh-ecosystem.svg)

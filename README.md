@@ -21,6 +21,8 @@ DeepSeek Harness ("DSH") is DeepSeek's agent runtime / harness layer — the "ha
 
 This list collects the best of that ecosystem. Contributions welcome — see [Contributing](#contributing).
 
+> 🔎 **Browse the searchable version:** [dominic789654.github.io/awesome-deepseek-harness](https://dominic789654.github.io/awesome-deepseek-harness/) — filter by category, search all 10,201 entries, switch EN/中文.
+
 > **Tip for authors:** DeepSeek asks plugin repositories to carry the **`#dsh`** GitHub topic so they can be discovered. Add it to your repo, then open a PR here.
 
 ![DeepSeek Harness ecosystem map](https://raw.githubusercontent.com/Dominic789654/awesome-deepseek-harness/main/assets/dsh-ecosystem.svg)
