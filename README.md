@@ -135,6 +135,8 @@ _Highlights personally recommended by **Tianyi Cui** ([@tianyi](https://x.com/ti
 
 _DSH's core composition mechanism: a **profile** stacks bundle patch layers, then your own `cordis.patch.yml` (profile-level, then `$DSH_HOME`-level, then `--patch` overlays) — letting you reshape the whole plugin tree without forking. This is the layer where **task-specialized runtime configurations** live: a long-horizon profile, a math-reasoning profile, a slides-editing profile are all just a different bundle stack + patch, not a different codebase. Tools and harnesses that operate at this layer (share/export a profile, or run DSH as a specialized backend under a task-specific patch) belong here rather than under generic plugins._
 
+- [YUEYUEXYS/dsh-think-ultra](https://github.com/YUEYUEXYS/dsh-think-ultra) — Reasoning layer that keeps every request on native max effort, with isolated Flash/Pro/Vision depth controls; distributed as a build only (proprietary, source-closed, commercial use allowed).
+
 - [superj0107/dsh-pojia](https://github.com/superj0107/dsh-pojia) — DSH fused pack: host cleanup and an armor-piercing core in one bundle, with a unified /pojia command.
 
 - [flydream42/deepseek-clean-prompt](https://github.com/flydream42/deepseek-clean-prompt) — Low-token general system prompt for DeepSeek and other reasoning models that trims preachy tone, meta-declarations and oververbosity.
@@ -181,7 +183,7 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [alllllllllli/Living-Dream-DSH](https://github.com/alllllllllli/Living-Dream-DSH) — Complete DSH desktop config framework: 8+ MCP servers (computer-use, browser, memory, OCR, vision, history, markitdown, os-copilot), free model channels (AMD Radeon Cloud, DeepSeek v4-flash/v4-pro), mobile remote via Tailscale, vision patches (GLM-4V-Flash → Ollama fallback), and a one-click installer (PowerShell + offline 120 MB SFX). MIT.
 - [JingMox/learner-preset](https://github.com/JingMox/learner-preset) — First-principles learning assistant preset for DeepSeek Harness: knowledge components with decaying mastery, an analogy lifecycle, and a prediction ledger.
 - [hackerFish/awesome-dsh-presets](https://github.com/hackerFish/awesome-dsh-presets) — Tested DeepSeek Harness presets & rules: official-derived + original combos, every preset passes structure and package-existence validation (Chinese-first).
-- [orziz/odai](https://github.com/orziz/odai) — Profile-wide DSH governance and routing bundle with a separately installable session-scoped Agent preset; compatible with DSH 0.1.0-rc.6 and 0.1.0-rc.7.
+- [orziz/odai](https://github.com/orziz/odai) — Profile-wide DSH governance and routing with a Web Control Center for responsibility and evidence inspection, plus a separately installable session-scoped Agent preset; current releases support DSH 0.1.5-rc.1.
 
 - [JohnXu22786/hooks-adapter](https://github.com/JohnXu22786/hooks-adapter) — Hooks-config compatibility layer for dsh: reads hooks from .claude/settings.json, .codex/hooks.json, opencode.json and maps their lifecycle events to dsh extension points, running shell/webhook/oracle/proxy handlers.
 - [Asher-2000/dsh-expert-mode](https://github.com/Asher-2000/dsh-expert-mode) — DSH expert-mode agent preset: a chief-coordinator persona plus 11 domain-expert subagents.
@@ -771,7 +773,7 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [yhlooo/dsh-bridges](https://github.com/yhlooo/dsh-bridges) — Bridges DSH into projects already configured for other Harness agents (CodeBuddy / Codex / OpenCode / Claude Code / ...).
 - [kamanager2012/dsh-community](https://github.com/kamanager2012/dsh-community) — DSH Community Edition: terminal/desktop distribution layer on the official @deepseek-ai/dsh. Independent repo, not the official client.
 - [SparkElf/deepseek-harness-plus](https://github.com/SparkElf/deepseek-harness-plus) — DeepSeek Harness Plus: timely fixes for upstream bugs, early features, practical extensions, and curated presets.
-- [WSL043/DSH-Portable](https://github.com/WSL043/DSH-Portable) — Carry DeepSeek Harness, sessions, settings, plugins, and workspace between Windows and macOS.
+- [WSL043/DSH-Portable](https://github.com/WSL043/DSH-Portable) — DSH desktop distribution for Windows, macOS, and Linux with a bundled runtime, visual plugin market, independent shell/kernel updates, and same-OS, same-architecture workspace moves.
 
 - [cradler-ai/harness](https://github.com/cradler-ai/harness) — DeepSeek Harness (dsh), preconfigured for Cradler Router — one command, one key, runs on your own machine.
 - [Miyazawai/dsh-whale](https://github.com/Miyazawai/dsh-whale) — DSH all-in-one pack: a DeepSeek Harness distribution shell built on Oh-DSH — 17 core components out of the box, webui/gui/tui in one package, model↔preset linkage, everything is a plugin.
@@ -1752,7 +1754,7 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [bamboostrip/dsh-access-gate](https://github.com/bamboostrip/dsh-access-gate) — Access-gate plugin for DeepSeek Harness (dsh-plugin topic; no description provided upstream).
 - [ChenChen913/dsh-security-doctor](https://github.com/ChenChen913/dsh-security-doctor) — One-click local security checkup for the DSH Web UI: read-only checks (`!!js` config, third-party plugins, credential file perms, instruction files), a severity-graded report, plus AI-usable security-review and secure-development guides.
 - [dsh-plugin-evaluation/dsh-agent-observe](https://github.com/dsh-plugin-evaluation/dsh-agent-observe) — DSH plugin for agent observability and security evaluation.
-- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) — Remote-work assistant for DeepSeek Harness: connect via SSH (key or password), pick a remote workspace, operate with `rw_*` tools, and SFTP-mirror it into a real local DSH workspace.
+- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) — SSH remote workspaces for DSH: parallel projects across hosts, file browsing and editing, recursive search, terminals, Git diffs, and agent tools to edit, build and test remotely; optional IDE layout.
 - [xingyingyuzhui/dsh-session-permissions](https://github.com/xingyingyuzhui/dsh-session-permissions) — Layered session permissions for DeepSeek Harness: official ∩ agent ∩ current-session intersection.
 - [dshoneys/dsh-docker](https://github.com/dshoneys/dsh-docker) — Isolated DeepSeek Harness plugin-install sandbox, with defensive probing of local MCP ports.
 - [omdsh-dev/dsh-sandbox-micro](https://github.com/omdsh-dev/dsh-sandbox-micro) — DeepSeek Harness plugin bundle wrapping the model-visible `ctx.shell` with a `bash -c` executor running inside a Linux microVM (microsandbox), plus a provider directly on the `ctx.sandbox` seam; fail-closed, no shell-wrapped untrusted argv.
@@ -4832,6 +4834,8 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 
 ## Coding
 
+- [f-e-n-g-0531/dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) — Compare Git and SVN revisions across repositories and export Chinese Markdown release reports.
+
 - [alxy1018-ctrl/dsh-second-opinion](https://github.com/alxy1018-ctrl/dsh-second-opinion) — Analyze first, then implement, then cross-check: a second opinion for coding work, with a pluggable reviewer (DeepSeek Harness plugin).
 - [jerryxff26-alt/dsh-delivery-board](https://github.com/jerryxff26-alt/dsh-delivery-board) — In-repo delivery board for humans and agents: stages, handoffs, soft WIP, weekly report, and local Timeline UI (`delivery.json`); DSH plugin + standalone `npx dsh-delivery-board`.
 - [ls-open/dsh-git-composer](https://github.com/ls-open/dsh-git-composer) — Claude-style Git branch and PR composer bar for DeepSeek Harness (DSH).
@@ -5845,6 +5849,8 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 ## Loops (Auto-Research, Self-Improve, etc.)
 
 _Long-running loop workflows: auto-research, deep-research, self-refine, iterative build._
+
+- [wangqiqi/planrun](https://github.com/wangqiqi/planrun) — DSH-native plan→run→verify workflow: a `.growing/` mirror with 28 bundled skills and 4 subagent presets, plus bash guards that block a turn when the working tree changed without a verify stamp.
 
 - [mi-lu-uncle/dsh-pelican-watch](https://github.com/mi-lu-uncle/dsh-pelican-watch) — DSH plugin: a scheduled pelican-on-a-bicycle model-quality probe.
 
@@ -7393,6 +7399,8 @@ _Plugins that give the agent tools for external services (container registries, 
 
 _Multi-step / multi-agent schedulers and output aggregators._
 
+- [f-e-n-g-0531/dsh-execution-bus](https://github.com/f-e-n-g-0531/dsh-execution-bus) — Declarative DAG runtime for DSH tool plans: bounded parallel execution, read-only retries, per-step checkpoints, cancellation, and conservative crash recovery.
+
 - [klarkxy/ds-dot](https://github.com/klarkxy/ds-dot) — Dorothy (dot) — an always-on coordinator plugin for DSH that manages workspaces, steers sessions, handles approvals and reminders, and reports back.
 - [louifinn/dsh-tower](https://github.com/louifinn/dsh-tower) — Tower plugin for DSH: multi-agent missions, worktree isolation, review-gated merges and a human-owned Tower mode (inspired by Kimi Code's Tower mode).
 - [Fish-under-sea/dsh-agent-teams-fish](https://github.com/Fish-under-sea/dsh-agent-teams-fish) — DSH plugin (a supplement to NanmiCoder/dsh-agent-teams): AgentTeams multi-agent collaboration — natural-language teaming, a task-dependency DAG, mailbox messaging and a right-sidebar tree monitor; bundles 15 vendors × 10 role avatars and 15 vendor badges, with custom art directories and Chinese role names.
@@ -7695,6 +7703,8 @@ _Multi-step / multi-agent schedulers and output aggregators._
 
 
 ## UI / Clients
+
+- [vecnode/vn-code](https://github.com/vecnode/vn-code) — OSS Node ADE (agent development environment) built on core DSH, with 38 plugins and 64 skills for engineering and design work.
 
 - [aurasuisui/dsh-moonset-theme](https://github.com/aurasuisui/dsh-moonset-theme) — Moonset light and dark theme plugin for DeepSeek Harness.
 - [daniei-chen/dsh-obsidian-prism](https://github.com/daniei-chen/dsh-obsidian-prism) — Obsidian Prism based theme and interface enhancement for DeepSeek Harness, focused on native adaptation, refined visuals and subtle interaction.

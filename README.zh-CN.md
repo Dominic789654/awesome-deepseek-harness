@@ -135,6 +135,8 @@ _由 DeepSeek Harness 团队负责人 **崔添翼（[@tianyi](https://x.com/tian
 
 _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层，再叠加你自己的 `cordis.patch.yml`（profile 级 → `$DSH_HOME` 级 → `--patch` overlay），无需 fork 就能重新编排整棵插件树。**任务专精的运行时配方**就活在这一层：长程任务 profile、数学推理 profile、幻灯片编辑 profile，本质都只是不同的 bundle 组合 + patch，不是不同的代码库。凡是在这一层操作的工具/harness（分享或导出整套 profile，或用任务专属 patch 把 DSH 跑成专用后端）都归在这里，而不是塞进通用插件堆里。_
 
+- [YUEYUEXYS/dsh-think-ultra](https://github.com/YUEYUEXYS/dsh-think-ultra) —— 把每个请求固定在原生 max 推理档的推理层，Flash/Pro/Vision 分档深度控制相互隔离；仅分发构建产物（专有、源码闭源，允许商用）。
+
 - [superj0107/dsh-pojia](https://github.com/superj0107/dsh-pojia) —— DSH 破甲融合包：宿主清洗与破甲内核二层合一，统一 /pojia 命令。
 
 - [flydream42/deepseek-clean-prompt](https://github.com/flydream42/deepseek-clean-prompt) —— 面向 DeepSeek 等思考模型的低 Token 通用 System Prompt，用于压缩说教腔、元声明与冗长输出。
@@ -180,7 +182,7 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [jiatong-lab914/obsidian-knowledge-mode](https://github.com/jiatong-lab914/obsidian-knowledge-mode) —— Obsidian 可携带、AI-native 的知识系统 DSH agent preset：反收藏夹 Layer 0、二八提炼为 Context/Claim、可验证的更新环、四个只读角色代理、外部来源 Gate 钩子与零内容 starter 模板。
 - [JingMox/learner-preset](https://github.com/JingMox/learner-preset) —— 面向第一性原理学习的 DeepSeek Harness 智能体预设：知识组件带衰减掌握度、类比生命周期与预测账本。
 - [hackerFish/awesome-dsh-presets](https://github.com/hackerFish/awesome-dsh-presets) —— 实测可用的 DeepSeek Harness 预设与规则合集：官方派生 + 原创组合，每个预设通过结构与包存在性校验（中文优先）。
-- [orziz/odai](https://github.com/orziz/odai) —— 面向 DSH 的 profile-wide 治理与路由 bundle，另提供可独立安装、按会话选择的 Agent preset；兼容 DSH 0.1.0-rc.6 与 0.1.0-rc.7。
+- [orziz/odai](https://github.com/orziz/odai) —— 面向整个 DSH profile 的治理与路由，提供用于职责与证据检查的 Web Control Center，并提供可独立安装、按 session 生效的 Agent preset；当前版本支持 DSH 0.1.5-rc.1。
 
 - [JohnXu22786/hooks-adapter](https://github.com/JohnXu22786/hooks-adapter) — hooks 配置兼容层：读取主流 agent harness 的 hooks 配置文件，把生命周期事件映射到 dsh 扩展点，并执行 shell / webhook / oracle / proxy 四类 handler
 - [Asher-2000/dsh-expert-mode](https://github.com/Asher-2000/dsh-expert-mode) —— DSH 专家模式 agent preset：首席协调官 + 11 位领域专家子代理。
@@ -708,7 +710,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [yhlooo/dsh-bridges](https://github.com/yhlooo/dsh-bridges) — 把 DSH 桥接到已配置其它 Harness Agent 的项目：支持 CodeBuddy / Codex / OpenCode / Claude Code 等。
 - [kamanager2012/dsh-community](https://github.com/kamanager2012/dsh-community) —— DSH 社区版：官方 @deepseek-ai/dsh 上的终端 / 桌面发行层。独立仓库，不是官方客户端。
 - [SparkElf/deepseek-harness-plus](https://github.com/SparkElf/deepseek-harness-plus) —— DeepSeek Harness Plus：上游 bug 的及时修复、早期特性、实用扩展与精选预设。
-- [WSL043/DSH-Portable](https://github.com/WSL043/DSH-Portable) —— 在 Windows 与 macOS 之间随身携带 DeepSeek Harness：会话、设置、插件与工作区。
+- [WSL043/DSH-Portable](https://github.com/WSL043/DSH-Portable) —— 面向 Windows、macOS 和 Linux 的 DSH 桌面发行版，内置运行环境和可视化插件市场，桌面与内核分别更新，支持同系统同架构的工作环境迁移。
 
 - [cradler-ai/harness](https://github.com/cradler-ai/harness) —— 为 Cradler Router 预配置的 DeepSeek Harness (dsh)——一条命令、一个 key，跑在自己机器上。
 - [Miyazawai/dsh-whale](https://github.com/Miyazawai/dsh-whale) —— 🐳 DSH 傻瓜整合包：以 Oh-DSH 为基座的 DeepSeek Harness 发行版外壳——核心 17 组件开箱即用、三界面（webui/gui/tui）一包切换、模型↔预设联动、一切皆插件。
@@ -1748,7 +1750,7 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [bamboostrip/dsh-access-gate](https://github.com/bamboostrip/dsh-access-gate) —— DeepSeek Harness 的访问门控插件（dsh-plugin 标签，上游未提供描述）。
 - [ChenChen913/dsh-security-doctor](https://github.com/ChenChen913/dsh-security-doctor) —— DSH 安全医生：一键本机安全体检插件，只读检查（!!js 配置、第三方插件、凭据文件权限、指令文件），分级报告，附 AI 可用的安全审计与安全开发指南。
 - [dsh-plugin-evaluation/dsh-agent-observe](https://github.com/dsh-plugin-evaluation/dsh-agent-observe) —— 用于 agent 可观测性与安全评估的 DSH 插件。
-- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) —— DeepSeek Harness 的远程工作助手：通过 SSH（密钥或密码）连接，选择远程工作区，用 rw_* 工具操作，并通过 SFTP 镜像同步到本地真实的 DSH 工作区。
+- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) —— DSH 的 SSH 远程工作区：多主机项目并行、文件浏览与编辑、递归搜索、终端、Git 差异，以及 Agent 远程编辑、构建与测试；可选 IDE 布局。
 - [xingyingyuzhui/dsh-session-permissions](https://github.com/xingyingyuzhui/dsh-session-permissions) —— 面向 DeepSeek Harness 的分层会话权限：官方 ∩ Agent ∩ 本会话交集。
 - [dshoneys/dsh-docker](https://github.com/dshoneys/dsh-docker) —— 隔离的 DeepSeek Harness 插件安装沙箱，并对本机 MCP 端口进行防御性探测。
 - [omdsh-dev/dsh-sandbox-micro](https://github.com/omdsh-dev/dsh-sandbox-micro) —— DeepSeek Harness 的 microsandbox 插件 bundle：将模型可见的 `ctx.shell` 替换为运行在 Linux 微virtual machine 中的 `bash -c` 执行器，同时保留一个直接面向 `ctx.sandbox` seam 的 provider；fail-closed，不用 shell 包装不可信 argv。
@@ -4845,6 +4847,8 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 
 ## 写代码
 
+- [f-e-n-g-0531/dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) —— 跨仓库比较 Git/SVN 版本差异，并导出中文 Markdown 发布报告。
+
 - [alxy1018-ctrl/dsh-second-opinion](https://github.com/alxy1018-ctrl/dsh-second-opinion) —— 先分析、再动手、最后交叉检查——给编码工作加一道第二意见，评审方可以换成你自己的（DeepSeek Harness 插件）。
 - [ls-open/dsh-git-composer](https://github.com/ls-open/dsh-git-composer) —— DeepSeek Harness（DSH）的 Claude 风格 Git 分支与 PR 编辑栏。
 
@@ -5856,6 +5860,8 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 ## 循环（自动研究 / 自我改进等）
 
 _长时运行的循环工作流：自动研究、深度调研、自我精炼、迭代构建。_
+
+- [wangqiqi/planrun](https://github.com/wangqiqi/planrun) —— DSH 原生的「计划→执行→验证」工作流：`.growing/` 镜像内置 28 个 Skill 与 4 个 subagent preset，配套 bash 守卫在改动未通过验证时拦住本轮。
 
 - [mi-lu-uncle/dsh-pelican-watch](https://github.com/mi-lu-uncle/dsh-pelican-watch) —— DSH 插件：定时执行的「pelican-on-a-bicycle」模型质量探针。
 
@@ -7401,6 +7407,8 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 
 _多步 / 多 agent 调度器与输出聚合器。_
 
+- [f-e-n-g-0531/dsh-execution-bus](https://github.com/f-e-n-g-0531/dsh-execution-bus) —— DSH 工具计划的声明式 DAG 运行时：有界并行执行、只读重试、逐步检查点、取消与保守的崩溃恢复。
+
 - [klarkxy/ds-dot](https://github.com/klarkxy/ds-dot) — Dorothy（dot）：DSH 常驻协调插件，管理工作区、引导会话、处理审批与提醒并回报结果。
 - [louifinn/dsh-tower](https://github.com/louifinn/dsh-tower) —— DSH 的 Tower 插件：多 agent 任务、worktree 隔离、评审门控合并，以及由人掌握的 Tower 模式（灵感来自 Kimi Code 的 Tower 模式）。
 - [Fish-under-sea/dsh-agent-teams-fish](https://github.com/Fish-under-sea/dsh-agent-teams-fish) — DSH 插件（上游 NanmiCoder/dsh-agent-teams 的补充版）：AgentTeams 多智能体团队协作——自然语言组队、任务依赖 DAG、信箱通信、右侧栏树状监测；随包自带 15 厂商 × 10 岗位头像与 15 个厂商徽标，支持自定义美术目录与中文岗位名。
@@ -7720,6 +7728,8 @@ _多步 / 多 agent 调度器与输出聚合器。_
 
 
 ## UI / 客户端
+
+- [vecnode/vn-code](https://github.com/vecnode/vn-code) —— 基于 DSH 内核的开源 Node ADE（Agent 开发环境），内置 38 个插件与 64 个 Skill，面向工程与设计工作。
 
 - [aurasuisui/dsh-moonset-theme](https://github.com/aurasuisui/dsh-moonset-theme) —— Moonset（月落）浅色 / 深色双主题插件 for DeepSeek Harness。
 - [daniei-chen/dsh-obsidian-prism](https://github.com/daniei-chen/dsh-obsidian-prism) —— 基于 Obsidian Prism 的 DeepSeek Harness 主题与界面增强，专注原生适配、精致视觉与细腻交互。
