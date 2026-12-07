@@ -135,6 +135,8 @@ _由 DeepSeek Harness 团队负责人 **崔添翼（[@tianyi](https://x.com/tian
 
 _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层，再叠加你自己的 `cordis.patch.yml`（profile 级 → `$DSH_HOME` 级 → `--patch` overlay），无需 fork 就能重新编排整棵插件树。**任务专精的运行时配方**就活在这一层：长程任务 profile、数学推理 profile、幻灯片编辑 profile，本质都只是不同的 bundle 组合 + patch，不是不同的代码库。凡是在这一层操作的工具/harness（分享或导出整套 profile，或用任务专属 patch 把 DSH 跑成专用后端）都归在这里，而不是塞进通用插件堆里。_
 
+- [flydream42/deepseek-clean-prompt](https://github.com/flydream42/deepseek-clean-prompt) —— 面向 DeepSeek 等思考模型的低 Token 通用 System Prompt，用于压缩说教腔、元声明与冗长输出。
+
 - [Deliver0/dsh-labai-gateway](https://github.com/Deliver0/dsh-labai-gateway) — 实验室 AI 网关插件：本地代理在 DHCP 变化后自动重新发现网关 IP，并注入各成员的 API Key。
 - [Jensen0925/dsh-doubao-dock](https://github.com/Jensen0925/dsh-doubao-dock) — 把豆包「工作」模式接入 DSH：浏览器登录、多账号管理、在线模型与额度查看，以及由 Harness 执行的工具交接。
 - [flowingchar/dsh-direct-human-style](https://github.com/flowingchar/dsh-direct-human-style) — 常驻的直白人话风格契约：去掉每条回复里的 GPT / DeepSeek 套话，附带文风扫描器。
@@ -1636,6 +1638,8 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 
 _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 
+- [Yazzyk/dsh-file-shield](https://github.com/Yazzyk/dsh-file-shield) —— DeepSeek Harness（dsh）插件：在 Web GUI 中勾选文件或目录，屏蔽 agent 对它们的读取、搜索、写入与编辑，使机密内容和敏感词不进入对话。
+
 - [fish133/dsh-admin-gate](https://github.com/fish133/dsh-admin-gate) — 进 Harness 前先过一道门：管理员输密码，访客免密码进入并按名单放行接口与工具；闸门落在 host 侧，客户端遮罩绕不过去。
 - [jwitmann/opencode-dev-framework](https://github.com/jwitmann/opencode-dev-framework) — 面向 OpenCode 与 DSH 上 AI 编码代理的强制门：护栏、逐次编辑 lint，以及要求「完成证据」的收尾门。
 - [wszaxl/dsh-purge-oss](https://github.com/wszaxl/dsh-purge-oss) — DSH 破甲与逆向评测插件：提示词预设、宿主策略补丁、红队演练、诊断与快照回滚（Apache-2.0）。
@@ -2069,6 +2073,8 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 
 
 ## 会话与记忆管理
+
+- [bolin0759/dsh-session-conductor](https://github.com/bolin0759/dsh-session-conductor) —— 跨会话指挥台：在一个 agent 中创建、派发、等待并读取多个真实会话。
 
 - [HuanTian3365/dsh-ht-session-archive](https://github.com/HuanTian3365/dsh-ht-session-archive) — 只读工具集：搜索、读取、提纲、导出与压平历史会话，带全文索引与时间线复盘 skill。
 - [Ni-teacher/dsh-session-delete](https://github.com/Ni-teacher/dsh-session-delete) — 会话真删除：通过工作区注册表摘除，文件移入可恢复的 session-trash 备份，支持撤销、批量清理、用量统计与日志导出。
@@ -3684,6 +3690,8 @@ _token 用量、成本看板与预算告警插件。_
 
 _把 DSH 桥接到各种聊天平台与消息通道。_
 
+- [iceglint/azimuthd](https://github.com/iceglint/azimuthd) —— Azimuthd：自托管的多 IM（Slack、QQ/OneBot v11）、多 harness（DeepSeek Harness、Codex）编码 agent 持久控制面，使用 SQLite 保存投递回执。
+
 - [funcat-git/dsh-weixin-bot](https://github.com/funcat-git/dsh-weixin-bot) — 把微信变成 DSH 遥控器：微信发一句话，DSH 跑一轮 agent，回复原样推回；支持图片/文件/视频，多账号自动取最新。
 - [whyguagua/dsh-qq-bridge](https://github.com/whyguagua/dsh-qq-bridge) — QQ 个人号（NapCat / OneBot11）接入 DSH：私聊/群聊、人格与记忆、生图、面板。
 - [SuperChipper/dsh-dungeon-master](https://github.com/SuperChipper/dsh-dungeon-master) — QQ Bot 消息通道 + D&D 5e 地下城主插件。
@@ -4020,6 +4028,8 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 
 _插件市场、安装管理器、索引与生态工具。_
 
+- [fanyingnie2163663/dsh-plugin-slim](https://github.com/fanyingnie2163663/dsh-plugin-slim) —— 轻装（Plugin Slim）：找出吃灰且仍占用上下文的 DSH 插件，一键休眠瘦身、随时恢复，不新增 Agent 工具。
+
 - [1575088/dsh-bridge-market](https://github.com/1575088/dsh-bridge-market) —— DeepSeek Harness 桥接市场：49 个网站 / App 按卡片挑选，点接入即给 agent 增加 `mcp__<app>__*` 工具；能一键接的一键接，接不上的给分步教程。
 - [FeatherHunter/dsh-plugin-update](https://github.com/FeatherHunter/dsh-plugin-update) —— 给 DSH 插件加「检查更新 / 安装更新」能力的 npm 包：宿主一段接线 + 面板一个现成组件，搞定查新版、装更新、失败兜底、更新日志与多插件日志。
 - [Femad-6/dsh-lumen-market](https://github.com/Femad-6/dsh-lumen-market) — 流明市场：DSH 插件发现、介绍与文档、GitHub 仓库查验，以及官方管线安装和更新。
@@ -4314,6 +4324,8 @@ _插件市场、安装管理器、索引与生态工具。_
 ## 可视化
 
 _把数据 / 结果变成图表、图形、看板的插件。_
+
+- [mark-qtech/dsh-pixel-world](https://github.com/mark-qtech/dsh-pixel-world) —— 像素世界（Pixel World）：以 16-bit 像素画实时可视化 DeepSeek Harness 的会话与子代理。
 
 - [HeyLop/dsh-book-quality-diagrams](https://github.com/HeyLop/dsh-book-quality-diagrams) — DSH bundle：出版级 SVG 图表并导出 2 倍 PNG，附 Markdown 图表规范（不使用裸 Mermaid）。
 - [Howell5/dsh-little-widgets](https://github.com/Howell5/dsh-little-widgets) — Little Widgets：把 DeepSeek Harness 的中栏变成可拖拽的数据卡片墙。
@@ -5285,6 +5297,8 @@ _代码生成、重构、审查、仓库级工程插件。_
 
 _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 
+- [devil233-ui/dsh-plugin-autonomy](https://github.com/devil233-ui/dsh-plugin-autonomy) —— DSH 自主意识插件：外部节律加概率掷骰唤醒，由 agent 自行决定行动或沉默；带意图台账、判断记录与面板，可选对接 Aurabot 部分模块。
+
 - [A18953901111/dsh-agentflow](https://github.com/A18953901111/dsh-agentflow) — 面向 DSH 的声明式多智能体工作流引擎：YAML 模板、硬预算、引用锚点与评测。
 - [lilinshuei/codeforge-team](https://github.com/lilinshuei/codeforge-team) — CodeForge Team 3.0：面向 DSH、Qoder、WorkBuddy、Claude Code、Codex CLI 与 AGENTS.md 宿主的 40 agent 交付协议。
 - [ChongCyrus/agent-team-playbook](https://github.com/ChongCyrus/agent-team-playbook) — 多智能体协作工作流，以 DSH 插件形式提供：档位、分工、任务书、审计与复盘的可执行规程，附带 /atp 命令与 AGENTS.md 脚手架。
@@ -6198,6 +6212,10 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 ## 工具与集成
 
 _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能力的插件。_
+
+- [1010231693/dsh-bat-runner](https://github.com/1010231693/dsh-bat-runner) —— DSH 插件：在 DSH 中运行任意 .bat 脚本，终端日志直接显示在主界面，可控制启停、调整日志面板外观，并可拖动和缩放。
+- [Ambulr/dsh-soda-market-radar](https://github.com/Ambulr/dsh-soda-market-radar) —— DSH 插件：监视 GitHub PR 与 CI，有变化时唤醒空闲会话。
+- [Wangpinglan/dsh-vision-bridge](https://github.com/Wangpinglan/dsh-vision-bridge) —— DSH 插件：为无视觉能力或未加载视觉塔的模型外挂有视觉能力的小模型（如 Qwen3-VL 系列）；在设置中填写外挂模型的 API URL 并勾选需要使用它的模型。
 
 - [Casual05/dsh-image-reference](https://github.com/Casual05/dsh-image-reference) — 降低带图长会话的首字延迟（TTFT）：历史图片换成只读路径、文字描述和可选缩略图。
 - [chaot363/dsh-notification-focus](https://github.com/chaot363/dsh-notification-focus) — 面向 DSH Desktop 的焦点感知 Windows 原生通知：四类提醒、免打扰时段、空闲提醒、本地历史，可选在通知内操作。
@@ -7610,6 +7628,12 @@ _多步 / 多 agent 调度器与输出聚合器。_
 
 
 ## UI / 客户端
+
+- [gengwg/dsh-linux](https://github.com/gengwg/dsh-linux) —— DeepSeek Harness（dsh）的非官方 Linux 桌面客户端。
+- [gengwg/dsh-message-links](https://github.com/gengwg/dsh-message-links) —— DeepSeek Harness 插件：发出的消息中的链接可点击，同时不会暴露密钥。
+- [gengwg/dsh-session-nav](https://github.com/gengwg/dsh-session-nav) —— DeepSeek Harness 插件：Alt+↑/↓ 切换会话，Alt+Shift+↑/↓ 切换工作区。
+- [linjiulinwu-ui/dsh-refract-studio](https://github.com/linjiulinwu-ui/dsh-refract-studio) —— 为 DeepSeek Harness 提供确定性的自然语言 UI 编辑：五套手机模板、离线编辑器与原型导出器，以及三个模型工具。
+- [mirere-ts/dsh-dom-optimizer](https://github.com/mirere-ts/dsh-dom-optimizer) —— 让长对话更轻：浏览器跳过视口外的对话行（DSH Web UI bundle）。
 
 - [axhani/dsh-gpt-sidebar](https://github.com/axhani/dsh-gpt-sidebar) — 在 DSH 右侧栏打开官方 ChatGPT 网页，与当前会话并排；无需 API Key，也不自动同步对话。
 - [DanMo661/DSH-Zui](https://github.com/DanMo661/DSH-Zui) — ZCode 风格 UI 包：双栏模型选择器与思考强度滑杆、Agent 团队切换、带实时子代理卡片的状态胶囊。
