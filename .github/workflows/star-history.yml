@@ -62,8 +62,11 @@ jobs:
               --body "Rolling auto-generated PR: appends the daily star sample and redraws \`assets/star-history.svg\`. Safe to merge at any time; the next run reuses this branch." >/dev/null
             echo "updated existing PR for ${BRANCH}"
           else
-            gh pr create --base main --head "${BRANCH}" \
+            if ! gh pr create --base main --head "${BRANCH}" \
               --title "chore: star history update" \
-              --body "Rolling auto-generated PR: appends the daily star sample and redraws \`assets/star-history.svg\`. Safe to merge at any time; the next run reuses this branch." || true
-            echo "opened PR for ${BRANCH} (previous state: ${state})"
+              --body "Rolling auto-generated PR: appends the daily star sample and redraws \`assets/star-history.svg\`. Safe to merge at any time; the next run reuses this branch."; then
+              echo "::error::failed to create the star-history PR"
+              exit 1
+            fi
+            gh pr view "${BRANCH}" --json url --jq .url
           fi
