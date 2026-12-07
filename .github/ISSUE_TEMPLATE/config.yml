@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Open a pull request (fastest)
+    url: https://github.com/Dominic789654/awesome-deepseek-harness/blob/main/CONTRIBUTING.md#how-to-add-an-entry
+    about: Add or edit an entry directly. CI checks format, link and topic in minutes.
+  - name: Read the inclusion scope
+    url: https://github.com/Dominic789654/awesome-deepseek-harness/blob/main/CONTRIBUTING.md#收录标准与官方推荐专栏scope
+    about: What is in scope, what is excluded, and how Official Picks work.
