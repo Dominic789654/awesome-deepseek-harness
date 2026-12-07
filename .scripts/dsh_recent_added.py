@@ -13,13 +13,16 @@ ENTRY = re.compile(r"^\+\s*-\s*\[[^\]]+\]\(https?://[^\s)]+\)")
 
 def recent(days, limit):
     """Added README entry lines in the last N days (newest commits first)."""
-    r = subprocess.run(["git", "log", f"--since={days} days ago", "--pretty=format:@@%H%x09%ad",
-                        "--date=short", "-p", "--unified=0", "--", "README.md"],
+    r = subprocess.run(["git", "log", f"--since={days} days ago", "--pretty=format:\x01%H%x09%ad",
+                        "--date=short", "-p", "--unified=0", "--",
+                        "README.md", "README.zh-CN.md", "docs/categories"],
                        cwd=REPO, text=True, capture_output=True)
     out, seen, commit = [], set(), None
     for line in r.stdout.splitlines():
-        if line.startswith("@@"):
-            commit = line[2:]
+        if line.startswith("\x01"):
+            commit = line[1:]
+        elif line.startswith("@@"):
+            continue
         elif ENTRY.match(line):
             entry = line[1:].strip()
             key = entry.split("](")[0]
