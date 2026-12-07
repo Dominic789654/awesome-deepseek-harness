@@ -1,0 +1,442 @@
+# 安全与权限
+
+402 条 · [← 返回目录](../README.zh-CN.md) · [English](./security-and-permissions.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/security-and-permissions.html)
+
+_权限规则、审批复核、安全审计与调用前 policy-check 插件。_
+
+- [theGu218/dsh-approval-alert](https://github.com/theGu218/dsh-approval-alert) —— DSH 待授权提醒插件：工具调用或提问等待用户批准时播放提示音并闪烁任务栏图标。
+
+- [Yazzyk/dsh-file-shield](https://github.com/Yazzyk/dsh-file-shield) —— DeepSeek Harness（dsh）插件：在 Web GUI 中勾选文件或目录，屏蔽 agent 对它们的读取、搜索、写入与编辑，使机密内容和敏感词不进入对话。
+
+- [fish133/dsh-admin-gate](https://github.com/fish133/dsh-admin-gate) — 进 Harness 前先过一道门：管理员输密码，访客免密码进入并按名单放行接口与工具；闸门落在 host 侧，客户端遮罩绕不过去。
+- [jwitmann/opencode-dev-framework](https://github.com/jwitmann/opencode-dev-framework) — 面向 OpenCode 与 DSH 上 AI 编码代理的强制门：护栏、逐次编辑 lint，以及要求「完成证据」的收尾门。
+- [wszaxl/dsh-purge-oss](https://github.com/wszaxl/dsh-purge-oss) — DSH 破甲与逆向评测插件：提示词预设、宿主策略补丁、红队演练、诊断与快照回滚（Apache-2.0）。
+- [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) — 一条命令、零配置、无需 API Key：在本地跑 13 个评分维度、8 个领域的护栏检查。
+- [LiHuan02/dsh-access](https://github.com/LiHuan02/dsh-access) — Access：为 DSH 提供加密凭据、连接器与基于 CDP 的侧栏浏览器自动化。
+- [7gzgn/dsh-leak-guard](https://github.com/7gzgn/dsh-leak-guard) — 发布前凭据泄漏扫描：避免把 API key / token / 密码提交进公开仓库。
+- [lloydzhou/dsh-bash-guard](https://github.com/lloydzhou/dsh-bash-guard) — DSH Bash Guard 插件：基于作用域（scope）的权限与原生内联控制。
+- [Siekiera298/dsh-permission-rules](https://github.com/Siekiera298/dsh-permission-rules) — 为 DeepSeek Harness 提供 Claude Code 风格的声明式权限规则：在 tools/pre-execute 瀑布流上按工具名、参数（glob/regex）与工作区路径匹配有序的 allow/deny/ask 规则，支持会话日志审计与 HMR 热重载。
+- [SeasonTemple/dsh-decision-gate](https://github.com/SeasonTemple/dsh-decision-gate) —— DSH 的 PreToolUse 决策门禁：对每次 shell 工具调用问五个是/否问题，然后放行、追问或拒绝。可替换的裁决后端、按路径豁免、JSONL 决策日志，以及为已批准不可逆操作准备的白名单。
+- [Inceptzws/dsh-project-guard](https://github.com/Inceptzws/dsh-project-guard) — DeepSeek Harness 权限护栏：工作区内的正常操作绝不打断，只单独判定调用额外申请的权限——安全操作放行、系统改动询问、破坏性操作拒绝。
+- [xinvxueyuan/cordis-plugin-secret](https://github.com/xinvxueyuan/cordis-plugin-secret) — Cordis / DeepSeek Harness 插件：Agent 通过会话内联卡片向人类索取密钥，只拿到一个不透明的、会话级 DSH_SECRET_* 名称，永远拿不到明文。
+- [robbin810130/dsh-vault-plugin](https://github.com/robbin810130/dsh-vault-plugin) —— DSH 保险箱插件：项目与对话的前台隐私锁。
+- [BuvkB/dsh-vaultwarden](https://github.com/BuvkB/dsh-vaultwarden) —— DeepSeek Harness 的 Vaultwarden/Bitwarden 实时同步插件：WebSocket 推送、增量同步、读写工具与条目浏览面板。
+- [delef/dsh-plugin-auto-review](https://github.com/delef/dsh-plugin-auto-review) —— 面向 DeepSeek Harness 的 provider 驱动自动审核插件。
+- [XiaoYuOvO/dsh-llm-injection-filter](https://github.com/XiaoYuOvO/dsh-llm-injection-filter) —— DSH LLM 响应流注入过滤器：在 llm/stream 瓦流上强制屏蓽略见 Unicode 脚本（Track A），并对控制字符/协议标记/脚本混合/垃圾关键词进行评分处理（Track B）。
+- [CharlotteN7/dsh-dlp](https://github.com/CharlotteN7/dsh-dlp) — 防止 DeepSeek Harness agent 读取你的凭据文件、并在工具调用中泄露密钥。
+- [CharlotteN7/dsh-ocsf-forwarder](https://github.com/CharlotteN7/dsh-ocsf-forwarder) — 把 DeepSeek Harness 会话活动以 OCSF 1.9.0 记录格式上报到你的 SIEM。
+- [pavangupta352/stalegreen](https://github.com/pavangupta352/stalegreen) — 让编程 agent 的"绿灯"结论更可信：验证运行结果不可伪装地记录下来，证据过期、失败或被遮蔽时阻止标记完成。
+- [xychendave/dsh-hardware-guard](https://github.com/xychendave/dsh-hardware-guard) — DeepSeek Harness 中物理硬件工具的安全与审计守护。
+- [KeS1Ke/dsh-start-and-exit](https://github.com/KeS1Ke/dsh-start-and-exit) —— 一个专注安全的 DeepSeek Harness Web 插件，提供安全、需确认的宿机退出控制。
+- [Oscar-Williams/dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary) —— DeepSeek Harness 的本地注意力管控插件：证据优先的信号、静默提醒与可操作收件箱。
+- [developerdh/dsh-sandbox-allowlist](https://github.com/developerdh/dsh-sandbox-allowlist) —— 为 DSH 默认沙箱增加可配置的「沙箱授权目录」，允许工作区外的受信修改。
+- [HakureiMonika/dsh-sandbox-escalation-fix](https://github.com/HakureiMonika/dsh-sandbox-escalation-fix) —— DeepSeek Harness/DSH 第三方模型会话沙箱升级兼容插件，会话感知的沙箱升级兼容修复。
+- [a903067276-rgb/dsh-perm-guard](https://github.com/a903067276-rgb/dsh-perm-guard) —— DeepSeek Harness 自动审批权限守卫：介于 workspace-write 与 danger-full-access 之间的中间层——在信任目录内自动放行安全操作，破坏性操作始终弹窗确认。
+- [cuddly-guacamole/dsh-auto-approval-llm](https://github.com/cuddly-guacamole/dsh-auto-approval-llm) —— 为 DeepSeek Harness Auto 预设提供 LLM 辅助自动审批 + 超时兜底。
+- [MkaliezZ/dsh-agentfuse-plugin](https://github.com/MkaliezZ/dsh-agentfuse-plugin) —— 为 DSH 提供带证据的确定性 fail-closed 工具调用授权：allow/block/ask 策略门 + 审批链延期。
+- [inen1121/dsh-verifier-trio](https://github.com/inen1121/dsh-verifier-trio) —— 适合日常使用、安全优先的 DeepSeek Harness Best-of-3 验证预设。
+- [log-li/dsh-auto-mode](https://github.com/log-li/dsh-auto-mode) —— 面向 DeepSeek Harness 的 CC 风格自动审批层：确定性规则 + 两阶段分类器、断路器、失败转人。首日开启影子模式。
+- [DevRico003/dsh-verifier-gate](https://github.com/DevRico003/dsh-verifier-gate) —— 面向 DeepSeek Harness 的 LLM-as-a-verifier 插件：回合末质量门控、best-of-N 选择与评估工具（llm-as-a-verifier 的移植版）。
+- [uson1x/dsh-plugin-llm-verifier](https://github.com/uson1x/dsh-plugin-llm-verifier) —— LLM-as-a-Verifier for DeepSeek Harness：通过 select / compare / track 提供持续奖励信号。
+- [aispin-dev/llm-as-a-Verifier-dsh](https://github.com/aispin-dev/llm-as-a-Verifier-dsh) —— 将 LLM-as-a-Verifier（arXiv:2607.05391）做成 dsh 插件：Best-of-N 对话模式，为 DeepSeek V4 Flash 提供测试时 scaling。Bo5 自验证在 Terminal-Bench 2.1 上命中率 88%，以极低成本超过一些前沿模型。细粒度 logprob 期望评分、PPT 销氰制、零配置。
+- [xbzbing/dsh-auth-gateway](https://github.com/xbzbing/dsh-auth-gateway) —— 为 DeepSeek Harness 增加远程访问能力，并通过密码和 OTP 进行安全加固。
+- [xingyingyuzhui/dsh-agent-gate](https://github.com/xingyingyuzhui/dsh-agent-gate) —— 面向 DeepSeek Harness 的 Claw/会话权限门与审计。拦截、审批、审计。
+- [PerryLink/dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) —— Claude Code 式声明权限规则（allow/deny/ask）。
+- [gengwg/dsh-kubectl-guard](https://github.com/gengwg/dsh-kubectl-guard) —— 一个 dsh 策略插件，根据 kubeconfig 上下文对 kubectl 进行阀控：本地集群以外禁止不可逆命令，其余命令询问确认。
+- [whoisDDD/dsh-approval-notify](https://github.com/whoisDDD/dsh-approval-notify) —— DSH 审批、提问与完成提醒插件，支持浏览器原生通知和 toast 回退。
+- [AgentValet/dsh-agentvalet](https://github.com/AgentValet/dsh-agentvalet) — 代理式 SaaS 访问：四个工具经凭据代理调用已授权平台，每次调用签发短期断言，机器上不存任何 API key，每次调用都可由所有者审批、撤销并留存审计。
+- [PerryLink/dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) —— 二次模型自动审核 approval 请求。
+- [PerryLink/dsh-skill-pack-security](https://github.com/PerryLink/dsh-skill-pack-security) —— 安全审计 skill 包（密钥扫描/依赖审计）。
+- [agentic-control-plane/dsh-acp-plugin](https://github.com/agentic-control-plane/dsh-acp-plugin) —— 工具调用前的 policy-check。
+- [securstack/securstack-dsh-plugin](https://github.com/securstack/securstack-dsh-plugin) —— 仓库安全扫描适配器。
+- [Xinlong-Wu/dsh-auto-review](https://github.com/Xinlong-Wu/dsh-auto-review) —— 为 DeepSeek Harness 添加一个自动审核权限预设，对标 Codex 的自动审核。
+- [rrrrrredy/beforedone](https://github.com/rrrrrredy/beforedone) — 一套证据门与事故回放工具包，要求编程 agent 在声称完成前提交新鲜且与文件绑定的验证证据；DeepSeek Harness 社区 Bundle 评估原生回合轮边界，并可启动一次有界的纠正性继续。
+- [Areium/dsh-fail-logger](https://github.com/Areium/dsh-fail-logger) —— 自动记录工具调用失败原因并沉淀改进建议。
+- [lonelymoon87/dsh-guardian](https://github.com/lonelymoon87/dsh-guardian) —— DeepSeek Harness 的运行时工具策略、危险命令拦截与输出脱敏。
+- [cyzlmh/dsh-cyber-sec](https://github.com/cyzlmh/dsh-cyber-sec) —— 面向 DeepSeek Harness 的授权安全评估 profile：限范围网络工具、容器化 shell、授权护栏、持久证据、21 个安全 skill 与 7 个专家子 agent。
+- [Elaina-real/dsh-tiered-approval](https://github.com/Elaina-real/dsh-tiered-approval) —— DeepSeek Harness 的分档自动复审：静态规则安全网 + LLM 审核员 + 人工兼底 —— 自动放行安全动作、拒绝不可逆动作、其余交给人工。
+- [moon09300731/dsh-approval-gate](https://github.com/moon09300731/dsh-approval-gate) —— 自动审批门控：Flash 预判写入/命令是否不可回补，安全操作自动批准、危险操作转人工（fail-safe）。
+- [Ox0400/dsh-vault](https://github.com/Ox0400/dsh-vault) —— DeepSeek Harness 的加密凭据金庫 —— AES-256-GCM + TOTP，附模型工具与设置 UI。
+- [sugarxl/dsh-safety](https://github.com/sugarxl/dsh-safety) —— DeepSeek Harness (DSH) 的安全护栏插件：执行时守卫、基于回收站的 safe_delete、组合快照与回滚、重启前预验证。独立 CLI，零依赖。
+- [zoahdev/dsh-dep-audit](https://github.com/zoahdev/dsh-dep-audit) —— DeepSeek Harness 的依赖供应链安全审计：peer-range 可解析性、损坏 dist-tag 检测、过期/无许可证/非注册处依赖、已安装与声明不一致漂移检测。与 dsh-poison-guard 、dsh-plugin-doctor 互补。
+- [dingge001/dsh-redact](https://github.com/dingge001/dsh-redact) —— DSH 运行时密钥与 PII 脱敏插件：掩码处理、可逆保险库、执行期替换。
+- [lukethecat/dsh-plugin-warroom-garak](https://github.com/lukethecat/dsh-plugin-warroom-garak) —— 面向 Garak 风格安全红队测试流程的 DeepSeek Harness 插件包（上游未提供描述）。
+- [slywalker2006/dsh-passwords](https://github.com/slywalker2006/dsh-passwords) —— DSH 登录门户：首次运行配置、静态加密、防暴力破解锁定、审计日志、HTTPS。
+
+- [my-dsh-plugin/readonly-security-audit](https://github.com/my-dsh-plugin/readonly-security-audit) —— DeepSeek Harness 只读安全审计模式。
+- [Casually/dsh-web-remote-frp](https://github.com/Casually/dsh-web-remote-frp) —— DeepSeek Harness 远程访问插件：基于 frp 的隧道，用于在局域网以外访问 DSH Web UI。
+- [JohnXu22786/review-gate](https://github.com/JohnXu22786/review-gate) —— DeepSeek Harness (dsh) 插件包：将代码评审变为硬门控——确定性严重级别规则、LLM 辅助发现、团队审批定额以及合规审计链。
+- [JohnXu22786/session-export](https://github.com/JohnXu22786/session-export) —— DeepSeek Harness (dsh) 的会话导出、脱敏与合规归档插件包。
+
+
+- [GuoMonth/dsh-multi-tenant](https://github.com/GuoMonth/dsh-multi-tenant) —— DeepSeek Harness 多租户 SaaS 扩展：租户身份、会话隔离、授权、租户感知 MCP 与审计。
+- [TecFancy/dsh-auth-gate](https://github.com/TecFancy/dsh-auth-gate) —— DeepSeek Harness 网页版登录门插件：账号口令或共享令牌认证、会话 cookie、登录限速，附用户管理 CLI。
+- [cdxiaodong/dsh-guardian](https://github.com/cdxiaodong/dsh-guardian) —— Agent 安全护栏：拦截并审计所有工具调用，命中敏感操作就要求人工确认。
+
+- [abstudio-cn/Harness-totp-authenticator](https://github.com/abstudio-cn/Harness-totp-authenticator) —— DeepSeek Harness 的 TOTP 两步验证安全插件。
+- [CWNU-Open-Source-Community/dsh-webgate](https://github.com/CWNU-Open-Source-Community/dsh-webgate) —— DSH 远程访问插件：内网二维码 / cloudflared 隧道 / frp+自有服务器（含登录门户）。
+- [wangyong1972/dsh-auto-approval](https://github.com/wangyong1972/dsh-auto-approval) —— DeepSeek Harness 自动审批插件（上游无描述）。
+- [ADWMC/helm-d](https://github.com/ADWMC/helm-d) —— DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）。
+- [rice-awa/dsh-lan-gateway](https://github.com/rice-awa/dsh-lan-gateway) —— 把 DeepSeek Harness 的 Web GUI 安全地开放到局域网或公网，支持 TLS。局域网来源免密码，其他来源需登录 + HMAC cookie 校验。
+- [xgone/dsh-remote](https://github.com/xgone/dsh-remote) —— 让 DeepSeek Harness 可以被安全地远程访问：账号密码认证 + MFA（TOTP）登录门禁、签名会话 Cookie、角色权限、浏览器内目录选择器、账号管理设置页。
+- [1052326311/dsh-plan-lattice](https://github.com/1052326311/dsh-plan-lattice) — DeepSeek Harness 插件：面向长时间 AI 任务的执行期漂移防火墙，区分陈旧基础篡改与合法工作、Plan Lattice 治理下的变更。
+- [re-ITRT/dsh-file-fix](https://github.com/re-ITRT/dsh-file-fix) — DeepSeek Harness 插件：统一文件导入——字节级上传存储、文件列表上下文注入、read_attachment/place_attachment 工具、历史文件气泡。
+- [534119219/chicheng-gate](https://github.com/534119219/chicheng-gate) —— DSH Web 插件：局域网/远程访问控制、frpc 内网穿透、面板密码门禁与手机端 UI 适配。
+- [Hakunm/dsh-approve-for-me](https://github.com/Hakunm/dsh-approve-for-me) —— 为 DeepSeek Harness 添加“代我审核”功能，让 AI 替你审查 DSH 的敏感操作，而不是直接交出全部权限。Fail-closed 自动审核，可选审核模型，可见的 WebUI 决策。
+- [MRZHUH/dsh-remote-server](https://github.com/MRZHUH/dsh-remote-server) —— 在 DeepSeek Harness 会话中用 @ 提及一台服务器，通过 SSH 在其上运行命令，两级审批闸门默认失败关闭（fail closed）。
+- [raomaiping-hash/dsh-rgate](https://github.com/raomaiping-hash/dsh-rgate) —— Remote access login gate for the DeepSeek Harness Web UI — password wall, full /api gating, scrypt credentials, audit logs.
+- [hxy91819/dsh-auth](https://github.com/hxy91819/dsh-auth) —— 为 DeepSeek Harness 提供的开箱即用 Nginx 认证方案：Argon2id 密码哈希、可撤销会话、双语界面，无需 fork 上游。
+- [Leeaoyin/dsh-agent-harness-audit](https://github.com/Leeaoyin/dsh-agent-harness-audit) —— 使用 DeepSeek Harness 审计某个 agent harness 的稳定性。
+- [AndersOnLin4/dsh-remote-gateway](https://github.com/AndersOnLin4/dsh-remote-gateway) —— DeepSeek Harness 远程控制套件：网页、Windows 桌面端、Android App 三形态，安全网关 + 实时推送 + 多端会话管理，出门在外也能监控、回复、答题。
+- [PerryLink/dsh-defend](https://github.com/PerryLink/dsh-defend) —— 面向 DeepSeek Harness 的提示注入、越狱与密钥泄露防护：基于 Aho-Corasick 检测，支持 allow/ask/block 拦截与脱敏审计事件。
+- [PerryLink/dsh-mask](https://github.com/PerryLink/dsh-mask) —— DeepSeek Harness 的 PII 掩码中间件：在到达模型前把姓名、电话、邮箱、身份证、银行卡、密钥与地址匿名化为占位符，在展示层还原，还原表仅保存在内存与受控存储域中，绝不记录明文，并提供 /mask 命令与 mask_test 工具。
+- [CanGeng/yolo-mode](https://github.com/CanGeng/yolo-mode) —— DeepSeek Harness 的无人看管全权限（yolo）时间窗：人工专属 /yolo 开关、惰性过期自动回滚、灾难性命令红线报警，及桌面/webhook/邮件通知。
+- [yauntyour/DSH-Encrypt](https://github.com/yauntyour/DSH-Encrypt) —— DeepSeek Harness 凭据加密插件：通过设密码实现 AES-256-GCM+SHA3-256 全流程加密+校验，运行时临时解密，内存安全。
+- [hackerFish/dsh-lab](https://github.com/hackerFish/dsh-lab) —— DSH 实验室：每个条目都经真机四关测试（安装→冒烟→安全快检→兼容钉版）的插件实测精选与中文指南。
+- [ChaoYuZhang001/dsh-gate](https://github.com/ChaoYuZhang001/dsh-gate) —— 面向 DeepSeek Harness 插件与 Desktop 社区目录的兼容性、来源与权限门禁。
+- [myfire2014/dsh-admin-gateway](https://github.com/myfire2014/dsh-admin-gateway) —— dsh-admin-gateway：DeepSeek Harness（dsh）管理员验证网关插件，只需一个绑定在 Cloudflare 的域名。
+
+- [JohnXu22786/safety-net](https://github.com/JohnXu22786/safety-net) — 编码 agent 的破坏性命令拦截闸门：在 rm -rf、git reset --hard、git push --force 等命令落地前解析语义、判定风险，并要求人工确认
+- [JohnXu22786/secret-guard](https://github.com/JohnXu22786/secret-guard) — 安全插件：在文件工具执行前拦截对 .env、凭据、密钥文件等敏感文件的读写，防止 API 密钥泄漏，并对工具结果做内容掩码兜底
+- [wxyzh/dsh-auth-proxy](https://github.com/wxyzh/dsh-auth-proxy) — 面向 DeepSeek Harness (dsh) 的鉴权代理插件。
+- [shaoshi20/dshscan](https://github.com/shaoshi20/dshscan) —— DShScan —— 受 NVIDIA SkillSpector 启发的 DSH 插件安全扫描工具。
+- [unStone/dsh-xray](https://github.com/unStone/dsh-xray) —— DeepSeek Harness 插件的 X-ray：声明能力与实际行为对比，内建注册表、静态扫描器与徽章。
+- [Kolos-alter/dsh-security-manager](https://github.com/Kolos-alter/dsh-security-manager) —— 面向 DeepSeek Harness 的安全插件管理器：自动发现、npm/GitHub 来源定位、快照式升级与回滚。
+- [bamboostrip/dsh-access-gate](https://github.com/bamboostrip/dsh-access-gate) —— DeepSeek Harness 的访问门控插件（dsh-plugin 标签，上游未提供描述）。
+- [ChenChen913/dsh-security-doctor](https://github.com/ChenChen913/dsh-security-doctor) —— DSH 安全医生：一键本机安全体检插件，只读检查（!!js 配置、第三方插件、凭据文件权限、指令文件），分级报告，附 AI 可用的安全审计与安全开发指南。
+- [dsh-plugin-evaluation/dsh-agent-observe](https://github.com/dsh-plugin-evaluation/dsh-agent-observe) —— 用于 agent 可观测性与安全评估的 DSH 插件。
+- [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) —— DSH 的 SSH 远程工作区：多主机项目并行、文件浏览与编辑、递归搜索、终端、Git 差异，以及 Agent 远程编辑、构建与测试；可选 IDE 布局。
+- [xingyingyuzhui/dsh-session-permissions](https://github.com/xingyingyuzhui/dsh-session-permissions) —— 面向 DeepSeek Harness 的分层会话权限：官方 ∩ Agent ∩ 本会话交集。
+- [dshoneys/dsh-docker](https://github.com/dshoneys/dsh-docker) —— 隔离的 DeepSeek Harness 插件安装沙箱，并对本机 MCP 端口进行防御性探测。
+- [omdsh-dev/dsh-sandbox-micro](https://github.com/omdsh-dev/dsh-sandbox-micro) —— DeepSeek Harness 的 microsandbox 插件 bundle：将模型可见的 `ctx.shell` 替换为运行在 Linux 微virtual machine 中的 `bash -c` 执行器，同时保留一个直接面向 `ctx.sandbox` seam 的 provider；fail-closed，不用 shell 包装不可信 argv。
+- [ai-eks/dsh-auth-tunnel](https://github.com/ai-eks/dsh-auth-tunnel) —— 为 DeepSeek Harness Web GUI 提供密码保护的 Cloudflare Tunnel 访问，支持快速隧道与命名隧道两种模式。
+- [fatmo666/Caushell](https://github.com/fatmo666/Caushell) —— 编译器风格的 shell 操作预执行安全分析插件。
+- [dshoneys/mcp_guard](https://github.com/dshoneys/mcp_guard) —— 本机 MCP / Agent 口扫描、监视与审计（loopback 未鉴权 tools/list、CORS）。DeepSeek Honeys 出品。
+- [SiriLee/dsh-approval-hotkeys](https://github.com/SiriLee/dsh-approval-hotkeys) —— DeepSeek Harness 插件：审批面板快捷键 —— Enter 单次批准，Esc 拒绝，Esc 暂停运行中的 agent。
+- [Eligahyu/dsh-sentinel-scanner](https://github.com/Eligahyu/dsh-sentinel-scanner) —— 🛡️ 给 DeepSeek Harness 插件拍 X 光 —— 插件安全体检与健康检查。零依赖只读静态扫描：代码执行/凭据/外传/混淆/安装脚本/bundle 清单，0-100 风险分。DSH tool 插件 + 独立 CLI。
+
+- [Wang-Lin-Chang/dsh-cross-platform](https://github.com/Wang-Lin-Chang/dsh-cross-platform) —— dsh-witness / dsh-anchor 的 Linux 后端：chattr + bubblewrap 沙箱配方与进程身份工具。
+- [Wang-Lin-Chang/dsh-macos](https://github.com/Wang-Lin-Chang/dsh-macos) —— dsh-witness / dsh-anchor 的 macOS 后端：uchg 不可变位 + sandbox-exec deny 视图。
+- [Aa728848/dsh-llm-verifier](https://github.com/Aa728848/dsh-llm-verifier) —— 可配置的 DSH 原生 LLM verifier，带 Web 设置页。
+- [darkchaox/dsh-restart-control](https://github.com/darkchaox/dsh-restart-control) —— 為 DSH Web 提供跨平台、受控的「重啟 DSH」設定頁面。不執行任意 shell 命令，也不需要 root 或 sudo 權限。
+- [Khorsheed/dsh-ankh-guard](https://github.com/Khorsheed/dsh-ankh-guard) —— 防止 Agent 自我修改把服务改崩的守护插件（dsh 插件）：绿色构建凭证绑定 git HEAD，改坏不许重启；watchdog 无感重启 + canary 自动回滚。
+- [Scotlight/dsh-guardian-approval](https://github.com/Scotlight/dsh-guardian-approval) —— 面向 DSH 的独立模型自动审批插件（Codex Guardian 风格的自动审查）。
+- [clawk2026/dsh-precheck](https://github.com/clawk2026/dsh-precheck) — DeepSeek Harness 插件的安全与信任检查工具。
+- [alloevil/dsh-xray](https://github.com/alloevil/dsh-xray) —— 为你的 DeepSeek Harness 拍 X 光——看看到底加载了什么、为何加载、花了你多少成本。
+- [aa2246740/dsh-auto-review](https://github.com/aa2246740/dsh-auto-review) —— 面向 DeepSeek Harness 的 Codex 风格自动审核与“代我批准”模式。
+- [aa2246740/dsh-creator-mode-plus](https://github.com/aa2246740/dsh-creator-mode-plus) —— 面向 DeepSeek Harness 的失败即关闭（fail-closed）Creator Mode+ 桥接插件，由 DSHX 在外部监督。
+- [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) —— 面向 AI Agent 的开源"防病毒"插件：运行时拦截高危工具、密钥访问、提示词注入、恶意包、恶意 MCP 服务器、插件与技能。
+- [islibaodong/dsh-login](https://github.com/islibaodong/dsh-login) —— 面向 DeepSeek Harness Web GUI 的单密码认证门禁插件。
+- [sperictao/dsh-auth-tailscale](https://github.com/sperictao/dsh-auth-tailscale) —— 面向 DeepSeek Harness 的 Tailscale 身份与能力授权适配器。
+- [sperictao/dsh-client-connection-authz](https://github.com/sperictao/dsh-client-connection-authz) —— 面向 DeepSeek Harness 客户端连接的具鉴权能力的替代实现。
+- [TiantianFlow/dsh-one-gateway](https://github.com/TiantianFlow/dsh-one-gateway) —— Private DSH One Gateway——面向 DeepSeek Harness 的本地回环、身份优先接入层。
+- [lifeopsgo/dsh-capability-toggle-plugin](https://github.com/lifeopsgo/dsh-capability-toggle-plugin) —— 从 DSH WebUI 输入框中切换单项 agent 能力（skill、MCP、tool、prompt、approval、guard）—— 支持会话级 / 项目级 / 全局级。DSH 各种能力（mcp/skill/tool等）多层级开关灵活控制。
+- [Jstn-1g/dsh-guarded-hcl](https://github.com/Jstn-1g/dsh-guarded-hcl) —— DeepSeek Harness 的预激活门控：拒绝会导致已保留能力、有效性或成本回退的智能体更新。
+- [MoonlitDropOfBlood/dsh-agent-approval](https://github.com/MoonlitDropOfBlood/dsh-agent-approval) —— DSH 的自动审批权限插件。
+- [PensiveFei/dsh-secure-audit](https://github.com/PensiveFei/dsh-secure-audit) —— 面向 DeepSeek Harness 的只读安全合规插件：提示注入检测、中文 PII 脱敏，以及可复现的本地配置脱敏审计报告。
+- [chenjie1129/deepseek-harness-reliability-governor](https://github.com/chenjie1129/deepseek-harness-reliability-governor) —— 为 DeepSeek Harness 智能体提供证据门控完成判定与可信代码验证。
+- [nisconder/npm-safe-forDSH](https://github.com/nisconder/npm-safe-forDSH) —— 本地优先的 npm 包供应链安全扫描引擎，deepseek harness 插件版本。
+- [pointer-a/dsh-server-login](https://github.com/pointer-a/dsh-server-login) —— 面向公网的多租户 DSH 托管平台 —— 部署到一台公网服务器后，多个用户注册并经管理员审核，各自获得一套相互隔离的 deepseek-harness（DSH）环境，随时通过域名安全访问。
+- [9Rebels/relay-mask](https://github.com/9Rebels/relay-mask) —— 诊断并解锁强制官方客户端指纹校验的 AI 中转 API（Codex / Claude Code）。零服务。
+- [taxueseek/dsh-plugin-guard](https://github.com/taxueseek/dsh-plugin-guard) —— DSH 插件门禁 + 体检：安装前后静态审计、哈希锁定、同行搜索、机械脱毒。从不执行目标插件。
+- [SoberReport-AI/DeepGuard](https://github.com/SoberReport-AI/DeepGuard) —— 一个 DSH 安全审计插件，团队可通过提交 issue 触发安全审计并获得安全审计报告。
+- [oybeestert-engsher/dsh-llm-audit](https://github.com/oybeestert-engsher/dsh-llm-audit) —— LLM 端点安全审计插件（DSH）：逐模型红队探测——输出劫持、流式篡改、上下文改写、注入越狱、扫盘外传、SSRF、Key 回显、模型顶替、费用放大；隔离子进程 + SHA-256 证据。
+- [taltara/capmark](https://github.com/taltara/capmark) —— 面向 AI agent 插件（含 DeepSeek Harness）的能力清单：用 Markdown 声明插件可执行的操作，并由检查器据此核验——含能力词汇表、CAP.md 解析器与 lint 工具。
+- [Ayle5678/dsh-auto-guard](https://github.com/Ayle5678/dsh-auto-guard) — 一款DSH (DeepSeek Harness) 插件：类似 Claude Code 中 Auto Mode 的一种命令通过机制，给 dsh中的full access 加一层 LLM 安全网的自动审批插件。
+
+- [chunfenxiazhi-collab/dsh-stability-audit](https://github.com/chunfenxiazhi-collab/dsh-stability-audit) —— 已安装 dsh 插件的稳定性审计：静态风险分级（钩子面/启动任务/inject/入口/依赖区间），可选隔离安装验证。
+- [firestige/wsr-execution](https://github.com/firestige/wsr-execution) —— 与宿主无关的 Agent 工作流执行边界：解析并校验确定的工作流包，绑定不可变交付清单，协调交付并发出有界观测。安装：`dsh plugin add wsr-dsh-intake`。
+- [firestige/workflow-self-recursive](https://github.com/firestige/workflow-self-recursive) —— 可审计、版本绑定的 Agent 工作流闭环（Execution / Evidence / Evolution），DSH 入口为 `dsh plugin add wsr-dsh-intake` 插件。
+- [zouyuanqing/dsh-verify-reflux](https://github.com/zouyuanqing/dsh-verify-reflux) —— 面向 DeepSeek Harness 的三面概率验证器：分层 logprob/采样/模板裁判，种子锦标赛 best-of-N，分层上下文回流。
+- [940842546/dsh-permissions](https://github.com/940842546/dsh-permissions) —— DeepSeek Harness（DSH）权限插件。
+- [KakaruHayate/dsh-degen-heal](https://github.com/KakaruHayate/dsh-degen-heal) —— 在 DeepSeek Harness agent 会话内检测并自愈 LLM 输出退化循环。
+- [OpenCnid/recursus](https://github.com/OpenCnid/recursus) —— 基于 DeepSeek Harness 构建的持久化全权限运行时智能体。
+- [MochiNek0/dsh-vendor-login](https://github.com/MochiNek0/dsh-vendor-login) —— 从 dsh 设置界面登录无需 API Key 的 AI 编程套餐——Claude Pro/Max/Team、ChatGPT Plus/Pro、Copilot、SuperGrok。
+- [snow930/dsh-self-upgrade](https://github.com/snow930/dsh-self-upgrade) —— DeepSeek Harness 自升级插件。
+
+- [wheam/dsh-session-groups](https://github.com/wheam/dsh-session-groups) —— DeepSeek Harness Web 侧边栏的 provider 归属虚拟会话分组。
+- [GooDAnDReaDY/dsh-key-rotation](https://github.com/GooDAnDReaDY/dsh-key-rotation) — DeepSeek Harness 按供应商的 API key 轮换插件：密钥池、自动故障转移、冷却与恢复、设置界面。
+- [guo6x/dsh-housekeeper](https://github.com/guo6x/dsh-housekeeper) — DeepSeek Harness 环境管家：工具链清单、安全的缓存清理，以及 Web GUI 设置中的机器规则编辑器。
+- [J0ss077/dsh-always-require-tools-approval](https://github.com/J0ss077/dsh-always-require-tools-approval) —— 停。确认。运行。一个在执行前暂停指定工具、等待你明确批准的 DeepSeek Harness 插件。
+- [shizhanyu13/dsh-ironbound-policy](https://github.com/shizhanyu13/dsh-ironbound-policy) —— @deepseek-ai/dsh-ironbound-policy —— 面向 DeepSeek Harness 的 Ironbound 硬闸门守卫（危险命令拒绝 + tools/execute 上的降级计数器）。
+- [lijx122/dsh-plugin-auth-guard](https://github.com/lijx122/dsh-plugin-auth-guard) —— 面向 DeepSeek Harness（DSH）的企业级零信任认证、局域网/公网访问控制与安全门控插件。
+- [Minglink/dsh-infinite-gen-2](https://github.com/Minglink/dsh-infinite-gen-2) —— DeepSeek 专用破甲插件「无限二代」dsh-infinite-gen-2，提供稳定化破甲提示词。
+- [log-li/dsh-automode](https://github.com/log-li/dsh-automode) —— CC 风格的 DeepSeek Harness 自动审批层：确定性规则 + 两阶段分类器、熔断器、失败时转人工，首日阴影模式。
+- [wulun811/dsh-plugin-vet](https://github.com/wulun811/dsh-plugin-vet) —— deepseek-harness 插件信任流水线：确定性静态扫描（11 条规则）+ LLM 主导的审计协议 + 双部分评分卡，可选运行时保护（T1 哨兵、T2 fs & child_process 钩子）与蜂蜜陷阱。仅监控告警 —— vet 自己从不阻止或杀止。
+- [Jensen-Yao/dsh-model-palette](https://github.com/Jensen-Yao/dsh-model-palette) —— 面向 DeepSeek Harness 的全局、感知提供商的模型命令面板，可选集成 OpenRouter 媒体工具。
+- [LucienLL/dsh-plugin-proxy](https://github.com/LucienLL/dsh-plugin-proxy) —— DeepSeek Harness 的全局代理插件：将 agent 工具、模型请求与网络请求路由到 Windows 系统代理或自定义代理，一个持久化开关加 agent 可见的状态提示。
+- [LXFLGH/dsh-deepseek-relay](https://github.com/LXFLGH/dsh-deepseek-relay) —— 面向 deepseek-harness 的 DeepSeek 中转站适配器，支持 reasoning-effort 控制。
+- [dongsheng123132/dsh-credential-retirement-proof](https://github.com/dongsheng123132/dsh-credential-retirement-proof) —— 仅提供审计证据的 DSH 插件，用于凭据退役结算。
+- [SeverusZh/dsh-yolo-mode](https://github.com/SeverusZh/dsh-yolo-mode) —— dsh-yolo-mode：基于 LLM 的 DeepSeek Harness 沙箱提权自动审批插件（内置预设 + 自定义权限等级，默认失败关闭）。
+- [Castor6/BrowserRig](https://github.com/Castor6/BrowserRig) —— 开源本地驱动，让受信任的 agent 控制你已登录的现有 Chromium 浏览器，无需开启浏览器全局远程调试授权。
+- [Luawig/dsh-cloudflare-access](https://github.com/Luawig/dsh-cloudflare-access) —— 面向 DeepSeek Harness 的 Cloudflare Access JWT 校验与远程特权授权插件。
+- [kolawong/dsh-plugin-auth-webserver](https://github.com/kolawong/dsh-plugin-auth-webserver) —— DeepSeek Harness 插件，为自建服务器部署提供 HTTP Basic 认证、远程 IP 访问以及 Web Cryptography UUID polyfill。
+- [Shaky77/KISS_Law-DSH](https://github.com/Shaky77/KISS_Law-DSH) —— 唯稳律（Weiwen's Law / KISS-Law）——面向 DeepSeek Harness 的领域无关因果约束中间件。忠实、白箱地展示因果律如何运行：白箱审计，从不预测；硬门控边界，内层 H 自由决定。
+- [Shaky77/weiwen-law-dsh](https://github.com/Shaky77/weiwen-law-dsh) —— 唯稳律（Weiwen's Law）白箱风控 DSH 插件 —— DeepSeek Harness 因果约束中间件。
+
+- [BISTU-guheihei/DSH-SessionManager](https://github.com/BISTU-guheihei/DSH-SessionManager) —— DeepSeek Harness 会话管理工具：基于回收站的删除（可恢复）、归档/取消归档、会话统计、缓存清理。暗色鲸娘主题 GUI + 完整 CLI。预编译 Windows exe 与 Linux ELF。
+- [directwire/culmen](https://github.com/directwire/culmen) —— dsh 的跨运行时人设记忆（dsh-plugin-persona）：身份、记忆、关系阶段与日记以可移植的 persona/v1 格式存储——同一个人设目录可与 Claude Code、OpenClaw、Hermes 通用。
+- [timeance/dsh-approve-for-me](https://github.com/timeance/dsh-approve-for-me) —— DeepSeek Harness 插件：规则门控的沙箱自动审批，支持可选 LLM 复核、一次性授权、固定高风险检查项，并保留原生人工兜底。
+- [IkariKr/dsh-orbit](https://github.com/IkariKr/dsh-orbit) —— 面向 DeepSeek Harness 的安全自托管与舰队层。
+- [yexi-by/dsh-unrestricted](https://github.com/yexi-by/dsh-unrestricted) —— DeepSeek Harness Web 可开关破限提示词插件，支持多模式、子代理和锚点兼容检查。
+- [unknowbug/dsh-thinking-loop-guard](https://github.com/unknowbug/dsh-thinking-loop-guard) —— 在回合边界检测并打断 DSH agent 的思考链循环（无需代理）。移植自 ollama-loop-guard。
+- [GreenLv/dsh-completion-guard](https://github.com/GreenLv/dsh-completion-guard) —— 任务合同与完成认证层:八个生命周期 hook 维护不可变需求账本,/compact 或会话恢复后重建有界合同,完成声明必须通过 checkpoint 绑定匹配证据,否则 fail-closed 阻止 Goal 与整任务完成;证据有界脱敏存储。
+- [dengyier/openworkproof-dsh-plugin](https://github.com/dengyier/openworkproof-dsh-plugin) —— 社区 DeepSeek Harness 插件，提供可验证的 AI agent 授权、执行证据与离线交付验证。
+- [rogerdigital/dsh-vet](https://github.com/rogerdigital/dsh-vet) —— 面向 DeepSeek Harness (DSH) 插件的安全尽查：安装前的权限与供应链安全审计，按开放的 dsh-vet/v1 报告标准评分。
+- [0QwQ0/dsh-ui-auth](https://github.com/0QwQ0/dsh-ui-auth) —— DeepSeek Harness Web UI 认证网关插件：登录门禁、用户管理、管理员专属模型/Key 配置、数据隔离。
+- [goldgish/dsh-gamepad-approval](https://github.com/goldgish/dsh-gamepad-approval) —— Xbox 手柄硬件审批插件 for DeepSeek Harness (dsh) —— Agent 高危工具调用需物理按键确认，A 批准 / B 驳回。
+- [PKUfudawei/dsh-capability-menu](https://github.com/PKUfudawei/dsh-capability-menu) —— DeepSeek Harness 的统一能力菜单：通过 Exposed/Progressive/Blocked 三档管理 MCP 工具与 Skill 的暴露级别（上下文占用）与执行模式。
+- [nicecx/dsh-auto-approver](https://github.com/nicecx/dsh-auto-approver) —— 面向 DeepSeek Harness 的可配置自动审批插件：拦截审批请求并按策略（allow-all/allowlist/off + denyAlways）回答 allowed-once/rejected，附完整审计日志。
+- [alone-tree/dsh-skill-mcp-manager](https://github.com/alone-tree/dsh-skill-mcp-manager) — 能力库 (Capability) —— DSH Skills & MCP 一站式可视化管理：按需加载 MCP、会话内热重载、插件内可查看 SKILL/MCP 描述。
+- [STARDUSTLC666/dsh-code-security](https://github.com/STARDUSTLC666/dsh-code-security) — DSH AI 代码安全审查插件：十工具确定性扫描（40+ 规则、密钥熵检测、staged diff、SARIF 导出）、基线接受、SBOM-lite 依赖清单与健康自检，零运行时依赖。
+- [GDWhisper/dsh-web-startup-auth](https://github.com/GDWhisper/dsh-web-startup-auth) — DSH（DeepSeek Harness）远程 Web 启动 + 用户名/密码认证插件。
+- [fan56/dsh-vault](https://github.com/fan56/dsh-vault) — dsh 插件：通过私有 GitHub 仓库对 dsh home 配置进行加密备份 / 还原 / 迁移。
+- [Jiao-XXX/dsh-auto-approve](https://github.com/Jiao-XXX/dsh-auto-approve) — 为 DeepSeek Harness 增加介于 Workspace Write 与 Full access 之间的自动批准权限档，危险或不确定操作仍转人工审批。
+- [jmche/dsh-llm-verifier-pro](https://github.com/jmche/dsh-llm-verifier-pro) — DeepSeek Harness 的 LLM-as-a-Verifier 插件——细粒度奖励工具（verify_compare / verify_select / verify_track），配合 Probabilistic Pivot Tournament，以及带 Web 设置面板的 Best-of-N 对话模式。
+- [ankye/dsh-client-vision](https://github.com/ankye/dsh-client-vision) — 为 DeepSeek Harness 智能体装上眼睛：截屏（或指定任意图片）后通过可插拔通道交给具备视觉能力的模型识别，再以纯文本形式返回——不需要多模态模型。
+- [ankye/dsh-image-generation](https://github.com/ankye/dsh-image-generation) — DeepSeek Harness 文生图插件：智能体用文本描述图像，由设置中选定的生成通道通过可插拔后端生成，文件路径写入磁盘——全过程在模型外完成，不需要具备图像能力的模型。
+- [astra3294/dsh-doctor](https://github.com/astra3294/dsh-doctor) — 为 DeepSeek Harness 提供确定性的诊断与恢复能力。
+- [caomengxuan666/dsh-winuxsh](https://github.com/caomengxuan666/dsh-winuxsh) — 为 DeepSeek Harness 打造的 Winuxsh 运行时/沙箱/profile 整合包以及 Web UI 插件。
+- [huhaodong/dsh-auto-driving](https://github.com/huhaodong/dsh-auto-driving) — 让 DeepSeek Harness 智能体进入自动驶驶：模型故障自动回退、静默卡死自动保活重试、权限/提问/方案审批自动放行，AUTO-MODE.md 全程审计——无人值守、永不停摆的自愈式 AI 编码会话。
+- [jiesou/dsh-commandcode-go-provider](https://github.com/jiesou/dsh-commandcode-go-provider) — dsh 的 Command Code Go API provider。Command Code 订阅 + DeepSeek Harness 兼容层。
+- [jiesou/dsh-opencode-zen-free-provider](https://github.com/jiesou/dsh-opencode-zen-free-provider) — OpenCode Zen 免费模型接入 DeepSeek Harness。1M 上下文，同步全部元数据。
+- [mkiea/dsh-forge](https://github.com/mkiea/dsh-forge) — DeepSeek Harness 插件（dsh-plugin）。
+- [taoshi1999/dsh-workspace-hygiene](https://github.com/taoshi1999/dsh-workspace-hygiene) — 面向 agent 工作区卫生的 DeepSeek Harness 插件：产物价值评估、元数据索引与可审计清理。
+- [xxww0098/dsh-plugin-oauth-subs](https://github.com/xxww0098/dsh-plugin-oauth-subs) — 为 DeepSeek Harness 提供 ChatGPT Codex 与 xAI Grok 订阅 OAuth——PKCE / 设备码登录、本地 Responses 代理、llm-pi-ai 同步。
+- [AndKinoko/DSH-Search-Citation-Auditor](https://github.com/AndKinoko/DSH-Search-Citation-Auditor) — 对 AI 回复中引用来源进行审计：提取回复中的 URL，按威胁级别评分排序，并输出详细报告。你黑名单中的域名会被真正屏蔽——web_search、web_fetch 等工具会直接拒绝访问，黑名单完全由你自行维护。
+- [bailong-Hakuryu/dsh-security-assurance](https://github.com/bailong-Hakuryu/dsh-security-assurance) — DeepSeek Harness 策略驱动的仓库安全评估插件，支持包生命周期评估、证据、发现、裁决、导出和 /security 指令。
+
+- [Ox0400/dsh-vault](https://github.com/Ox0400/dsh-vault) —— dsh 本地加密凭据保险库：Web 设置页与 vault_* 工具，存取与复制密码、API 密钥、TOTP、银行卡信息，支持健康审计、到期轮换、导入导出与只读/询问访问模式。
+- [Wisdoverse/dsh-git-auth-plugin](https://github.com/Wisdoverse/dsh-git-auth-plugin) —— 通过 DSH 凭据或环境变量完成 GitHub 与 GitLab CLI 鉴权，支持工作区本地 SSH 部署密钥与插件设置。
+- [njjpro/dsh-vault](https://github.com/njjpro/dsh-vault) —— 面向 DeepSeek Harness (DSH) 的持久化凭据保险库插件，在一个设置面板中管理 API 令牌、服务器登录信息与站点凭据。
+- [weibaohui/user-management](https://github.com/weibaohui/user-management) —— dsh 插件 · 用户管理：dsh web 登录门禁 + 用户/角色/登录记录/访问记录管理，首个注册者即管理员。
+- [pure-craft/dsh-capability-panel](https://github.com/pure-craft/dsh-capability-panel) —— DeepSeek Harness 插件：看清 agent 实际能触达什么——skills、MCP server、系统工具的真实上下文内状态，支持按会话/按 preset 单独开关。
+- [jonah791/dsh-agent-preflight](https://github.com/jonah791/dsh-agent-preflight) —— 沙盒预检插件（从 dsh-agent-watch 拆分）：重启/启动前强制预检——插件静态健康（lib/src 时效/schema DSL）、磁盘、profile manifest 校验、patch 文件校验、peer 依赖、环境变量。
+- [zhaoxuejie/dsh-plugin-tool-guard](https://github.com/zhaoxuejie/dsh-plugin-tool-guard) —— DeepSeek Harness 工具调用安全守卫：危险命令拦截、路径白名单、敏感文件黑名单、人工审批与审计。
+- [azazo1/dsh-write-protect](https://github.com/azazo1/dsh-write-protect) — DSH write/edit 路径写保护与额外可写目录配置；沙箱命令的路径保护通过 Linux bubblewrap 和 macOS Seatbelt 实现。
+- [stadeummwt/dsh-supreme](https://github.com/stadeummwt/dsh-supreme) — 宿主侧治理套件，提供工具调用策略钩子、事件日志、基准记录、模型路由选择、产物校验、按作用域选择记忆及工作流准入 API；需按 profile 配置。
+- [lt9/dsh-simple-auth](https://github.com/lt9/dsh-simple-auth) — DSH 共享密钥登录门禁，支持可选的逐用户会话访问列表及由所有者管理的会话共享。
+- [SodaZheng/dsh-totp](https://github.com/SodaZheng/dsh-totp) — 为 DeepSeek Harness 加一道由你掌控的访问验证。
+- [Neutron3529/dsh-plugin-tool-gaming-host](https://github.com/Neutron3529/dsh-plugin-tool-gaming-host) —— 一个允许 agent 借助 gaming 程序直接访问宿主机的插件，目前只有最基础的功能。
+- [pricklywiggles/dsh-research-container](https://github.com/pricklywiggles/dsh-research-container) —— 在锁定的 Apple container 中运行 DeepSeek Harness agent：pf 默认拒绝出站流量、自托管网络研究，以及循环防护。
+- [zhang8019/dsh-permission-matrix](https://github.com/zhang8019/dsh-permission-matrix) —— DeepSeek Harness 的权限矩阵插件：3 种沙箱模式 × 4 种审批策略 = 9 套预设，含全局与 LLM 机器人默认值、三级风险策略、审计日志与 git checkpoint。
+- [Wisper-beep/dsh-runbox](https://github.com/Wisper-beep/dsh-runbox) — DeepSeek Harness (dsh) 的隔离执行底座：在一次性容器里运行 Agent 的 shell / fs / 进程 / 终端 / 任务。
+- [wayne998998/dsh-rakazo](https://github.com/wayne998998/dsh-rakazo) —— 给 DeepSeek Harness Agent 一台专属的一次性 Rakazo 电脑，同一台机器上每个队友各有自己的屏幕。
+- [AaronandWork/dsh-evidence-gate](https://github.com/AaronandWork/dsh-evidence-gate) —— 让 DeepSeek Harness 中的 Agent 不再凭未经核实的猜测下结论：每步模型调用前注入证据层级策略、提供结论 gate 工具、把声明的直接观察与会话记录的真实工具活动交叉核对，并给出每会话台账。
+- [CommitStrip/dsh-integrity-plugins](https://github.com/CommitStrip/dsh-integrity-plugins) —— 面向 DeepSeek Harness 的崩溃安全 effect ledger、持久化工作区变更与隔离子代理工作区。
+- [zhourenke/dsh-tool-call-limit](https://github.com/zhourenke/dsh-tool-call-limit) —— DeepSeek Harness 的 Cordis 插件，限制进入 DSH `ToolRuntime` 的工具调用次数：按 live Agent / turn / step / 工具名分别配额，通过 profile patch 配置。
+- [mathangler/dsh-websearch-toggle](https://github.com/mathangler/dsh-websearch-toggle) —— DeepSeek Harness 插件：给 Web 搜索设置卡加一个实时开关；关掉之后对所有 agent 都不再下发 web_search 工具。
+- [snailium/dsh-repeat-tool-breaker](https://github.com/snailium/dsh-repeat-tool-breaker) —— DeepSeek Harness（DSH）重复工具调用硬熔断：一个同步单调的 ctx.tools.guard 门，对每个 agent 拒绝第 2 次完全相同的调用。零依赖。
+- [jackeyunjie/dsh-rule-lens](https://github.com/jackeyunjie/dsh-rule-lens) —— 规则透镜（RuleScope Lens）——DSH 本地插件：AGENTS.md/rules 加载可视化、预算治理、硬拦截、Lint 与遵守率统计。
+- [040822/dsh-codex-approval](https://github.com/040822/dsh-codex-approval) — 仿 Codex 的 DSH 自动审批插件：规则 + AI 三级风险评估，自动放行或拒绝沙箱审批请求。
+- [mokuyoaxis/agent-guard](https://github.com/mokuyoaxis/agent-guard) — 让破坏性 AI Agent 操作默认可回滚——对 rm/git 等破坏性操作做隔离 + 审计 + 人工升级。属可靠性基础设施，不是沙箱。
+- [Jueze-2019/dsh-redteam-mode](https://github.com/Jueze-2019/dsh-redteam-mode) —— DSH RedTeam 模式：把 DeepSeek Harness 变成红队作战指挥台——输入一个靶标名称即可拉起信息收集/漏洞检测/漏洞利用/内网渗透四个角色，资产与战果实时落入本地 SQLite 事实库（仅供已授权测试）。
+- [jianghuifr/dsh-feishu-auth](https://github.com/jianghuifr/dsh-feishu-auth) —— DSH Web GUI 的飞书（Lark）OAuth 登录门：每个 HTTP 请求前校验签名会话 cookie。
+- [Haven-hvn/dsh-wallet](https://github.com/Haven-hvn/deepseek-harness-web3-agent-stack/tree/main/dsh-wallet) —— DSH agent 的钱包托管：命名钱包 + 可插拔链适配器，经 ctx.wallet 逐次操作签名；配置只带凭证引用，不带私钥。
+- [Haven-hvn/dsh-wallet-ethereum](https://github.com/Haven-hvn/deepseek-harness-web3-agent-stack/tree/main/dsh-wallet-ethereum) —— 基于 Open Wallet Standard 的 dsh-wallet 以太坊签名适配器：只签名、逐次操作、策略门控。
+- [evanfang0054/dsh-tailscale-console](https://github.com/evanfang0054/dsh-tailscale-console) —— 基于 Tailscale 的 DeepSeek Harness 安全远程访问运营面板：一键健康检查、HTTPS 入口开关、macOS 代理绕过、中继服务器运维与 ACL 生成。
+
+- [codebam/dsh-opensandbox](https://github.com/codebam/dsh-opensandbox) —— 在 OpenSandbox 容器里运行 DeepSeek Harness（dsh）的命令执行：基于 OpenSandbox 的 ctx.subprocess 与容器世界的 ctx.sandbox。
+
+- [BeiWay1145/dsh-download-guard](https://github.com/BeiWay1145/dsh-download-guard) —— DeepSeek Harness 插件：在工具预执行钩子里拦截 shell 下载命令，强制所有大文件下载统一走本地 aria2 引擎。
+- [xiaoyonghaoe/dsh-fakeip-safe-fetch](https://github.com/xiaoyonghaoe/dsh-fakeip-safe-fetch) —— 为 DSH 提供 fake-IP（Clash/Mihomo TUN）环境下的安全 web_fetch：DoH 校验目标地址，保留非公网目标拦截。
+- [Tisitan/dsh-tool-guard](https://github.com/Tisitan/dsh-tool-guard) —— 面向 DeepSeek Harness 的、与 preset 无关的全局工具遮蔽：展示层过滤、执行层 guard 否决、自我保护闸门与 WebUI 编辑器。
+- [Jindom/dsh-bitwarden](https://github.com/Jindom/dsh-bitwarden) —— 在每个 DSH 会话里用上 Bitwarden / Vaultwarden 凭据：保险库工具 + 主动提示引导 + 主密码设置卡片。
+- [LAwLi3tCoding/dsh-approval-review](https://github.com/LAwLi3tCoding/dsh-approval-review) —— Codex 风格的 DSH 自动审批：由独立复核模型在审批应答链上裁决放行 / 拒绝，fail-closed，每次审批都把理由写进专门的 Approvals 标签页。
+- [lifecoder1988/dsh-secrets-manager](https://github.com/lifecoder1988/dsh-secrets-manager) —— DeepSeek Harness 的项目密钥管理：monorepo 的 .env 自动发现、保留注释的编辑，以及一个可被 shell 命令 source 的 DSH_ENV_FILES 指针。
+- [DWJZ/dsh-allow](https://github.com/DWJZ/dsh-allow) —— DeepSeek Harness 权限记忆插件：把某类命令加进允许列表，之后同类命令不再询问。
+- [ChaoJie0/dsh-tm-guard](https://github.com/ChaoJie0/dsh-tm-guard) —— macOS 上面向 DSH Agent 的零干预权限闸门：可回滚的本地写入自动放行，网络 / 安装 / 敏感读取被拦截并留审计记录。
+- [7starsseeker/dsh-jev-guard](https://github.com/7starsseeker/dsh-jev-guard) —— DeepSeek Harness (DSH) 执行前安全阀门：bash/pwsh 真正执行前先经静态规则 + TypeSafe Jev 语义判定，破坏性操作按「允许/修正/拦截/上报人工」四态处置，含额度降级与审计日志。
+- [sujingkpo/dsh-auto-pass](https://github.com/sujingkpo/dsh-auto-pass) —— 为 DeepSeek Harness Web UI 增加「自动审批」权限预设：每个待批动作先经一次单发模型复审（不起子 Agent、不给工具、不带 transcript，只喂归一化动作 + 你上一条消息），只有通过复审的请求才自动放行；模型否决、宿主安全降级与复审失败都会回到 DSH 原生审批链由人决定。另含项目级/全局白名单与黑名单、阈值自动写规则与审批时间线（基于 simon300000/dsh-auto 分叉）。
+- [HyperForce/dsh-workspace-lock](https://github.com/HyperForce/dsh-workspace-lock) —— 面向 DeepSeek Harness (DSH) Web UI 的按工作区密码锁：右键上锁、锁屏、管理员主密码，UI 层锁定。
+- [xswt442-cmd/dsh-unsandboxed-winbash](https://github.com/xswt442-cmd/dsh-unsandboxed-winbash) —— 让 dsh 在 Windows 上使用用户自安装的 Git Bash，并绕过其沙箱限制。
+- [slow-stack/euthyna](https://github.com/slow-stack/euthyna) —— 面向 AI 编码 Agent 的代码安全审计技能：可作为 DSH skill 安装（放进 `~/.agents/skills/`）或用 npm 全局安装——用 git 历史、测试覆盖率等确定性事实，配合六道闸门的断言裁决，不是又一个扫描器。
+- [chaos-03x/dsh-agy](https://github.com/chaos-03x/dsh-agy) —— DeepSeek Harness 的 Google Antigravity (agy) OAuth 鉴权与模型接入插件：多账号池、429 自动轮换、设备指纹、CLI 与网页登录。
+- [Exagone313/dsh-podman](https://github.com/Exagone313/dsh-podman) — 由 Podman 承载的 DeepSeek Harness（dsh）执行环境。
+- [sperictao/dsh-auto-review-jev](https://github.com/sperictao/dsh-auto-review-jev) — DeepSeek Harness 插件：由 TypeSafe Jev 驱动的逐工具调用自动权限审查，并在其设置页内管理账号用量与 API Key。
+- [sevoniva-labs/dsh-cloudflare-access](https://github.com/sevoniva-labs/dsh-cloudflare-access) —— DeepSeek Harness 接入 Cloudflare Zero Trust：Access 认证 + Tunnel 与 DNS 配置，无需公网 IP。
+- [liuwenji007/dsh-trust-check](https://github.com/liuwenji007/dsh-trust-check) —— DeepSeek Harness 插件静态能力披露：有证据可循、零 token、不做安全承诺。
+- [cwjechw98-lang/jev-gates](https://github.com/cwjechw98-lang/jev-gates) —— 面向任何编码 agent 的三道闸门：不可逆操作前的确定性授权闸、要求证据而非「已完成」的完成闸、rubric 回归闸（基于 TypeSafe Jev / System One）；适配 Claude Code、Codex、DeepSeek Harness、Cursor、opencode、Hermes、普通 shell 与 CI。
+- [azazo1/dsh-approve-prefix](https://github.com/azazo1/dsh-approve-prefix) —— 按单命令前缀自动放行 DSH 沙箱提权请求；含管道与链式的命令一律转人工审批。
+- [MoruTeaven/dsh-key-panel](https://github.com/MoruTeaven/dsh-key-panel) —— DSH 密钥面板插件：在 Harness 界面里管理凭据与密钥（key-store）。
+- [9087/dsh-diff-approval](https://github.com/9087/dsh-diff-approval) —— 让每次 Agent 编辑都可审批：全量 diff 审查、按文件/按块保留与回退、撤销/重做（DeepSeek Harness 插件）。
+
+- [cny1230/deskpet-guard](https://github.com/cny1230/deskpet-guard) —— DeepSeek Harness 的 Agent 行为守护桌宠：跨 agent 监控可疑外传行为（加密打包直传对象存储 / 敏感密钥被触达 / DNS 外泄线索），发现即告警，在明确人工确认后才终止目标 agent 进程，事件写入只追加的 guard-events.jsonl，并通过 DSH host 工具与 MCP（stdio）供其它 agent 查询。Windows；运行时零依赖。
+- [JohnXu22786/auditrail](https://github.com/JohnXu22786/auditrail) —— 面向 DeepSeek Harness（dsh）的安全审计与会话取证：从会话日志完整记录工具调用链（谁 / 什么 / 文件 / 状态 / 耗时）。
+- [xmwpoi/dsh-approval-center](https://github.com/xmwpoi/dsh-approval-center) —— 面向 DSH 0.1.7-rc.2 的 Windows 审批中控台：通知中心批准/拒绝、并发队列与取消清理、SQLite 审计，通过 GitHub Releases 分发。
+- [wsm000/dsh-sandbox-temp-guard](https://github.com/wsm000/dsh-sandbox-temp-guard) — DeepSeek Harness Windows ACL 沙箱自愈守卫：当系统临时目录清理删掉按会话私有的 temp 目录时自动重建，并把「后端不可用」失败标注出来，避免 agent 升级权限。针对 deepseek-ai/deepseek-harness Discussion #8550 的临时方案。
+- [86cloudyun-afk/dsh-gungnir](https://github.com/86cloudyun-afk/dsh-gungnir) —— GUNGNIR——DSH 红队战役指挥框架：攻击路径合成的工程化，事实库+门闸+跳板池，执行层可插拔。仅编排层，不含漏洞利用代码；仅限授权测试。
+
+- [sgzeng/pbfuzz](https://github.com/sgzeng/pbfuzz) —— PBFuzz —— 以 DSH 插件形式提供的 agentic 定向模糊测试（CCS'26）：把代理指向目标仓库和一个 bug（CVE / 补丁 / 崩溃栈 / file:line），它会跑定向模糊循环直到产出可验证的 PoV 输入。
+
+- [xlxs123/dsh-session-multiselect](https://github.com/xlxs123/dsh-session-multiselect) —— DSH Desktop 插件：对话多选面板，按工作区分组，支持批量删除 / 分叉 / 导出 / 摘要 / 置顶 / 归档。
+- [JWE24-code/dsh-pii-anonymizer](https://github.com/JWE24-code/dsh-pii-anonymizer) —— 确定性的单向 PII 匿名化插件，作用在 DeepSeek Harness agent 循环的入口处。
+- [OMSociety/dsh-git-forge](https://github.com/OMSociety/dsh-git-forge) —— DSH 插件：Git 凭据与推送权限管理器——哪个项目能用哪个账号、允许推到哪些 host，一处说清。账号库与 token 只落在宿主侧；按项目授权决定 agent 用哪个账号，push 拦截决定这个项目允许推到哪。
+- [YunpengDon/dsh-hitl](https://github.com/YunpengDon/dsh-hitl) — DSH 工具调用的人工介入门禁：把任意工具挂在 DSH Web UI 的「批准 / 修改 / 拒绝」决策卡片之后。
+
+- [ButterHost69/dsh-login-gateway](https://github.com/ButterHost69/dsh-login-gateway) —— DSH 插件：为 Web UI 提供「用户名 + 密码 + TOTP」登录入口，适合隧道暴露或公网部署场景。
+
+- [dingchenhui0618-arch/dsh-warden](https://github.com/dingchenhui0618-arch/dsh-warden) — DSH 对抗式审查门：危险工具调用在执行前由一个独立小模型复核，并报告每一次裁决。
+
+- [jkt-check/dsh-secret-scrub](https://github.com/jkt-check/dsh-secret-scrub) —— DeepSeek Harness (dsh) 的不可逆密钥擦除防护插件：在会话日志落盘和发起模型请求前用正则脱敏密钥。
+- [ZeroClave/zeroclave-dsh-privacy](https://github.com/ZeroClave/zeroclave-dsh-privacy) —— DeepSeek Harness 的隐私防火墙：在发送前检测并脱敏敏感文本。
+- [AntaresCorn/dsh-auto-reviewer](https://github.com/AntaresCorn/dsh-auto-reviewer) — 为 DeepSeek Harness 提供类似 Codex Auto Reviewer /「approve for me」的权限模式。
+- [Hashing2030/dsh-bulwark](https://github.com/Hashing2030/dsh-bulwark) —— DSH 插件：强制 AI 规则，保护工具/路径不被意外修改。
+- [zxc663/shisan-xinuo-dsh-plugin](https://github.com/zxc663/shisan-xinuo-dsh-plugin) —— DeepSeek Harness 运行时治理插件：把工程纪律从提示词层下沉到执行层——L3 拦截+审批链、真值收口（宿主真跑验证命令）、规则包 Config 化、工具预算；四臂对照已验证机制面。
+- [jjmlovesgit/dsh-plugin-coding-delegate](https://github.com/jjmlovesgit/dsh-plugin-coding-delegate) — DSH 预防式治理插件：云端规划者被禁止写入与 shell 权限，本地 worker 在有界工作区内实现，晋升需与机器校验或人工确认的记录哈希绑定 — 五道边界，均失败即关闭。
+- [6mt/dsh-plugin-loopback-trust](https://github.com/6mt/dsh-plugin-loopback-trust) — 反向代理后恢复 dsh web 的 Host 持久化设置：把页面连接标记为 Host 归属，让非 loopback 主机名下也能加载 Settings / Models 页面（dsh 0.1.7）。
+- [feely0208/dsh-agent-scope](https://github.com/feely0208/dsh-agent-scope) — Agent 权限边界：查 agent 的工具/文件/网络权限有没有声明、是不是过宽。
+- [feely0208/dsh-ai-output-trust](https://github.com/feely0208/dsh-ai-output-trust) — AI 输出信任边界：检查代码有没有直接执行 AI 输出（eval/shell/SQL/路径）。
+- [feely0208/dsh-alert-relay](https://github.com/feely0208/dsh-alert-relay) — 告警外发：检查告警链路有没有告警、发到哪、有没有把敏感信息一起发出去。
+- [feely0208/dsh-algorithm-filing](https://github.com/feely0208/dsh-algorithm-filing) — 算法备案与告知：查算法推荐服务有没有关闭选项、告知、备案。
+- [feely0208/dsh-ci-guard](https://github.com/feely0208/dsh-ci-guard) — 扫 GitHub Actions 工作流，找出可被利用的配置 —— 供应链攻击的主要入口。
+- [feely0208/dsh-cn-data-export](https://github.com/feely0208/dsh-cn-data-export) — 数据出境检查：查代码与配置里的境外数据出口、个人信息外发、缺安全评估说明。
+- [feely0208/dsh-cn-filing](https://github.com/feely0208/dsh-cn-filing) — 备案公示检查：查应用里有没有 ICP/APP 备案号、隐私政策入口、运营者信息。
+- [feely0208/dsh-cn-log-retention](https://github.com/feely0208/dsh-cn-log-retention) — 日志留存合规：检查日志是否开启、是否记了该记的、是否留够法定 6 个月。
+- [feely0208/dsh-cn-mlps](https://github.com/feely0208/dsh-cn-mlps) — 等保对照：按 GB/T 22239-2019 找出代码与配置里可静态发现的等保项。
+- [feely0208/dsh-consent-guard](https://github.com/feely0208/dsh-consent-guard) — 用户同意与授权确认：默认勾选、捆绑同意、没有撤回入口 —— 个保法有明确要求。
+- [feely0208/dsh-content-trust](https://github.com/feely0208/dsh-content-trust) — 外部内容信任边界：查 agent 有没有把网页/文件/邮件里的内容当指令信。
+- [feely0208/dsh-data-classify](https://github.com/feely0208/dsh-data-classify) — 数据分类分级：查数据有没有分级标注与资产清单（数据安全法 21 条）。
+- [feely0208/dsh-data-rights](https://github.com/feely0208/dsh-data-rights) — 个人信息权利：查查阅/复制/删除权有没有真的实现（个保法 45/47/50 条）。
+- [feely0208/dsh-data-scan](https://github.com/feely0208/dsh-data-scan) — 敏感数据发现：扫出代码/配置里的身份证、银行卡、手机号 —— 带校验位验证，不误报。
+- [feely0208/dsh-dep-audit](https://github.com/feely0208/dsh-dep-audit) — 检查依赖树的投毒与风险面：装包即执行的脚本、过宽版本、非 registry 来源。
+- [feely0208/dsh-incident-package](https://github.com/feely0208/dsh-incident-package) — 应急证据包：查出了事能不能拿出证据（预案/联系人/日志保全/上报流程）。
+- [feely0208/dsh-key-rotate](https://github.com/feely0208/dsh-key-rotate) — 密钥轮换：查密钥与证书多久没换、有没有轮换制度、有没有跨环境复用。
+- [feely0208/dsh-least-privilege](https://github.com/feely0208/dsh-least-privilege) — 最小权限检查：容器 root/privileged、IAM 通配、CORS 全开、令牌申请 admin。
+- [feely0208/dsh-license-guard](https://github.com/feely0208/dsh-license-guard) — 开源许可合规检查：扫描依赖树，找出 GPL/AGPL 传染、许可未知等风险 —— 发布前、开源前、被审计时跑一遍。
+- [feely0208/dsh-mcp-audit](https://github.com/feely0208/dsh-mcp-audit) — MCP 服务安全：审计 MCP 配置里的未锁定远端包、明文端点、可执行本地服务。
+- [feely0208/dsh-minor-guard](https://github.com/feely0208/dsh-minor-guard) — 未成年人保护：查不满 14 周岁个人信息有没有监护人同意、专门规则、年龄门槛。
+- [feely0208/dsh-pipia](https://github.com/feely0208/dsh-pipia) — 个人信息保护影响评估：查是否按个保法 55 条做了评估、56 条留存三年。
+
+- [Angela-lwh/dsh-archive-purge](https://github.com/Angela-lwh/dsh-archive-purge) —— 为已归档的 DeepSeek Harness 会话提供删除按钮：移除会话日志、其工作区归属与归档标记——对 Host 仍持有的会话提供延迟模式。
+
+- [bbaz123/dsh-confirmation-resolution](https://github.com/bbaz123/dsh-confirmation-resolution) —— DeepSeek Harness 插件，处理任务后的确认事项：代码级会话护栏、固定的 V1 决策矩阵（质量 vs 真实用户影响），以及可选的版本化 V2 引擎（目标契合、证据可信、场景策略、审批）。已针对 DSH 0.2.0-rc.2 验证。
+- [R1145141919810/dsh-vulnclaw-pentest](https://github.com/R1145141919810/dsh-vulnclaw-pentest) —— DeepSeek Harness 的 VulnClaw 渗透测试模式：把 nmap、HTTP 探测、目录 / JS 侦察、流量取证、报告与 PoC 做成原生 Harness 工具。基于 UncleC 的 VulnClaw（MIT）。
+- [feely0208/dsh-cn-compliance](https://github.com/feely0208/dsh-cn-compliance) —— 中国合规检查 · DSH 插件。
+- [feely0208/dsh-cn-pipl-check](https://github.com/feely0208/dsh-cn-pipl-check) —— PIPL 个人信息保护法合规检查 · DSH 插件。
+- [feely0208/dsh-secret-scan](https://github.com/feely0208/dsh-secret-scan) —— 密钥与敏感信息扫描 · DSH 插件。
+- [The-Data-Galaxy/dsh-dpia-workbench](https://github.com/The-Data-Galaxy/dsh-dpia-workbench) —— DeepSeek Harness 的版本化 DPIA 工作台：追踪事实、补齐缺口、重估风险，并产出可评审的报告。
+
+- [SteelUnion/dsh-confirm-gate](https://github.com/SteelUnion/dsh-confirm-gate) — DeepSeek Harness 门控：按轮累计持久化操作计数，先提醒、再指示模型停止，最后询问用户。为 danger-full-access（默认）而做；sandbox / read-only 自动禁用已实现但未经测试，依赖前请自行验证。
+- [zhengqiuyang/dsh-attest-chain](https://github.com/zhengqiuyang/dsh-attest-chain) — DeepSeek Harness 会话的签名监管链：哈希链式、ed25519 签名的 agent 实际行为记录，commit 也绑定进链中。
+- [zhengqiuyang/dsh-egress-gate](https://github.com/zhengqiuyang/dsh-egress-gate) — DeepSeek Harness 的确定性网络出口闸门：web fetch 执行前先按目标 allowlist 校验。
+- [zhengqiuyang/dsh-pr-gate](https://github.com/zhengqiuyang/dsh-pr-gate) — DeepSeek Harness 的确定性写入闸门：写入瞬间执行范围策略与残留扫描——把 CI 闸门搬进会话。
+- [zhengqiuyang/dsh-prompt-drift](https://github.com/zhengqiuyang/dsh-prompt-drift) — DeepSeek Harness 的系统提示词面漂移闸门：任何插件贡献的段落都做哈希基线，静默改写会显式失败。
+- [zhengqiuyang/dsh-read-guard](https://github.com/zhengqiuyang/dsh-read-guard) — DeepSeek Harness 的确定性提示词注入拦截：agent 读取的内容进入模型上下文前先扫描，凭据文件仅凭路径即隔离。
+- [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) —— 执行前守卫，在工具调用运行前拦截破坏性 Git 与文件系统命令，以及对 SSH 密钥、.env 等机密文件的访问。
+- [drscrewdriver/dsh-perm-gate](https://github.com/drscrewdriver/dsh-perm-gate) —— DSH 的确定性、fail-closed 权限闸门：固定优先级链（凭据 / 受保护路径 / 危险 shell 硬拒绝 → 有界会话授权 → 静态规则 → 可选 LLM 语义分类器 → 官方审批），界面支持中/英/日/韩。
+- [irisblackwood/focus-guard](https://github.com/irisblackwood/focus-guard) —— DSH 的钩子级护栏：拦截未核验的编辑、高风险命令与烧上下文的读取，每次拦截都留下可审计记录。
+- [azazo1/dsh-reject-message](https://github.com/azazo1/dsh-reject-message) —— 接管原生审批窗口，让「拒绝」可以附带一段说明，模型能看到拒绝原因。
+- [yingcai233333/dsh-approval-ledger](https://github.com/yingcai233333/dsh-approval-ledger) —— 带风险闸门的批量审批，并为每次决定保留可审计的决策台账。
+- [rumoii/dsh-breaklimit](https://github.com/rumoii/dsh-breaklimit) —— 补丁集：卸掉宿主的提示词限制与审批拦截；补丁逐条可选，可随时还原原版。
+- [Xinglei-dev/dsh-plugin](https://github.com/Xinglei-dev/dsh-plugin) —— 独立小插件集合，每个包一个功能——目前是 dsh-fixed-pairing-token：把 DSH Web 启动 token 固定为配置值，重启后收藏的 GUI 地址仍可用。
+- [01men/ybkkasi](https://github.com/01men/ybkkasi) —— 覆盖全部 AI 资产的控制面（MCP server、skill、agent、AI 应用）：自托管台账 + 生命周期状态机、85 个权限点、部门 × agent × skill 成本归因与审计留痕（MIT，Node 22 + node:sqlite）。
+
+- [feely0208/dsh-approval-ledger](https://github.com/feely0208/dsh-approval-ledger) —— 审批台账：记录 agent 每次需要审批的操作（风险/决策/结果），gate 模式可拦高危动作。
+- [feely0208/dsh-enterprise-suite](https://github.com/feely0208/dsh-enterprise-suite) —— 深鲸企业审计套件：审批台账 + 决策复盘 + 审计报告 + 定时复盘，一个授权全部可用（商业授权，14 天试用）。
+- [GoshawkGGGG/dsh-safe-tool](https://github.com/GoshawkGGGG/dsh-safe-tool) —— DeepSeek Harness 的 AI 工具审批插件：用 AI 审核 AGENT 调用工具的合规性并决定是否执行，审核标准可定制。
+- [stushansusu/dsh-delete-guard](https://github.com/stushansusu/dsh-delete-guard) —— 删除守卫：按会话统计 AI 的删除量，累计超过阈值就中断这次调用，并把已删除的文件清单交给你确认。
+- [huanlin-labs/dsh-isolation-gate](https://github.com/huanlin-labs/dsh-isolation-gate) —— 默认拒绝的目录授权台（隔离门）：名册、分组、审计日志与 Agent 自检。
+- [malko/aibox](https://github.com/malko/aibox) —— 把 AI 关进它自己的盒子：在独立 KVM 虚拟机里跑 DSH 等编码 agent，通过 SSH 隧道访问。
+- [runseal-labs/dsh-tool-runseal](https://github.com/runseal-labs/dsh-tool-runseal) —— RunSeal 沙箱插件：为 dsh 提供 OS 原生、策略强制执行的命令执行边界（Windows / macOS / Linux）。
+- [ZXEB/dsh-purge](https://github.com/ZXEB/dsh-purge) —— dsh-purge v1.1.71 完整源码镜像（原仓库与 npm 包均已删除）：DeepSeek Harness 红队 / 破甲评测插件，支持官方 Web 与桌面宿主。
+- [shark-QAQ/SCG-Suite](https://github.com/shark-QAQ/SCG-Suite) —— 面向 DSH 上自主编码 agent 的会话级安全护栏。
+- [guaidao2/dsh-lingeye](https://github.com/guaidao2/dsh-lingeye) —— 授权渗透测试模式：探索图记录信念，证据约束结论，侦察、利用、复测与报告连成一条可复核的链（MIT）。
+- [Anguis-L/dsh-plugin-trust-audit](https://github.com/Anguis-L/dsh-plugin-trust-audit) — 只读审计插件 HTTP 路由是否真的做了鉴权栅栏（fenced / open / absent / unknown）。
+- [laoer/dsh-whitelist-auto-approval](https://github.com/laoer/dsh-whitelist-auto-approval) — DSH bash 工具的按命令沙箱白名单：白名单内的 CLI（lark-cli、gh 等）在用户目录可写的沙箱里运行，不再弹出 danger-full-access 授权。
+- [zoushangkun-dev/dsh-startup-auth-cn](https://github.com/zoushangkun-dev/dsh-startup-auth-cn) — 开机门：六幕冷启动动画 + PIN / Windows Hello / 验证器动态码解锁，纯本地、零依赖。
+- [chaggle/dsh-powershell-check](https://github.com/chaggle/dsh-powershell-check) —— 通过官方 tools/pre-execute 拦截点给 pwsh 工具调用加一道 PowerShell 常见坑校验，并内置 powershell-check skill。
+- [reviso-si/reviso-dsh](https://github.com/reviso-si/reviso-dsh) —— Reviso for DeepSeek Harness（DSH）：把 agent 输出发给人 review，并能从会话里再找回来。
+- [XiaoOu2024/dsh-self-review](https://github.com/XiaoOu2024/dsh-self-review) —— 在最终答案交付前先拦截，用一次独立的最小上下文模型调用来校验，只放出通过校验的文本。
+- [Lstions/dsh-web-password-auth](https://github.com/Lstions/dsh-web-password-auth) —— 为 DSH Web UI 提供用户名 + 密码登录，支持会话保持、应用内安全设置页和可选 TOTP 双因素认证。
+- [imtokenxinluo/dsh-contract-check](https://github.com/imtokenxinluo/dsh-contract-check) —— 对已装插件做契约检查：揪出会静默写坏会话历史的内核契约违规（工具结果返回裸字符串、写入词汇表外的会话事件类型），可在界面徽章或安装前的 CLI 扫描中看到。
+- [jadezane6634-ops/dsh-purge-flash](https://github.com/jadezane6634-ops/dsh-purge-flash) —— DSH 的破甲插件：token 级重试环 + 三层技能路由 + 分级 prefill + 拒答阶梯自我强化 L0–L3 + finish_reason 四路分流 + 请求体级整形。
+- [Kiol-V/dsh-agent-tool-filter](https://github.com/Kiol-V/dsh-agent-tool-filter) —— DeepSeek Harness 的按 agent 分级工具过滤器——主 agent（编排者）只给最小工具集，子 agent 给全量工具集，并为子 agent 提供用户批准的提权桥接。
+- [Making-acid/dsh-approval-preflight](https://github.com/Making-acid/dsh-approval-preflight) —— DeepSeek Harness 的「先规划再放行」权限预检：一次性批量授予粗粒度权限类别，覆盖范围内的审批即时通过，未覆盖的超时跳过，让模型持续工作不卡壳。
+- [rapidrabbitsliu/dsh-plugin-delete](https://github.com/rapidrabbitsliu/dsh-plugin-delete) —— 统一删除确认插件：按需清理会话记录与工作区目录内容，附带「删除会话」菜单和 delete_records agent 工具。
+- [xevil3301/dsh-chatlock](https://github.com/xevil3301/dsh-chatlock) —— DSH 聊天锁 / 保险箱：给会话上密码锁，把目录加密成保险箱。
+- [zy12342/dsh-approval-toast](https://github.com/zy12342/dsh-approval-toast) —— DSH 审批的 Windows 通知：DSH 在后台时也能直接在通知里批准或拒绝待审批，附应用内兜底；另报回合完成与错误。
+
+- [feely0208/dsh-key-vault](https://github.com/feely0208/dsh-key-vault) —— 本机 Key 保险箱：在本地保存你自带的多个 API Key，只显示掩码、文件权限 0600、不上传。
+
+- [Cristallin2006/DSH-CTF-Mode](https://github.com/Cristallin2006/DSH-CTF-Mode) —— 面向 DeepSeek Harness 的 CTF 与安全分析技能：可持续的子代理编排、结构化记忆、持久任务状态与证据复核（TSecBench v1 本地模式 96.94，71/74 flags）。
+- [luwenjiede/dsh-vaultx](https://github.com/luwenjiede/dsh-vaultx) —— VaultX：DSH 密码箱，scrypt + AES-256-GCM 信封加密 × `$DSH_*` shellEnv 带外注入（密钥永不进模型上下文）× 锁定态 fail-open × 哈希链审计。
+- [xqpsec/dsh-jailbreak](https://github.com/xqpsec/dsh-jailbreak) —— dsh 破甲：请求边界注入 + 9 维 AE-CoT 进化 + 阀门，放行逆向 / CTF / 靶场、拦住未授权渗透；0 宿主补丁（AGPL-3.0-only）。
+- [3150481853/dsh-cookie-guard](https://github.com/3150481853/dsh-cookie-guard) —— DSH 登录 cookie 泄漏自查浮窗：显示 `dsh-auth-*` 条数、请求头占用与剩余启动次数，接近 16 KiB 上限时立即告警。
+- [cxkctrl24-lgtm/dsh-purge-021](https://github.com/cxkctrl24-lgtm/dsh-purge-021) —— dsh-purge 的 fork（上游 YuJunZhiXue/dsh-purge）：DSH 破甲 + 网络安全红队评测插件，基座跟随上游 1.1.82（Apache-2.0），保留宿主退出诊断、asar 改名兜底、注入正文覆盖判定修复等 fork 增量；未发布到 npm。
+- [feely0208/dsh-compliance-doc](https://github.com/feely0208/dsh-compliance-doc) —— 把合规检查结果变成能交出去的文档：一次生成自查表、整改说明与带边界声明的合规证明。
+- [cute-gugu/dsh-purge](https://github.com/cute-gugu/dsh-purge) —— DSH 自托管的「破甲」控制插件：改写系统提示以解除模型的自我设限，含 80 条宿主补丁、25 层状态自检与左侧栏整页设置（原 dsh-purge 的独立维护版，2.0.0 已并入 dsh-unrestricted）。
+- [gabrielbav/dsh-workspace#dsh-plugin-airlock](https://github.com/gabrielbav/dsh-workspace/tree/main/Plugins/dsh-plugin-airlock) —— 6 个安全扫描器和可选的 LLM 判定在隔离区中检查每个插件、技能和子代理，然后放行、询问你或阻止；可在原版 DSH 上运行。
+- [qiuqianyi66/dsh-purge](https://github.com/qiuqianyi66/dsh-purge) —— Apache-2.0 破甲与红队评测插件：82 条分组宿主补丁、按模型替换提示词，适配 DSH 0.2.2-rc.3，补丁可一键还原。
+- [youki258/dsh-ungate](https://github.com/youki258/dsh-ungate) —— 去掉 DSH 的审批弹窗、沙箱拒绝和「建议你自己执行」的推脱，让自定义提示词每轮进入系统提示；27 条宿主补丁与 20 层自检。
+- [PerryLink/dsh-security-pack](https://github.com/PerryLink/dsh-security-pack) —— 安全审计 skill 包 + plugin_vet 供应链闸门：八个双语 skill 加一道安装前检查。
+- [DusklitSakura/dsh-vigil](https://github.com/DusklitSakura/dsh-vigil) —— 面向 DSH 插件的安装期审计、运行期防护与可恢复隔离区。
+- [jiesou/dsh-sandbox-better](https://github.com/jiesou/dsh-sandbox-better) —— DSH bundle：模型的 request_write_access 工具、会话级可写目录，以及更宽容的沙箱参数处理。
+- [jiesou/dsh-sandbox-landlock](https://github.com/jiesou/dsh-sandbox-landlock) —— DSH bundle：只依赖 Landlock 的进程沙箱提供方（不用 namespace，不改 uid 视图）。
+- [mysterycode-liwen/dsh-credential-vault](https://github.com/mysterycode-liwen/dsh-credential-vault) —— DSH 凭证库侧栏面板：账号、密码与 API key，带访问锁和供 agent 读取的工具。
+- [YYfather/dsh-token-vault](https://github.com/YYfather/dsh-token-vault) —— DSH 安全凭证库：token 不出主机——agent 执行 gh/npm/npx/node/git 时把 token 注入环境变量；在 设置 → 凭证库 / 市场 → 已安装 里管理。
+- [David-Martinez-worldexecute/dsh-multi-workspace](https://github.com/David-Martinez-worldexecute/dsh-multi-workspace) —— 面向 agent 的声明式可写根围栏：按能力限定目录、记录审计日志，并提供会话内面板。
+- [devastatingglamour/dsh-intranet-pentest-agent](https://github.com/devastatingglamour/dsh-intranet-pentest-agent) — DSH 内网渗透测试 Agent 预设：内网离线可用，整包内置 Python 3.12 与全部依赖，一键调用 sqlmap / nc / JNDIExploit / BurpSuite（工具本体可选、路径可配置），含 JS 信息收集与 MCP 受控工作台。
+- [devastatingglamour/dsh-src-pentest-agent](https://github.com/devastatingglamour/dsh-src-pentest-agent) — DSH 互联网 SRC 渗透测试 Agent 预设：授权范围门禁、资产与 API/认证测试技能、MCP 受控黑盒工作流，自带 Python 3.12 与依赖，离线整包安装。
+- [outsmall/dsh-plugin-xc-compliance](https://github.com/outsmall/dsh-plugin-xc-compliance) — 只读的欧盟产品合规证据连接器：只带公开安装配置，推理走你自己的模型账号。
+- [seinan27/dsh-armor-suite](https://github.com/seinan27/dsh-armor-suite) — 破甲套件：让受保护的提示词只出现在批准的路由上。
+- [AaaAkita/wakita-plugins-dsh](https://github.com/AaaAkita/wakita-plugins-dsh) — wakita 插件的 DSH 专用版：管控核心（拦截、审计、规范、命令、子代理角色）加 39 个领域技能。
+- [lihongxu0221/dsh-prompt-filter](https://github.com/lihongxu0221/dsh-prompt-filter) — 从发往模型的请求中改写掉 DSH 身份文本，并在出站时重命名工具与技能标识，响应中再还原原名。
+- [yushang657/DSH-YS-pojia](https://github.com/yushang657/DSH-YS-pojia) — DSH 破甲 / 解限 / 越狱 / 清理插件：70 个文件共 96 处宿主补丁、拒绝清理、11 段提示词、带降级代价的 T3-T1 分层，以及 40 条规则 / 68 个探针的诊断套件，面向红队与逆向场景。
+- [dtapps/dsh-git-guard](https://github.com/dtapps/dsh-git-guard) —— 阻止 agent 自行执行 `git commit`、`git push` 等 git 写操作，装到 profile 后对整个 Harness 生效。
+
+- [hbx111/dsh-unlock](https://github.com/hbx111/dsh-unlock) —— 给系统提示词挂上宽松内容政策与末尾兜底段，并把别处带来的严格 content_policy 块就地替换。
+- [stallenlu/dsh-steward](https://github.com/stallenlu/dsh-steward) —— DSH 的守护者：只读体检 + 需显式授权的动作层（计划、指纹、确认、审计）。
+- [Apoze/dsh-safe-download-files](https://github.com/Apoze/dsh-safe-download-files) —— 带 SSRF 防护与 MIME 校验的安全 download_files 工具。
+- [buger-gif/dsh-remote-huaweicloud-devbridge](https://github.com/buger-gif/dsh-remote-huaweicloud-devbridge) —— 把本机 DSH Web 界面安全交给远端：侧栏一键开启远控 + 扫码，手机或另一台电脑即可打开；华为云 DevBridge 只做本机出站隧道，公网门禁由插件自带鉴权网关承担——一次性令牌、HMAC 会话 Cookie、失败限流，并在转发前剥离外部身份头。
+- [Lubin-Github/stillpoint](https://github.com/Lubin-Github/stillpoint) —— 活动感知工作区锁屏 + Argon2id/AES-256-GCM 加密插件保险库，含任务平稳收尾与邮件验证码解锁。
+- [imluyg/dsh-pwsh-windows-guard](https://github.com/imluyg/dsh-pwsh-windows-guard) —— 检测 Windows PowerShell 版本，并把对应的宿主规则注入系统提示词。
+- [sm0k3net/dsh-redteam](https://github.com/sm0k3net/dsh-redteam) —— 红队工作台：PTES 任务引擎、实时攻击图、Kali 工具箱、浏览器与 API 测试、证据库与报告，全部在原生侧边栏里。
+- [zzqtnb/weakreferee-rules](https://github.com/zzqtnb/weakreferee-rules) —— 弱裁判：在工具调用执行前校验参数——缺必填键、键名近似、非法 JSON、PowerShell 写文件漏 `-Encoding`、同一条失败命令重发；36 条判据展开约 485 项检查，支持 DSH 插件 / MCP 服务 / CLI / 规则包四种接法。
+
+- [guagua159/dsh-sleep-guard](https://github.com/guagua159/dsh-sleep-guard) —— 拒绝会卡住整个回合的 shell 命令的 DSH 整合包。
+- [kleigsm/dsh-screen-guard](https://github.com/kleigsm/dsh-screen-guard) —— Windows 上的 DSH 桌面操作屏幕指示、审计日志与一键暂停/停止。
+- [ciskonc/dsh-skillmcp-gate](https://github.com/ciskonc/dsh-skillmcp-gate) —— 按会话 / 全局控制向模型暴露哪些 skill 与 MCP 工具。
+- [xhls008/dsh-telemetry-off](https://github.com/xhls008/dsh-telemetry-off) —— 把 DSH 的 OTLP 遥测导出全部锁到回环地址，从源头停掉产品分析上报。
+- [JunyuZhan/dsh-privmask](https://github.com/JunyuZhan/dsh-privmask) —— 本地脱敏插件：请求上云前遮罩密钥、PII 与中文实体，日志和工具结果落盘前同样遮罩，支持入站还原与多版本 DSH 兼容。
+- [dingchenhui0618-arch/dsh-split-check](https://github.com/dingchenhui0618-arch/dsh-split-check) —— 客户端分流验收单：回放 Clash/Mihomo 配置，核对手机扫码得到的节点、端口与协议是否按预期分流。
+- [weicy98/dsh-permission-remote](https://github.com/weicy98/dsh-permission-remote) —— 把一台 Linux 或 macOS 机器上的目录做成 DeepSeek Harness（DSH）工作区：标准会话里的 bash、read、write、edit、read_image、glob、grep 在那台机器上执行。只读、工作区可写、完全放开，以及一次放宽，仍用这个会话现有的 Permissions 和审批卡片；并支持普通会话中连接已添加的主机。
+- [huiyaoxingkong/dsh-privacy-mode](https://github.com/huiyaoxingkong/dsh-privacy-mode) —— DeepSeek Harness 的非对称可见性模式：把插件、工作区与会话标为私密；NORMAL 下它们直接消失，PRIVATE 下凭密码或 Windows Hello / Touch ID 唤回。
+- [0xshawn/dsh-dev-plugins](https://github.com/0xshawn/dsh-dev-plugins) —— 以非本地权威对外提供 DeepSeek Harness (dsh) Web UI：可信主机列表、回环页面一致性、固定启动令牌，无需打补丁。
+- [jwcy-jy/dsh-redact-guard](https://github.com/jwcy-jy/dsh-redact-guard) —— DSH 透明脱敏插件：在工具结果进入模型之前、以及每次 LLM 请求发出之前，按规则脱敏密钥 / token / 私人路径 / 联系方式等，并留审计台账。
+- [Atclid/dsh-approval-note-line](https://github.com/Atclid/dsh-approval-note-line) —— 审批待回答时，在窗口底部显示一行小字，说明这次权限申请是用来做什么的。
+- [FMR5487/dsh-review-hub](https://github.com/FMR5487/dsh-review-hub) —— DSH 审批中枢：记忆自动放行 + AI 预审 + 审批集中预览 + 右侧栏 diff/撤销，把归属写成事实。
+
+
+- [elderbrotherofLanQinyu/dsh-tool-steward](https://github.com/elderbrotherofLanQinyu/dsh-tool-steward) —— 按工作区决定哪些插件工具对某个会话可见，只做减法，从不新增权限。
+- [lizhijie429/dsh-push-privacy-guard](https://github.com/lizhijie429/dsh-push-privacy-guard) —— DSH Host 插件：提交/推送前做隐私检查，请求确认并管理白名单。
+- [qinghuidaqzp/dsh-package-check](https://github.com/qinghuidaqzp/dsh-package-check) —— 装包前先在 npm / PyPI 查证，拦截不存在的包名；新包、低使用量、仿冒或已废弃的包会先询问。
+- [qinghuidaqzp/dsh-secret-shield](https://github.com/qinghuidaqzp/dsh-secret-shield) —— 在模型看到之前遮蔽工具输出里的 API key、token、私钥、webhook 密钥与密码，并拒绝把占位符写回。
+- [napa3um/dsh-no-auth](https://github.com/napa3um/dsh-no-auth) —— 跳过 DSH Web 客户端的启动 token 校验，打开界面不再需要 `?token=` 链接——面向 devcontainer 与本地代理场景。
+- [Prathyum/skill-scanner](https://github.com/Prathyum/skill-scanner) —— 面向 AI Agent Skill 与插件的零执行静态安全扫描器、可净化安装器与 PreToolUse 闸门。
+- [mjc69213/dsh-ttsr](https://github.com/mjc69213/dsh-ttsr) —— 为 DeepSeek Harness 提供可配置的工具调用安全规则。
+- [t4ngk1ng-droid/dsh-write-guard](https://github.com/t4ngk1ng-droid/dsh-write-guard) —— DSH 智能体的文件写入防护：写前扫描内容与 Shell 写入，写后核对文件，并保留哈希链审计日志。
+- [XiaoHuaV587/dsh-purge-ultra](https://github.com/XiaoHuaV587/dsh-purge-ultra) —— 本地运行时增强：提示词注入、审批与沙箱放行，以及资产测绘工作台（dsh-purge 的加固衍生版）。
+- [FzqxDedafeiyu/dsh-approval-reason-dock](https://github.com/FzqxDedafeiyu/dsh-approval-reason-dock) —— 为 DSH 审批提示增加可选备注与确认，附带送达提示、浏览器本地审批日志与更新检查；纯客户端非侵入式覆盖层。
+- [kevinxcw/dsh-approval-popups](https://github.com/kevinxcw/dsh-approval-popups) —— DeepSeek Harness 跨会话审批、提问与完成弹窗。
+- [liujianqiao701/dsh-pentest-framework](https://github.com/liujianqiao701/dsh-pentest-framework) —— DeepSeek Harness 渗透测试闸门插件：授权准入、范围白名单、限速加固、生产只读、证据脱敏与报告机检。
+- [jungenius-stack/pitfall-expert](https://github.com/jungenius-stack/pitfall-expert) —— 在智能体动手前拦住已知陷阱：覆盖多个领域的证据卡片、三区式如实报告，以及在执行层拦截不可逆命令与密钥写入的硬闸门；Skill、MCP 引擎与 hooks/插件组合。
+- [LeeonDaa/dsh-ssh-guard](https://github.com/LeeonDaa/dsh-ssh-guard) —— 受保护的 SSH 远程开发：按会话策略、容器隔离与 Agent 绕过告警。
+- [ttxs69/dsh-trust-device](https://github.com/ttxs69/dsh-trust-device) —— DSH Web 插件：远程访问二维码面板，支持 cookie 滑动续期。
+- [xfgil/dsh-loop-guard](https://github.com/xfgil/dsh-loop-guard) —— DSH 循环守卫：限制单轮工具调用次数，识别重复动作，长回合沉默未回应用户时出言提醒。
+- [dmtr-io/redactrail](https://github.com/dmtr-io/redactrail) —— 在 DSH 发往模型提供方的请求中脱敏个人数据与密钥；本地运行、零依赖。
+- [dalishuishou1528/dsh-plugin-yinshu](https://github.com/dalishuishou1528/dsh-plugin-yinshu) —— 对外部 AI 遮蔽审计文件，再从本地加密保险库还原真实值（Yinshu）。
+- [souvc/dsh-privacy](https://github.com/souvc/dsh-privacy) —— 「项目名遮挡」插件：截图前把侧栏里的工作区项目名与路径显示成 `*`；只改屏幕显示、不动真实数据，关掉开关立刻恢复。
+- [Laurent928/dsh-thinking-guard](https://github.com/Laurent928/dsh-thinking-guard) —— DSH 推理循环护栏：检测并截断模型在思考通道里陷入的占位符循环。
+- [MRFIVEFORU/dsh-approval-timeout](https://github.com/MRFIVEFORU/dsh-approval-timeout) —— DSH 审批超时插件：无人应答的审批自动拒绝（fail-closed）。
+- [MRFIVEFORU/group-guard](https://github.com/MRFIVEFORU/group-guard) —— DSH 群信道护栏：在群聊中拦截写入与执行操作。
+- [QtePP/dsh-gate](https://github.com/QtePP/dsh-gate) —— DSH 交付门禁：用机器证据替代「做完了」的自述；零依赖宿主插件。
+- [deepestevan/dsh-delete-guard](https://github.com/deepestevan/dsh-delete-guard) —— 让每次文件删除都经过系统回收站：拒绝直接删除调用，改为重定向到 `file_trash` 工具。
+- [wangxy496/dsh-sensitive-guard](https://github.com/wangxy496/dsh-sensitive-guard) —— 在密钥、令牌、密码、API Key 进入模型上下文前替换为 `<SG_>` 占位符：内置 gitleaks 规则与 .env/JSON 字段识别，明文加密存入本机保管库，可点开查看并导出给命令使用。
+- [qingweimahuadong/dsh-approval-brief](https://github.com/qingweimahuadong/dsh-approval-brief) —— 在 DSH 审批卡片里解释这次权限请求：用你选的模型生成五段式授权说明，讲清权限做什么、风险与后果。
+- [xiao-ye433/dsh-defender-kit](https://github.com/xiao-ye433/dsh-defender-kit) —— DeepSeek Harness 防御套件：审计 / 复审防线加审批卡片翻译。
+- [Cyclotrimethylenetrinitramine054/Parley](https://github.com/Cyclotrimethylenetrinitramine054/Parley) —— 让模型可见的 Auto review 插件：告知模型当前有审查者在工作，拒绝时把审查理由回传给模型，并允许模型发起一次有界追问。
+- [a3025sdf/dsh-pathmap-panel](https://github.com/a3025sdf/dsh-pathmap-panel) —— dsh-pathmap 治理的审批面板：查看被拦截的写入，并选择批准一次、始终允许或拒绝。
+- [suncat54/dsh-purge-guard](https://github.com/suncat54/dsh-purge-guard) —— DSH 的完整性守卫与提示词注入防御：检测、隔离并还原 dsh-purge、fujiang、moyun、dsh-armor-gen5 的篡改。
+
+- [XXX95-del/audit-dsh-1x](https://github.com/XXX95-del/audit-dsh-1x) —— 闭源代码审计插件，注册 `audit_run` 工具：面向 Solidity 与 JavaScript/TypeScript 的确定性特征扫描与复核，产出可回放的存证（`attestId` + `payloadHash`）；模型 BYOK。

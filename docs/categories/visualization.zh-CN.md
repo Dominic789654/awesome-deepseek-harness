@@ -1,0 +1,352 @@
+# 可视化
+
+332 条 · [← 返回目录](../README.zh-CN.md) · [English](./visualization.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/visualization.html)
+
+_把数据 / 结果变成图表、图形、看板的插件。_
+
+- [mark-qtech/dsh-pixel-world](https://github.com/mark-qtech/dsh-pixel-world) —— 像素世界（Pixel World）：以 16-bit 像素画实时可视化 DeepSeek Harness 的会话与子代理。
+
+- [HeyLop/dsh-book-quality-diagrams](https://github.com/HeyLop/dsh-book-quality-diagrams) — DSH bundle：出版级 SVG 图表并导出 2 倍 PNG，附 Markdown 图表规范（不使用裸 Mermaid）。
+- [Howell5/dsh-little-widgets](https://github.com/Howell5/dsh-little-widgets) — Little Widgets：把 DeepSeek Harness 的中栏变成可拖拽的数据卡片墙。
+- [kingcharleslzy-ai/dsh-qwen-studio](https://github.com/kingcharleslzy-ai/dsh-qwen-studio) — DSH 图像创作：Qwen Image 本地生成、会话实时进度、持久任务、私有图库与自部署服务接入。
+- [Prokint/WhaleDraw](https://github.com/Prokint/WhaleDraw) —— WhaleDraw：无限画布 AI 创作工作台，支持 DeepSeek Harness（DSH）插件。
+
+- [wild-River2016/xiaohe-canvas-dsh](https://github.com/wild-River2016/xiaohe-canvas-dsh) —— DeepSeek Harness 插件——小禾画布 AI 创作助手。
+- [GooDAnDReaDY/dsh-image-gen](https://github.com/GooDAnDReaDY/dsh-image-gen) —— 面向 DeepSeek Harness 的图像生成与视觉处理套件：可插拔供应商（FAL、Replicate、OpenAI、ChatGPT Plus、Grok、ComfyUI、SeaDream、Gemini），工具（remove_background、upscale_image、vectorize_image、blend_images）、风格预设与聊天卡片。
+- [exoticknight/dsh-labnana](https://github.com/exoticknight/dsh-labnana) —— DeepSeek Harness (dsh) 插件：在会话里直接生成图片 —— 集成 Labnana 图片生成 OpenAPI，支持文生图/图生图/精准编辑，生成结果直接在对话流展示，可一键保存到当前项目。支持 NanoBanana Pro、Gemini 3.1 Flash Image、GPT-Image-2、Wan2.7 Image/Pro、Seedream 5.0 Pro。
+- [hherosoul/dsh-smart-charts](https://github.com/hherosoul/dsh-smart-charts) —— DeepSeek Harness 的智能图表插件。
+- [janosseaworthy466/dsh-diagram](https://github.com/janosseaworthy466/dsh-diagram) —— 把任何 DeepSeek Harness 文章一键转换为可编辑的 Excalidraw 画布——结构来自 agent，润饰交给你。
+- [linxuhao/Deepseek-Continuity](https://github.com/linxuhao/Deepseek-Continuity) —— 一个自带模型的 multimodal deepseek harness 插件，提供生成的图/音一致性。
+- [mhmdalsaisi/ds-pet](https://github.com/mhmdalsaisi/ds-pet) —— 看一只卡通鲸鱼在你桌面实时对 DeepSeek Harness 会话做出反应。
+- [hanzhangzzz/dsh-diagram](https://github.com/hanzhangzzz/dsh-diagram) —— 把 DeepSeek Harness 中的文章一键转换为可编辑的 Excalidraw 画布。
+- [xuxun-oss/dsh-gemini-bridge](https://github.com/xuxun-oss/dsh-gemini-bridge) —— DeepSeek Harness 插件：桥接 Google Gemini 视觉与图像生成能力（gemini_vision / gemini_generate_image / gemini_optimize_image），支持自动模型选择与自检优化。
+- [ZSeven-W/dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) —— OpenPencil 设计稿预览与编辑插件。  `⭐33`
+- [xing666173/dsh-vision-hub](https://github.com/xing666173/dsh-vision-hub) —— DeepSeek Harness 视觉工具集：Vision Router + 14+ 视觉相关工具 + 数据集/工具集合（上游描述部分乱码，以可读片段翻译）。
+- [xingyingyuzhui/dsh-vision-bench](https://github.com/xingyingyuzhui/dsh-vision-bench) —— DSH 插件：Vision bench —— 在会话视图中集成 Keil 调试与 Modbus HMI。
+- [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) —— 通过 `dsh-ui` 代码栅栏在回复中内联渲染可交互 UI 组件：布局、图表、绘图、表单、测验、mermaid、3D 场景，并把交互事件回传给模型。  `⭐14`
+- [qwert702/dsh-auto-translate](https://github.com/qwert702/dsh-auto-translate) —— 英文回复自动翻译插件：在原文下方内联显示中文翻译，工具调用附一行中文注释（内置词汇表覆盖常用 harness 工具，未知工具标注而非臆造）；翻译通过独立请求完成，不进入会话上下文。
+- [william-jin-cmu/dsh-vision](https://github.com/william-jin-cmu/dsh-vision) —— `view_image` 工具：把任意 OpenAI 兼容 VLM 桥接给纯文本模型。  `⭐10`
+- [wang-bool/visual-review](https://github.com/wang-bool/visual-review) —— 在 DSH Web 聊天界面内联渲染粘贴/上传的图片，让纯文本模型获得视觉：云端多模态 API 优先，本机 Qwen3-VL 兜底。
+- [omdsh-dev/dsh-ernie-image](https://github.com/omdsh-dev/dsh-ernie-image) —— 百度 ERNIE-Image-Turbo 文生图：宿主端图像生成工具 + 浏览器画廊面板与配置卡。
+- [omdsh-dev/dsh-paddle-ocr](https://github.com/omdsh-dev/dsh-paddle-ocr) —— 百度 PaddleOCR-VL 文档版面解析：把 PDF/图片逐页解析为 Markdown，含宿主工具、配置卡与任务面板。
+- [PangYiMing/dsh-screenshot-diff](https://github.com/PangYiMing/dsh-screenshot-diff) —— 用 pixelmatch 对两张截图做像素级对比，输出 diff 图与三联图。
+- [Kevoyuan/dsh-mac-vision](https://github.com/Kevoyuan/dsh-mac-vision) —— macOS 原生 OCR/Vision 框架集成。
+- [MC5lan/dsh-multimodal](https://github.com/MC5lan/dsh-multimodal) —— 视觉转写 + 文生图整合。
+- [blackdm666/dsh-plugin-88api-image](https://github.com/blackdm666/dsh-plugin-88api-image) —— DSH 专用的 88API Image Studio——Image2 + Nano Banana、文生图、多参考编辑、2K/4K 输出、连续批量与持久化默认参数。
+- [Mrzhailiming/deepseek-pet](https://github.com/Mrzhailiming/deepseek-pet) —— 在 DeepSeek Harness 的 Web 界面里养一只鲸鱼娘。
+- [loudMore/dsh-drop-to-path](https://github.com/loudMore/dsh-drop-to-path) —— 把拖放的图片/文件转为路径，交给纯文本模型。
+- [Yuuz12/dsh-vision-helper](https://github.com/Yuuz12/dsh-vision-helper) —— 视觉辅助插件。
+- [Harvey-Will/dsh-vision-analysis](https://github.com/Harvey-Will/dsh-vision-analysis) —— 面向 DeepSeek Harness 的图像理解能力：`analyze_image` 工具，8 种模式，兼容任何 OpenAI/Anthropic 兼容的视觉模型接口。
+- [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) —— 为纯文本 Agent 提供视觉能力：内置免 Key 视觉链 + 像素级视觉工具；粘贴图片即可用，无 Python，一条命令安装。
+- [pinch-eng/dsh-audio-dub](https://github.com/pinch-eng/dsh-audio-dub) —— 视频/音频配音工具。
+- [LuZhouheng/dsh-gen3d](https://github.com/LuZhouheng/dsh-gen3d) —— DeepSeek Harness 3D 角色生成插件：直连 Meshy / Hunyuan3D / Tripo3D / Rodin 官方 API，自配 key，mock 回退。
+- [wangyang10/image-vision](https://github.com/wangyang10/image-vision) —— DeepSeek Harness 的图像/视觉 skill 插件。
+- [xiaoshihou514/dsh-vision](https://github.com/xiaoshihou514/dsh-vision) —— DeepSeek Harness 的视觉桥接。
+- [Hyperionjust/dsh-tool-underseal](https://github.com/Hyperionjust/dsh-tool-underseal) —— 面向 DeepSeek Harness 的封存式工具插件（支持多模型）。
+- [yumimanji/dsh-ui-spec](https://github.com/yumimanji/dsh-ui-spec) —— 把 UI 截图转化为可用于实现的前端规格：确定性几何解析（sharp）+ 可选视觉模型语义，合并为一份 JSON + Markdown 规格。
+- [reimu-create/dsh-vision](https://github.com/reimu-create/dsh-vision) —— DSH 插件：让纯文本模型（如 DeepSeek-V4）通过视觉模型自动识图。官方表面替换、缓存友好，人类转录不受影响。纯文本模型自动识图桥。
+- [moon09300731/dsh-vision-tools](https://github.com/moon09300731/dsh-vision-tools) —— DeepSeek Harness 视觉能力全家桶：`vision_understand` 工具 + 粘贴/拖拽/按钮三种识图入口。
+- [tdf1995/dsh-plugin-vision](https://github.com/tdf1995/dsh-plugin-vision) —— 为纯文本 LLM 在 DeepSeek Harness 中提供视觉能力：通过免费的 Gemini 与 GLM 视觉 API 实现看图说话 / OCR / VQA。
+- [liustack/modlens](https://github.com/liustack/modlens) —— 首个面向 DeepSeek Harness 的视觉插件，也是所有纯文本编码 agent 的视觉桥接层：粘贴图片即可得到结构化 JSON 证据（OCR、布局、语义）。
+- [poiuyjie/dsh-vision-opencode](https://github.com/poiuyjie/dsh-vision-opencode) —— DSH 插件：通过任意视觉模型自动将图片转换为文本，为纯文本 LLM（DeepSeek 等）赋予“视力”，无需切换主模型。
+- [GXX182/dsh-vision-bridge](https://github.com/GXX182/dsh-vision-bridge) — DeepSeek Harness 插件，将会话中的图片桥接到可插拔的视觉 API，同时保持 DeepSeek 作为主模型。
+- [hZsFN/dsh-image-bridge](https://github.com/hZsFN/dsh-image-bridge) — DeepSeek Harness (dsh) 纯文本模型的图片消息桥接：图片块转为文本占位符 + 本地路径，通过 qwen 脚本实现视觉理解。
+- [wulusai2333/mimo-vision](https://github.com/wulusai2333/mimo-vision) — DeepSeek Harness (DSH) 原生插件——describe_image 工具：基于 ctx.fs / ctx.credentials 接缝实现的视觉桥接（图片 → mimo-v2.5 → 文字描述）。
+- [yuqingsh/dsh-image-subagent](https://github.com/yuqingsh/dsh-image-subagent) — DeepSeek Harness 图像处理子代理插件。
+- [PixLunaLab/dsh-pixluna](https://github.com/PixLunaLab/dsh-pixluna) — dsh-plugin-pixluna | 让 DSH 自己看涩图！
+- [Gcsimple/Emoji_Desktop_Pet](https://github.com/Gcsimple/Emoji_Desktop_Pet) — Emoji Desktop Pet 表情桌面宠物——基于 DSH 动态 Cordis 插件架构的可拖拽 emoji 桌面宠物：待机动画、点击互动、40 个内置角色。
+- [Flyvhidbwo/dsh-vision-proxy](https://github.com/Flyvhidbwo/dsh-vision-proxy) — DeepSeek Harness 插件：DeepSeek 大脑 + 自动识图，附加图片自动经 VLM 转译成文字后交给 DeepSeek 作答。
+- [mochgolf/dsh-deepseek-vision-router](https://github.com/mochgolf/dsh-deepseek-vision-router) — DeepSeek Harness 透明图像预处理路由。
+- [cyanfish-x/dsh-live2d-pets](https://github.com/cyanfish-x/dsh-live2d-pets) — Live2D 桌宠插件 for DeepSeek Harness：Agent 状态镜像 + 互动陪伴，内置宽松许可预设模型。
+- [anneheartrecord/dsh-desk-pet](https://github.com/anneheartrecord/dsh-desk-pet) — 常驻置顶的 DeepSeek Harness 桌宠：默认鲸鱼形象，四种皮肤、四种静默状态。
+- [xiaoxianyu-office/dsh-image-tools](https://github.com/xiaoxianyu-office/dsh-image-tools) — DSH bundle 插件：纯文本主模型识图桥接 + read_image 屏蔽 + 对话式 image_recognize 识图工具。
+- [CeasarSmj/dsh-vision-mcp](https://github.com/CeasarSmj/dsh-vision-mcp) — DeepSeek Harness 视觉 MCP 插件（无描述）。
+- [ZRui-C/dsh-computer-use](https://github.com/ZRui-C/dsh-computer-use) — DeepSeek Harness computer-use 插件（无描述）。
+- [clr112409-dot/TK-GMVMAX-DSH](https://github.com/clr112409-dot/TK-GMVMAX-DSH) —— TK-GMVMAX 看板（TikTok 广告素材 + FBT 库存）的 DeepSeek Harness 宿主插件与自动安装脚本。
+- [lehhair/dsh-html-artifact](https://github.com/lehhair/dsh-html-artifact) —— DeepSeek Harness 的 HTML artifact 插件。
+
+- [AKS1st/dsh-mermaid](https://github.com/AKS1st/dsh-mermaid) —— 在 DSH Web 会话中把 Mermaid 代码围栏渲染为 SVG 图表。
+- [MrmoLabs/dsh-mermaid](https://github.com/MrmoLabs/dsh-mermaid) —— 在 DeepSeek Harness Web 中将 Mermaid 代码块渲染为 SVG 图表，支持图表/代码切换、流式渲染、暗色模式、严格安全控制，可通过 npm/GitHub 安装。
+- [alsj213/local-ocr-cli](https://github.com/alsj213/local-ocr-cli) —— 完全本地的 OCR CLI（面向纯文本 LLM）：PaddleOCR-VL 首选引擎 + tesseract 兜底，附带 dsh 插件，图片不出本机。
+- [hige6/imgpost](https://github.com/hige6/imgpost) —— 图邮 (imgpost)：将本地/URL 图片送入 DSH 对话，并可通过 OpenAI 兼容 API 生成图片，经本地 /dsh-img2 路由内联渲染。
+- [MoneShadow/dsh-plugin-vision](https://github.com/MoneShadow/dsh-plugin-vision) —— 让没有视觉能力的大模型拥有视觉（通过外挂视觉模型实现）。
+
+- [FuzzySoul/dsh-free-vision](https://github.com/FuzzySoul/dsh-free-vision) —— DeepSeek Harness 视觉桥接插件：通过 luma-mcp 让纯文本模型理解图片，默认免费 Qwen3-VL-Flash。
+- [Koreyer/easy-vision](https://github.com/Koreyer/easy-vision) —— 让纯文本 agent “看见”本地图片的工具插件：自动识别真实格式，经任意 OpenAI 兼容视觉模型返回详细文字描述。
+- [maxwell-feng/dsh-tesseract-ocr](https://github.com/maxwell-feng/dsh-tesseract-ocr) —— 本地 Tesseract OCR 插件：图片在本地识别，仅文本发送给模型——图片字节不出本机。
+- [maxwell-feng/dsh-windows-ocr](https://github.com/maxwell-feng/dsh-windows-ocr) —— 本地 Windows OCR 引擎插件（Windows.Media.Ocr）：图片本地识别，仅识别文本发送给模型。
+- [YOGEMOW/DeepSeek_Prism](https://github.com/YOGEMOW/DeepSeek_Prism) —— 为纯文本模型按需识图：DSH 零补丁 Cordis 插件（prism_see 工具 + 图片 VEP 降级 + 技能运行时注册）+ Codex Skill；多 Provider 视觉 API，低 Token 视觉证据包。
+
+
+- [314857493/dsh-vision](https://github.com/314857493/dsh-vision) —— 给纯文本 DeepSeek Harness 免费接入 GLM 视觉：GUI 粘贴图片（自动转写）+ 视觉工具 + skill。
+- [chang416/deepsee](https://github.com/chang416/deepsee) —— 为 DeepSeek Harness 提供视觉 + 智能模型路由。Gemini 负责看，DeepSeek 负责写代码。
+- [LaplaceYoung/dsh-directorx](https://github.com/LaplaceYoung/dsh-directorx) —— 以 DeepSeek Harness 插件形式集成 DirectorX：AI 视频/图像/音频技能、知识语料库，以及可配置的视觉/图像/视频/音频模型工具。
+- [siegfly/dsh-deepseek-vision](https://github.com/siegfly/dsh-deepseek-vision) —— DeepSeek Harness 视觉语言网关插件——粘贴图片，DeepSeek 即获得文本化视觉理解。
+- [whitelonng/dsh-plugin-describe-image](https://github.com/whitelonng/dsh-plugin-describe-image) —— describe_image 插件——通过 OpenAI 兼容的 VLM 端点让纯文本模型获得视觉能力。
+- [xzyonline/dsh-vision](https://github.com/xzyonline/dsh-vision) —— 为纯文本 DeepSeek 提供视觉：通过任意 OpenAI 兼容 VLM 端点提供 view_image 工具。macOS/Windows/Linux，一键安装。
+- [cdxiaodong/dsh-island](https://github.com/cdxiaodong/dsh-island) —— 通过 Unix socket 把 DSH agent 的会话、工具调用与审批实时桥接到 CodeIsland macOS 刘海面板，可直接在面板上批准/拒绝。
+- [CaseyTso/dsh-analyze-image-tool](https://github.com/CaseyTso/dsh-analyze-image-tool) — 给纯文本 DSH 模型加识图能力：`analyze_image` 把图片转发到任意 OpenAI 兼容视觉端点。
+- [GHJIVHIDD/dsh-plugin-canvas](https://github.com/GHJIVHIDD/dsh-plugin-canvas) — Canvas 预览插件：HTML 设计原型 Tab + `canvas_preview` 模型工具，带隐私遮蔽与沙箱 iframe 渲染（MIT）。
+- [linenxi-ctrl/dsh-vision](https://github.com/linenxi-ctrl/dsh-vision) — 为 DSH 增加外挂识图模型：鲸鱼按钮、发图识图自动回传、模型自主截图 + 识图工具、多协议自动适配、一键安装。
+- [WUBING2023/deepsee](https://github.com/WUBING2023/deepsee) — 一条命令装好的识图与模型路由插件。
+- [Icestab/dsh-image-vision-bridge](https://github.com/Icestab/dsh-image-vision-bridge) —— DSH 插件：聊天发图自动交给视觉模型 (mimo-v2.5) 分析，把文本描述悄悄喂给纯文本主模型，聊天记录保持原图显示。
+- [Mappedinfo/dsh-tool-vision-read](https://github.com/Mappedinfo/dsh-tool-vision-read) —— DSH 插件：`vision_read`——把图片读取路由给专用视觉模型（如 Kimi K3），让纯文本 agent 也能看图。
+- [Signalight/codex-to-dsh-pet](https://github.com/Signalight/codex-to-dsh-pet) —— 移植到 DeepSeek Harness 的 Codex 风格桌宠（上游无描述）。
+- [spacexun2/dsh-worktime-board](https://github.com/spacexun2/dsh-worktime-board) —— 牛马修仙看板：DeepSeek Harness 工时统计 + 十二境界修仙面板（日/周/月 + 学年年历，炼气→宇宙洪荒）。
+
+- [leozou320-ai/dsh-macos-vision-ocr](https://github.com/leozou320-ai/dsh-macos-vision-ocr) —— DeepSeek Harness 本地离线 OCR 插件（macOS Vision，免 API key）。
+- [brokge/gold-monitor](https://github.com/brokge/gold-monitor) —— 黄金实时监控看板：XAU/USD 实时金价、人民币/克折算、会话走势、价格提醒与历史走势；附带 DSH Web 插件（dsh-gold-monitor）。
+- [statem-li/Kr-DSH](https://github.com/statem-li/Kr-DSH) —— DSH 生图插件：`generate_image` 工具调用自定义生图模型（images/generations 接口），含设置页模型选择。
+- [uAcharGG/dsh-vision](https://github.com/uAcharGG/dsh-vision) —— DSH 视觉插件（上游无描述）。
+- [binsarjr/dsh-codex-media](https://github.com/binsarjr/dsh-codex-media) —— DeepSeek Harness 图像与文档分析工具，基于本地 OpenAI Codex CLI（零依赖，3 种传输方式，可搭配 dsh-drop-to-path 使用）。
+- [GOU-GEE/deepseek-vision](https://github.com/GOU-GEE/deepseek-vision) —— DeepSeek Harness 的视觉扩展插件（上游未提供描述）。
+- [qq247505/DeepSeek-VisionPlus](https://github.com/qq247505/DeepSeek-VisionPlus) —— DeepSeek VisionPlus —— 官方级 DeepSeek Harness 视觉扩展。图像理解路由到免费视觉模型池（智谱 GLM、SiliconFlow Qwen），自动降级、限流、一键平台测试与实时状态行；文本仍由 DeepSeek 处理。一条命令安装，MIT 协议。
+- [Dogwind221/dsh-vision-skill](https://github.com/Dogwind221/dsh-vision-skill) —— 识图 Agent Skill：为纯文本模型补视觉能力（多模型自动降级、DeepSeek Harness web 拖图即识别），基于 claude-vision-skill 改造。
+- [lcb522/DSH-BongoCat-Plugin](https://github.com/lcb522/DSH-BongoCat-Plugin) —— Bongo Paw：面向 DeepSeek Harness web 的打字陪伴宠物插件——爪子敲击 + 按键气泡。
+- [qing9835/dsh-eyes](https://github.com/qing9835/dsh-eyes) —— DSH 视觉模型插件：为无视觉能力的文本模型提供图片识别。粘贴/拖入/导入的图片自动交给 OpenAI 兼容视觉模型识别为文字并发送进对话，支持多轮复核（vision_ask）、多提供商配置。
+- [rison114514/dsh-image-understanding](https://github.com/rison114514/dsh-image-understanding) —— deepseek-harness 原生插件：让纯文本模型(如 DeepSeek)经 agent/pre-step 劫持 + resolveModelInfo 包装自动识别上传图片(qwen-vl)。
+- [xiaoyaoPanPan/dsh-photo-pick](https://github.com/xiaoyaoPanPan/dsh-photo-pick) —— DeepSeek Harness (dsh) 插件：基于视觉打分对相似照片排序筛选，需安装 dsh-photo-pick-app。
+- [xlight/deepseek-visionary](https://github.com/xlight/deepseek-visionary) —— 使用 DeepSeek 官方多模态视觉模型让你的 Agent 不再眼瞎（支持 DSH、Zed、OpenCode、Codex、Claude Code、Cursor、Claude Desktop）。
+- [dhb861832993-star/img-preview](https://github.com/dhb861832993-star/img-preview) — DeepSeek Harness 本地图片内联预览：img_serve 工具 + img 代码块围栏，直接在对话中渲染 PNG/JPG/WebP/GIF/AVIF/BMP/SVG/ICO。
+- [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) — 面向 DeepSeek Harness 的可安装多供应商图像生成插件包（Google Gemini、OpenAI、火山引擎 Seedream）。
+- [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) — 为 DeepSeek Harness 打造一个真正的办公环境。Univer Office 插件将电子表格、文档、幻灯片、画布、多维表格等汇聚到同一个运行时——数据互联、修改经过校验、变更按版本管理，并以隔离工作树支持多 Agent 协作。
+- [nlqh7/dsh-vision-router](https://github.com/nlqh7/dsh-vision-router) —— 给 DeepSeek Harness 纯文本模型加视觉：聊天框拖图自动分流给用户配置的视觉模型转文字，v4 不切换模型即可识图。
+- [PerryLink/dsh-draw](https://github.com/PerryLink/dsh-draw) —— DeepSeek Harness 的统一静态图像生成路由器：一个标准化参数的 image_generate 工具，配置驱动的引擎路由（OpenAI Images、智谱 CogView、任何兼容端点）及健康感知降级、持久化工作区附件、每会话额度计数、插件设置面板。
+- [QCYTSN/dsh-dafeiyu](https://github.com/QCYTSN/dsh-dafeiyu) —— 面向 DeepSeek Harness 的桌面原生大飞鱼伴侣——真实 Agent 状态，Windows 上总在最前。
+- [zeroa234/dsh-comfyui](https://github.com/zeroa234/dsh-comfyui) —— ComfyUI 驱动器（AI-first 合同制）：模型只见合同槽位、不见工作流 JSON。文生图/图生图/文生视频/图生视频模板，双重预检防幻觉，官方/自定义节点活体判定。
+- [Bob-Bo1/dsh-stock-watch](https://github.com/Bob-Bo1/dsh-stock-watch) —— 面向 DeepSeek Harness 的 A 股持仓追踪插件：读取本地 holdings.json，在侧边栏展示行情与盈亏。
+- [hackerFish/dsh-video-studio](https://github.com/hackerFish/dsh-video-studio) —— 鲸影 DSH Video Studio：DeepSeek Harness 原生视频/漫剧生成插件——六段导演流水线、多供应商免费额度调度、四层提示词自优化，质量优先省钱第二。
+- [AFAP/dsh-message-minimap](https://github.com/AFAP/dsh-message-minimap) — 用户消息导航条 · Message Minimap — DeepSeek Harness Web GUI 插件：聊天窗左侧 minimap 刻度定位每一条用户消息，悬停预览、点击跳转、拖动扫读。
+- [jean3690/dsh-drawio](https://github.com/jean3690/dsh-drawio) — DSH drawio 插件：AI 驱动画图（validate/render/edit/template 工具）+ 侧栏实时 SVG 画板，内嵌 diagrams.net 官方编辑器。
+- [FTShare-Lab/dsh_kline](https://github.com/FTShare-Lab/dsh_kline) — 面向 DeepSeek Harness 的交互式 K 线分析插件，支持多市场行情、技术指标、支撑压力位、新闻与基本面分析，并在原生侧栏中直接展示。
+- [MurrayJoe/dsh-urge-risk-light](https://github.com/MurrayJoe/dsh-urge-risk-light) — 催办风险灯（Urge Risk Light）— 按流程节点停留时间与 SLA 对比批量判定红/黄/绿催办风险的 DeepSeek Harness 工具插件（含结果卡片与右下角悬浮组件）。
+- [valuz-ai/dsh-valuz-genui](https://github.com/valuz-ai/dsh-valuz-genui) — DeepSeek Harness 插件：generate_ui — 模型编写 A2UI 文档，在对话中渲染为可交互界面（valuz genui）。
+- [nyantused-cpun/gewu-tools](https://github.com/nyantused-cpun/gewu-tools) —— 格物审视面：让 DSH 无视觉模型经视觉子代理完成视觉检验。模型无关的视觉检验流水线：HTML 截图 + 视觉子代理简报 + 源码事实核验。
+- [qianshe/dsh-assistant-optimization](https://github.com/qianshe/dsh-assistant-optimization) —— DSH 插件：将渲染异常的 thinking/reasoning 内容折叠为可折叠区块，并内内渲染 mermaid 图。
+- [sumarilkkxx/dsh-artifact](https://github.com/sumarilkkxx/dsh-artifact) —— DeepSeek Harness 内嵌 ECharts 渲染插件。
+- [Gelomen/glm-vision-plugin](https://github.com/Gelomen/glm-vision-plugin) — DSH 插件：把智谱（Zhipu）GLM 视觉模型接进 DSH，提供 analyze_image 工具。
+- [sprainJinyu/dsh-vision-link](https://github.com/sprainJinyu/dsh-vision-link) — 为 DeepSeek Harness（DSH）中的纯文本模型提供保留路由的图像理解能力。
+- [dami9527/dsh-image-pathify](https://github.com/dami9527/dsh-image-pathify) — DeepSeek Harness 插件：让 deepseek-v4-flash 等不能看图的模型也能处理聊天图片，内置识图工具。安装：dsh plugin --profile web add dsh-image-pathify
+- [timedomain1/dsh-mermaid-renderer](https://github.com/timedomain1/dsh-mermaid-renderer) — 在 DeepSeek Harness 网页聊天中渲染 Mermaid 图表——可重复缩放、全屏查看、默认美化。
+- [GooDAnDReaDY/dsh-fal-image-gen](https://github.com/GooDAnDReaDY/dsh-fal-image-gen) — DeepSeek Harness 的图像生成插件：基于 FAL 队列 API 的 generate_image 工具，生成的图片在对话中内嵌展示。
+- [DDDFXYqiming/dsh-pseudo-vision](https://github.com/DDDFXYqiming/dsh-pseudo-vision) —— 面向无视觉能力的纯文本 DeepSeek Harness 模型的本地 OCR、颜色统计、像素扫描与元数据桥接；无需外部视觉 API。
+- [kaixinbaba/dsh-vision-recognizer](https://github.com/kaixinbaba/dsh-vision-recognizer) —— DeepSeek Harness 识图插件：保持 DeepSeek 纯文本对话，通过 15+ 供应商视觉模型把图片转译为文字，可在 设置→插件 中配置。
+- [LittleBeaverStudio/agnes-media](https://github.com/LittleBeaverStudio/agnes-media) —— 为 DeepSeek Harness 注册 generate_image 与 generate_video 工具，接入 Agnes AI 媒体模型。
+- [meimiaoji-creator/meow-vision](https://github.com/meimiaoji-creator/meow-vision) —— DeepSeek Harness 的视觉插件，解决纯文本模型无视觉的问题，同时闭环 Vue 页面开发的视觉验证需求。
+- [iqingyoung/search2chart-mcp](https://github.com/iqingyoung/search2chart-mcp) —— agent-native 图表化：把搜索/研究/表格数据转成 Agent 对话中的内嵌图表。原生 DSH 插件（真内嵌）+ 跨 Agent MCP 服务器（文件链接 + 交互式 HTML）。
+- [lhwu1/dsh-seelog](https://github.com/lhwu1/dsh-seelog) —— 还在为繁杂的 log 而苦恼吗？直接拓扑展示，清晰理顺所有，多智能体也不怕。
+- [Iwctwbh/dsh-flowglass](https://github.com/Iwctwbh/dsh-flowglass) —— 流镜 Flowglass —— DeepSeek Harness session flowgraph，实时可视化消息、工具组、子代理分支与步骤详情。
+- [guhanfei-ai/dsh-mindmap](https://github.com/guhanfei-ai/dsh-mindmap) —— 让 DSH 帮你快速制作思维脑图。
+- [ImCabbage/dsh-plugin-mindmap](https://github.com/ImCabbage/dsh-plugin-mindmap) —— MindMap：将对话提炼为持久化故事线的 DeepSeek Harness 插件，带交互式地图面板。
+- [Max-Null/dsh-node-appearance](https://github.com/Max-Null/dsh-node-appearance) —— 会话节点外观插件：按节点类型/工具名给 DeepSeek Harness Web GUI 会话节点上色（可配色配色）+ 思考过程显示开关。
+- [SnowCrescenter-tech/dsh-milestone](https://github.com/SnowCrescenter-tech/dsh-milestone) —— 会话里程碑导航条：像 Git 提交图一眼定位每条提问，悬停看时间/轮次/耗时/TTFT，点击即跳转。
+- [SSShooter/dsh-mindmap-live](https://github.com/SSShooter/dsh-mindmap-live) — DSH 实时思维导图插件：Agent 与你共编同一棵树，改动即时互相同步，支持停靠分屏与全屏专注两种视图。
+- [12398k/dsh-opencode-go-dashboard](https://github.com/12398k/dsh-opencode-go-dashboard) —— 面向 DeepSeek Harness 的 Go 语言仪表盘（opencode-go 血统）。
+- [HellowVirgil/dsh-antv-ava](https://github.com/HellowVirgil/dsh-antv-ava) —— 面向 DeepSeek Harness 的 AntV AVA 插件，支持流式叙事文本与图表。
+- [baihui-ai/a2ui-render-in-dsh](https://github.com/baihui-ai/a2ui-render-in-dsh) —— 面向 dsh web UI 的交互式 A2UI 卡片——测验、表单、图表与图形直接渲染在对话中，并有完整的动作回环反馈给 agent。
+- [luweiyabo/dsh-whale-pet](https://github.com/luweiyabo/dsh-whale-pet) —— DeepSeek Harness Web UI 的开源鲸鱼桌宠插件，支持 Agent 状态感知、多种透明动画、点击拖拽、屏幕漫游、自定义动作与触发规则。
+- [mjw-git/dsh-pet](https://github.com/mjw-git/dsh-pet) —— DeepSeek Harness (dsh) 桌宠插件——随 agent token 用量成长；XP 经济系统、自定义精灵图、SSE 状态推送、一条命令安装。
+- [chongyangdu2008-cyrus/dsh-subagent-inspector](https://github.com/chongyangdu2008-cyrus/dsh-subagent-inspector) —— 面向 DeepSeek Harness Web 的只读子 agent 进程实时检视器。
+- [LeemanCheung/dsh-task-dag](https://github.com/LeemanCheung/dsh-task-dag) —— 面向 DeepSeek Harness 子 agent 与工作流的持久化实时 DAG 可视化。
+- [SMOKTEA/dsh-chartlab](https://github.com/SMOKTEA/dsh-chartlab) —— 一句话：让 Agent 帮你把数据变成一张可交互的图表。
+
+- [Blaczz/dsh-deck-builder](https://github.com/Blaczz/dsh-deck-builder) —— 将 Markdown 转换为自包含 HTML 演示文稿（幻灯片），带主题与键盘导航；一个零依赖的 `deck_build` 工具。
+- [BiKing567/dsh-subagent-panel](https://github.com/BiKing567/dsh-subagent-panel) — DSH 插件：把每个子代理渲染成主对话里可点击的卡片，点击直接进入子代理会话（与标题栏同一路径）。
+- [SleepEggTart/dsh-dev-wrapped](https://github.com/SleepEggTart/dsh-dev-wrapped) — DeepSeek Harness (DSH) 开发者使用报告——类 Spotify Wrapped，统计与 AI 结对编程的行为，生成可分享报告卡片。
+- [zuodazuoqiang001/dsh-pet](https://github.com/zuodazuoqiang001/dsh-pet) — DeepSeek Harness 的 Windows 桌面宠物插件：兼容 Codex 的分层浮窗宠物，附插件设置卡片。
+- [Mason-1011/dsh-schematic](https://github.com/Mason-1011/dsh-schematic) — DeepSeek Harness 的实时插件拓扑查看器——已挂载插件的连线图、运行时活动，以及作曲侧的星图视图。纯观察者，不介入。
+- [xusuyang030218/dsh-session-viz](https://github.com/xusuyang030218/dsh-session-viz) — DSH（DeepSeek Harness）会话日志可视化插件：三层渐进式查看器（摘要卡片 / 执行故事线 / 技术事件树），随 harness 启动。
+- [GooDAnDReaDY/dsh-live-canvas](https://github.com/GooDAnDReaDY/dsh-live-canvas) — DeepSeek Harness 的浏览器内交互式画布，实时预览 HTML、React 组件、SVG 与图表，支持 SSE 热重载。
+- [Stellum-Waq/dsh-pet-ronaldo](https://github.com/Stellum-Waq/dsh-pet-ronaldo) — C罗桌宠 · DeepSeek Harness 桌面宠物插件：葡萄牙 7 号 chibi 吉祥物，随 Agent 状态切换动画，对话完成 SIU 庆祝 + 提示音，支持导入自定义 spritesheet 统一管理。
+- [xuanyuanchumo/dsh-codegraph-visualizer](https://github.com/xuanyuanchumo/dsh-codegraph-visualizer) —— dsh 的代码图谱可视化。
+- [mokuyoaxis/dsh-iris](https://github.com/mokuyoaxis/dsh-iris) —— 面向 DeepSeek Harness 的多媒体生成与视觉理解插件，支持多供应商路由与集成的 Iris 工作台。
+- [abiddotdev/dsh-visualizer](https://github.com/abiddotdev/dsh-visualizer) —— 面向 DSH 的会话/数据可视化插件（上游描述较简略）。
+- [svgop/dsh-rich-tracking](https://github.com/svgop/dsh-rich-tracking) —— DeepSeek Harness 百分比进度看板：进度行绑定证据，以 Git 记录检查点，提供追进度、对齐与忽略（pursue/align/dismiss）操作。
+- [boogoo619/dsh-noteboard](https://github.com/boogoo619/dsh-noteboard) —— DSH 工作区级无限便签画布：框选会话内容保存为便签，可用 AI 提炼，并将便签作为结构化引用发回 AI。
+- [xsluck/dsh-vidgen-plugin](https://github.com/xsluck/dsh-vidgen-plugin) —— 面向 DSH Web 的多供应商视频与图片生成插件，提供 ComfyUI 风格节点画布、供应商设置与代理视频生成工具。
+- [sidhu-master/VectorAI-plugin](https://github.com/sidhu-master/VectorAI-plugin) — VectorAI 的 DSH workspace 包，提供可扩展二维绘图界面、工程标注流程、宿主工具与 Web 画布面板。
+- [acryldev/cordis-plugin-graph](https://github.com/acryldev/cordis-plugin-graph) — DSH/Cordis Web 插件：在“插件列表”旁的 Settings 标签中展示所有已加载插件的可缩放关系图（依赖、已解析 provider、Loader 树嵌套）。
+- [huashenglian/dsh-omni-workstation](https://github.com/huashenglian/dsh-omni-workstation) —— dsh 全模态工作站插件：让模型支持视频、图片、语音的输入与输出，并支持 ComfyUI 图像生成工具调用。Any-to-Any。
+- [RYANFFY/deepseek-dafeiyu-pet](https://github.com/RYANFFY/deepseek-dafeiyu-pet) — 🐋 DeepSeek 大肥鱼桌宠 · Windows 独立桌面宠物：会散步、查天气，并盯着你的 DeepSeek 余额——余额 / 今日已用 / 峰谷时段 / 每轮消耗统计；拖拽吸附、左吸附翻面、Q弹音效、数字滚动、自定义形象、应用联动。DSH 同款小鲸鱼余额挂件的桌宠版，MIT 开源。
+- [Limbo-137/dsh-typst-preview](https://github.com/Limbo-137/dsh-typst-preview) —— 在 DeepSeek Harness Web UI 原生右侧栏里实时预览 Typst，由按文件启动的 tinymist 预览服务经应用同源代理渲染。
+- [Vithrive/dsh-livebench-panel](https://github.com/Vithrive/dsh-livebench-panel) —— DSH web 插件：在 Trajectory 视图中新增 LiveBench 标签页，对 DeepSeek Harness 中配置的每个模型运行 LiveBench 评测并就地查看分数。
+- [wqy-cell/dsh-task-flow](https://github.com/wqy-cell/dsh-task-flow) —— DSH 插件：樱花主题的任务流程星图——Agent 干活时星图实时点亮，Goal 主线星联动；支持任务历史与多窗口同步，数据全在本机。
+- [cxin21/dsh-comfyui-chenxin](https://github.com/cxin21/dsh-comfyui-chenxin) —— 面向本机 ComfyUI 的 DSH agent 预设（Anima / MiniMax H3 图像与视频）：5 个 CLI 技能覆盖提示词编写、文生图 / 图生图、文生视频 / 图生视频与多视图角色卡。
+- [ddtcorex/dsh-maestro-diagram](https://github.com/ddtcorex/dsh-maestro-diagram) —— DSH Maestro 图表工作台 —— mermaid_verify + mermaid_drift。
+- [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) —— DSH × Blender 实时直连插件：让 AI 模型通过直连 TCP 通道驱动 Blender——视口抓帧、自定义角度渲染、内循环搜索、渲染性能分析、安全减面、无头卸载。
+
+- [Better-Rain/dsh-plugin-photoshop](https://github.com/Better-Rain/dsh-plugin-photoshop) —— 让 DSH 的 AI 直接驱动本机 Photoshop：批量抠图、批量处理、任意 PS 脚本——7 个工具、93 个操作、零依赖。
+- [Enchanted0911/dsh-fal-imagegen](https://github.com/Enchanted0911/dsh-fal-imagegen) — DSH 的 fal.ai 原生生图：FAL_KEY 设置卡片 + Agent 工具（`fal_generate_image` / `fal_edit_image`），直连 queue.fal.run。
+- [guhanfei-ai/dsh-introspect](https://github.com/guhanfei-ai/dsh-introspect) — 面向 DeepSeek Harness 的本地优先自我观测：事件、个人指标与现实反馈。
+- [Dayi-Z/dsh-searchflow](https://github.com/Dayi-Z/dsh-searchflow) — DSH 实时搜索加速 + 搜索流程动效可视化插件：把 web_search → web_fetch → web_snapshot → browser_open/click → read 每一步执行过程可视化，并做结果缓存加速。
+- [YJLTF/dsh-vision-tool](https://github.com/YJLTF/dsh-vision-tool) — 一个 DeepSeek Harness 插件：为纯文本主模型补上识图能力。它把图片理解委托给你配置的小参数多模态模型，再把结果以文本形式交还给主模型；当活跃模型自身支持图片输入时，插件完全退避。
+- [lyl1352/whale-girl-desktop-pet](https://github.com/lyl1352/whale-girl-desktop-pet) — 把 dsh-whale-girl-pet 的鲸鱼娘桌宠原样搬到 Windows 桌面：透明置顶浮窗 + 打字机气泡 + 分时段花费看板 + 实时余额。原版代码零改动运行。
+- [AcidGr/dsh-web-whale-maid](https://github.com/AcidGr/dsh-web-whale-maid) —— DeepSeek Harness (dsh) Web 插件 —— 会「饿」的鲸鱼女仆桌宠，带饱食度系统与实时 LLM 互动。
+- [geguanming/dsh-office-plugin](https://github.com/geguanming/dsh-office-plugin) —— DSH Ox-Horse Office：把多智能体会话渲染成一个实时 pixi.js 办公室的 DeepSeek Harness Web 插件。
+- [JoeyTrribbiani/fly-buddy](https://github.com/JoeyTrribbiani/fly-buddy) —— 无头数字果蝇 —— 一只无固定形态的赛博生命体，以 token 为食，人格取自真实连接组（FlyWire/MaleCNS）；dsh 果蝇生态的一部分。
+- [ZYAONS/dsh-plugin-mascot](https://github.com/ZYAONS/dsh-plugin-mascot) —— DeepSeek Harness 吉祥物插件 —— 可点击的角色立绘（明日方舟的凯尔希 / BanG Dream! 的战国柚乃），展示 token 缓存命中、上下文压力与账户余额。
+- [jonah791/dsh-video-studio](https://github.com/jonah791/dsh-video-studio) —— DSH 视频工作台插件：把视频工厂（TTS / 配乐 / 混音 / Remotion 渲染 / 多级质检 / 主题脚手架）封装为工具面，支撑创作任意视频。
+- [fourzkw/dsh-drawai](https://github.com/fourzkw/dsh-drawai) —— DSH 右侧栏里的可编辑画布 —— 加上让模型直接改图的两个工具。
+- [JRJRJPRO/dsh-tree](https://github.com/JRJRJPRO/dsh-tree) —— 把对话分支画成可点击的树。
+- [VAST-AI-Research/Tripo3D-Plugin-dsh](https://github.com/VAST-AI-Research/Tripo3D-Plugin-dsh) —— 面向 DeepSeek Harness (dsh) 的 Tripo 3D 插件：通过 tripo-cli 由文本/图片生成贴图、可绑骨的 3D 资产。
+- [wild-River2016/dsh-canvas-xiaohe](https://github.com/wild-River2016/dsh-canvas-xiaohe) —— DeepSeek Harness 插件——小禾画布 AI 创作助手。
+- [A8Chann/dsh-pet-live2d](https://github.com/A8Chann/dsh-pet-live2d) —— DSH Web GUI 的 Live2D 桌宠插件：可拖动、跟随鼠标、跟着会话状态换动作与表情，右键面板可换装。
+- [pearjelly/deep-blend](https://github.com/pearjelly/deep-blend) —— 面向 DeepSeek Harness 的 Blender 3D 动画工作台：SceneSpec 是唯一事实来源、.blend 是编译产物——16 个工具覆盖场景规格、预览、视觉评审与交付渲染。
+- [universe-st/dsh-game-material-master](https://github.com/universe-st/dsh-game-material-master) —— DSH 游戏素材大师插件：接入 Seedream 生图模型与 MiniMax 视频生成模型，可生成各种游戏素材。
+- [sleetdrop/dsh-plugin-topology](https://github.com/sleetdrop/dsh-plugin-topology) —— DeepSeek Harness 插件依赖图检查器：把运行中的 Cordis 插件 fiber 树快照成「插件 / 服务」二分图，算出图论指标，并渲染为 JSON、Graphviz DOT 或 SVG（另带侧边栏面板与 graph.render 工具）。
+- [N107meow/dsh-plugin-figma](https://github.com/N107meow/dsh-plugin-figma) —— 只读的 Figma 设计稿工具：以原生工具形式查看文件结构、配色与字体，并导出图片。
+- [weibaohui/dsh-gaokao](https://github.com/weibaohui/dsh-gaokao) —— dsh 插件 · 梦回高三：桌面小黑板高考倒计时（双击收成竖条），AI 干活时随机抽背知识点卡；Markdown 开放知识卡框架——按 学科/分类 放 md 即自动加载，支持关联跳转/收藏/重点学科/导入自己的知识库。
+- [FlyingBamboo/dsh-pkg-atlas](https://github.com/FlyingBamboo/dsh-pkg-atlas) — DSH 本地包依赖图谱插件：扫描本机已安装依赖，按分区与分组生成交互图，支持聚焦、拖拽布局与中英切换；零运行时依赖，内置 cytoscape，断网可用。
+- [wei125775-lab/whalegirl-deskpet](https://github.com/wei125775-lab/whalegirl-deskpet) — 会跟着 Claude Code 干活的鲸鱼娘桌宠（PetPet / dsh 双版本，Windows x64）：干活时她端碗吃饭、收工收碗，按 Esc 打断会甩你一个屑表情。
+- [ZhaoAndy821/dsh-motion-background](https://github.com/ZhaoAndy821/dsh-motion-background) — DSH WebUI 的动态背景插件：着色器型（GLSL 实时演算）与媒体型（MP4/WebM/GIF/图片）两类效果，每个效果是 `mods/` 下的一个文件夹。
+- [terrycool11/dsh-desktop-pet](https://github.com/terrycool11/dsh-desktop-pet) —— 住进网页角落的 Q 版桌宠：会漂浮、能拖动、点一下会跳，顺手显示 DeepSeek 余额 / 本次消耗 / Tokens。纯 JS 零依赖，支持网页直接引、油猴脚本、Electron 三种用法。
+- [Sostay/dsh-wallpaper](https://github.com/Sostay/dsh-wallpaper) —— DeepSeek Harness（DSH）全窗口自定义壁纸插件：渐变预设、图片 URL、本地上传、毛玻璃，以及随主题变化的顶部渐变。
+- [kyorakuyk/dsh-wallpaper](https://github.com/kyorakuyk/dsh-wallpaper) —— DeepSeek Harness 桌面壁纸：和你的大肥鱼一起生活吧！
+- [Theflowyears/dsh-arknights-theme](https://github.com/Theflowyears/dsh-arknights-theme) —— DeepSeek Harness Web GUI 的明日方舟主题包：饱和度驱动的边缘模糊壁纸、亚克力侧边栏、一键壁纸选择器。
+- [Finderchangchang/brewreel](https://github.com/Finderchangchang/brewreel/tree/main/integrations/deepseek-harness) —— 精酿 BrewReel 的 DSH 插件（dsh-brewreel）：把分镜 JSON 用 Remotion 渲染成 1080×1920 竖版宣传片，含从环境检查到出片校验的 7 个工具。
+- [chiphoton/DeepSeek-Harness-Video-Director](https://github.com/chiphoton/DeepSeek-Harness-Video-Director) —— AI 导演：由 DeepSeek Harness 执导的 MiniMax-H3 视频生成插件，带 Canvas UI。
+
+- [demxyuanli/dsh-canvas](https://github.com/demxyuanli/dsh-canvas) — DeepSeek Harness 项目看板插件：agent 写的 `.canvas.tsx` 看板实时编译渲染到右栏，面板上的决定可回流给 agent。
+
+- [EmberwingAviation/dsh-media-gen](https://github.com/EmberwingAviation/dsh-media-gen) —— DeepSeek Harness 生图+生视频整合插件：统一供应商目录、三个工具、中转站实测的异步视频契约、限流退避纪律、设置页+画廊+快车道 CLI。MIT，fork 合并自 dsh-image-generation 与 dsh-video-gen。
+- [zmm863-commits/dsh-agnes-studio](https://github.com/zmm863-commits/dsh-agnes-studio) —— 🎬 泡泡猫的影视工具：AI 影视创作工作站 —— 文生图、图生图、文生视频、图生视频、短剧剧本拆解与提示词专家。支持 Agnes / DeepSeek / Qwen / 豆包 / MiniMax / Ollama 六大厂商，全局浮层不堵对话框。
+- [HaoyanZhang123/dsh-plugin-image-gen](https://github.com/HaoyanZhang123/dsh-plugin-image-gen) —— DSH 插件：通过你配置的任意 OpenAI 兼容端点生成图片；包内不带端点、不带厂商模型清单、不带凭证。
+- [XN-H/dsh-ark-image](https://github.com/XN-H/dsh-ark-image) —— DeepSeek Harness 生图插件：基于火山方舟 Seedream（豆包）的文生图 / AI 绘画。零依赖、纯 JavaScript、无需构建。
+- [CyberWei922/dsh-cyberwhale](https://github.com/CyberWei922/dsh-cyberwhale) —— 一只常驻 macOS 桌面、随 DeepSeek Harness 工作状态变化的蓝色大肥鲸桌宠。
+- [Quan-Chan/Weave-for-DSH](https://github.com/Quan-Chan/Weave-for-DSH) —— DeepSeek Harness 上一个离线可用的单 HTML 节点图编辑器。
+- [ayst-z/music-code-mv](https://github.com/ayst-z/music-code-mv) — DSH 插件：渲染代码驱动的音乐视频——确定性的 Canvas2D/Three.js 镜头、无头 Chrome 或 browserless skia 引擎、ffmpeg AV1/HEVC，最高 4K/120fps/12-bit。
+- [godchen520/collab-canvas](https://github.com/godchen520/collab-canvas) — DSH 协作画布插件（话布）：人和 AI 共写的 Markdown 文档面。AI 通过 canvas_* 工具读写，带版本冲突检测、可撤销历史与文件持久化。
+- [naletko/dsh-image-studio](https://github.com/naletko/dsh-image-studio) — DeepSeek Harness 的图像工作区：用 fal.ai 生成、浏览全部结果、对比候选，让胜出者在 Kling 里动起来，再用 ffmpeg 剪成片。
+
+- [yuehancn/dsh-tool-media](https://github.com/yuehancn/dsh-tool-media) —— DeepSeek Harness 媒体工具插件。
+- [yuehancn/dsh-tool-subtitle](https://github.com/yuehancn/dsh-tool-subtitle) —— DeepSeek Harness 字幕工具插件。
+
+- [xinchun2018/dsh-origin-thesis](https://github.com/xinchun2018/dsh-origin-thesis) —— 在 DeepSeek Harness 内把 OriginLab Origin 图按固定的论文/期刊排版风格格式化：逐层网格布局、统一字体、按渲染实测放置坐标轴标题、重叠消解、面板标签、600-dpi 导出并修正 dpi 元数据。
+- [liwei9745/dsh-genbox-plugin](https://github.com/liwei9745/dsh-genbox-plugin) — 把本地 GenBox 媒体工作台接进 DeepSeek Harness：生图 / 改图 / 生视频 / 剪视频，14 个工具，免 Key 可验证。
+- [N107meow/figma-mcp-dsh](https://github.com/N107meow/figma-mcp-dsh) — DSH 只读 Figma 设计源工具：查看文件结构、颜色、字体，并以原生工具导出图片。
+- [A7m0spHere/dsh-chem-editor](https://github.com/A7m0spHere/dsh-chem-editor) —— DeepSeek Harness 分子编辑器：中英界面、本地 agent 编辑、预览、自动保存与撤销。
+
+- [wonderandyou/dsh-qwen-paint](https://github.com/wonderandyou/dsh-qwen-paint) — DSH 插件：在对话里调用本机 ComfyUI，用千问 Qwen-Image 2.1 出图。纯本地、不出网、不需要 API Key。
+
+- [yunyv/dsh-intelligent-ui](https://github.com/yunyv/dsh-intelligent-ui) —— DSH 插件：生成式界面（Generative UI）。模型写声明式 DSL，在无 DOM Worker 沙箱中执行，宿主用原生 DOM 画成真界面；另有一条自包含文档的逃生舱。原地改写、版本历史、跨重启可 patch。
+- [bauerelizabeth07139/dsh-pet-dafeiyu](https://github.com/bauerelizabeth07139/dsh-pet-dafeiyu) —— DeepSeek Harness Web GUI 的「大肥鱼」桌面宠物：Q 版角色，三帧行走循环、眨眼、待机小场景与掉落物理，头顶还扣着一只铁盆；中文配音对白，音效与音乐分开关，并与 dsh-pet-liangzi 联动。
+- [honwee/dsh-plugin-mynah](https://github.com/honwee/dsh-plugin-mynah) —— 给 DeepSeek Harness agent 一张会说话的脸：驱动 Mynah 实时数字人（说话、打断、会话、频道、知识库）。
+- [purezhi/dsh-plugin-pando](https://github.com/purezhi/dsh-plugin-pando) —— DSH Web UI 的桌宠 Pando：复刻 confirmo.love 的体验，可拖拽、可换形象，支持 sprites.confirmo.love 社区精灵图。
+- [john-walks-slow/dsh-aivn](https://github.com/john-walks-slow/dsh-aivn) —— DeepSeek Harness 中的 AIVN 舞台引擎：一个工作区就是一出戏，playwright 预设编写 Stage DSL，对话中的 Stage 标签页实时渲染（背景、立绘、对话、停点选择、逐行 TTS）。
+- [linanbuan/dsh-dwg-preview](https://github.com/linanbuan/dsh-dwg-preview) —— 侧边栏 DWG/DXF 预览——DSH 插件：在侧边栏文档预览里直接打开 .dwg / .dxf 工程图纸，宿主侧用 LibreDWG（WASM）解码，再用自带零依赖渲染器画成矢量 SVG。
+- [gulagala001/dsh-intelligent-ui](https://github.com/gulagala001/dsh-intelligent-ui) —— 让 DSH 回答变成可操作的界面：计算、图表、表单、模拟与小游戏。独立 DSH 插件。
+- [Prokint/infinite-canvas-dsh](https://github.com/Prokint/infinite-canvas-dsh) — Infinite Canvas 的一个分支，带 DeepSeek Harness 桌面插件与 Canvas Agent MCP 集成。
+- [xx529/dsh-task-gantt](https://github.com/xx529/dsh-task-gantt) — DSH 的任务甘特图插件。
+- [Fo-Rimuru/dsh-thinking-panel](https://github.com/Fo-Rimuru/dsh-thinking-panel) — 让 DSH 的思考链看起来像 DeepSeek 官方 App：思考跟随语言，多行滚动预览，展开看完整推理。
+- [realguan/dsh-mermaid-preview](https://github.com/realguan/dsh-mermaid-preview) —— 在 DeepSeek Harness（dsh）Web 端把 Mermaid 代码块渲染成图表——动态 Cordis 客户端插件，无需改动 shell。
+- [rinsoraa/dsh-pulse-rail](https://github.com/rinsoraa/dsh-pulse-rail) —— DeepSeek Harness 轮次导航栏的音乐可视化：随系统音频（WASAPI 回环）伸缩加粗，纯几何绘制，无需管理员权限。
+- [my-dsh/deepseek-intelligent-ui](https://github.com/my-dsh/deepseek-intelligent-ui) —— DeepSeek Harness 智能界面：模型用 openui-lang 程序作答，Web GUI 在对话里把它渲染成实时可交互的界面。
+- [Nagi-ovo/dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) — 在 DSH 对话中渲染模型生成的交互式可视化卡片。
+- [7gzgn/dsh-lighthouse](https://github.com/7gzgn/dsh-lighthouse) — 一屏看清你发出去的每个作品：本地项目事实、GitHub 星数与最后推送、市场是否收录及下载量，以及收录 PR 的等待时长（对比上游中位数）。
+- [hero-jianghaojie/dsh-lively](https://github.com/hero-jianghaojie/dsh-lively) —— DeepSeek Harness Web GUI 的动态壁纸层：程序化预设、图片、GIF 与视频，置于半透明外壳之后。
+- [takmartian/dsh-win95-skin](https://github.com/takmartian/dsh-win95-skin) —— DeepSeek Harness Web UI 的 Windows 95 皮肤：银色斜面边框、藏青标题栏、像素图标与经典滚动条。
+- [molanxuan-del/DSH-MOTU](https://github.com/molanxuan-del/DSH-MOTU) —— 墨图 MoTu：把对话里的代码块渲染成真正的图。Mermaid / Graphviz / nomnoml / ECharts（含交互）/ Vega-Lite / 手写 SVG 六引擎本地伺服，离线可用，带完整性校验。
+- [yyfabab1/dsh-gpt-image](https://github.com/yyfabab1/dsh-gpt-image) —— DSH 的 AI 生图 / 生视频全流水线插件：出图、改图、视频（可导入本地图片）、像素画净化与真像素判定、素材规格即代码、自检 / 装机 / 登记——27 个工具 + 侧栏 4 页，零依赖。
+- [lj100886/dsh-team-canvas](https://github.com/lj100886/dsh-team-canvas) —— Agent Teams 泳道看板：用依赖 DAG 连线并展示 agent 之间的通讯流，布局移植自 cc-haha。
+- [answertsundere/dsh-canvas-plugin](https://github.com/answertsundere/dsh-canvas-plugin) —— DSH 会话分支画布：会话谱系图、实时 agent 群视图、消息级 fork 与确定性分支对比。
+
+- [zuiyouli/dsh-workflow-ui](https://github.com/zuiyouli/dsh-workflow-ui) — DeepSeek Harness Web GUI 的会话内工作流运行时间线。
+- [Yuuyuko-uu/dsh-feiyu-mood](https://github.com/Yuuyuko-uu/dsh-feiyu-mood) —— 给 AI 伙伴一个会自己判断、看得见的心情：每轮聊完自动涨跌，右下角挂饰显示数值、情绪与时间线。
+- [yanzhuang-h/awesome-dsh-pet](https://github.com/yanzhuang-h/awesome-dsh-pet) —— DSH 内可定制的 Codex Pet 风格桌宠：可导入 Codex 精灵图或自己的美术素材。
+- [ptb-xiaou/dsh-api3d-pet](https://github.com/ptb-xiaou/dsh-api3d-pet) —— API3D 站点专属 DSH 桌宠挂件：右下角鲸鱼气泡显示站点余额、今日已用与每轮消耗，只需填一次 API Key。
+- [comfylies/dsh-png-pet](https://github.com/comfylies/dsh-png-pet) —— Windows 桌面宠物挂件，与 DeepSeek Harness 联动。
+- [beex-labs/dsh-smart-ui](https://github.com/beex-labs/dsh-smart-ui) —— 在 DSH 中把 AI 回答渲染成可交互的 UI 卡片：对比表、图表、示意图、表格、计算器与单位换算。模型只输出 JSON 规格，不写任何标记语言。
+- [tkliuxing/dsh-video-forge](https://github.com/tkliuxing/dsh-video-forge) —— 为 DeepSeek Harness 提供在线模型视频生成：三个模型工具、可跨重启存续的服务商任务账本、聊天内实时卡片、视频面板，以及基于公开价格源的费用估算。
+- [Tripo-Developer/Tripo3D-Plugin-dsh](https://github.com/Tripo-Developer/Tripo3D-Plugin-dsh) —— DeepSeek Harness 的 Tripo 3D 插件：通过 tripo-cli 把文字或图片变成带贴图、可直接绑骨的 3D 资产。
+- [dsh-comfyui-t/dsh-comfyui](https://github.com/dsh-comfyui-t/dsh-comfyui) —— DSH 里的 ComfyUI 绘图台：底模 / LoRA 多选、提示词词库与中文转标签、预设、角色卡与风格卡、LLLite、出图后放大、视角三档、种子控制。
+- [lsy1998/dsh-pele-mermaid](https://github.com/lsy1998/dsh-pele-mermaid) —— 在 DSH Web UI 里用 Pele 把 Mermaid 代码块渲染成 SVG，不需要 mermaid.js 运行时。
+- [alccs/dsh-visual-intelligence-engine](https://github.com/alccs/dsh-visual-intelligence-engine) —— DeepSeek Harness 可视化插件：图文原生混排的交互图形、结构化输入、本地修复与共享控件。
+- [weimin96/diagram-plugin](https://github.com/weimin96/diagram-plugin) —— 在 DeepSeek Harness / Codex 中创建、查看和编辑 Mermaid 图表与 Canvas 画布。
+- [Natsubrei/dsh-comfyui-panel](https://github.com/Natsubrei/dsh-comfyui-panel) —— 在 DSH Web UI 里嵌入真正的 ComfyUI 编辑器：按会话的工作流工具与面板托管的 ComfyUI。
+- [westtrade/dsh-excalidraw](https://github.com/westtrade/deepseek-harness-plugins/tree/main/dsh-excalidraw) —— 每个对话一块 Excalidraw 画板（右侧栏），共用一套模板库，并提供 excalidraw_read/excalidraw_write 工具，让智能体在同一块画板上读写。
+- [lyx0717/dsh-washer](https://github.com/lyx0717/dsh-washer) —— 把 DSH 会话状态渲染成一台滚筒洗衣机，三种皮肤三种档位。
+- [yfwu2020/dsh-think-flow](https://github.com/yfwu2020/dsh-think-flow) —— 思维链可视化：把模型实时思考按 turn → step →（思考原文 + 工具调用）聚合，右侧栏可读。
+- [GreatV/dsh-trace-waterfall](https://github.com/GreatV/dsh-trace-waterfall) —— DSH 的实时可搜索 trace 瀑布图。
+- [hesheng01/dsh-pele](https://github.com/hesheng01/dsh-pele) —— 基于 pele 的 DSH 会话内联 Mermaid 图表渲染。
+- [yanzhaohui1999/dsh-perf-hud](https://github.com/yanzhaohui1999/dsh-perf-hud) —— 纯客户端性能 HUD：帧率、Longtask（四路归因）、每插件回调速率与耗时、DOM 与堆、宿主 event-loop 与链路 RTT，带隔离实验与一键导出 JSON。
+- [brunozhang416/dsh-eva-unit-01-skin](https://github.com/brunozhang416/dsh-eva-unit-01-skin) —— DeepSeek Harness Web GUI 的 EVA 零号机发射台皮肤——七场景启动序列、NERV 风格 HUD、机甲质感外壳与暴走模式。
+- [forget6610/dsh-pet-clove](https://github.com/forget6610/dsh-pet-clove) —— DeepSeek Harness Web GUI 的互动桌宠：四处游走、可拖动、点击有反应、会睡觉、记得自己的位置。内置中性占位素材，可自行替换。
+- [forget6610/dsh-theme-clove](https://github.com/forget6610/dsh-theme-clove) —— DeepSeek Harness Web GUI 的暮色主题插件：设计令牌、壁纸与悬浮吉祥物。内置中性占位素材，可自行替换。
+- [milkly909-code/dsh-space-background](https://github.com/milkly909-code/dsh-space-background) —— 深空背景 — DeepSeek Harness 主题与外观插件：设置「通用」分区提供深空背景开关，银河/星座/行星/流星在窗口底层流动，界面经官方主题令牌半透明化。
+- [qrxf/dsh-workspace-graph](https://github.com/qrxf/dsh-workspace-graph) —— DeepSeek Harness 原生插件：可拖拽的工作区 / 会话图谱，气泡视图 + 筛选搜索 + 原生会话操作。
+- [zdjmrq/dsh-shadertoy-skin](https://github.com/zdjmrq/dsh-shadertoy-skin) —— DeepSeek Harness 的实时 ShaderToy 背景皮肤——零依赖 WebGL2 播放器、背景库、玻璃质感 UI。
+- [dialling/dsh-galaxy-view](https://github.com/dialling/dsh-galaxy-view) —— DSH 的电影级三维星系图：工作区是恒星、会话是星点，另带记忆库与浑天仪。
+
+- [CurLeaf/dsh-pet-slim](https://github.com/CurLeaf/dsh-pet-slim) — 大肥鱼桌宠精简版：移除余额/独立运行/应用打包，保留动画、物理、工作状态联动与碎碎念（基于 PC2005-cloud/dsh-pet）。
+- [readyplayer-qi/dsh-dafeiyu-hd](https://github.com/readyplayer-qi/dsh-dafeiyu-hd) — 大肥鱼（DaFeiYu）· DS鲸鱼娘桌宠的高清化改版：女儿口吻台词、动作重映射、106 个动画 1280×720。个人非商业作品，许可 CC BY-NC-SA 4.0（禁止商用）。
+- [wqianv/dsh-desktop-pet](https://github.com/wqianv/dsh-desktop-pet) — DSH 桌面宠物：Tauri 2 + Rust 透明置顶窗、点击穿透；只读 DSH 会话状态；宠物素材来自 PC2005-cloud/dsh-pet（非商用）。
+- [dingchenhui0618-arch/dsh-signal-pet](https://github.com/dingchenhui0618-arch/dsh-signal-pet) — DSH 状态宠物：跟着真实会话事件流（思考、工具调用、报错、长任务完成）做反应，同时充当忙碌/错误指示器。
+- [dingchenhui0618-arch/dsh-vision-diff](https://github.com/dingchenhui0618-arch/dsh-vision-diff) — DSH 像素级截图对比：输入两张本地 PNG，输出 PIXEL_CHANGED 结论、差异区域和一份自包含的 HTML 对比页。零依赖、全程本地。
+- [dingchenhui0618-arch/dsh-mask-pixel-lock](https://github.com/dingchenhui0618-arch/dsh-mask-pixel-lock) — 证明本地图片编辑没有改动蒙版外的任何像素：逐像素比对、差异热力图和 SHA-256 证明报告。DSH 插件 + 零依赖 CLI。
+- [Making-acid/dsh-plugin-comfyui](https://github.com/Making-acid/dsh-plugin-comfyui) —— 本地 ComfyUI 图像生成：自动寻找或启动本机的 ComfyUI，在对话里文生图并把结果附回会话。
+- [RichardYZLu/dsh-cad-preview](https://github.com/RichardYZLu/dsh-cad-preview) —— DSH 侧边栏 CAD 3D 模型预览：STEP/STP/IGES/BREP（OpenCascade WASM，在 Web Worker 中解析）与 STL/3MF/OBJ/PLY，支持轨道相机、结构边线、线框与坐标轴；兼容 dsh-better-sidebar 或 DSH 内置文档预览。
+
+- [amumulam/dsh-tldraw-canvas](https://github.com/amumulam/dsh-tldraw-canvas) —— DeepSeek Harness 桌面端插件：右侧边栏提供随会话切换的 tldraw v1（MIT）画布，并带供 Agent 读取的摘要/预览工具。
+- [Link-h1j/dsh-image-canvas](https://github.com/Link-h1j/dsh-image-canvas) —— DSH 桌面端右侧无限画布：把打开的图片集中到一块可平移画板、批注后交给 Agent，并用本地 ComfyUI 编辑/生成。
+- [kyoukisu/dsh-rich-ui](https://github.com/kyoukisu/dsh-rich-ui) —— DSH 的交互式富响应：实体面板、KPI 卡片、序列图表、可排序表格、流程图与本地控件，全部按严格 JSON 契约渲染。
+- [woolsen/dsh-surface](https://github.com/woolsen/dsh-surface) —— 在 DeepSeekRuntime 对话里跑活的 HTML 页面：预览、报表和能回话的表单。
+- [naturalth2012/three-body-atlas](https://github.com/naturalth2012/three-body-atlas) —— 三体宇宙图鉴：剧情、56 位人物关系图谱、纪元时间线、技术造物，以及可运行的三体引力模拟。
+- [magiccyclingz/dsh-diagram-leapavid](https://github.com/magiccyclingz/dsh-diagram-leapavid) —— 侧栏图表工坊：50 种编辑级图表模板，填入内容即生成单文件 HTML 图表。
+- [drdrdr666/dsh-long-image](https://github.com/drdrdr666/dsh-long-image) —— 长图阅读插件：按空白行切分超长截图，切口不压字，每片按模型 1:1 像素预算计算高度。
+- [H-h-Hh/dsh-stl-viewer](https://github.com/H-h-Hh/dsh-stl-viewer) — DSH 侧边卡片里的 STL 3D 预览：轨道相机、WebGL、二进制与 ASCII STL，零依赖。
+- [kadaliao/dsh-archify](https://github.com/kadaliao/dsh-archify) — Archify：在对话里生成可核对的交互式图表与一页式讲解，架构图由插件自动排版。
+
+- [afspero/CanvasMind](https://github.com/afspero/CanvasMind) — 项目画布 / 自由白板 / 组件工坊插件：数据存本地 JSON，无数据库无配置，复用 Harness 默认模型。
+- [chengxixian/dsh-thinking-tree](https://github.com/chengxixian/dsh-thinking-tree) — 侧边栏里的树形思考链，每个块都是一个可编辑的 md 文件。
+- [nixuejun888/dsh-jarvis-sphere](https://github.com/nixuejun888/dsh-jarvis-sphere) — 贾维斯式球形神经元背景：由任务真实执行数据（运行状态、模型流式速率、工具调用）驱动，整层穿透点击。
+- [Protonhydrogen/dsh-mol-workspace](https://github.com/Protonhydrogen/dsh-mol-workspace) — 基于 Mol* 的原生 3D 分子查看器：侧边栏加载 PDB/mmCIF 或 PDB ID，选中残基/原子、量测几何并把选区交给 Agent。
+- [naturalth2012/singularity-dsh-plugin](https://github.com/naturalth2012/singularity-dsh-plugin) —— Singularity 面板：可交互历史推演器，把「AI 能否让资本主义陨落」拆成可拨杠杆、可拖时间轴与六种并排结局。
+- [CryingCamel/Pixel-Companion](https://github.com/CryingCamel/Pixel-Companion) —— 住在输入框上方的像素小伙伴，支持 Google Antigravity、Codex Desktop 与 DeepSeek Harness（GPL-3.0）。
+- [Cyrus0719/dsh-pet-remielle](https://github.com/Cyrus0719/dsh-pet-remielle) —— 蕾米埃尔桌宠：常驻 Windows 桌面的全帧透明桌宠，能在桌面上直接和 DSH 智能体对话、派活。绝区零同人 · 754 帧原画动画 · 图片/emoji · 四向自适应。
+- [DrizzleGig/dsh-novel-image](https://github.com/DrizzleGig/dsh-novel-image) —— 脑海里的角色和场景，终于可以变成看得见的画面。从小说正文提取角色与场景设定并保留原文依据；用多种格式编写生图提示词，导入图片后还能让 AI 帮你分析、修改和完善。管理角色设定图、角色变体与参考素材，学习喜欢的视觉风格，还能设计小说封面。支持连接 ComfyUI 和 OpenAI 兼容服务。
+- [JayDataEngineer/melite](https://github.com/JayDataEngineer/melite) — Agent 媒体创作套件（DSH + Cordis + TypeScript）：共享工作台上的卡片、一次一个可验证的运行，底层通过引擎契约接入 ComfyUI。
+- [SiliconRaven/dsh-planet](https://github.com/SiliconRaven/dsh-planet) — 把 DSH 画成一颗可玩的小星球：一座岛是一个项目、一个小人是一个对话；能看出哪里在忙、谁在等你，可直接批准或跳转对话，还能像经营小城一样改造岛屿。
+- [tjq91091/dsh-pet](https://github.com/tjq91091/dsh-pet) — Android 桌面像素宠物：显示 DeepSeek 余额与峰谷计价，并与 DSH 联动。
+- [zyyku185/dsh-pet-bridge](https://github.com/zyyku185/dsh-pet-bridge) — 让 dsh-pet 大肥鱼桌宠说话：会话播报、授权与提问提醒、待办播报与轻量记忆。
+- [sizhui2567/dsh-canvas-kit](https://github.com/sizhui2567/dsh-canvas-kit) —— 生图画布套件：本地提示词工作台 Prompt Desk + DSH 无限画布插件 dsh-imgcanvas。
+- [gaochangsheng0828/dsh-image-canvas](https://github.com/gaochangsheng0828/dsh-image-canvas) —— DSH 里的 AI 图像无限画布：文生图、图生图、上传、裁剪、预览与生成历史。
+- [monta-6969/dsh-freecad-draft](https://github.com/monta-6969/dsh-freecad-draft) —— DSH 的 FreeCAD 风格草稿板：一句话描述零件就在右侧栏实时长出真实轮廓预览。
+- [dingchenhui0618-arch/dsh-poster-grid](https://github.com/dingchenhui0618-arch/dsh-poster-grid) —— 海报拼图工具：把 3-9 张图片排成带编号、边距对齐的网格或长条，一次导出 1080/1440/2048 PNG。
+- [mugencomic/dsh-comfyui](https://github.com/mugencomic/dsh-comfyui) —— ComfyUI 工作流桥：让模型按需生图、编辑、扩图、生视频、做语音；工作流在面板拖拽上传，参数自动识别。
+- [kit686/dsh-kolors](https://github.com/kit686/dsh-kolors) —— 免费生图｜DeepSeek Harness 侧栏插件，硅基流动 Kolors，多 Key 池 + 额度控制 + 历史回收站。
+- [lhgo-net/dsh-status-map](https://github.com/lhgo-net/dsh-status-map) —— DeepSeek Harness 的可缩放对话地图：问答节点、分支 fork，以及按视图切换的主题选择器。
+- [WaterDJiang/wtt-dsh-plugin](https://github.com/WaterDJiang/wtt-dsh-plugin) —— DeepSeek Harness 的开源创作画布。把 PPT、图片、视频和项目文件放进可编辑的工作流，由 WTT 项目助手跨画布协作。
+- [SamyiHu/dsh-visio](https://github.com/SamyiHu/dsh-visio) —— DSH Web UI 的 Visio（.vsdx）查看/编辑器：实时 SVG 预览、形状编辑、连接线与关系审计。
+- [xingyeai23/dsh-comfyui-studio](https://github.com/xingyeai23/dsh-comfyui-studio) —— DSH 的 ComfyUI 工作室插件：工作流、提示词、LoRA 快速编辑、节点编辑器、原生画布与图片灯箱。
+- [ai7eam-dev/dsh-bi-dashboard](https://github.com/ai7eam-dev/dsh-bi-dashboard) —— 面向 DSH 的 Agent 驱动 BI 看板：说明要画什么，由 agent 搭好数据源、刷新计划与图表。
+- [aidea-labs/dsh-plot-viewer](https://github.com/aidea-labs/dsh-plot-viewer) —— DSH 的 matplotlib 图表查看插件。
+- [iasiv5/dsh-stock-kanban](https://github.com/iasiv5/dsh-stock-kanban) —— DSH 轻量多市场盯盘与持仓插件：悬浮胶囊、A股/港股/美股/加密货币分组自选、持仓盈亏、目标价与分时/日周月 K 线，数据存在 DSH 实例内。
+- [ice-ai-lab/dsh-profile-tree](https://github.com/ice-ai-lab/dsh-profile-tree) —— 社区插件（与 DeepSeek 官方无关）：在右侧边栏可视化本机所有 profile 的插件树，运行中的 profile 显示实时 fiber 状态，其余显示静态组合。
+- [xinyangGL/dsh-http-request-visual](https://github.com/xinyangGL/dsh-http-request-visual) —— DSH 的可视化 HTTP 接口台：命名接口、环境变量、断言、流程、用例/套件、报告与右侧栏实时证据；agent 工具与人共用同一条发送链路。
+- [16bh/dsh-autoloop-agent-gui](https://github.com/16bh/dsh-autoloop-agent-gui) —— agent-autoloop 的 DSH 图形面板：把本机 Agent 的执行状态画成一间可点击的像素办公室。
+- [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) —— 用对话绘制和编辑 draw.io 图表，提供网页版、桌面版以及面向 Claude Code、Cursor、Codex、VS Code 的 MCP Server。
+- [Gg44183/deepseek-companion-wallpaper](https://github.com/Gg44183/deepseek-companion-wallpaper) —— 把桌面变成可交互的 DeepSeek 鲸鱼伴侣壁纸，带 WebGL 动画、触摸反应和音频响应。
+- [lanlan0811/dsh-lan-canvas](https://github.com/lanlan0811/dsh-lan-canvas) —— DSH 画布设计插件：一键生成 HTML 原型，选中元素即可批注返修并落地到项目；支持移动端、PC 端与网页端预览和自定义设计系统。
+- [mmmying/dsh-trajectory-reader](https://github.com/mmmying/dsh-trajectory-reader) —— 把轨迹的每一步写成看得懂的中文，点开可看详情，英文说明通过必应翻译。
+- [halo1699/excalidraw-board](https://github.com/halo1699/excalidraw-board) —— DSH Web GUI 的 Excalidraw 白板面板：把所有工作区的 .excalidraw 文件聚合成可折叠目录树，并提供列出、读取、保存画板的智能体工具。
+- [fotor-ai/fotor-agent-plugins](https://github.com/fotor-ai/fotor-agent-plugins) —— Fotor 的 Agent 插件：在对话中创建和编辑图片、视频与音频，支持 DSH 等多种 Agent 宿主安装。
+- [IvenKooLab/desktop-pet](https://github.com/IvenKooLab/desktop-pet) —— Comi（可米）3D 桌面小桌宠，支持 macOS 与 Windows，可选桥接 DSH 等本地编码 Agent 状态；零依赖、纯本地运行。
+- [jsnancy/dsh-shiliu-cad-preview](https://github.com/jsnancy/dsh-shiliu-cad-preview) —— DSH 的 DWG / DXF 看图面板：缩放平移、选段、两点测量与内置示例图纸，基于 shiliu-cad-core。
+- [jsnancy/shiliu-cad-core](https://github.com/jsnancy/shiliu-cad-core) —— Rust + WebAssembly 的 DWG / DXF 查看器核心组件：worker 内解析、wgpu 渲染，可嵌入任意 Web 页面。
+- [drscrewdriver/dsh-progress-union](https://github.com/drscrewdriver/dsh-progress-union) —— 进度整合原型：以 board 为真相源，结合时间/ETA 引擎，通过 service 与 HTTP 两个平面向压缩类插件暴露只读进度锚点；基于 dsh-progress-board 与 task-progress-bar（均为 MIT）。
+- [yqyq-ai/dsh-guard-indicator](https://github.com/yqyq-ai/dsh-guard-indicator) —— 把上游 loop-guard 的打断事件可视化为横幅与计数徽章（DSH 插件）。
+- [lpf20200901/dsh-product-flow](https://github.com/lpf20200901/dsh-product-flow) —— 产品进度：一屏看清项目走到哪。
+- [Demok123/dsh-strata-dashboard](https://github.com/Demok123/dsh-strata-dashboard) —— 为 DSH 侧栏提供 Strata 风格的利用率/效率仪表：逐 GPU 负载、显存/KV、编码/解码 tok/s、TTFT、MTP 与磁盘/PCIe I/O。
+- [COCOP1l0t/dsh-resource-monitor](https://github.com/COCOP1l0t/dsh-resource-monitor) —— 顶栏状态框与详情面板，展示本机 CPU、内存、磁盘、网络、存储与占用最高的进程，以及最近一分钟的模型请求 RPM 与健康状态。
+- [dake6767/dsh-excalidraw-canvas](https://github.com/dake6767/dsh-excalidraw-canvas) —— DSH 右侧栏内的 Excalidraw 画布：Agent 工具与你手绘编辑同一个场景。
+- [greatColin/dsh-inline-html](https://github.com/greatColin/dsh-inline-html) —— 在 DSH 聊天中把 html 代码块渲染成沙箱化的交互页面，并按块提供权限选择器。
+- [sysusicily/dsh-context-track](https://github.com/sysusicily/dsh-context-track) —— 上下文链路追踪：把一次 Agent 会话收成可展开的树。
+- [fitzyyf/dsh-genui](https://github.com/fitzyyf/dsh-genui) —— DSH 的生成式 UI：agent 直接在对话里用图表、示意图、地图、计划与表单作答。
+- [Morpho0610/dsh-media](https://github.com/Morpho0610/dsh-media) —— DSH 的图片与视频生成插件（Cloudflare Workers AI + 智谱 CogVideoX），带设置页。
+
+- [food211/chubby-fish-studio](https://github.com/food211/chubby-fish-studio) —— 颜料混合画布插件：Agent 能看到画布、在上面作画，并读取精确像素。
+- [yhjes2019/dsh-pulsewright](https://github.com/yhjes2019/dsh-pulsewright) —— 面向 Obsidian 仓库的只读写作脉搏面板：统计、热力图、分层、月相日历、年度画像与回顾多个标签页，绝不写入你的笔记。
+
+- [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) —— DSH 的意图与压缩审计工作流树：全屏浮动弹窗、一键全屏、自动生成主线 / 侧支树、压缩保真度审计与引用回溯。
+- [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) —— DSH 产出台：图片 / 文件 / 音视频实时可见并当场校验；产出标签可手动修改且持久生效；圈选批注汇入反馈篮，经人工审核后才发送；支持截取视频当前帧与导出 ComfyUI 可用的 RGBA 遮罩。
+- [huasheng-labs/dsh-huasheng](https://github.com/huasheng-labs/dsh-huasheng) —— 用华生（Huasheng）制作视频的 DSH 插件。
