@@ -570,3 +570,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 
 - [tzzs/dsh-skill-dashboard](https://github.com/tzzs/dsh-skill-dashboard) —— DSH 的 Skill 管理插件：本地技能、调用权限、使用趋势与诊断。
 - [yjnmedia/dsh-skill-order](https://github.com/yjnmedia/dsh-skill-order) —— DSH 技能控制（别名技能管家）：分组排序、行内改名、从本机目录或 zip 导入，改完斜杠菜单立刻生效。
+
+- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) —— MIT 开源的规范驱动工作流，面向编程智能体：契约先行拆解任务、独立的只读对抗审查与机器校验的交付闸门，可在 DSH、Claude Code、Codex、OpenCode 之间共用。

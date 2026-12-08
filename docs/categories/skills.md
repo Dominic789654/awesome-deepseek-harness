@@ -569,3 +569,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 
 - [tzzs/dsh-skill-dashboard](https://github.com/tzzs/dsh-skill-dashboard) — Skills manager plugin for DSH: local skills, invocation permissions, usage trends and diagnostics.
 - [yjnmedia/dsh-skill-order](https://github.com/yjnmedia/dsh-skill-order) — DSH skill control (alias skill steward): group ordering, inline renaming, import from a local directory or zip, with slash-menu changes taking effect immediately.
+
+- [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) — MIT-licensed spec-driven workflow for coding agents: contract-first task planning, independent read-only adversarial review and a machine-checked closeout gate, shared across DSH, Claude Code, Codex and OpenCode.
