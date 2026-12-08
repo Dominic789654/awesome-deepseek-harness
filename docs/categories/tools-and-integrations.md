@@ -1127,3 +1127,5 @@ _Plugins that give the agent tools for external services (container registries, 
 - [yangdw2024/dsh-net-hub](https://github.com/yangdw2024/dsh-net-hub) — Cross-platform network X-ray for DSH: live port radar, multi-line local port sharer, AI TTFT lab, dev-tool proxy sync and a live Mihomo/Clash cockpit.
 - [yangdw2024/wbot-lab](https://github.com/yangdw2024/wbot-lab) — Local-first Windows WeChat group analytics, calendar reports and MCP.
 - [yangpeng366/dsh-patrol](https://github.com/yangpeng366/dsh-patrol) — DSH source plugin that turns a Feishu Bitable direction table into an agent task source, with a closed action vocabulary, fail-closed writes, four-state cell stats and local JSON support.
+
+- [CJYLZS/dsh-remote-development](https://github.com/CJYLZS/dsh-remote-development) — Remote development for DeepSeek Harness: choose a workspace on a remote host over SSH and let the agent work on it with the same local tools, without extra model tools or a third-party UI plugin.
