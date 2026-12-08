@@ -1078,3 +1078,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [tunaflsh/sim-harness](https://github.com/tunaflsh/sim-harness) — Self-improvement memory for coding agents; works standalone and as an Antigravity / DSH plugin.
 - [Morpho0610/dsh-session-clean](https://github.com/Morpho0610/dsh-session-clean) — Session cleanup plugin for DSH: delete sessions from the panel or a tool, clearing stored data, projection cache and workspace index, with a leftover-inspection script.
 - [seventeen-su/oh-my-bigbluefish](https://github.com/seventeen-su/oh-my-bigbluefish) — Memory enhancement plugin for DeepSeek Harness.
+- [JqandCl/dsh-memory-huixiang](https://github.com/JqandCl/dsh-memory-huixiang) — HuiXiang: a local memory library that remembers people for the AI — plain-text external vault, memory weight, causal chains and trigger-word recall, zero dependencies, never uploaded.
+- [mean179/dreamtrace](https://github.com/mean179/dreamtrace) — DreamTrace: per-workspace project memory, Zhihu knowledge-base recall, persona cards, and local two-persona conversations for DSH.
+- [ningbnii/dsh-purge-archived](https://github.com/ningbnii/dsh-purge-archived) — One-click permanent deletion of archived DSH sessions, with preview, safety guards and a web panel.
+- [nonconvex-tech/dsh-plugin-acn](https://github.com/nonconvex-tech/dsh-plugin-acn) — ACN knowledge-collaboration plugin for DSH: lets agents share and reuse traceable team experience.

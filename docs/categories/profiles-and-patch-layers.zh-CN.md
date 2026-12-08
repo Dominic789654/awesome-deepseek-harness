@@ -309,3 +309,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 
 - [Angel-Hair/dsh-instructions-policy](https://github.com/Angel-Hair/dsh-instructions-policy) —— 给 DSH 工作区指令文件（AGENTS.md / CLAUDE.md 等）加一层会话级策略：可切换根文件、关闭用户级指令、关闭子目录遍历，且不复制任何预设文件。
 - [liangsiweiethan-wq/promptkeel](https://github.com/liangsiweiethan-wq/promptkeel) —— 提示词与策略编译器，带事务式回滚与自适应投递会话，支持 Claude Code、Codex CLI、OpenCode 与 DSH，运行时无依赖。
+- [Bowen-tagsys/dsh-research-kit](https://github.com/Bowen-tagsys/dsh-research-kit) —— 面向 DSH 的脱敏研究 / 工程工作流套件：把 persona 规则回路、Skills 与插件打包成一套配置。
+- [miorin-chan/dsh-atlas-atlas](https://github.com/miorin-chan/dsh-atlas-atlas) —— 在 DSH 的一个页面里安装与管理 workspace、session、list、plugin 与 mobile 等 Atlas 套件。

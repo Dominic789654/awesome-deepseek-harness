@@ -2601,3 +2601,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [connvit/dsh-client-android](https://github.com/connvit/dsh-client-android) — Android client for DSH: full-screen WebView, password or token login, PIN and biometrics, no Gradle build.
 - [Kuinone/DSH-Remote-Wear](https://github.com/Kuinone/DSH-Remote-Wear) — Wear OS 2 client for DSH remote sessions.
 - [T-splines/dsh-lite](https://github.com/T-splines/dsh-lite) — Minimal low-traffic mobile Web/PWA for DSH: bilingual UI with questions and approvals delivered to the phone.
+- [DHX1123/dsh-knowledge-base](https://github.com/DHX1123/dsh-knowledge-base) — Draggable knowledge-base window for the DSH sidebar: multi-level categories, CJK-friendly fuzzy search with hit locations, a note graph, and AI-assisted writing and Q&A.
+- [LStar404/dsh-restart](https://github.com/LStar404/dsh-restart) — One-click DSH restart plugin: adds a restart button to the composer tool row for desktop builds (Electron shell plus host child process), which ship without a restart entry.
+- [miorin-chan/dsh-atlas-visual](https://github.com/miorin-chan/dsh-atlas-visual) — Appearance customization for DSH: Claude-like skin, sidebar brand and account card tweaks, wider right sidebar layouts, and DeepSeek pricing hours.
+- [MuonStar/deepseek-harness-link](https://github.com/MuonStar/deepseek-harness-link) — Self-hosted relay plus web remote control: connect to your own desktop DSH from a phone while away.
+- [SAIL-Fang/dsh-margin](https://github.com/SAIL-Fang/dsh-margin) — Codex-style sidebar forked chat, inline text-selection annotations, latest-message in-place editing, and Cmd+F in-session search for DSH.
+- [starcooler/deepseek-unlimited-effort-for-hermes](https://github.com/starcooler/deepseek-unlimited-effort-for-hermes) — Hermes port of dsh-unlimited-effort: an infinity switch on the composer that tells the model its token budget is unlimited so it stops rationing output.

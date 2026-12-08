@@ -1202,3 +1202,5 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [54dsb1/dsh-stream-agent](https://github.com/54dsb1/dsh-stream-agent) — Single-stream agent plugin: streaming tool calls, context compaction, token budgets, prefix-cache-aware requests, and PTC-compatible code execution.
 
 - [xiang-deng/moumantai](https://github.com/xiang-deng/moumantai) — Self-hosted runtime for personal apps delivered as DSH plugins: schema and code own state and behavior, an agent adds language and judgment, and the same app is projected onto browser, phone, watch and embedded displays.
+- [guyu233/dsh-update-checker](https://github.com/guyu233/dsh-update-checker) — Desktop development-channel update checker that ignores staged rollout.
+- [Reichenau/dsh-rescue-kit](https://github.com/Reichenau/dsh-rescue-kit) — One-click DSH crash-evidence collection: system info, processes, ports, logs and recent errors; tokens, keys and cookies redacted; read-only, offline, changes nothing; packs one zip to hand to any AI or developer.

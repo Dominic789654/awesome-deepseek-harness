@@ -1076,3 +1076,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [tunaflsh/sim-harness](https://github.com/tunaflsh/sim-harness) —— 面向编码 Agent 的自我改进记忆，可独立使用，也可作为 Antigravity / DSH 插件。
 - [Morpho0610/dsh-session-clean](https://github.com/Morpho0610/dsh-session-clean) —— DSH 会话清理插件：在面板或工具中删除会话，清理存储、投影缓存与工作区索引，附残留巡检脚本。
 - [seventeen-su/oh-my-bigbluefish](https://github.com/seventeen-su/oh-my-bigbluefish) —— 基于 DSH 的记忆增强插件。
+- [JqandCl/dsh-memory-huixiang](https://github.com/JqandCl/dsh-memory-huixiang) —— 回响 HuiXiang：给 AI 一个记得住人的本地记忆库，纯文本外置库、记忆重量、因果链与触发词召回，零依赖、不上云。
+- [mean179/dreamtrace](https://github.com/mean179/dreamtrace) —— DreamTrace：面向 DSH 的分工作区项目记忆、知乎知识库召回、人格卡片与本地双人格对话。
+- [ningbnii/dsh-purge-archived](https://github.com/ningbnii/dsh-purge-archived) —— 一键永久删除已归档的 DSH 会话：带预览、安全防护与 Web 面板。
+- [nonconvex-tech/dsh-plugin-acn](https://github.com/nonconvex-tech/dsh-plugin-acn) —— 面向 DSH 的 ACN 知识协作插件：让 agent 共享和复用可追溯的团队经验。

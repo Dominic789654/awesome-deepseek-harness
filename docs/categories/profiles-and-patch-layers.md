@@ -308,3 +308,5 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 
 - [Angel-Hair/dsh-instructions-policy](https://github.com/Angel-Hair/dsh-instructions-policy) — Session-level policy layer for DSH workspace instruction files (AGENTS.md / CLAUDE.md): switch the root file, disable user-level instructions and disable subdirectory traversal, without copying any preset files.
 - [liangsiweiethan-wq/promptkeel](https://github.com/liangsiweiethan-wq/promptkeel) — Prompt and policy compiler with transactional rollback and adaptive delivery sessions, supporting Claude Code, Codex CLI, OpenCode and DSH; no runtime dependencies.
+- [Bowen-tagsys/dsh-research-kit](https://github.com/Bowen-tagsys/dsh-research-kit) — Sanitized DSH research and engineering workflow kit: persona rules loop, skills and plugins packaged as one profile kit.
+- [miorin-chan/dsh-atlas-atlas](https://github.com/miorin-chan/dsh-atlas-atlas) — Install and manage the workspace, session, list, plugin and mobile Atlas bundles from one page in DSH.

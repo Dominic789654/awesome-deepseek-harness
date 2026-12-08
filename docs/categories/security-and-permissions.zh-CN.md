@@ -440,3 +440,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [suncat54/dsh-purge-guard](https://github.com/suncat54/dsh-purge-guard) —— DSH 的完整性守卫与提示词注入防御：检测、隔离并还原 dsh-purge、fujiang、moyun、dsh-armor-gen5 的篡改。
 
 - [XXX95-del/audit-dsh-1x](https://github.com/XXX95-del/audit-dsh-1x) —— 闭源代码审计插件，注册 `audit_run` 工具：面向 Solidity 与 JavaScript/TypeScript 的确定性特征扫描与复核，产出可回放的存证（`attestId` + `payloadHash`）；模型 BYOK。
+- [DDL095/dsh-depth-tool-gate](https://github.com/DDL095/dsh-depth-tool-gate) —— DSH agent 的拒绝列表式工具面管控：限定子 agent 与主会话可见的工具、拦截新出现的工具、按需组合最小工具集，并审计每次决策。
+- [Fanqi89/dsh-safe-anything](https://github.com/Fanqi89/dsh-safe-anything) —— 面向 DSH 的 safe-anything：通过 MCP 工具扫描代码、密钥、移动端与云配置、脆弱依赖及不安全的 AI agent 配置，带双语面板、一键安装、工具开关与插件自更新。

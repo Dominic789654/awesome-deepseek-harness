@@ -506,3 +506,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 
 - [MonSp/dsh-onto](https://github.com/MonSp/dsh-onto) — Business ontology modeling and AI-assisted decision platform for DSH: judgment in the rule engine, determination by humans.
 - [p-lp/dsh-work-tree](https://github.com/p-lp/dsh-work-tree) — Work-tree / task-tree plugin for DSH: idea capture and task structure.
+- [Lencen/dsh-agent-lines](https://github.com/Lencen/dsh-agent-lines) — Session team for DSH agents: a drop-in replacement for super-agent setups.
+- [omdsh-dev/dsh-supermesh](https://github.com/omdsh-dev/dsh-supermesh) — Supermesh plugin for DSH: a super-agent style agent mesh.
