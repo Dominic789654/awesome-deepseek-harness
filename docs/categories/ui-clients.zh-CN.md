@@ -2577,4 +2577,3 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [miorin-chan/dsh-atlas-visual](https://github.com/miorin-chan/dsh-atlas-visual) —— DSH 外观定制：类 Claude 皮肤、侧边栏品牌与账号卡片微调、更宽的右侧栏布局，以及 DeepSeek 价格时段显示。
 - [MuonStar/deepseek-harness-link](https://github.com/MuonStar/deepseek-harness-link) —— 自建中继加 Web 远控：外出时用手机连接自己电脑上的 DSH。
 - [SAIL-Fang/dsh-margin](https://github.com/SAIL-Fang/dsh-margin) —— 面向 DSH 的 Codex 风格侧栏分叉对话、划词行内批注、最新消息原位编辑，以及会话内 Cmd+F 搜索。
-- [starcooler/deepseek-unlimited-effort-for-hermes](https://github.com/starcooler/deepseek-unlimited-effort-for-hermes) —— dsh-unlimited-effort 的 Hermes 移植版：在输入框加一个无限开关，告诉模型 token 预算无上限，从而不再节省输出。
