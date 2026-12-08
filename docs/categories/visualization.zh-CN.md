@@ -353,3 +353,6 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 
 - [osman3n/dsh-plan-graph](https://github.com/osman3n/dsh-plan-graph) —— DSH 的可编辑计划图：Agent 以流程图方式规划，宿主拒绝图不允许的变更，并可在执行中改接计划。
 - [Xingcheng-wang/dsh-workflow](https://github.com/Xingcheng-wang/dsh-workflow) —— DSH 的可视化 source/control/action 工作流工作室：数据、审批、自定义工具与物流审核。
+
+- [Jingxuan-WH/dsh-model-rank](https://github.com/Jingxuan-WH/dsh-model-rank) —— DSH 侧栏「模型排行」：合并 LMArena、Artificial Analysis、LiveBench 与 OpenRouter 用量数据，附本机用量仪表盘、详情抽屉与 CSV 导出；每日快照，无需 API key。
+- [kasanir/dsh-agent-office](https://github.com/kasanir/dsh-agent-office) —— DSH Agent Teams 的像素动画办公室：agent 各坐工位，带实时任务板、agent 聊天与每个 agent 的当前动作。

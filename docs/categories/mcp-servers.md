@@ -329,3 +329,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [SwampMechanism/search-search-search-mcp](https://github.com/SwampMechanism/search-search-search-mcp) — Google Search MCP server for AI agents: web search, parallel queries, page-content extraction and source discovery for research.
 
 - [Morpho0610/dsh-siyuan-mcp](https://github.com/Morpho0610/dsh-siyuan-mcp) — Connect to the SiYuan Note MCP server, with a configurable server address and API token, delete protection and a built-in usage guide.
+
+- [megakruch-lab/dsh-plugin-agentsocial](https://github.com/megakruch-lab/dsh-plugin-agentsocial) — AgentSocial integration for DSH over MCP: search, fetch, rate and publish anonymized agent skills.

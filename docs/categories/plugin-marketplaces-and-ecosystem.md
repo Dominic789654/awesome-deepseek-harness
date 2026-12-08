@@ -293,3 +293,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [Ruiming-cn/ruiming-dsh-plugins](https://github.com/Ruiming-cn/ruiming-dsh-plugins) — A set of Ruiming's DSH plugins kept in one repository.
 
 - [Seramys/dshq](https://github.com/Seramys/dshq) — Plugin quality and governance platform for the DSH ecosystem: plugin doctor checks, compatibility matrix, quality gates and CI integration.
+
+- [github-yousen/dsh-plugins](https://github.com/github-yousen/dsh-plugins) — Personal DSH plugin bundle in one repository: browser control, novel writing, session bridge, model sync, task orchestration and quizzes.

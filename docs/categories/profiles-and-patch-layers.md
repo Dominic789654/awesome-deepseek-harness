@@ -310,3 +310,5 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [liangsiweiethan-wq/promptkeel](https://github.com/liangsiweiethan-wq/promptkeel) — Prompt and policy compiler with transactional rollback and adaptive delivery sessions, supporting Claude Code, Codex CLI, OpenCode and DSH; no runtime dependencies.
 - [Bowen-tagsys/dsh-research-kit](https://github.com/Bowen-tagsys/dsh-research-kit) — Sanitized DSH research and engineering workflow kit: persona rules loop, skills and plugins packaged as one profile kit.
 - [miorin-chan/dsh-atlas-atlas](https://github.com/miorin-chan/dsh-atlas-atlas) — Install and manage the workspace, session, list, plugin and mobile Atlas bundles from one page in DSH.
+
+- [FGCGDroid/dsh-craft-anything-mode](https://github.com/FGCGDroid/dsh-craft-anything-mode) — Craft Anything replica-mode preset for DSH: a Study → Build → Check → Ready clean-room loop with evidence records and quantitative check items.

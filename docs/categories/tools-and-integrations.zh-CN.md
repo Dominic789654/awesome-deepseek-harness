@@ -1157,3 +1157,17 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [song860/dshgo-backup](https://github.com/song860/dshgo-backup) —— dsh-go 手机 App 的会话与设置备份插件：备份存到共享存储，重装 App 后仍能恢复。
 - [WindowsNoEditor/dsh-plugin-deepseek-unrestricted](https://github.com/WindowsNoEditor/dsh-plugin-deepseek-unrestricted) —— 可切换的提示词插件：一个 deepseek-unrestricted 技能加一段常驻 System Prompt，共用一个开关（提示词取自 wangjunjie92/deepseek-v4-pro-unrestricted，MIT）。
 - [XiaMo233M/dsh-tool-agy](https://github.com/XiaMo233M/dsh-tool-agy) —— 把 Antigravity（agy）作为可选的 DSH 工具，并在侧栏显示实时订阅额度。
+
+- [baihui3311/dsh-aipp](https://github.com/baihui3311/dsh-aipp) —— M10 Publisher（AI 工作发布台）的 DSH 伴侣插件：把 DSH 会话中生成的智能体、小程序、应用和数据大屏发布成卡片画廊，提供分类管理、上架/下线与审计留痕；需先安装 M10 Publisher。
+- [chensuqi631-max/zying-erp](https://github.com/chensuqi631-max/zying-erp) —— 亚马逊选品/跟卖/上架一体化工作台：DSH 插件 + 本地 ERP 后端 + MV3 浏览器扩展，覆盖采集、商品库、品牌门槛检测、算价与上架。
+- [Fishsb/dsh-voice-prompt-enhancer](https://github.com/Fishsb/dsh-voice-prompt-enhancer) —— 提示词一键增强（多模式、模型链、记忆链）+ 语音输入增强：热键录音、说完自动停、口水词清理与语音纠错。
+- [Hariketsu/dsh-herdr-bridge](https://github.com/Hariketsu/dsh-herdr-bridge) —— 把 DSH 会话接入 Herdr Core，作为 hc 终端使用。
+- [Leviathan916/dah-Go-go-Soul](https://github.com/Leviathan916/dah-Go-go-Soul) —— 基于本地 KataGo 引擎的 DSH 围棋分析插件与研究工作台。
+- [OriginInsturment/dsh-mod-studio](https://github.com/OriginInsturment/dsh-mod-studio) —— 面向《杀戮尖塔 2》的 DSH 创作工作室：卡牌与内容库、游戏风格预览与显式代码同步。
+- [Red-eyed-fruit-flyProMax/dsh-osr6](https://github.com/Red-eyed-fruit-flyProMax/dsh-osr6) —— 关键词驱动的六轴设备控制插件，支持六轴手动控轴。
+- [triagmas/smart-dictation-dsh](https://github.com/triagmas/smart-dictation-dsh) —— DSH 的本地俄语听写：基于 GigaAM v3，支持英文技术词与个人词表，不调用云端语音 API。
+- [WhatCannotBeSaid/dsh-blog-desk](https://github.com/WhatCannotBeSaid/dsh-blog-desk) —— 在 DSH 内写 Astro 博客文章的工作台面板。
+- [wuhu-iphn/dsh-voice-llm](https://github.com/wuhu-iphn/dsh-voice-llm) —— DSH 语音输入：进程内 SenseVoice 语音识别 + LLM 清理，分两步插入输入框。
+- [xkzm123/dsh-browser-pilot](https://github.com/xkzm123/dsh-browser-pilot) —— 通过 MV3 扩展 + 回环 WebSocket，让 DSH 直接操控你已打开的 Edge/Chrome 窗口，不开 CDP 端口、不重启浏览器。
+- [ygz77/dsh-writing-style-learner](https://github.com/ygz77/dsh-writing-style-learner) —— 可学习任意写作风格的 DSH 插件。
+- [ZachZou-logs/dsh-task-alerts](https://github.com/ZachZou-logs/dsh-task-alerts) —— DSH 插件：长任务结束、或停下来等你操作时主动发送桌面通知，支持 Windows 与 macOS。

@@ -100,3 +100,5 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [DarknessLED/dsh-loom](https://github.com/DarknessLED/dsh-loom) —— 人在环的递归自我改进：把单个目标变成可审计、自优化的任务链，在子会话中运行，主智能体保持空闲。
 
 - [Qingzhu093/greatwall-agent](https://github.com/Qingzhu093/greatwall-agent) —— 面向长周期自主科学发现（AI for Science）的开源多智能体实验基座，基于 DSH、MCP 与 Python 单写者控制面构建。
+
+- [zeroandcat/dsh-plugin-deposon](https://github.com/zeroandcat/dsh-plugin-deposon) —— 预注册式的记忆探针实验框架：冻结的判据、自包含的读取包、双人复核证据链，以及 Lean + Python 双闸门实现（预览版）。

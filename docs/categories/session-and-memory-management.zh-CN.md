@@ -1084,3 +1084,10 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [dawn-471/foresight](https://github.com/dawn-471/foresight) —— ForeSight：面向 DSH 的时序长期记忆，本地优先，策略驱动的生命周期，SQLite 混合检索。
 - [endlessstary/dsh-whale-heart](https://github.com/endlessstary/dsh-whale-heart) —— 情绪、记忆与关系，让大肥鱼拥有自己的心。
 - [lingda-ai/dsh-plugin-replay](https://github.com/lingda-ai/dsh-plugin-replay) —— 黑匣子 · DSH 会话回放插件：时间轴 / 热点归因 / 会话对比，只记结构不记内容。
+
+- [7icence1Z/dsh-context-classification](https://github.com/7icence1Z/dsh-context-classification) —— DSH 的类型化上下文分层：过大的工具输出替换为一张索引卡，原文保存在磁盘上，需要时通过 `context_recall` 按需召回。
+- [natgurlain/dsh-self-context](https://github.com/natgurlain/dsh-self-context) —— Self-Context 插件：在 DSH 内以图结构自我管理上下文。
+- [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) —— 面向 AI agent 的长期记忆服务：保留每条记忆背后的原话，更新时保留旧版本并执行「遗忘」请求；DSH 与其它 MCP 客户端共用一个本地服务。
+- [sheenisme/dsh-conversation-sync](https://github.com/sheenisme/dsh-conversation-sync) —— 从 Claude Code、Codex、WorkBuddy、TRAE、Antigravity、OpenCode、JSONL 与 DeepSeek 导出文件导入对话并双向同步；可走本地磁盘或 SSH。
+- [tekon2003/dsh-hotcold-memory](https://github.com/tekon2003/dsh-hotcold-memory) —— 给 DSH 的「热/冷」分层伙伴记忆：全量归档、逐级降温，只注入预算内的热记忆，并在用户给出线索时召回冷库。
+- [xCube007/dsh-message-rewind](https://github.com/xCube007/dsh-message-rewind) —— 编辑已发送消息并回滚其后的对话轮次，可选择恢复已记录的文件改动。

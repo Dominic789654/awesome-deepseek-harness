@@ -1157,3 +1157,17 @@ _Plugins that give the agent tools for external services (container registries, 
 - [song860/dshgo-backup](https://github.com/song860/dshgo-backup) — Session and settings backup for the dsh-go mobile app: backups go to shared storage and survive a reinstall.
 - [WindowsNoEditor/dsh-plugin-deepseek-unrestricted](https://github.com/WindowsNoEditor/dsh-plugin-deepseek-unrestricted) — Switchable prompt plugin: a deepseek-unrestricted skill plus an always-on system-prompt section behind one toggle (prompt text from wangjunjie92/deepseek-v4-pro-unrestricted, MIT).
 - [XiaMo233M/dsh-tool-agy](https://github.com/XiaMo233M/dsh-tool-agy) — Antigravity (agy) as an opt-in DSH tool, with a live subscription quota widget in the sidebar.
+
+- [baihui3311/dsh-aipp](https://github.com/baihui3311/dsh-aipp) — Companion plugin for M10 Publisher (AI work publishing desk): publishes agents, mini-apps, apps and data dashboards from DSH sessions into a card gallery, with categories, on/off-shelf management and audit logging; requires M10 Publisher.
+- [chensuqi631-max/zying-erp](https://github.com/chensuqi631-max/zying-erp) — Amazon product-research and listing workbench: a DSH plugin plus a local ERP backend and MV3 browser extension for sourcing, product library, brand-gating checks, price calculation and listing.
+- [Fishsb/dsh-voice-prompt-enhancer](https://github.com/Fishsb/dsh-voice-prompt-enhancer) — Prompt one-click enhancement with selectable modes, model chain and memory chain, plus voice-input enhancement: hotkey recording, auto-stop, filler-word cleanup and speech correction.
+- [Hariketsu/dsh-herdr-bridge](https://github.com/Hariketsu/dsh-herdr-bridge) — Bridges DSH sessions into Herdr Core as hc terminals.
+- [Leviathan916/dah-Go-go-Soul](https://github.com/Leviathan916/dah-Go-go-Soul) — Go analysis plugin and research workbench for DSH built on a local KataGo engine.
+- [OriginInsturment/dsh-mod-studio](https://github.com/OriginInsturment/dsh-mod-studio) — Slay the Spire 2 creation studio for DSH: card and content libraries, game-style previews and explicit code sync.
+- [Red-eyed-fruit-flyProMax/dsh-osr6](https://github.com/Red-eyed-fruit-flyProMax/dsh-osr6) — Keyword-driven six-axis device control plugin for DSH, including manual per-axis control.
+- [triagmas/smart-dictation-dsh](https://github.com/triagmas/smart-dictation-dsh) — Local Russian dictation for DSH on GigaAM v3, with English technical terms, a personal glossary and no cloud speech API.
+- [WhatCannotBeSaid/dsh-blog-desk](https://github.com/WhatCannotBeSaid/dsh-blog-desk) — A writing desk for Astro blog posts inside DSH.
+- [wuhu-iphn/dsh-voice-llm](https://github.com/wuhu-iphn/dsh-voice-llm) — Voice typing for DSH: in-process SenseVoice ASR plus LLM cleanup, inserted into the composer in two stages.
+- [xkzm123/dsh-browser-pilot](https://github.com/xkzm123/dsh-browser-pilot) — Lets DSH drive the Edge/Chrome window you already have open via an MV3 extension and a loopback WebSocket, with no CDP port and no browser restart.
+- [ygz77/dsh-writing-style-learner](https://github.com/ygz77/dsh-writing-style-learner) — A DSH plugin that learns arbitrary writing styles.
+- [ZachZou-logs/dsh-task-alerts](https://github.com/ZachZou-logs/dsh-task-alerts) — Desktop notifications from DSH when a long task finishes or stops to wait for you; supports Windows and macOS.

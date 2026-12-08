@@ -2589,3 +2589,6 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [tayunchuan/dsh-session-delete](https://github.com/tayunchuan/dsh-session-delete) —— 在侧栏会话菜单里加入 DeepSeek 网页风格的红色删除行。
 - [YukimuraSol/dsh-cursor-modes](https://github.com/YukimuraSol/dsh-cursor-modes) —— 为 DSH 提供类似 Cursor 的模式切换器。
 - [ZERO4OREZ/dsh-CtrlF-CmdF](https://github.com/ZERO4OREZ/dsh-CtrlF-CmdF) —— 极简 ⌘F 会话内查找：全会话搜索、历史跳转、最近查询（MIT）。
+
+- [JacobYixi/dsh-whale-ball](https://github.com/JacobYixi/dsh-whale-ball) —— 鲸尾悬浮球：Windows 上的 DSH 桌面挂件（fork 自 dsh-desktop-ball），支持主题皮肤、配色模式、点击切换与贴边隐藏。
+- [jjjjjjjjnnjnn/ai-terminal-pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet) —— 常驻置顶的小条：显示哪个 AI 编码 agent 正在等你，并能一键跳回对应终端；支持 DSH、Claude Code、OpenCode、Antigravity，覆盖 Windows、Linux X11 与 macOS。
