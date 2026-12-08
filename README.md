@@ -6,9 +6,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/entries-10201-4d6bfe?style=flat-square" alt="entries">
-  <img src="https://img.shields.io/github/stars/Dominic789654/awesome-deepseek-harness?style=flat-square&color=4d6bfe" alt="stars">
-  <img src="https://img.shields.io/github/last-commit/Dominic789654/awesome-deepseek-harness?style=flat-square" alt="last commit">
-  <img src="https://img.shields.io/github/contributors/Dominic789654/awesome-deepseek-harness?style=flat-square" alt="contributors">
+  <img src="https://raw.githubusercontent.com/Dominic789654/awesome-deepseek-harness/main/assets/badge-stars.svg" alt="stars">
+  <img src="https://raw.githubusercontent.com/Dominic789654/awesome-deepseek-harness/main/assets/badge-last-commit.svg" alt="last commit">
+  <img src="https://raw.githubusercontent.com/Dominic789654/awesome-deepseek-harness/main/assets/badge-contributors.svg" alt="contributors">
   <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
   <a href="./docs/official-picks.md"><img src="https://img.shields.io/badge/Official%20Picks-ff8c42?style=flat-square" alt="Official Picks"></a>
 </p>
