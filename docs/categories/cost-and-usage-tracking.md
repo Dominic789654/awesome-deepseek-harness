@@ -566,3 +566,5 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [lingda-ai/skyport-kit](https://github.com/lingda-ai/skyport-kit) — Skyport Kit: a collection of machine-side single-host panels for DSH (tower, ledger, black box, avgas, hangar, airport).
 - [Theworld7/dsh-deepseek-cost](https://github.com/Theworld7/dsh-deepseek-cost) — Show the estimated DeepSeek token charge for each answer.
 - [WXYS1209/dsh-quota-cordis](https://github.com/WXYS1209/dsh-quota-cordis) — Multi-provider quota and usage dashboard for DSH, plus multi-provider model management.
+
+- [DDNdles/dsh-usage](https://github.com/DDNdles/dsh-usage) — Local-first DSH token-usage sidebar with live upstream pricing and TPS/TTFT analytics.

@@ -96,3 +96,5 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [DarknessLED/dsh-loom](https://github.com/DarknessLED/dsh-loom) — Human-in-the-loop recursive self-improvement: turns one objective into an auditable, self-optimizing work chain running in child sessions while the main agent stays idle.
 
 - [Qingzhu093/greatwall-agent](https://github.com/Qingzhu093/greatwall-agent) — Open-source multi-agent base for long-horizon autonomous scientific discovery (AI for Science), built on DSH, MCP and a Python single-writer control plane.
+
+- [zeroandcat/dsh-plugin-deposon](https://github.com/zeroandcat/dsh-plugin-deposon) — Pre-registered memory-probe experiment harness: frozen criteria, self-contained readings packages, a dual-review evidence chain and Lean + Python gate implementations (preview).

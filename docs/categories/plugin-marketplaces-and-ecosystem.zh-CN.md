@@ -298,3 +298,5 @@ _插件市场、安装管理器、索引与生态工具。_
 - [Ruiming-cn/ruiming-dsh-plugins](https://github.com/Ruiming-cn/ruiming-dsh-plugins) —— Ruiming 的一组 DSH 插件，集中在同一个仓库。
 
 - [Seramys/dshq](https://github.com/Seramys/dshq) —— 面向 DSH 插件生态的插件质量与治理平台：plugin doctor 检查、兼容性矩阵、质量门禁与 CI 集成。
+
+- [github-yousen/dsh-plugins](https://github.com/github-yousen/dsh-plugins) —— 个人 DSH 插件合集仓库：浏览器控制、小说写作、会话桥接、模型同步、任务编排与问答小游戏。

@@ -311,3 +311,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [liangsiweiethan-wq/promptkeel](https://github.com/liangsiweiethan-wq/promptkeel) —— 提示词与策略编译器，带事务式回滚与自适应投递会话，支持 Claude Code、Codex CLI、OpenCode 与 DSH，运行时无依赖。
 - [Bowen-tagsys/dsh-research-kit](https://github.com/Bowen-tagsys/dsh-research-kit) —— 面向 DSH 的脱敏研究 / 工程工作流套件：把 persona 规则回路、Skills 与插件打包成一套配置。
 - [miorin-chan/dsh-atlas-atlas](https://github.com/miorin-chan/dsh-atlas-atlas) —— 在 DSH 的一个页面里安装与管理 workspace、session、list、plugin 与 mobile 等 Atlas 套件。
+
+- [FGCGDroid/dsh-craft-anything-mode](https://github.com/FGCGDroid/dsh-craft-anything-mode) —— DSH 的「复刻模式（Craft Anything）」预设：Study → Build → Check → Ready 的净室复刻闭环，带证据记录与量化检查项。

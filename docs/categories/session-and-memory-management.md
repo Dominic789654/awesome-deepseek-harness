@@ -1086,3 +1086,10 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [dawn-471/foresight](https://github.com/dawn-471/foresight) — ForeSight: temporal-aspect long-term memory for DSH, local-first, with a policy-driven lifecycle and hybrid SQLite retrieval.
 - [endlessstary/dsh-whale-heart](https://github.com/endlessstary/dsh-whale-heart) — Emotion, memory and relationships: a heart of its own for the big fat whale (DeepSeek).
 - [lingda-ai/dsh-plugin-replay](https://github.com/lingda-ai/dsh-plugin-replay) — Black box: DSH session replay with a timeline, hotspot attribution and session comparison; records structure only, not content.
+
+- [7icence1Z/dsh-context-classification](https://github.com/7icence1Z/dsh-context-classification) — Typed context lanes for DSH: an oversized tool output is replaced by an index card, while the verbatim original stays on disk and returns on demand through `context_recall`.
+- [natgurlain/dsh-self-context](https://github.com/natgurlain/dsh-self-context) — Self-Context plugin: graph-based context self-management inside DSH.
+- [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) — Long-term memory service for AI agents that keeps the exact words behind every memory, preserves old versions on update and carries out forget requests; one local service shared by DSH and other MCP clients.
+- [sheenisme/dsh-conversation-sync](https://github.com/sheenisme/dsh-conversation-sync) — Imports and bidirectionally syncs conversations from Claude Code, Codex, WorkBuddy, TRAE, Antigravity, OpenCode, JSONL and DeepSeek exports over local disk or SSH.
+- [tekon2003/dsh-hotcold-memory](https://github.com/tekon2003/dsh-hotcold-memory) — Hot/cold tiered partner memory for DSH: archives everything, cools entries level by level, injects only the hot memories that fit the budget, and recalls the cold store when the user gives a cue.
+- [xCube007/dsh-message-rewind](https://github.com/xCube007/dsh-message-rewind) — Edits sent messages and rolls back the following turns in DSH, optionally restoring the recorded file changes.

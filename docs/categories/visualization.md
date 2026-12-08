@@ -359,3 +359,6 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 
 - [osman3n/dsh-plan-graph](https://github.com/osman3n/dsh-plan-graph) — Editable plan graph for DSH: the agent plans as a flowchart, the host rejects transitions the graph does not allow, and the plan can be rewired while work is running.
 - [Xingcheng-wang/dsh-workflow](https://github.com/Xingcheng-wang/dsh-workflow) — Visual source/control/action workflow studio for DSH: data, approvals, custom tools and logistics review.
+
+- [Jingxuan-WH/dsh-model-rank](https://github.com/Jingxuan-WH/dsh-model-rank) — Sidebar model leaderboard for DSH combining LMArena, Artificial Analysis, LiveBench and OpenRouter usage data, plus a local token-usage dashboard, detail drawers and CSV export; daily snapshot, no API key.
+- [kasanir/dsh-agent-office](https://github.com/kasanir/dsh-agent-office) — Animated pixel-art office for DSH Agent Teams: agents at desks, a live task board, an agent chat and a view of what each agent is doing.

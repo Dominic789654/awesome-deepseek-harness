@@ -510,3 +510,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [omdsh-dev/dsh-supermesh](https://github.com/omdsh-dev/dsh-supermesh) — Supermesh plugin for DSH: a super-agent style agent mesh.
 
 - [dawn-471/MMCAS](https://github.com/dawn-471/MMCAS) — Math-modeling contest collaboration system for three-person teams: three-role agents, task-card DAG, vector memory, direct A2A links, dual-role experts and git sync.
+
+- [XiaoleC05/dsh-game-sim](https://github.com/XiaoleC05/dsh-game-sim) — Multi-role game simulation: agents take turns giving best responses through pluggable LLM channels; works offline.

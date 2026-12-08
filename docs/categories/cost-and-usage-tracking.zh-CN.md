@@ -567,3 +567,5 @@ _token 用量、成本看板与预算告警插件。_
 - [lingda-ai/skyport-kit](https://github.com/lingda-ai/skyport-kit) —— 空港套件 Skyport Kit：DSH 机器侧单机面板合集（塔台/账本/黑匣子/航油/机库/空港）。
 - [Theworld7/dsh-deepseek-cost](https://github.com/Theworld7/dsh-deepseek-cost) —— 显示每条回答的 DeepSeek token 预估费用。
 - [WXYS1209/dsh-quota-cordis](https://github.com/WXYS1209/dsh-quota-cordis) —— 面向 DSH 的多 provider 额度与用量看板，附带多 provider 模型管理。
+
+- [DDNdles/dsh-usage](https://github.com/DDNdles/dsh-usage) —— 本地优先的 DSH token 用量侧栏：实时上游价格，以及 TPS/TTFT 分析。

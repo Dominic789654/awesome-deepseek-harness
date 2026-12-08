@@ -511,3 +511,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [omdsh-dev/dsh-supermesh](https://github.com/omdsh-dev/dsh-supermesh) —— DSH 的 Supermesh 插件：super agent 式的多 agent 组网。
 
 - [dawn-471/MMCAS](https://github.com/dawn-471/MMCAS) —— 数学建模竞赛三人协同系统：三角色 Agent × 任务卡 DAG × 向量记忆 × A2A 直连 × 专家双角色 × git 同步。
+
+- [XiaoleC05/dsh-game-sim](https://github.com/XiaoleC05/dsh-game-sim) —— 多角色博弈推演：角色轮流给出最优响应，LLM 通道可插拔，支持离线运行。
