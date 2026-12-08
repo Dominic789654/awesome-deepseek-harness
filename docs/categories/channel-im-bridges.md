@@ -339,3 +339,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [ugk-feishu-plugins/ds-feishu-plugin](https://github.com/ugk-feishu-plugins/ds-feishu-plugin) — Binds each DSH session to its own Feishu bot and answers group @ mentions in threads.
 
 - [vdovets/Stratum](https://github.com/vdovets/Stratum) — Stratum: a DSH agent with a Telegram bridge, a portal and monitoring.
+
+- [GaoYangBenYang/dsh-plugin-link](https://github.com/GaoYangBenYang/dsh-plugin-link) — Talk to your local DSH from WeChat or QQ: scan to connect, outbound-only, no public network exposure needed.

@@ -98,3 +98,5 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [ananke2077/dsh-office-desk](https://github.com/ananke2077/dsh-office-desk) — Floating Office toolbar in the DSH right sidebar: zoom, find, clipboard, dictionary and Word/PDF tools applied to the open preview.
 - [jackhui1988/dsh-html-reports](https://github.com/jackhui1988/dsh-html-reports) — DSH plugin that collects finished work into browsable HTML reports: a Reports tab for the current project, sandboxed preview, archive/restore, plus an html_report tool and skill.
 - [k19810703/dsh-mineru-reader](https://github.com/k19810703/dsh-mineru-reader) — DSH plugin that parses local documents and remote URLs through the MinerU API (v4, vlm): Markdown output, block-level reading and search, page reading and a content-addressed cache.
+
+- [tendo518/scholia](https://github.com/tendo518/scholia) — Annotate LaTeX, Typst and PDF documents in DSH and ask the agent to revise them.

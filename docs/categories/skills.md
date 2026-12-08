@@ -571,3 +571,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [yjnmedia/dsh-skill-order](https://github.com/yjnmedia/dsh-skill-order) — DSH skill control (alias skill steward): group ordering, inline renaming, import from a local directory or zip, with slash-menu changes taking effect immediately.
 
 - [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) — MIT-licensed spec-driven workflow for coding agents: contract-first task planning, independent read-only adversarial review and a machine-checked closeout gate, shared across DSH, Claude Code, Codex and OpenCode.
+
+- [939733580/dsh-skill-library](https://github.com/939733580/dsh-skill-library) — Skill library manager: grouped search, content editing, per-skill invocation toggles, import from file, ZIP or Git, a restorable trash, and @-mention to invoke a skill from the composer.

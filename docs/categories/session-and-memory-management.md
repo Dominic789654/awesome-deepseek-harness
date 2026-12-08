@@ -1082,3 +1082,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [mean179/dreamtrace](https://github.com/mean179/dreamtrace) — DreamTrace: per-workspace project memory, Zhihu knowledge-base recall, persona cards, and local two-persona conversations for DSH.
 - [ningbnii/dsh-purge-archived](https://github.com/ningbnii/dsh-purge-archived) — One-click permanent deletion of archived DSH sessions, with preview, safety guards and a web panel.
 - [nonconvex-tech/dsh-plugin-acn](https://github.com/nonconvex-tech/dsh-plugin-acn) — ACN knowledge-collaboration plugin for DSH: lets agents share and reuse traceable team experience.
+
+- [dawn-471/foresight](https://github.com/dawn-471/foresight) — ForeSight: temporal-aspect long-term memory for DSH, local-first, with a policy-driven lifecycle and hybrid SQLite retrieval.
+- [endlessstary/dsh-whale-heart](https://github.com/endlessstary/dsh-whale-heart) — Emotion, memory and relationships: a heart of its own for the big fat whale (DeepSeek).
+- [lingda-ai/dsh-plugin-replay](https://github.com/lingda-ai/dsh-plugin-replay) — Black box: DSH session replay with a timeline, hotspot attribution and session comparison; records structure only, not content.

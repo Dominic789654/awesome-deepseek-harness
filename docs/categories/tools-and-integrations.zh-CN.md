@@ -1141,3 +1141,19 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [simons-jiang/dsh-data-window](https://github.com/simons-jiang/dsh-data-window) —— DSH 的数据库窗口：读取工作区自带的 Spring/Nacos 配置，浏览实例、库、表与字段，并为每个库提供只读 SQL 工作台。
 - [yl26114/dsh-gh-mirror](https://github.com/yl26114/dsh-gh-mirror) —— GitHub 国内加速镜像自动测速、按最快线路下载的 DSH 插件。
 - [zhaov2012/dsh-minimax-connect](https://github.com/zhaov2012/dsh-minimax-connect) —— DSH 插件：接入 MiniMax Code 模型并支持无人值守每日签到（dsh-connect-minimaxcode 的 fork）。
+
+- [Arata08/dsh-vibe-study](https://github.com/Arata08/dsh-vibe-study) —— 面向 DSH 的学习与间隔重复插件。
+- [Jellydidy/dsh-task-board](https://github.com/Jellydidy/dsh-task-board) —— 本地优先的可视化看板任务板，带每周完成统计、天气与每日一言。
+- [KarIMarx/dsh_injector](https://github.com/KarIMarx/dsh_injector) —— 提示词注入插件，在每次对话发给模型之前，往 System Prompt 里插入你自己的文本，保存后下一轮立即生效。
+- [laoyingfuhuole/dsh-browser-use-automation](https://github.com/laoyingfuhuole/dsh-browser-use-automation) —— 完全后台静默运行的浏览器自动化插件：每个对话一个离屏浏览器窗口，真实 CDP 输入与截图，不抢焦点、不弹窗。
+- [lcx19970714/dsh-runner](https://github.com/lcx19970714/dsh-runner) —— 输入框下方运行命令，设置页与 AI 工具管理启动命令，支持 GitHub 更新提示。
+- [lingda-ai/dsh-plugin-hublink](https://github.com/lingda-ai/dsh-plugin-hublink) —— LingPort 采集器：出站队列、批量幂等入库、白名单脱敏、0600 凭据权限。
+- [lingda-ai/dsh-plugin-vault](https://github.com/lingda-ai/dsh-plugin-vault) —— 机库 · DSH 配置备份与回滚：装插件/改 profile 前拍快照，改坏了用一条命令退回。凭据永不复制。
+- [lpf20200901/dsh-product-insight](https://github.com/lpf20200901/dsh-product-insight) —— 产品洞察：一屏看清我的产品在四个渠道上发的是哪一版。
+- [lyjsyyds/dsh-blue-moon-translator](https://github.com/lyjsyyds/dsh-blue-moon-translator) —— Codex 风格的执行沟通：开工承接、阶段更新、结果与影响（蓝月翻译）。
+- [Moxise/dsh-erw-bridge](https://github.com/Moxise/dsh-erw-bridge) —— DeepSeek Harness 与「工程科研工作台」联动插件：会话归档为知识条目 + 右侧栏科研仪表盘 + 文献 AI 拆解。
+- [nobodysniper18/dsh-qmt-workbench](https://github.com/nobodysniper18/dsh-qmt-workbench) —— QMT 量化策略工作台：在左侧栏一键纳管 QMT 策略目录，文件级可写白名单、GBK/GB18030/Big5 编码无损读写、加密策略文件拦截、Git 每回合自动存档与回滚、Shiki 语法高亮预览，内置迅投 API 知识库与 QMT 策略编写规范 V1.3。
+- [ShallBay/dsh-bridge-browser](https://github.com/ShallBay/dsh-bridge-browser) —— 浏览器桥：让模型操作你自己的 Chrome 标签页并保留登录状态；@yuxianglin/dsh-bridge-browser 的重打包版，适配 DSH Desktop 0.2.x。
+- [song860/dshgo-backup](https://github.com/song860/dshgo-backup) —— dsh-go 手机 App 的会话与设置备份插件：备份存到共享存储，重装 App 后仍能恢复。
+- [WindowsNoEditor/dsh-plugin-deepseek-unrestricted](https://github.com/WindowsNoEditor/dsh-plugin-deepseek-unrestricted) —— 可切换的提示词插件：一个 deepseek-unrestricted 技能加一段常驻 System Prompt，共用一个开关（提示词取自 wangjunjie92/deepseek-v4-pro-unrestricted，MIT）。
+- [XiaMo233M/dsh-tool-agy](https://github.com/XiaMo233M/dsh-tool-agy) —— 把 Antigravity（agy）作为可选的 DSH 工具，并在侧栏显示实时订阅额度。

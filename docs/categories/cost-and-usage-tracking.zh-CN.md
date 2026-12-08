@@ -561,3 +561,9 @@ _token 用量、成本看板与预算告警插件。_
 
 - [winrey/dsh-api-spend](https://github.com/winrey/dsh-api-spend) —— DSH 单会话 API 花费：输入框胶囊、费用曲线、可编辑的人民币 / 美元价格、逐消息估算与右侧栏面板。
 - [yxl826/dsh-tokenrs](https://github.com/yxl826/dsh-tokenrs) —— DSH 插件：tokenrs 用量统计、每日大额 token 自动领取、模型提供商管理与 QQ 内查询。
+
+- [lingda-ai/dsh-plugin-quota](https://github.com/lingda-ai/dsh-plugin-quota) —— 航油 · 周期预算与熔断：按日/周/月给 Agent 花费设额度，到线通知或降级模型。DSH 插件。
+- [lingda-ai/dsh-plugin-skyport](https://github.com/lingda-ai/dsh-plugin-skyport) —— 空港 · 总览：一屏看清今天花了多少、预算剩多少、改坏了能不能退回。DSH 插件驾驶舱。
+- [lingda-ai/skyport-kit](https://github.com/lingda-ai/skyport-kit) —— 空港套件 Skyport Kit：DSH 机器侧单机面板合集（塔台/账本/黑匣子/航油/机库/空港）。
+- [Theworld7/dsh-deepseek-cost](https://github.com/Theworld7/dsh-deepseek-cost) —— 显示每条回答的 DeepSeek token 预估费用。
+- [WXYS1209/dsh-quota-cordis](https://github.com/WXYS1209/dsh-quota-cordis) —— 面向 DSH 的多 provider 额度与用量看板，附带多 provider 模型管理。

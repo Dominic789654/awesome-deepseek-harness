@@ -2577,3 +2577,15 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [miorin-chan/dsh-atlas-visual](https://github.com/miorin-chan/dsh-atlas-visual) —— DSH 外观定制：类 Claude 皮肤、侧边栏品牌与账号卡片微调、更宽的右侧栏布局，以及 DeepSeek 价格时段显示。
 - [MuonStar/deepseek-harness-link](https://github.com/MuonStar/deepseek-harness-link) —— 自建中继加 Web 远控：外出时用手机连接自己电脑上的 DSH。
 - [SAIL-Fang/dsh-margin](https://github.com/SAIL-Fang/dsh-margin) —— 面向 DSH 的 Codex 风格侧栏分叉对话、划词行内批注、最新消息原位编辑，以及会话内 Cmd+F 搜索。
+
+- [AhaCrazy/dsh-nav-history](https://github.com/AhaCrazy/dsh-nav-history) —— 跨会话与整页面板的全局前进/后退导航历史，带可配置的底部条与浏览器式快捷键。
+- [awhg23/dsh-download-meter](https://github.com/awhg23/dsh-download-meter) —— Claude 风格的下载进度条，在思考行上方显示真实字节进度。
+- [Coldwings/dsh-quire](https://github.com/Coldwings/dsh-quire) —— 面向 DSH 会话的交互式结果页面。
+- [gatesenman/dsh-desktop](https://github.com/gatesenman/dsh-desktop) —— DSH 桌面应用，自动安装并内嵌 dsh Web UI。
+- [laraveladmin-cn/dsh-files-workbench](https://github.com/laraveladmin-cn/dsh-files-workbench) —— 右侧栏工作台：固定工作区文件树，在自己的标签页里预览并原位更新文件，一键拆分侧栏；支持 19 种界面语言。
+- [lcx19970714/dsh-git-panel](https://github.com/lcx19970714/dsh-git-panel) —— DSH 会话内 Git 变更面板：变更/文件双模式、可编辑保存、检测更新、打开仓库。
+- [naofu233/dsh-panel-nav-fold](https://github.com/naofu233/dsh-panel-nav-fold) —— 在 DSH 侧栏增加可折叠的 Panel 导航标题。
+- [Simon404Error/dsh-sidebar-pins](https://github.com/Simon404Error/dsh-sidebar-pins) —— 让侧栏固定项在刷新与重启后保持（DSH 0.2.2-rc.5 插件）。
+- [tayunchuan/dsh-session-delete](https://github.com/tayunchuan/dsh-session-delete) —— 在侧栏会话菜单里加入 DeepSeek 网页风格的红色删除行。
+- [YukimuraSol/dsh-cursor-modes](https://github.com/YukimuraSol/dsh-cursor-modes) —— 为 DSH 提供类似 Cursor 的模式切换器。
+- [ZERO4OREZ/dsh-CtrlF-CmdF](https://github.com/ZERO4OREZ/dsh-CtrlF-CmdF) —— 极简 ⌘F 会话内查找：全会话搜索、历史跳转、最近查询（MIT）。

@@ -505,3 +505,5 @@ _代码生成、重构、审查、仓库级工程插件。_
 
 - [JackWangSIA/dsh-ai-notepad](https://github.com/JackWangSIA/dsh-ai-notepad) —— DSH 的 AI 原生文本编辑器：YAML 高亮、选区与全文 AI 处理、Markdown/HTML 预览、F11 专注模式、崩溃安全自动保存与 Windows 文件关联。
 - [Kevoyuan/prism-latex](https://github.com/Kevoyuan/prism-latex) —— DSH 的 LaTeX 预览与编辑器：在源文件旁编译 .tex、在视图中编辑，并用 SyncTeX 从页面跳回源码。
+
+- [modouai/dsh-pr-review-plugin](https://github.com/modouai/dsh-pr-review-plugin) —— 在会话右侧栏里审查 Forgejo / GitHub 拉取请求。

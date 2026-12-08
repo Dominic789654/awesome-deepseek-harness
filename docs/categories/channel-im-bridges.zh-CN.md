@@ -343,3 +343,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [ugk-feishu-plugins/ds-feishu-plugin](https://github.com/ugk-feishu-plugins/ds-feishu-plugin) —— 把每个 DSH 会话绑定到独立飞书机器人，并在群聊中按话题回复 @ 提及。
 
 - [vdovets/Stratum](https://github.com/vdovets/Stratum) —— Stratum：带 Telegram 桥、门户与监控的 DSH Agent。
+
+- [GaoYangBenYang/dsh-plugin-link](https://github.com/GaoYangBenYang/dsh-plugin-link) —— 用微信或 QQ 与本地 DSH 对话：扫码即连，只出站、不需要公网。
