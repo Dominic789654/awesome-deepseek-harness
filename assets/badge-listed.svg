@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="40" viewBox="0 0 232 40" role="img" aria-label="Listed on Awesome DeepSeek Harness">
+  <title>Listed on Awesome DeepSeek Harness</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2432"/>
+      <stop offset="100%" stop-color="#111823"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4d6bfe"/>
+      <stop offset="100%" stop-color="#7c5cff"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="231" height="39" rx="9" fill="url(#bg)" stroke="#2a3547"/>
+  <path d="M1 9a8 8 0 0 1 8-8h62v38H9a8 8 0 0 1-8-8z" fill="url(#brand)" opacity="0.16"/>
+  <circle cx="20" cy="20" r="7" fill="url(#brand)"/>
+  <path d="M16.6 20.2l2.2 2.2 4.6-4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="25" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Awesome DSH</text>
+  <text x="126" y="25" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="12" font-weight="600" fill="#9fb2ff">LISTED</text>
+  <text x="174" y="25" font-family="ui-sans-serif,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="11" fill="#7d8b9c">community list</text>
+</svg>

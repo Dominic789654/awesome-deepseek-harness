@@ -1,0 +1,30 @@
+name: Label new issues
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    if: github.repository == 'Dominic789654/awesome-deepseek-harness'
+    steps:
+      - name: Apply type label from title
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = (context.payload.issue.title || '').trim();
+            const lower = title.toLowerCase();
+            let labels = [];
+            if (lower.startsWith('listing request')) labels.push('type/listing');
+            else if (lower.startsWith('[metadata]') || lower.startsWith('metadata')) labels.push('type/metadata');
+            if (labels.length === 0) return;
+            await github.rest.issues.addLabels({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.payload.issue.number,
+              labels,
+            });

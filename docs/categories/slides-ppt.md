@@ -1,0 +1,34 @@
+# Slides / PPT
+
+26 entries · [← Index](../README.md) · [简体中文](./slides-ppt.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/slides-ppt.html)
+
+_Generate presentations, decks, slide exports._
+
+- [SAXEM1997/dsh-ppt-master-wrapper](https://github.com/SAXEM1997/dsh-ppt-master-wrapper) — Wraps the upstream ppt-master skill set: byte-for-byte vendored skills, three lifecycle tools, optional venv interpreter isolation and a Plugins-page config card.
+- [OMSociety/dsh-ppt-maker](https://github.com/OMSociety/dsh-ppt-maker) — DSH plugin bundling the kimi-ppt skill: create / edit / recreate / export presentations, with purely local export inside DSH.
+
+- [OMSociety/kimi-ppt-skill](https://github.com/OMSociety/kimi-ppt-skill) — DSH (DeepSeek Harness) presentation skill: PPT/deck generation and export, with a pure-local export path (python-pptx) and local preview rendering (Pillow) inside DSH.
+- [Blaczz/dsh-deck-builder](https://github.com/Blaczz/dsh-deck-builder) — Convert Markdown into a self-contained HTML presentation (slides) with themes and keyboard navigation; a zero-dependency `deck_build` tool.
+- [THU-MAIC/dsh-openmaic](https://github.com/THU-MAIC/dsh-openmaic) — OpenMAIC for DeepSeek Harness: classrooms, slides, interactive widgets, and Socratic teaching.
+- [unStone/dsh-plugin-web-ppt](https://github.com/unStone/dsh-plugin-web-ppt) — DeepSeek Harness plugin: let your agent read and export .pptx / .ppt — pure JS, no PowerPoint, no conversion, no network.
+- [Bingtang1019/dsh-ppt-fusion](https://github.com/Bingtang1019/dsh-ppt-fusion) — dsh-ppt-fusion (FlashMade): fuses the pptwise DSH-native front end with the ppt-master native DrawingML engine.
+- [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design) — Editable design system for DeepSeek Harness: AI generation, visual editing, a template marketplace, and native PPT/design studio.
+- [liustack/pptwise](https://github.com/liustack/pptwise) — Stable, editable PPTX generation for AI agents — semantic IR in, native DrawingML out. DSH plugin + Claude Code plugin + CLI.
+
+- [zbc0315/dsh-synomega](https://github.com/zbc0315/dsh-synomega) — Organic reaction prediction for DeepSeek Harness: retrosynthesis, forward prediction, route planning, SynScore, and multi-component evolution — with in-chat molecule, reaction, and route-tree visualisation. Runs entirely locally.
+- [yejiming/dsh-ppt](https://github.com/yejiming/dsh-ppt) — PPT design preset and editable PPTX production tools for DeepSeek Harness.
+- [STARDUSTLC666/dsh-ppt](https://github.com/STARDUSTLC666/dsh-ppt) — DSH skill plugin: generate a full presentation from one prompt (HTML slideshow + PPTX export + manifest), 5 visual themes, bilingual (EN/CN), zero runtime dependencies.
+- [chiang21fcb/dsh-ppt-guider](https://github.com/chiang21fcb/dsh-ppt-guider) — A DSH preset that makes the AI a PPT co-pilot rather than an autopilot: a six-step expert workflow supporting dual-path triggers, an SVG intermediate state, and PPT-safe constraints.
+- [zbsph/dsh-ppt-studio](https://github.com/zbsph/dsh-ppt-studio) — PPT studio for DeepSeek Harness (no upstream description provided).
+- [kitterfast/dsh-ppt-maker](https://github.com/kitterfast/dsh-ppt-maker) — DSH (DeepSeek Harness) web plugin: adds a "PPT 制作" entry to the composer and menu that kicks off a bundled, self-contained PPT workflow prompt — one menu pick, one short message, no repeated approval prompts.
+- [dangxinxing090-svg/dsh-plugin-plain-slides](https://github.com/dangxinxing090-svg/dsh-plugin-plain-slides) — A DeepSeek Harness plugin that turns each agent reply into a short slide deck in plain language — for people who use the harness but do not read code.
+- [OMSociety/dsh-kimi-ppt](https://github.com/OMSociety/dsh-kimi-ppt) — DSH plugin bundling the kimi-ppt skill: create / edit / replicate / export PPT, with pure-local export inside DSH.
+- [Jannchie/dsh-artifact](https://github.com/Jannchie/dsh-artifact) — Full-featured HTML-based docs and slides, a Claude Code-style artifact implementation.
+- [hxql666/dsh-presentation](https://github.com/hxql666/dsh-presentation) — Presentation-document mode: structured page data rendered to PDF through Typst + Touying, with a visual self-review loop.
+- [wld12314/dsh-group-meeting-slides](https://github.com/wld12314/dsh-group-meeting-slides) — DSH skill: turn an English paper PDF into a Chinese group-meeting slide deck, with figures taken from the original pixels.
+- [ColaRem/ppt-course-notes](https://github.com/ColaRem/ppt-course-notes) — Portable agent skill: turn PPT/PDF courseware into a single-file HTML study guide.
+- [Anon1009/dsh-ppt-studio](https://github.com/Anon1009/dsh-ppt-studio) — One-stop PPT creation and beautification bundle for DeepSeek Harness: a built-in design-spec Skill, six theme palettes, 0–100 aesthetic scoring with one-click beautify, and 300 DPI chart / diagram generation.
+- [JasonYZzz/ppt-master-dsh](https://github.com/JasonYZzz/ppt-master-dsh) — Create, review and export editable PowerPoint decks inside DeepSeek Harness.
+- [OrderG-X/dsh-design-gallery](https://github.com/OrderG-X/dsh-design-gallery) — Public design library for the DSH design studio: templates, design systems and style cards.
+- [hyx114514/req2deck](https://github.com/hyx114514/req2deck) — Requirement to HTML preview to standards-compliant PPTX deck from one shared display list; ships as a DSH bundle, CLI and Python library.
+- [lxwang98/research-ppt-preset](https://github.com/lxwang98/research-ppt-preset) — Research presentation preset for DSH agents: layouts, visual style and copy tuned for professional research reporting.
