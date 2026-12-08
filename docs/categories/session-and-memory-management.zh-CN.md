@@ -1074,3 +1074,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 
 - [Alfcon/Clear-DshArchive](https://github.com/Alfcon/Clear-DshArchive) —— 清理 DSH 归档后残留在磁盘上的会话文件：PowerShell 实现，走 Windows 回收站，支持 -WhatIf 预览。
 - [tunaflsh/sim-harness](https://github.com/tunaflsh/sim-harness) —— 面向编码 Agent 的自我改进记忆，可独立使用，也可作为 Antigravity / DSH 插件。
+- [Morpho0610/dsh-session-clean](https://github.com/Morpho0610/dsh-session-clean) —— DSH 会话清理插件：在面板或工具中删除会话，清理存储、投影缓存与工作区索引，附残留巡检脚本。
+- [seventeen-su/oh-my-bigbluefish](https://github.com/seventeen-su/oh-my-bigbluefish) —— 基于 DSH 的记忆增强插件。

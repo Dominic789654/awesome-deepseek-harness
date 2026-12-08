@@ -1131,3 +1131,4 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [terry2010/dsh-rss-news-daily](https://github.com/terry2010/dsh-rss-news-daily) —— DSH 插件：RSS 订阅 + AI 每日精选与时段快报，侧栏新闻阅读器。
 - [YunAxis/dsh-desktop-notify](https://github.com/YunAxis/dsh-desktop-notify) —— 为 DSH 会话事件推送桌面通知。
 - [zhaohaix/DeepSeek-GitHub](https://github.com/zhaohaix/DeepSeek-GitHub) —— 面向 DSH 的 GitHub 连接插件：仓库管理、源码 AI 介绍、文案自动保存与 Release 发布。
+- [CJYLZS/dsh-remote-development](https://github.com/CJYLZS/dsh-remote-development) —— DSH 远程开发插件：通过 SSH 选择远程主机上的工作区，让 agent 用与本地相同的工具在其上工作，无需额外模型工具或第三方 UI 插件。
