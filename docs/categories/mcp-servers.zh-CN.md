@@ -320,3 +320,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 
 - [a1417091141/dsh-mcp-anywhere](https://github.com/a1417091141/dsh-mcp-anywhere) —— DSH 插件：把 Windows 电脑暴露为 MCP server，提供文件、shell、桌面控制与 DSH 任务委派。
 - [SwampMechanism/search-search-search-mcp](https://github.com/SwampMechanism/search-search-search-mcp) —— 面向 AI Agent 的开源 Google 搜索 MCP server：网页搜索、并行查询、网页正文抽取与相关来源发现。
+
+- [Morpho0610/dsh-siyuan-mcp](https://github.com/Morpho0610/dsh-siyuan-mcp) —— 连接思源笔记 MCP：可配服务器地址与 API Token、删除保护、内置使用指南。

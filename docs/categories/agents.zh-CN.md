@@ -509,3 +509,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [p-lp/dsh-work-tree](https://github.com/p-lp/dsh-work-tree) —— DSH 的工作树 / 任务树插件：记录想法与任务结构。
 - [Lencen/dsh-agent-lines](https://github.com/Lencen/dsh-agent-lines) —— DSH agent 的会话团队：super agent 的平替方案。
 - [omdsh-dev/dsh-supermesh](https://github.com/omdsh-dev/dsh-supermesh) —— DSH 的 Supermesh 插件：super agent 式的多 agent 组网。
+
+- [dawn-471/MMCAS](https://github.com/dawn-471/MMCAS) —— 数学建模竞赛三人协同系统：三角色 Agent × 任务卡 DAG × 向量记忆 × A2A 直连 × 专家双角色 × git 同步。

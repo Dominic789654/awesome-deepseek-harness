@@ -572,3 +572,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [yjnmedia/dsh-skill-order](https://github.com/yjnmedia/dsh-skill-order) —— DSH 技能控制（别名技能管家）：分组排序、行内改名、从本机目录或 zip 导入，改完斜杠菜单立刻生效。
 
 - [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) —— MIT 开源的规范驱动工作流，面向编程智能体：契约先行拆解任务、独立的只读对抗审查与机器校验的交付闸门，可在 DSH、Claude Code、Codex、OpenCode 之间共用。
+
+- [939733580/dsh-skill-library](https://github.com/939733580/dsh-skill-library) —— 技能库管理台：分组搜索、编辑内容、开关调用权限、文件/ZIP/Git 导入、删除进回收站可恢复，输入框 @ 直接唤起技能。

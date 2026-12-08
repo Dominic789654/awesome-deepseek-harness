@@ -508,3 +508,5 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 
 - [JackWangSIA/dsh-ai-notepad](https://github.com/JackWangSIA/dsh-ai-notepad) — AI-native text editor for DSH: YAML highlighting, selection and whole-document AI editing, Markdown/HTML preview, F11 focus mode, crash-safe autosave and Windows file association.
 - [Kevoyuan/prism-latex](https://github.com/Kevoyuan/prism-latex) — LaTeX preview and editor for DSH: compile .tex beside the source, edit it in a view, and jump from a page to its source with SyncTeX.
+
+- [modouai/dsh-pr-review-plugin](https://github.com/modouai/dsh-pr-review-plugin) — Reviews Forgejo or GitHub pull requests in the session right sidebar.

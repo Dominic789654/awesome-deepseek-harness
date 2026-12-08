@@ -2606,3 +2606,15 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [miorin-chan/dsh-atlas-visual](https://github.com/miorin-chan/dsh-atlas-visual) — Appearance customization for DSH: Claude-like skin, sidebar brand and account card tweaks, wider right sidebar layouts, and DeepSeek pricing hours.
 - [MuonStar/deepseek-harness-link](https://github.com/MuonStar/deepseek-harness-link) — Self-hosted relay plus web remote control: connect to your own desktop DSH from a phone while away.
 - [SAIL-Fang/dsh-margin](https://github.com/SAIL-Fang/dsh-margin) — Codex-style sidebar forked chat, inline text-selection annotations, latest-message in-place editing, and Cmd+F in-session search for DSH.
+
+- [AhaCrazy/dsh-nav-history](https://github.com/AhaCrazy/dsh-nav-history) — Global back/forward navigation history across sessions and whole-page panels, with a configurable bottom strip and browser-style shortcuts.
+- [awhg23/dsh-download-meter](https://github.com/awhg23/dsh-download-meter) — Claude-style download progress bar for the chat flow, with real byte progress above the thinking row.
+- [Coldwings/dsh-quire](https://github.com/Coldwings/dsh-quire) — Interactive result pages for DSH sessions.
+- [gatesenman/dsh-desktop](https://github.com/gatesenman/dsh-desktop) — Desktop app for DSH that auto-installs and embeds the dsh Web UI.
+- [laraveladmin-cn/dsh-files-workbench](https://github.com/laraveladmin-cn/dsh-files-workbench) — Right-sidebar workbench: pin a workspace file tree, preview files in their own tab with in-place updates, and split the sidebar with one click; 19 UI languages.
+- [lcx19970714/dsh-git-panel](https://github.com/lcx19970714/dsh-git-panel) — In-session Git changes panel with a changes/files dual mode, editable and savable views, update detection and open-repository.
+- [naofu233/dsh-panel-nav-fold](https://github.com/naofu233/dsh-panel-nav-fold) — Adds a collapsible Panel Navigation header to the DSH sidebar.
+- [Simon404Error/dsh-sidebar-pins](https://github.com/Simon404Error/dsh-sidebar-pins) — Persists sidebar pin choices across reloads and restarts (DSH 0.2.2-rc.5 plugin).
+- [tayunchuan/dsh-session-delete](https://github.com/tayunchuan/dsh-session-delete) — A DeepSeek-web-style red Delete row in the sidebar session menu.
+- [YukimuraSol/dsh-cursor-modes](https://github.com/YukimuraSol/dsh-cursor-modes) — Cursor-like mode switchers for DSH.
+- [ZERO4OREZ/dsh-CtrlF-CmdF](https://github.com/ZERO4OREZ/dsh-CtrlF-CmdF) — Minimal ⌘F find-in-conversation: whole-session search, history jump and recent queries (MIT).

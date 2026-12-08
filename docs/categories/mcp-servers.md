@@ -327,3 +327,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 
 - [a1417091141/dsh-mcp-anywhere](https://github.com/a1417091141/dsh-mcp-anywhere) — DSH plugin that exposes a Windows PC as an MCP server: files, shell, desktop control and DSH task delegation.
 - [SwampMechanism/search-search-search-mcp](https://github.com/SwampMechanism/search-search-search-mcp) — Google Search MCP server for AI agents: web search, parallel queries, page-content extraction and source discovery for research.
+
+- [Morpho0610/dsh-siyuan-mcp](https://github.com/Morpho0610/dsh-siyuan-mcp) — Connect to the SiYuan Note MCP server, with a configurable server address and API token, delete protection and a built-in usage guide.

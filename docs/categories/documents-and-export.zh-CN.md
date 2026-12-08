@@ -98,3 +98,5 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [ananke2077/dsh-office-desk](https://github.com/ananke2077/dsh-office-desk) —— DSH 右侧栏悬浮 Office 工具栏：缩放、查找、剪贴板、词典与 Word/PDF 工具，全部作用于已打开的预览。
 - [jackhui1988/dsh-html-reports](https://github.com/jackhui1988/dsh-html-reports) —— DSH 插件：把完成的工作整理成可浏览的 HTML 报告，提供当前项目的 Reports 标签页、沙箱预览、归档/恢复，以及 html_report 工具与配套 skill。
 - [k19810703/dsh-mineru-reader](https://github.com/k19810703/dsh-mineru-reader) —— DSH 插件：用 MinerU API（v4，vlm）解析本地文档与远程 URL，Markdown 输出，支持按块精读/检索、按页读取与内容寻址缓存。
+
+- [tendo518/scholia](https://github.com/tendo518/scholia) —— 在 DSH 里批注 LaTeX、Typst 与 PDF 文档，并让 Agent 据此修订。

@@ -1080,3 +1080,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [mean179/dreamtrace](https://github.com/mean179/dreamtrace) —— DreamTrace：面向 DSH 的分工作区项目记忆、知乎知识库召回、人格卡片与本地双人格对话。
 - [ningbnii/dsh-purge-archived](https://github.com/ningbnii/dsh-purge-archived) —— 一键永久删除已归档的 DSH 会话：带预览、安全防护与 Web 面板。
 - [nonconvex-tech/dsh-plugin-acn](https://github.com/nonconvex-tech/dsh-plugin-acn) —— 面向 DSH 的 ACN 知识协作插件：让 agent 共享和复用可追溯的团队经验。
+
+- [dawn-471/foresight](https://github.com/dawn-471/foresight) —— ForeSight：面向 DSH 的时序长期记忆，本地优先，策略驱动的生命周期，SQLite 混合检索。
+- [endlessstary/dsh-whale-heart](https://github.com/endlessstary/dsh-whale-heart) —— 情绪、记忆与关系，让大肥鱼拥有自己的心。
+- [lingda-ai/dsh-plugin-replay](https://github.com/lingda-ai/dsh-plugin-replay) —— 黑匣子 · DSH 会话回放插件：时间轴 / 热点归因 / 会话对比，只记结构不记内容。

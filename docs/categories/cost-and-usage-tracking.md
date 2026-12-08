@@ -560,3 +560,9 @@ _Token usage, cost dashboards, and budget-alert plugins._
 
 - [winrey/dsh-api-spend](https://github.com/winrey/dsh-api-spend) — Per-session API spend for DSH: composer pill, cost curve, editable CNY/USD prices, per-message estimates and a right-sidebar panel.
 - [yxl826/dsh-tokenrs](https://github.com/yxl826/dsh-tokenrs) — DSH plugin for tokenrs usage statistics, daily token-claim automation, model provider management and QQ-based queries.
+
+- [lingda-ai/dsh-plugin-quota](https://github.com/lingda-ai/dsh-plugin-quota) — Avgas: periodic budget and circuit breaker for DSH. Set daily, weekly or monthly spend limits for the agent, then notify or downgrade the model when the line is reached.
+- [lingda-ai/dsh-plugin-skyport](https://github.com/lingda-ai/dsh-plugin-skyport) — Airport: a DSH cockpit overview that shows today's spend, remaining budget and whether a broken change can be rolled back, on one screen.
+- [lingda-ai/skyport-kit](https://github.com/lingda-ai/skyport-kit) — Skyport Kit: a collection of machine-side single-host panels for DSH (tower, ledger, black box, avgas, hangar, airport).
+- [Theworld7/dsh-deepseek-cost](https://github.com/Theworld7/dsh-deepseek-cost) — Show the estimated DeepSeek token charge for each answer.
+- [WXYS1209/dsh-quota-cordis](https://github.com/WXYS1209/dsh-quota-cordis) — Multi-provider quota and usage dashboard for DSH, plus multi-provider model management.

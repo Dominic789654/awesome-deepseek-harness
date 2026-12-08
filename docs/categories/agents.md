@@ -508,3 +508,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [p-lp/dsh-work-tree](https://github.com/p-lp/dsh-work-tree) — Work-tree / task-tree plugin for DSH: idea capture and task structure.
 - [Lencen/dsh-agent-lines](https://github.com/Lencen/dsh-agent-lines) — Session team for DSH agents: a drop-in replacement for super-agent setups.
 - [omdsh-dev/dsh-supermesh](https://github.com/omdsh-dev/dsh-supermesh) — Supermesh plugin for DSH: a super-agent style agent mesh.
+
+- [dawn-471/MMCAS](https://github.com/dawn-471/MMCAS) — Math-modeling contest collaboration system for three-person teams: three-role agents, task-card DAG, vector memory, direct A2A links, dual-role experts and git sync.
