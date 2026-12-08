@@ -2572,3 +2572,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [connvit/dsh-client-android](https://github.com/connvit/dsh-client-android) —— DSH 的 Android 客户端：全屏 WebView、密码或令牌登录、PIN 与生物识别，无需 Gradle 构建。
 - [Kuinone/DSH-Remote-Wear](https://github.com/Kuinone/DSH-Remote-Wear) —— DSH 远程会话的 Wear OS 2 客户端。
 - [T-splines/dsh-lite](https://github.com/T-splines/dsh-lite) —— 极致精简、低流量的 DSH 移动端 Web/PWA：中英双语，问答卡与审批卡直达手机。
+- [DHX1123/dsh-knowledge-base](https://github.com/DHX1123/dsh-knowledge-base) —— DSH 侧边栏可拖动的知识库窗口：多级分类、中文友好的模糊搜索并定位命中、笔记关系图谱，以及 AI 辅助写入与问答。
+- [LStar404/dsh-restart](https://github.com/LStar404/dsh-restart) —— 一键重启 DSH 的插件：桌面版（Electron 壳 + host 子进程）没有重启入口，这个插件在对话框工具行加一个「重启」按钮。
+- [miorin-chan/dsh-atlas-visual](https://github.com/miorin-chan/dsh-atlas-visual) —— DSH 外观定制：类 Claude 皮肤、侧边栏品牌与账号卡片微调、更宽的右侧栏布局，以及 DeepSeek 价格时段显示。
+- [MuonStar/deepseek-harness-link](https://github.com/MuonStar/deepseek-harness-link) —— 自建中继加 Web 远控：外出时用手机连接自己电脑上的 DSH。
+- [SAIL-Fang/dsh-margin](https://github.com/SAIL-Fang/dsh-margin) —— 面向 DSH 的 Codex 风格侧栏分叉对话、划词行内批注、最新消息原位编辑，以及会话内 Cmd+F 搜索。

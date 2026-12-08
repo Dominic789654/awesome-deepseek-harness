@@ -435,3 +435,5 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [suncat54/dsh-purge-guard](https://github.com/suncat54/dsh-purge-guard) — Integrity guard and prompt-injection defence for DSH: detects, quarantines and reverses tampering by dsh-purge, fujiang, moyun and dsh-armor-gen5.
 
 - [XXX95-del/audit-dsh-1x](https://github.com/XXX95-del/audit-dsh-1x) — Closed-source code-audit plugin that registers an `audit_run` tool: deterministic signature scan and verification for Solidity and JavaScript/TypeScript, with replayable attestations (`attestId` + `payloadHash`); BYOK.
+- [DDL095/dsh-depth-tool-gate](https://github.com/DDL095/dsh-depth-tool-gate) — Deny-list tool-surface gating for DSH agents: scope subagent and main-session tool visibility, gate newly appearing tools, compose minimal tool surfaces on demand, and audit every decision.
+- [Fanqi89/dsh-safe-anything](https://github.com/Fanqi89/dsh-safe-anything) — safe-anything for DSH: scans code, secrets, mobile and cloud configuration, vulnerable dependencies and unsafe AI agent setups through MCP tools, with a bilingual panel, one-click install, tool switches and plugin self-update.

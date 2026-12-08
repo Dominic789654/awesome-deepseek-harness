@@ -1132,3 +1132,12 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [YunAxis/dsh-desktop-notify](https://github.com/YunAxis/dsh-desktop-notify) —— 为 DSH 会话事件推送桌面通知。
 - [zhaohaix/DeepSeek-GitHub](https://github.com/zhaohaix/DeepSeek-GitHub) —— 面向 DSH 的 GitHub 连接插件：仓库管理、源码 AI 介绍、文案自动保存与 Release 发布。
 - [CJYLZS/dsh-remote-development](https://github.com/CJYLZS/dsh-remote-development) —— DSH 远程开发插件：通过 SSH 选择远程主机上的工作区，让 agent 用与本地相同的工具在其上工作，无需额外模型工具或第三方 UI 插件。
+- [Darianliu23/dsh-stardew-blind-whale-farmer](https://github.com/Darianliu23/dsh-stardew-blind-whale-farmer) —— SMAPI 模组 + MCP + DSH 插件，让 DeepSeek 在没有视觉模型的情况下玩《星露谷物语》。
+- [Evanescia111/dsh-voicestudio-connect](https://github.com/Evanescia111/dsh-voicestudio-connect) —— 通过 MCP 把 VoiceStudio 桌面应用接到 DSH，让 agent 在本地合成语音、克隆音色与转写音频。
+- [mengxing123456789/dsh-plugin-mifit](https://github.com/mengxing123456789/dsh-plugin-mifit) —— 小米运动健康（Mi Fitness）连接器：在 DSH 对话界面查看运动记录、逐秒心率、睡眠分期、GPS 轨迹与海拔剖面，一键同步云端并免扫码续期登录态。
+- [moving-hawk/dsh-annotate](https://github.com/moving-hawk/dsh-annotate) —— 面向公式阅读与标注的 DSH 插件。
+- [qianlai-ai/dsh-qianlai](https://github.com/qianlai-ai/dsh-qianlai) —— 面向 DSH 的小微企业记账与财务插件：本地 SQLite 账套、发票与银行流水解析、对账与月结；从源码安装（暂无 npm 发布）。
+- [shuzitansuo/dsh-zentao-shuzitansuo](https://github.com/shuzitansuo/dsh-zentao-shuzitansuo) —— DSH 的禅道（ZenTao）集成插件。
+- [simons-jiang/dsh-data-window](https://github.com/simons-jiang/dsh-data-window) —— DSH 的数据库窗口：读取工作区自带的 Spring/Nacos 配置，浏览实例、库、表与字段，并为每个库提供只读 SQL 工作台。
+- [yl26114/dsh-gh-mirror](https://github.com/yl26114/dsh-gh-mirror) —— GitHub 国内加速镜像自动测速、按最快线路下载的 DSH 插件。
+- [zhaov2012/dsh-minimax-connect](https://github.com/zhaov2012/dsh-minimax-connect) —— DSH 插件：接入 MiniMax Code 模型并支持无人值守每日签到（dsh-connect-minimaxcode 的 fork）。

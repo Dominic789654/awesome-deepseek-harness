@@ -507,3 +507,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 
 - [MonSp/dsh-onto](https://github.com/MonSp/dsh-onto) —— 面向 DSH 的业务本体建模与 AI 辅助决策平台：判断在规则引擎，拍板由人。
 - [p-lp/dsh-work-tree](https://github.com/p-lp/dsh-work-tree) —— DSH 的工作树 / 任务树插件：记录想法与任务结构。
+- [Lencen/dsh-agent-lines](https://github.com/Lencen/dsh-agent-lines) —— DSH agent 的会话团队：super agent 的平替方案。
+- [omdsh-dev/dsh-supermesh](https://github.com/omdsh-dev/dsh-supermesh) —— DSH 的 Supermesh 插件：super agent 式的多 agent 组网。
