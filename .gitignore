@@ -1,2 +1,2 @@
-.notified-authors.txt
-.stars-snapshot.tsv
+site/dist/
+data/digest.json

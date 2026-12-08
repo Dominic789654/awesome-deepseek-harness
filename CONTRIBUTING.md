@@ -17,7 +17,7 @@ Anything that extends or works with **DeepSeek Harness**:
 ## How to add an entry
 
 1. **Tag your repo** with the **`#dsh`** GitHub topic (DeepSeek's discovery convention).
-2. Fork this repo and edit **both** `README.md` and `README.zh-CN.md` (keep the two in sync).
+2. Fork this repo and edit the category file under **`docs/categories/`** — both `<category>.md` and `<category>.zh-CN.md` (keep the two in sync).
 3. Add your entry under the most fitting category, using this exact format:
 
    ```
@@ -63,9 +63,32 @@ Anything that extends or works with **DeepSeek Harness**:
 - Prefer the canonical source repo over mirrors or blog posts.
 - Dead links / abandoned projects may be removed.
 
+## If your project is listed
+
+You can add the “Listed on Awesome DSH” badge — it means “in the list”, not an
+endorsement or a security review:
+
+```markdown
+[![Listed on Awesome DeepSeek Harness](https://raw.githubusercontent.com/Dominic789654/awesome-deepseek-harness/main/assets/badge-listed.svg)](https://github.com/Dominic789654/awesome-deepseek-harness)
+```
+
+See [docs/badge.md](./docs/badge.md) for the HTML version and the rules.
+
 ## Not sure which category?
 
-Open an issue and ask, or pick the closest fit — a maintainer can recategorize during review.
+Open a [listing request](https://github.com/Dominic789654/awesome-deepseek-harness/issues/new?template=listing-request.yml) and ask, or pick the closest fit — a maintainer can recategorize during review.
+
+## Issues vs pull requests
+
+- **Pull request** — fastest path. CI checks the format, the link and the `dsh` topic in minutes.
+- **Listing request issue** — use the issue form only if you cannot edit the files. These are triaged in batches, usually within 7 days; if one is still open after that, a ping is welcome.
+- **Metadata correction** — use the correction form for an entry that is already listed. Do not open a second listing request for the same project.
+
+Anything that falls outside the scope below is closed with a reason, not ignored.
+
+## Licenses
+
+Listed projects do not have to be OSI open source, but the license must be stated in the entry — `MIT`, `Apache-2.0`, `source-available`, `non-commercial`, `proprietary`, and so on. Closed-source or source-available plugins are accepted **with an explicit label**, because installing a plugin runs third-party code with agent privileges; readers should see that before they install.
 
 ## Automated checks
 
@@ -78,7 +101,7 @@ It only inspects the lines **you added** (existing rows are grandfathered in), a
 | Description | Non-empty (a trailing `` `⭐N` `` badge alone doesn't count) |
 | Link | Resolves — a `404` / `410` / unreachable URL fails the check |
 | Topic | GitHub repos must carry a `dsh` / `dsh-plugin` / `dsh-skill` / `deepseek-harness` topic |
-| Scope | The PR touches only the two README files |
+| Scope | The PR touches only `README.md`, `README.zh-CN.md` or `docs/categories/*.md` |
 | Insert-only | Your diff adds lines without modifying or deleting existing entries |
 
 If something fails, the bot posts a comment listing exactly what to fix.

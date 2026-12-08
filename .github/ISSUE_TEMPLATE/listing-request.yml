@@ -1,0 +1,102 @@
+name: Listing request
+description: Ask for a project to be added to the list (a PR is faster — see CONTRIBUTING)
+title: "Listing request: <project name>"
+labels: ["type/listing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for submitting! **A pull request is reviewed faster than an issue.**
+        If you can edit `README.md` and `README.zh-CN.md`, please open a PR instead
+        (see [How to add an entry](https://github.com/Dominic789654/awesome-deepseek-harness/blob/main/CONTRIBUTING.md#how-to-add-an-entry)).
+
+        Use this form only if you cannot open a PR. We review listing issues in
+        batches, usually within 7 days.
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+      description: Canonical source repo, not a mirror or blog post.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+      placeholder: dsh-example
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Best-fit category
+      description: Pick the closest one; a maintainer can re-categorize during review.
+      options:
+        - Profiles & Patch Layers
+        - Harnesses & Runtimes
+        - Security & Permissions
+        - Session & Memory Management
+        - Cost & Usage Tracking
+        - Channel / IM Bridges
+        - Plugin Marketplaces & Ecosystem
+        - Visualization
+        - Slides / PPT
+        - Documents & Export
+        - Coding
+        - Agents
+        - Loops (Auto-Research, Self-Improve, etc.)
+        - MCP Servers
+        - Tools & Integrations
+        - Orchestrators & Aggregators
+        - UI / Clients
+        - Skills
+        - Resources
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: description_en
+    attributes:
+      label: One-line description (English)
+      description: Factual, hype-free, one sentence. This text is used verbatim.
+      placeholder: SSH remote workspaces for DSH with parallel projects and remote agent tools.
+    validations:
+      required: true
+  - type: textarea
+    id: description_zh
+    attributes:
+      label: One-line description (简体中文)
+      description: Used verbatim in README.zh-CN.md. Machine translation is fine but say so.
+      placeholder: DSH 的 SSH 远程工作区：多主机项目并行、远程 Agent 工具。
+  - type: input
+    id: install
+    attributes:
+      label: Install command
+      description: How a user installs it, e.g. `dsh plugin add owner/repo` or the npm package name.
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: SPDX id if possible. Non-OSI / source-available / closed-source projects must say so here.
+      placeholder: MIT
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: The repository carries a `dsh` / `dsh-plugin` / `dsh-skill` / `deepseek-harness` GitHub topic.
+          required: true
+        - label: The project is real, working, publicly accessible, and not archived.
+          required: true
+        - label: I am the maintainer, or I have checked that the maintainer is fine with being listed.
+          required: true
+        - label: I understand that listing is not a security audit or an endorsement.
+          required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Related PR, screenshots, compatibility notes, or why this belongs in a specific section.
