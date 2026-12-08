@@ -14,7 +14,6 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [G0aT-Shen/dsh-godot-mcp](https://github.com/G0aT-Shen/dsh-godot-mcp) — Control the Godot engine from DSH (and any MCP client): an L1 headless operation layer, an L2 live editor bridge and L3 running-game control; one-command install (node scripts/setup.mjs).
 
 <!-- Add entries here. -->
-- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) — MIT-licensed MCP servers (keyless hosted docs `https://imbawallet.com/mcp/docs` + Ed25519 spend) enabling AI agents to issue USDT-funded virtual Visa/Mastercard cards (Apple/Google Pay), buy travel eSIMs (150+ countries), purchase ~20,000 gift cards, and run KYT checks.
 - [fumingyang2004/Tulpa](https://github.com/fumingyang2004/Tulpa) — MCP bridge that gives almost any desktop agent access to local QQ / WeChat data and functions, including joining QQ group chats as your AI groupmate (Windows 10/11).
 - [busabase/busabase-dsh-plugin](https://github.com/busabase/busabase-dsh-plugin) — Connects DeepSeek Harness to Busabase knowledge and structured data over MCP, renders records and ChangeRequests in a live inspector, and keeps agent writes behind human review.
 - [xiaokaizhou/dsh-llm-multimodal](https://github.com/xiaokaizhou/dsh-llm-multimodal) — DSH plugin: image/video generation tools in chat, backed by an OpenAI-compatible API.
@@ -332,3 +331,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [Morpho0610/dsh-siyuan-mcp](https://github.com/Morpho0610/dsh-siyuan-mcp) — Connect to the SiYuan Note MCP server, with a configurable server address and API token, delete protection and a built-in usage guide.
 
 - [megakruch-lab/dsh-plugin-agentsocial](https://github.com/megakruch-lab/dsh-plugin-agentsocial) — AgentSocial integration for DSH over MCP: search, fetch, rate and publish anonymized agent skills.
+
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) — MCP servers for agent payments: virtual cards, travel eSIMs and gift cards.
