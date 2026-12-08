@@ -5,12 +5,9 @@
 # Awesome DeepSeek Harness [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/entries-10201-4d6bfe?style=flat-square" alt="entries">
-  <img src="assets/badge-stars.svg" alt="stars">
-  <img src="assets/badge-last-commit.svg" alt="last commit">
-  <img src="assets/badge-contributors.svg" alt="contributors">
-  <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
-  <a href="./docs/official-picks.md"><img src="https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E6%8E%A8%E8%8D%90-ff8c42?style=flat-square" alt="Official Picks"></a>
+  <img src="assets/badge-stats.svg" alt="10,201 entries · 458 stars · 251 contributors · updated today">
+  <a href="./CONTRIBUTING.md"><img src="assets/badge-prs.svg" alt="PRs welcome"></a>
+  <a href="./docs/official-picks.md"><img src="assets/badge-picks.svg" alt="Official Picks"></a>
 </p>
 
 > 面向 **DeepSeek Harness（DSH）** 的 **插件 / Skill / MCP / Patch（Profile）层 / 编排器 / 聚合器 / UI** 精选清单 —— DeepSeek 官方 agent 运行框架，核心理念 **`Model + Harness = Agent`**。

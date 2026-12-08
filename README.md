@@ -5,12 +5,9 @@
 # Awesome DeepSeek Harness [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/entries-10201-4d6bfe?style=flat-square" alt="entries">
-  <img src="assets/badge-stars.svg" alt="stars">
-  <img src="assets/badge-last-commit.svg" alt="last commit">
-  <img src="assets/badge-contributors.svg" alt="contributors">
-  <a href="./CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
-  <a href="./docs/official-picks.md"><img src="https://img.shields.io/badge/Official%20Picks-ff8c42?style=flat-square" alt="Official Picks"></a>
+  <img src="assets/badge-stats.svg" alt="10,201 entries · 458 stars · 251 contributors · updated today">
+  <a href="./CONTRIBUTING.md"><img src="assets/badge-prs.svg" alt="PRs welcome"></a>
+  <a href="./docs/official-picks.md"><img src="assets/badge-picks.svg" alt="Official Picks"></a>
 </p>
 
 > A curated list of **plugins, skills, MCP servers, patch/profile layers, orchestrators, aggregators & UIs** for **DeepSeek Harness (DSH)** — DeepSeek's official agent runtime built around the idea **`Model + Harness = Agent`**.
