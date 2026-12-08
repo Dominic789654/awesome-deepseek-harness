@@ -1143,7 +1143,6 @@ _Plugins that give the agent tools for external services (container registries, 
 - [zhaov2012/dsh-minimax-connect](https://github.com/zhaov2012/dsh-minimax-connect) — DSH plugin for MiniMax Code models with unattended daily check-in (fork of dsh-connect-minimaxcode).
 
 - [Arata08/dsh-vibe-study](https://github.com/Arata08/dsh-vibe-study) — Learning and spaced-repetition plugin for DSH.
-- [FtShare-Lab/dsh_kline](https://github.com/FtShare-Lab/dsh_kline) — Interactive K-line (candlestick) analysis plugin for DSH: multi-market quotes, technical indicators, support and resistance, news and fundamentals, shown in the native sidebar.
 - [Jellydidy/dsh-task-board](https://github.com/Jellydidy/dsh-task-board) — Local-first visual Kanban task board with weekly completion stats, weather and daily quotes.
 - [KarIMarx/dsh_injector](https://github.com/KarIMarx/dsh_injector) — Prompt injection plugin that inserts your own text into the system prompt before each request; saved changes take effect on the next turn.
 - [laoyingfuhuole/dsh-browser-use-automation](https://github.com/laoyingfuhuole/dsh-browser-use-automation) — Fully background browser automation: one offscreen browser window per conversation, real CDP input and screenshots, no focus stealing and no pop-ups.

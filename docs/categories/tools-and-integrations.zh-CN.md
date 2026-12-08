@@ -1143,7 +1143,6 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [zhaov2012/dsh-minimax-connect](https://github.com/zhaov2012/dsh-minimax-connect) —— DSH 插件：接入 MiniMax Code 模型并支持无人值守每日签到（dsh-connect-minimaxcode 的 fork）。
 
 - [Arata08/dsh-vibe-study](https://github.com/Arata08/dsh-vibe-study) —— 面向 DSH 的学习与间隔重复插件。
-- [FtShare-Lab/dsh_kline](https://github.com/FtShare-Lab/dsh_kline) —— 面向 DSH 的交互式 K 线分析插件，支持多市场行情、技术指标、支撑压力位、新闻与基本面分析，并在原生侧栏中直接展示。
 - [Jellydidy/dsh-task-board](https://github.com/Jellydidy/dsh-task-board) —— 本地优先的可视化看板任务板，带每周完成统计、天气与每日一言。
 - [KarIMarx/dsh_injector](https://github.com/KarIMarx/dsh_injector) —— 提示词注入插件，在每次对话发给模型之前，往 System Prompt 里插入你自己的文本，保存后下一轮立即生效。
 - [laoyingfuhuole/dsh-browser-use-automation](https://github.com/laoyingfuhuole/dsh-browser-use-automation) —— 完全后台静默运行的浏览器自动化插件：每个对话一个离屏浏览器窗口，真实 CDP 输入与截图，不抢焦点、不弹窗。
