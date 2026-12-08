@@ -1127,3 +1127,5 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [yangdw2024/dsh-net-hub](https://github.com/yangdw2024/dsh-net-hub) —— DSH 跨平台网络透视：实时端口雷达、多线路本地端口分享、AI TTFT 实验室、开发工具代理同步与 Mihomo/Clash 实时驾驶舱。
 - [yangdw2024/wbot-lab](https://github.com/yangdw2024/wbot-lab) —— 本地优先的 Windows 微信群分析、日历报告与 MCP。
 - [yangpeng366/dsh-patrol](https://github.com/yangpeng366/dsh-patrol) —— DSH Source 插件：把飞书多维表格方向表变成 Agent 任务源，具备封闭动作词表、失败关闭写入、四态单元格统计与本地 JSON 支持。
+
+- [CJYLZS/dsh-remote-development](https://github.com/CJYLZS/dsh-remote-development) —— DSH 远程开发插件：通过 SSH 选择远程主机上的工作区，让 agent 用与本地相同的工具在其上工作，无需额外模型工具或第三方 UI 插件。
