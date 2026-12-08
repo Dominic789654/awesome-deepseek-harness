@@ -1064,6 +1064,7 @@ _Plugins that give the agent tools for external services (container registries, 
 - [KunKun24/dsh-global-prompt](https://github.com/KunKun24/dsh-global-prompt) — Injects a global prompt or persona into every new conversation.
 - [natgurlain/dsh-free-web-search](https://github.com/natgurlain/dsh-free-web-search) — Web-search provider for `ctx.web`: Tavily, Brave Search, SearXNG and keyless Wikipedia/Hacker News fallbacks.
 - [natgurlain/dsh-remote](https://github.com/natgurlain/dsh-remote) — SSH remote work for DSH: UI, models and keys stay local while files, shell, search and sandbox run on a remote host.
+- [natgurlain/dsh-prompt-improver](https://github.com/natgurlain/dsh-prompt-improver) — Improve button for the composer: rewrites a typed or dictated draft in place using matching project files and the conversation, checks that links, numbers and code survived and that named files exist, and can be undone. Optional Auto-improve on send skips short replies. MIT.
 - [uumit-ai/dsh-uumit-remote](https://github.com/uumit-ai/dsh-uumit-remote) — Remote-access plugin for DSH.
 - [Xujiayao/dsh-openai-responses-search](https://github.com/Xujiayao/dsh-openai-responses-search) — Adds native OpenAI Responses web search to DSH.
 - [fanyingnie2163663/dsh-whale-care](https://github.com/fanyingnie2163663/dsh-whale-care) — Care engine for DeepSeek Harness whose first source is weather: feels-like temperature and humidity, clothing and umbrella advice, daily care messages that follow your schedule, and extreme-weather alerts; preferences stay local.
