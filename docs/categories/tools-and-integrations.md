@@ -1136,7 +1136,7 @@ _Plugins that give the agent tools for external services (container registries, 
 - [Evanescia111/dsh-voicestudio-connect](https://github.com/Evanescia111/dsh-voicestudio-connect) — Connects the VoiceStudio desktop app to DSH over MCP so the agent can synthesize speech, clone voices and transcribe audio locally.
 - [mengxing123456789/dsh-plugin-mifit](https://github.com/mengxing123456789/dsh-plugin-mifit) — Mi Fitness connector for DSH: view workout records, per-second heart rate, sleep stages, GPS tracks and elevation profiles in chat, sync to the cloud in one click and renew the login session without rescanning a QR code.
 - [moving-hawk/dsh-annotate](https://github.com/moving-hawk/dsh-annotate) — DSH plugin for reading and annotating formulas.
-- [qianlai-ai/dsh-qianlai](https://github.com/qianlai-ai/dsh-qianlai) — Qianlai Zhangjie finance assistant plugin repository for DSH (early stage, source not yet published).
+- [qianlai-ai/dsh-qianlai](https://github.com/qianlai-ai/dsh-qianlai) — Small-business bookkeeping and finance plugin for DSH: local SQLite ledgers, invoice and bank-statement parsing, reconciliation and month-end closing; install from source (no npm release yet).
 - [shuzitansuo/dsh-zentao-shuzitansuo](https://github.com/shuzitansuo/dsh-zentao-shuzitansuo) — ZenTao integration plugin for DSH.
 - [simons-jiang/dsh-data-window](https://github.com/simons-jiang/dsh-data-window) — Database window for DSH: reads the workspace's own Spring/Nacos config, browses instances, databases, tables and columns, and runs read-only SQL in one workbench per database.
 - [yl26114/dsh-gh-mirror](https://github.com/yl26114/dsh-gh-mirror) — DSH plugin that speed-tests GitHub mirrors in China and downloads through the fastest route.
