@@ -2595,3 +2595,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [xiaochouxia11/dsh-input-assistant](https://github.com/xiaochouxia11/dsh-input-assistant) — Input Assistant for DSH: native references, input history and local completion.
 - [yangdw2024/dsh-omni-find](https://github.com/yangdw2024/dsh-omni-find) — Non-destructive Ctrl+F Spotlight search plugin for DSH, with a userscript and a Chrome/Edge MV3 extension.
 - [yangdw2024/dsh-plugin-marginalia](https://github.com/yangdw2024/dsh-plugin-marginalia) — Marginalia: a right-sidebar side-channel Q&A plugin for DSH.
+
+- [bdrwss/chat-toolbox](https://github.com/bdrwss/chat-toolbox) — DSH chat toolbox: message recall with file restore and undo, the PromptCraft prompt-enhancement button, a VS Code-style activity bar, and slash-menu and conversation Chinese layers.
+- [BlagonravovSL/dsh-plugin-quick-launch](https://github.com/BlagonravovSL/dsh-plugin-quick-launch) — Quick-launch buttons for the DSH sidebar, with an in-page editor, platform presets and a Russian/English/Chinese UI.
+- [connvit/dsh-client-android](https://github.com/connvit/dsh-client-android) — Android client for DSH: full-screen WebView, password or token login, PIN and biometrics, no Gradle build.
+- [Kuinone/DSH-Remote-Wear](https://github.com/Kuinone/DSH-Remote-Wear) — Wear OS 2 client for DSH remote sessions.
+- [T-splines/dsh-lite](https://github.com/T-splines/dsh-lite) — Minimal low-traffic mobile Web/PWA for DSH: bilingual UI with questions and approvals delivered to the phone.

@@ -566,3 +566,6 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [neurotracee/ecommerce-price-hunt](https://github.com/neurotracee/ecommerce-price-hunt) — AI agent e-commerce price-comparison skill for DSH go, including a dedicated mode for Chinese medicine approval numbers so products are not mistaken for food, cosmetic, disinfectant, health or medical-device registrations.
 - [yangdw2024/hpc-quantchem-workflow](https://github.com/yangdw2024/hpc-quantchem-workflow) — Zero-hardcoding AI agent skill and CLI toolkit for SSH HPC clusters (SGE/Slurm/PBS), Gaussian 16, Multiwfn and Marcus charge-transfer kinetics.
 - [yangdw2024/hpc-web-copilot](https://github.com/yangdw2024/hpc-web-copilot) — Zero-hardcoding AI agent copilot for university web HPC portals (KKVIEW / AC Console / Open OnDemand / Slurm) via CDP and xterm.js kernel bridging.
+
+- [tzzs/dsh-skill-dashboard](https://github.com/tzzs/dsh-skill-dashboard) — Skills manager plugin for DSH: local skills, invocation permissions, usage trends and diagnostics.
+- [yjnmedia/dsh-skill-order](https://github.com/yjnmedia/dsh-skill-order) — DSH skill control (alias skill steward): group ordering, inline renaming, import from a local directory or zip, with slash-menu changes taking effect immediately.

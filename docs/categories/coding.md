@@ -505,3 +505,6 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 
 - [cherish-ltt/dsh-dev-workflow](https://github.com/cherish-ltt/dsh-dev-workflow) — Slash-command dev workflow for DSH (/dev-pre-check, /dev-feat, /dev-fix, /dev-refactor, /dev-test) plus the dev_ask structured-question tool.
 - [mayufeng2595/dsh-commit-plugin](https://github.com/mayufeng2595/dsh-commit-plugin) — IDEA-style Git commit panel for DSH: per-file diffs, selective commits, pull/push/fetch/merge/rebase, branch switching and credential-checked remote management.
+
+- [JackWangSIA/dsh-ai-notepad](https://github.com/JackWangSIA/dsh-ai-notepad) — AI-native text editor for DSH: YAML highlighting, selection and whole-document AI editing, Markdown/HTML preview, F11 focus mode, crash-safe autosave and Windows file association.
+- [Kevoyuan/prism-latex](https://github.com/Kevoyuan/prism-latex) — LaTeX preview and editor for DSH: compile .tex beside the source, edit it in a view, and jump from a page to its source with SyncTeX.

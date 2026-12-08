@@ -567,3 +567,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [neurotracee/ecommerce-price-hunt](https://github.com/neurotracee/ecommerce-price-hunt) —— 面向 DSH go 的 AI Agent 电商比价 skill，含国药准字药品专项，避免把药品误当成食 / 妆 / 消 / 健 / 械字号商品。
 - [yangdw2024/hpc-quantchem-workflow](https://github.com/yangdw2024/hpc-quantchem-workflow) —— 面向 SSH HPC 集群（SGE/Slurm/PBS）、Gaussian 16、Multiwfn 与 Marcus 电荷转移动力学的零硬编码 AI Agent skill 与 CLI 工具包。
 - [yangdw2024/hpc-web-copilot](https://github.com/yangdw2024/hpc-web-copilot) —— 面向高校 Web HPC 门户（KKVIEW / AC Console / Open OnDemand / Slurm）的零硬编码 AI Agent copilot，通过 CDP 与 xterm.js 内核桥接。
+
+- [tzzs/dsh-skill-dashboard](https://github.com/tzzs/dsh-skill-dashboard) —— DSH 的 Skill 管理插件：本地技能、调用权限、使用趋势与诊断。
+- [yjnmedia/dsh-skill-order](https://github.com/yjnmedia/dsh-skill-order) —— DSH 技能控制（别名技能管家）：分组排序、行内改名、从本机目录或 zip 导入，改完斜杠菜单立刻生效。

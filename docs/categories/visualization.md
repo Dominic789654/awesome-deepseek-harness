@@ -356,3 +356,6 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) — Intent and compaction audit workflow tree for DSH: a screen-wide floating pop-out window with one-click fullscreen, automatic mainline/side-branch tree, compaction fidelity audit and quote recall.
 - [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) — Output gallery for DSH: images, files and audio/video are visible in real time and verified on the spot; output tags can be edited manually and persist; annotation selections collect into a review basket and are sent only after human approval; supports capturing the current video frame and exporting a ComfyUI-compatible RGBA mask.
 - [huasheng-labs/dsh-huasheng](https://github.com/huasheng-labs/dsh-huasheng) — DSH plugin for making videos with Huasheng.
+
+- [osman3n/dsh-plan-graph](https://github.com/osman3n/dsh-plan-graph) — Editable plan graph for DSH: the agent plans as a flowchart, the host rejects transitions the graph does not allow, and the plan can be rewired while work is running.
+- [Xingcheng-wang/dsh-workflow](https://github.com/Xingcheng-wang/dsh-workflow) — Visual source/control/action workflow studio for DSH: data, approvals, custom tools and logistics review.

@@ -1071,3 +1071,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [tao1020/dsh-global-pins](https://github.com/tao1020/dsh-global-pins) —— 跨 DSH 工作区的全局置顶会话，支持拖拽排序与最近优先排序。
 - [Ultroncn/dsh-archived-chats](https://github.com/Ultroncn/dsh-archived-chats) —— 在归档与未归档范围分别搜索会话、预览对话、管理标签与笔记，按工作区归档，导入导出 ZIP 备份，查看会话谱系，带重试的永久删除确认，以及更新检查。
 - [xin505/dsh-task-shelf](https://github.com/xin505/dsh-task-shelf) —— DSH Task Shelf：跨工作区、跨会话整理任务，并压缩为交接材料。
+
+- [Alfcon/Clear-DshArchive](https://github.com/Alfcon/Clear-DshArchive) —— 清理 DSH 归档后残留在磁盘上的会话文件：PowerShell 实现，走 Windows 回收站，支持 -WhatIf 预览。
+- [tunaflsh/sim-harness](https://github.com/tunaflsh/sim-harness) —— 面向编码 Agent 的自我改进记忆，可独立使用，也可作为 Antigravity / DSH 插件。

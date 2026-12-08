@@ -502,3 +502,6 @@ _代码生成、重构、审查、仓库级工程插件。_
 
 - [cherish-ltt/dsh-dev-workflow](https://github.com/cherish-ltt/dsh-dev-workflow) —— DSH 开发工作流斜杠命令（/dev-pre-check、/dev-feat、/dev-fix、/dev-refactor、/dev-test）以及 dev_ask 结构化提问工具。
 - [mayufeng2595/dsh-commit-plugin](https://github.com/mayufeng2595/dsh-commit-plugin) —— DSH 的 IDEA 风格 Git 提交面板：逐文件 diff、勾选提交、pull / push / fetch / merge / rebase、分支切换，以及带凭据校验的远程管理。
+
+- [JackWangSIA/dsh-ai-notepad](https://github.com/JackWangSIA/dsh-ai-notepad) —— DSH 的 AI 原生文本编辑器：YAML 高亮、选区与全文 AI 处理、Markdown/HTML 预览、F11 专注模式、崩溃安全自动保存与 Windows 文件关联。
+- [Kevoyuan/prism-latex](https://github.com/Kevoyuan/prism-latex) —— DSH 的 LaTeX 预览与编辑器：在源文件旁编译 .tex、在视图中编辑，并用 SyncTeX 从页面跳回源码。

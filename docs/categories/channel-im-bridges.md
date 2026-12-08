@@ -337,3 +337,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [GnaneshKunal/dsh-duet](https://github.com/GnaneshKunal/dsh-duet) — Messaging-style app served by the dsh web host at `/duet`: channels, tasks, routines, dictation and voice.
 
 - [ugk-feishu-plugins/ds-feishu-plugin](https://github.com/ugk-feishu-plugins/ds-feishu-plugin) — Binds each DSH session to its own Feishu bot and answers group @ mentions in threads.
+
+- [vdovets/Stratum](https://github.com/vdovets/Stratum) — Stratum: a DSH agent with a Telegram bridge, a portal and monitoring.

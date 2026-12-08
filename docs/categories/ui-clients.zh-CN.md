@@ -2566,3 +2566,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [xiaochouxia11/dsh-input-assistant](https://github.com/xiaochouxia11/dsh-input-assistant) —— DSH 输入助手：原生引用、输入历史与本地补全。
 - [yangdw2024/dsh-omni-find](https://github.com/yangdw2024/dsh-omni-find) —— DSH 的非破坏性 Ctrl+F 聚焦搜索插件，另附 userscript 与 Chrome/Edge MV3 扩展。
 - [yangdw2024/dsh-plugin-marginalia](https://github.com/yangdw2024/dsh-plugin-marginalia) —— Marginalia：DSH 右侧栏侧信道问答插件。
+
+- [bdrwss/chat-toolbox](https://github.com/bdrwss/chat-toolbox) —— DSH 聊天工具箱：消息撤回（含文件恢复与撤销）、PromptCraft 提示词增强按钮、VS Code 风格活动栏，以及斜杠菜单与会话中文层。
+- [BlagonravovSL/dsh-plugin-quick-launch](https://github.com/BlagonravovSL/dsh-plugin-quick-launch) —— DSH 侧栏快捷启动按钮，带页内编辑器、平台预设与俄/英/中界面。
+- [connvit/dsh-client-android](https://github.com/connvit/dsh-client-android) —— DSH 的 Android 客户端：全屏 WebView、密码或令牌登录、PIN 与生物识别，无需 Gradle 构建。
+- [Kuinone/DSH-Remote-Wear](https://github.com/Kuinone/DSH-Remote-Wear) —— DSH 远程会话的 Wear OS 2 客户端。
+- [T-splines/dsh-lite](https://github.com/T-splines/dsh-lite) —— 极致精简、低流量的 DSH 移动端 Web/PWA：中英双语，问答卡与审批卡直达手机。

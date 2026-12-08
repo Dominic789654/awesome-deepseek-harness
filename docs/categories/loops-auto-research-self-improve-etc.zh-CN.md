@@ -98,3 +98,5 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [KunKun24/dsh-until-done](https://github.com/KunKun24/dsh-until-done) —— 回合结束但任务未完成时自动续跑，直到回复以完成关键词收尾。
 - [kara-aiassistant-aquelegabes/dsh-self-improvement](https://github.com/kara-aiassistant-aquelegabes/dsh-self-improvement) —— DSH agent 的自我改进回路：Markdown 学习库、可被模型调用的工具、本地信号检测、需人工批准的晋升账本，以及可查看与编辑的面板。
 - [DarknessLED/dsh-loom](https://github.com/DarknessLED/dsh-loom) —— 人在环的递归自我改进：把单个目标变成可审计、自优化的任务链，在子会话中运行，主智能体保持空闲。
+
+- [Qingzhu093/greatwall-agent](https://github.com/Qingzhu093/greatwall-agent) —— 面向长周期自主科学发现（AI for Science）的开源多智能体实验基座，基于 DSH、MCP 与 Python 单写者控制面构建。
