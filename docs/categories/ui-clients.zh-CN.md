@@ -1571,7 +1571,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Congser/PCL-DSH](https://github.com/Congser/PCL-DSH) —— Plain Craft Launcher (PCL) 的第三方独立二创：把 DeepSeek Harness (dsh) 装进图形界面启动器，并剥除了全部 Minecraft 功能。
 - [liudapeng0311/dsh-pwa-launcher](https://github.com/liudapeng0311/dsh-pwa-launcher) —— 把桌面上已有的浏览器 PWA 快捷方式变成真正的启动器：双击即静默启动 `dsh web` 并打开应用窗口、保留原图标；另在 Web UI 中加入重启与 dsh 自更新（可回退）控制。仅 Windows，MIT。
 - [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) —— Chrome 侧边栏扩展：让 DeepSeek Harness 直接操控你的浏览器，无需视觉能力。
-- [xingzhen199186/dsh-mini-remote](https://github.com/xingzhen199186/dsh-mini-remote) —— 极简的手机遥控：手机页面上只有你发出的指令和 AI 最后的结论，工具调用、文件读写、子 Agent 调度与思考过程留在电脑上。内网、Tailscale、Cloudflare 公网隧道三条连接路径并存，各配二维码、链接与密码。
+- [xingzhen199186/dsh-everywhere](https://github.com/xingzhen199186/dsh-everywhere) —— 从手机或另一台电脑远程接入 DSH：二维码配对，在局域网、Tailscale 或 Cloudflare 隧道上查看会话、收发消息与审批；文件写入与命令默认关闭。（前身 dsh-mini-remote。）
 - [cyril-belin/newpi](https://github.com/cyril-belin/newpi) — 为 DeepSeek Harness 提供原生 macOS 窗口、按项目持久记忆与额外能力——不改动 harness 本体。
 - [Loliyer520/DSHL](https://github.com/Loliyer520/DSHL) — DSHL · DeepSeek Harness Launcher 官方发布与反馈渠道 | Windows 上一站式安装、启动与管理 DeepSeek Harness。
 - [ningbainb/Dcode](https://github.com/ningbainb/Dcode) — 开源 AI 编码桌面端，内置 DeepSeek Harness，并可用私有 GitHub 仓库备份未提交的代码。
