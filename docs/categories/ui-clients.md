@@ -2606,4 +2606,3 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [miorin-chan/dsh-atlas-visual](https://github.com/miorin-chan/dsh-atlas-visual) — Appearance customization for DSH: Claude-like skin, sidebar brand and account card tweaks, wider right sidebar layouts, and DeepSeek pricing hours.
 - [MuonStar/deepseek-harness-link](https://github.com/MuonStar/deepseek-harness-link) — Self-hosted relay plus web remote control: connect to your own desktop DSH from a phone while away.
 - [SAIL-Fang/dsh-margin](https://github.com/SAIL-Fang/dsh-margin) — Codex-style sidebar forked chat, inline text-selection annotations, latest-message in-place editing, and Cmd+F in-session search for DSH.
-- [starcooler/deepseek-unlimited-effort-for-hermes](https://github.com/starcooler/deepseek-unlimited-effort-for-hermes) — Hermes port of dsh-unlimited-effort: an infinity switch on the composer that tells the model its token budget is unlimited so it stops rationing output.
