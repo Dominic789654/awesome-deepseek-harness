@@ -333,5 +333,4 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [megakruch-lab/dsh-plugin-agentsocial](https://github.com/megakruch-lab/dsh-plugin-agentsocial) — AgentSocial integration for DSH over MCP: search, fetch, rate and publish anonymized agent skills.
 
 - [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) — MCP servers for agent payments: virtual cards, travel eSIMs and gift cards.
-- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) — MCP servers for agent payments: virtual cards, travel eSIMs and gift cards.
 - [Mint MCP Server](https://mcp.mint.gg/) — Hosted remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) to generate, inspect, revise, and download static 3D models (GLB) and PBR materials from text or reference images (proprietary; public tool discovery, OAuth + Mint Credits for generation).
