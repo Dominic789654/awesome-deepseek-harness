@@ -7,6 +7,7 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [AngChow/xrxs-dsh-harmony-publish](https://github.com/AngChow/xrxs-dsh-harmony-publish) —— DSH 插件：安全的 HarmonyOS 构建、Bugly 符号上传、AppGallery Connect 上传与审核提交，带凭据脱敏与人工确认。
 - [BeetMan/dsh-kimi-coding-models](https://github.com/BeetMan/dsh-kimi-coding-models) —— DeepSeek Harness 插件：Kimi Coding 模型同步与订阅额度查询。
 - [citydirector/deepinfra-fusion-proxy](https://github.com/citydirector/deepinfra-fusion-proxy) —— 零依赖的 DeepInfra API 本地反向代理：注入 service_tier/fail_fast，Standard 与 Flex 自动回退并按会话冷却加锁；同时提供 DSH 插件形式。
+- [gabsferreira/dsh-web-search-searchapi](https://github.com/gabsferreira/dsh-web-search-searchapi) —— DeepSeek Harness 的 SearchApi web_search 提供方：把查询发给 SearchApi 的 Google 引擎，把自然搜索结果作为来源返回；密钥取自凭据服务或 `SEARCHAPI_API_KEY`（MIT）。
 - [killcerr/dsh-web-search-order](https://github.com/killcerr/dsh-web-search-order) —— DSH 插件：在 ctx.web 已注册的搜索提供方之间按顺序回退。
 - [Lheyang/orca-dsh-launcher](https://github.com/Lheyang/orca-dsh-launcher) —— Orca DSH Launcher：DSH 更新检查、服务器启停、系统托盘、图形控制台与一键安装（Cordis 插件 + 桌面端）。
 - [tonbiattack/dsh-agent-bridge](https://github.com/tonbiattack/dsh-agent-bridge) —— 让云端 AI（如 Muse）通过只暴露在 tailnet 上的小型可审计 REST API，把任务委派给自有 Windows PC 上的 DeepSeek Harness。
