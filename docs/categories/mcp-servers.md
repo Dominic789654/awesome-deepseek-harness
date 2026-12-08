@@ -324,3 +324,6 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [Arienax/dsh-gxworks](https://github.com/Arienax/dsh-gxworks) — DSH bundle that connects the GXWorks Agent MCP server and ships its PLC task-routing skill.
 - [rukazax/deepseek_harness](https://github.com/rukazax/deepseek_harness) — DSH plugins: an MCP client plus Sarex and Yandex Mail MCP servers, with bilingual RU/EN docs and DSH-compatible packaging.
 - [yangdw2024/omni-desktop-mcp](https://github.com/yangdw2024/omni-desktop-mcp) — MCP server for desktop automation: compact UIA tree diffs, Windows OCR (zh/en), background-first input and safety guardrails; Windows supported, macOS/Linux experimental.
+
+- [a1417091141/dsh-mcp-anywhere](https://github.com/a1417091141/dsh-mcp-anywhere) — DSH plugin that exposes a Windows PC as an MCP server: files, shell, desktop control and DSH task delegation.
+- [SwampMechanism/search-search-search-mcp](https://github.com/SwampMechanism/search-search-search-mcp) — Google Search MCP server for AI agents: web search, parallel queries, page-content extraction and source discovery for research.

@@ -305,3 +305,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [HyperCubies/azimuthd](https://github.com/HyperCubies/azimuthd) — Self-hosted, durable control plane for coding agents across multiple IM channels (Slack, QQ/OneBot v11) and multiple harnesses including DeepSeek Harness, with SQLite-backed delivery receipts.
 - [TaoruiLiu19/DSH-LLSA](https://github.com/TaoruiLiu19/DSH-LLSA) — Multi-agent plugin with LeanLink lightweight collaboration messaging and a HUD that shows each agent's live working state.
 - [627150795/dsh-swarm](https://github.com/627150795/dsh-swarm) — Multi-model Swarm MCP plugin and UI panel for Antigravity powered by DSH: heterogeneous worker agents collaborate while the orchestrating model stays on DeepSeek.
+
+- [evolution301/agent-control-tower](https://github.com/evolution301/agent-control-tower) — Local control tower for AI-agent teams: async dispatch, a mandatory self-review gate, adversarial review, verified acceptance and compounding skills, as a CLI, DSH plugin and live dashboard.

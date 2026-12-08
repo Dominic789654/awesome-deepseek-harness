@@ -341,3 +341,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [GnaneshKunal/dsh-duet](https://github.com/GnaneshKunal/dsh-duet) —— 由 dsh web 宿主在 `/duet` 提供的消息式应用：频道、任务、例程、听写与语音。
 
 - [ugk-feishu-plugins/ds-feishu-plugin](https://github.com/ugk-feishu-plugins/ds-feishu-plugin) —— 把每个 DSH 会话绑定到独立飞书机器人，并在群聊中按话题回复 @ 提及。
+
+- [vdovets/Stratum](https://github.com/vdovets/Stratum) —— Stratum：带 Telegram 桥、门户与监控的 DSH Agent。

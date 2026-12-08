@@ -350,3 +350,6 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) —— DSH 的意图与压缩审计工作流树：全屏浮动弹窗、一键全屏、自动生成主线 / 侧支树、压缩保真度审计与引用回溯。
 - [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) —— DSH 产出台：图片 / 文件 / 音视频实时可见并当场校验；产出标签可手动修改且持久生效；圈选批注汇入反馈篮，经人工审核后才发送；支持截取视频当前帧与导出 ComfyUI 可用的 RGBA 遮罩。
 - [huasheng-labs/dsh-huasheng](https://github.com/huasheng-labs/dsh-huasheng) —— 用华生（Huasheng）制作视频的 DSH 插件。
+
+- [osman3n/dsh-plan-graph](https://github.com/osman3n/dsh-plan-graph) —— DSH 的可编辑计划图：Agent 以流程图方式规划，宿主拒绝图不允许的变更，并可在执行中改接计划。
+- [Xingcheng-wang/dsh-workflow](https://github.com/Xingcheng-wang/dsh-workflow) —— DSH 的可视化 source/control/action 工作流工作室：数据、审批、自定义工具与物流审核。

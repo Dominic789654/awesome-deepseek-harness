@@ -1074,5 +1074,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [Ultroncn/dsh-archived-chats](https://github.com/Ultroncn/dsh-archived-chats) — Searches archived and unarchived chats in separate scopes, previews conversations, manages tags and notes, archives by workspace, imports and exports ZIP backups, explores conversation lineage, confirms permanent deletion with retry, and checks for updates.
 - [xin505/dsh-task-shelf](https://github.com/xin505/dsh-task-shelf) — DSH Task Shelf: organize tasks across workspaces and sessions, and compress them into handoffs.
 
+- [Alfcon/Clear-DshArchive](https://github.com/Alfcon/Clear-DshArchive) — Clears the session files DSH leaves on disk after archiving: PowerShell, Windows Recycle Bin, with a -WhatIf preview.
+- [tunaflsh/sim-harness](https://github.com/tunaflsh/sim-harness) — Self-improvement memory for coding agents; works standalone and as an Antigravity / DSH plugin.
 - [Morpho0610/dsh-session-clean](https://github.com/Morpho0610/dsh-session-clean) — Session cleanup plugin for DSH: delete sessions from the panel or a tool, clearing stored data, projection cache and workspace index, with a leftover-inspection script.
 - [seventeen-su/oh-my-bigbluefish](https://github.com/seventeen-su/oh-my-bigbluefish) — Memory enhancement plugin for DeepSeek Harness.

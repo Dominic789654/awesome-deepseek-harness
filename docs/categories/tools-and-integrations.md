@@ -1128,4 +1128,7 @@ _Plugins that give the agent tools for external services (container registries, 
 - [yangdw2024/wbot-lab](https://github.com/yangdw2024/wbot-lab) — Local-first Windows WeChat group analytics, calendar reports and MCP.
 - [yangpeng366/dsh-patrol](https://github.com/yangpeng366/dsh-patrol) — DSH source plugin that turns a Feishu Bitable direction table into an agent task source, with a closed action vocabulary, fail-closed writes, four-state cell stats and local JSON support.
 
+- [terry2010/dsh-rss-news-daily](https://github.com/terry2010/dsh-rss-news-daily) — DSH plugin: RSS subscriptions with AI daily digests and time-slot briefings in a sidebar news reader.
+- [YunAxis/dsh-desktop-notify](https://github.com/YunAxis/dsh-desktop-notify) — Desktop notifications for DSH session events.
+- [zhaohaix/DeepSeek-GitHub](https://github.com/zhaohaix/DeepSeek-GitHub) — GitHub connection plugin for DSH: repository management, AI source introductions, automatic copy saving and Release publishing.
 - [CJYLZS/dsh-remote-development](https://github.com/CJYLZS/dsh-remote-development) — Remote development for DeepSeek Harness: choose a workspace on a remote host over SSH and let the agent work on it with the same local tools, without extra model tools or a third-party UI plugin.

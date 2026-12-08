@@ -94,3 +94,7 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [ZzimaR/dsh-yanfield](https://github.com/ZzimaR/dsh-yanfield) — A long-form fiction writing desk for DSH: drafts, outlines, research and reviewable AI revisions.
 - [ymwang92/dsh-refkeeper](https://github.com/ymwang92/dsh-refkeeper) — Verifies and exports the references already cited in a DeepSeek Harness conversation.
 - [yasaxiwind/dsh-docx-limited-editor](https://github.com/yasaxiwind/dsh-docx-limited-editor) — Restricted DOCX text editor in the DSH right sidebar.
+
+- [ananke2077/dsh-office-desk](https://github.com/ananke2077/dsh-office-desk) — Floating Office toolbar in the DSH right sidebar: zoom, find, clipboard, dictionary and Word/PDF tools applied to the open preview.
+- [jackhui1988/dsh-html-reports](https://github.com/jackhui1988/dsh-html-reports) — DSH plugin that collects finished work into browsable HTML reports: a Reports tab for the current project, sandboxed preview, archive/restore, plus an html_report tool and skill.
+- [k19810703/dsh-mineru-reader](https://github.com/k19810703/dsh-mineru-reader) — DSH plugin that parses local documents and remote URLs through the MinerU API (v4, vlm): Markdown output, block-level reading and search, page reading and a content-addressed cache.

@@ -94,3 +94,5 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [KunKun24/dsh-until-done](https://github.com/KunKun24/dsh-until-done) — Auto-continues a turn that ended unfinished; stops only when the reply ends with the completion keyword.
 - [kara-aiassistant-aquelegabes/dsh-self-improvement](https://github.com/kara-aiassistant-aquelegabes/dsh-self-improvement) — Self-improvement loop for the DSH agent: a Markdown learning store, model-callable tools, local signal detection, a promotion ledger gated on human approval, and a panel to read and edit it.
 - [DarknessLED/dsh-loom](https://github.com/DarknessLED/dsh-loom) — Human-in-the-loop recursive self-improvement: turns one objective into an auditable, self-optimizing work chain running in child sessions while the main agent stays idle.
+
+- [Qingzhu093/greatwall-agent](https://github.com/Qingzhu093/greatwall-agent) — Open-source multi-agent base for long-horizon autonomous scientific discovery (AI for Science), built on DSH, MCP and a Python single-writer control plane.

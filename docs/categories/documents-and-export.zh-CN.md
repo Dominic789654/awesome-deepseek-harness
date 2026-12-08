@@ -94,3 +94,7 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [ZzimaR/dsh-yanfield](https://github.com/ZzimaR/dsh-yanfield) —— 在 DSH 里写长篇小说的写作台：草稿、大纲、资料与可审阅的 AI 修订。
 - [ymwang92/dsh-refkeeper](https://github.com/ymwang92/dsh-refkeeper) —— 核验并导出 DSH 对话中已经引用过的参考文献。
 - [yasaxiwind/dsh-docx-limited-editor](https://github.com/yasaxiwind/dsh-docx-limited-editor) —— DSH 右侧边栏中的受限 DOCX 文本编辑器。
+
+- [ananke2077/dsh-office-desk](https://github.com/ananke2077/dsh-office-desk) —— DSH 右侧栏悬浮 Office 工具栏：缩放、查找、剪贴板、词典与 Word/PDF 工具，全部作用于已打开的预览。
+- [jackhui1988/dsh-html-reports](https://github.com/jackhui1988/dsh-html-reports) —— DSH 插件：把完成的工作整理成可浏览的 HTML 报告，提供当前项目的 Reports 标签页、沙箱预览、归档/恢复，以及 html_report 工具与配套 skill。
+- [k19810703/dsh-mineru-reader](https://github.com/k19810703/dsh-mineru-reader) —— DSH 插件：用 MinerU API（v4，vlm）解析本地文档与远程 URL，Markdown 输出，支持按块精读/检索、按页读取与内容寻址缓存。

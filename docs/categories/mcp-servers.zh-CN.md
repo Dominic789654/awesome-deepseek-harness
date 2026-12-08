@@ -317,3 +317,6 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [Arienax/dsh-gxworks](https://github.com/Arienax/dsh-gxworks) —— 连接 GXWorks Agent MCP server 并附带其 PLC 任务路由 skill 的 DSH bundle。
 - [rukazax/deepseek_harness](https://github.com/rukazax/deepseek_harness) —— DSH 插件集合：MCP 客户端以及 Sarex、Yandex Mail 两个 MCP server，附 RU/EN 双语文档与 DSH 兼容打包。
 - [yangdw2024/omni-desktop-mcp](https://github.com/yangdw2024/omni-desktop-mcp) —— 桌面自动化 MCP server：紧凑 UIA 树 diff、Windows 中英文 OCR、后台优先输入与安全护栏；支持 Windows，macOS/Linux 为实验性。
+
+- [a1417091141/dsh-mcp-anywhere](https://github.com/a1417091141/dsh-mcp-anywhere) —— DSH 插件：把 Windows 电脑暴露为 MCP server，提供文件、shell、桌面控制与 DSH 任务委派。
+- [SwampMechanism/search-search-search-mcp](https://github.com/SwampMechanism/search-search-search-mcp) —— 面向 AI Agent 的开源 Google 搜索 MCP server：网页搜索、并行查询、网页正文抽取与相关来源发现。
