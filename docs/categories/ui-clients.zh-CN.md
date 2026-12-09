@@ -2592,3 +2592,5 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 
 - [JacobYixi/dsh-whale-ball](https://github.com/JacobYixi/dsh-whale-ball) —— 鲸尾悬浮球：Windows 上的 DSH 桌面挂件（fork 自 dsh-desktop-ball），支持主题皮肤、配色模式、点击切换与贴边隐藏。
 - [jjjjjjjjnnjnn/ai-terminal-pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet) —— 常驻置顶的小条：显示哪个 AI 编码 agent 正在等你，并能一键跳回对应终端；支持 DSH、Claude Code、OpenCode、Antigravity，覆盖 Windows、Linux X11 与 macOS。
+- [CuillaUI/dsh-workspace-change](https://github.com/CuillaUI/dsh-workspace-change) —— DSH 工作区插件：按活跃度自动排序、为每个工作区设置会话默认值，并提供右键菜单快捷入口。
+- [hiJoeLee/dsh-suggest-actions](https://github.com/hiJoeLee/dsh-suggest-actions) —— DSH 插件：在每条回复下方给出可点击的下一步建议，点击即发送，或填入输入框后再编辑发送。

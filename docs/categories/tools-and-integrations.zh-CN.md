@@ -1173,3 +1173,9 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [xkzm123/dsh-browser-pilot](https://github.com/xkzm123/dsh-browser-pilot) —— 通过 MV3 扩展 + 回环 WebSocket，让 DSH 直接操控你已打开的 Edge/Chrome 窗口，不开 CDP 端口、不重启浏览器。
 - [ygz77/dsh-writing-style-learner](https://github.com/ygz77/dsh-writing-style-learner) —— 可学习任意写作风格的 DSH 插件。
 - [ZachZou-logs/dsh-task-alerts](https://github.com/ZachZou-logs/dsh-task-alerts) —— DSH 插件：长任务结束、或停下来等你操作时主动发送桌面通知，支持 Windows 与 macOS。
+- [EasyJoy-Technologies/omnifire-dsh-plugin](https://github.com/EasyJoy-Technologies/omnifire-dsh-plugin) —— DSH 的 OmniFire 插件：起草、排期并发布社交媒体内容，回复评论与评价，并跟踪效果。
+- [Firefox2100/dsh-ai-providers](https://github.com/Firefox2100/dsh-ai-providers) —— DSH 插件：统一 AI 供应商接入，补足主框架缺失的能力。
+- [Goblin151/goblin-armor](https://github.com/Goblin151/goblin-armor) —— 便携式桌面工具箱：把指令层提示、技能与 MCP 配置写入多个本机 AI 客户端（含 DSH），并可干净撤回。
+- [moldkey/dsh-plugin-cadpop](https://github.com/moldkey/dsh-plugin-cadpop) —— cadpop.com 的 DSH 插件：参数化模板、帮助中心、DFM 入口、编辑器与绘图工具；只读、仅联网使用。
+- [yzzshanyin-rgb/dsh-smart-file-butler](https://github.com/yzzshanyin-rgb/dsh-smart-file-butler) —— DSH 智能文件管家插件。
+- [ZjzMisaka/dsh-meeting](https://github.com/ZjzMisaka/dsh-meeting) —— 会议插件：屏幕浮窗实时转写与多语字幕，按声纹区分并标注说话人，生成带时间锚点、可点回原文的会议纪要。

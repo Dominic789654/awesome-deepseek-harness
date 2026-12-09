@@ -507,3 +507,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [Kevoyuan/prism-latex](https://github.com/Kevoyuan/prism-latex) —— DSH 的 LaTeX 预览与编辑器：在源文件旁编译 .tex、在视图中编辑，并用 SyncTeX 从页面跳回源码。
 
 - [modouai/dsh-pr-review-plugin](https://github.com/modouai/dsh-pr-review-plugin) —— 在会话右侧栏里审查 Forgejo / GitHub 拉取请求。
+- [FelixJiashengFu/dsh-muse-code](https://github.com/FelixJiashengFu/dsh-muse-code) —— Muse Code for DeepSeek Harness：通过输入框开关打开右侧 Muse Code 面板，与聊天工具共享同一会话，默认启用硬性花费上限。

@@ -2621,3 +2621,5 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 
 - [JacobYixi/dsh-whale-ball](https://github.com/JacobYixi/dsh-whale-ball) — Whale-Tail floating ball for Windows: a DSH desktop widget forked from dsh-desktop-ball, with theme skins, color modes, click-to-toggle and edge peek.
 - [jjjjjjjjnnjnn/ai-terminal-pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet) — Always-on-top strip that shows which AI coding agent is waiting on you and jumps back to that terminal in one click; supports DSH, Claude Code, OpenCode and Antigravity on Windows, Linux X11 and macOS.
+- [CuillaUI/dsh-workspace-change](https://github.com/CuillaUI/dsh-workspace-change) — DSH workspace plugin: activity-based auto-sorting, per-workspace session defaults and a right-click menu shortcut.
+- [hiJoeLee/dsh-suggest-actions](https://github.com/hiJoeLee/dsh-suggest-actions) — A DSH plugin that adds clickable next-step suggestions under every reply — click to send, or fill the composer and edit before sending.

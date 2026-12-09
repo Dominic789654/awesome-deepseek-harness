@@ -295,3 +295,4 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [Seramys/dshq](https://github.com/Seramys/dshq) — Plugin quality and governance platform for the DSH ecosystem: plugin doctor checks, compatibility matrix, quality gates and CI integration.
 
 - [github-yousen/dsh-plugins](https://github.com/github-yousen/dsh-plugins) — Personal DSH plugin bundle in one repository: browser control, novel writing, session bridge, model sync, task orchestration and quizzes.
+- [oxmumu3/dsh-ecosystem-feed](https://github.com/oxmumu3/dsh-ecosystem-feed) — Third-party DSH ecosystem feed: a public feed plus lightweight subscription through a Personal Agent.

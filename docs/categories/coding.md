@@ -510,3 +510,4 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [Kevoyuan/prism-latex](https://github.com/Kevoyuan/prism-latex) — LaTeX preview and editor for DSH: compile .tex beside the source, edit it in a view, and jump from a page to its source with SyncTeX.
 
 - [modouai/dsh-pr-review-plugin](https://github.com/modouai/dsh-pr-review-plugin) — Reviews Forgejo or GitHub pull requests in the session right sidebar.
+- [FelixJiashengFu/dsh-muse-code](https://github.com/FelixJiashengFu/dsh-muse-code) — Muse Code for DSH: a right-side Muse Code panel toggled from the composer, sharing the same session as the chat tools, with a hard spend cap enabled by default.
