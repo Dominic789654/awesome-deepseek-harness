@@ -1094,3 +1094,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [ADkun/dsh-adg-compact](https://github.com/ADkun/dsh-adg-compact) —— DSH 上下文折叠插件（Rust 内核）：把已完成的一段对话折叠成一张笔记，热路径复用会话缓存前缀，冷路径切换到更便宜的模型。
 - [plastic-labs/dsh-honcho](https://github.com/plastic-labs/dsh-honcho) —— DeepSeek Harness 的 Honcho 集成。
 - [zhiruiai/dsh-livo-mind-mem-plugin](https://github.com/zhiruiai/dsh-livo-mind-mem-plugin) —— 将事实和偏好保存到本地 SQLite，支持在中文和英文会话中跨会话找回对应的原话（MIT）。
+- [strongterman-hub/dsh-without-waiting-for-compaction](https://github.com/strongterman-hub/dsh-without-waiting-for-compaction) —— DSH 的上下文策展器：为长会话主动审查并卸载上下文，不必等到压缩触发。
+- [z3377097916-web/agentrewind](https://github.com/z3377097916-web/agentrewind) —— 面向 AI 编码 agent 的零依赖、脱离 Git 的内容寻址时光机：SHA-256 去重快照、纯 JS 统一 diff、单文件定点恢复、删除激增告警，并提供 MCP server、原生 DSH 插件与时间旅行界面。

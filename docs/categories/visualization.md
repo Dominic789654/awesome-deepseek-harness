@@ -362,3 +362,4 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 
 - [Jingxuan-WH/dsh-model-rank](https://github.com/Jingxuan-WH/dsh-model-rank) — Sidebar model leaderboard for DSH combining LMArena, Artificial Analysis, LiveBench and OpenRouter usage data, plus a local token-usage dashboard, detail drawers and CSV export; daily snapshot, no API key.
 - [kasanir/dsh-agent-office](https://github.com/kasanir/dsh-agent-office) — Animated pixel-art office for DSH Agent Teams: agents at desks, a live task board, an agent chat and a view of what each agent is doing.
+- [Sauomore/dsh-ariadne](https://github.com/Sauomore/dsh-ariadne) — DSH plugin that turns a vibe-coded black box into interactive structure diagrams: overview, interaction layer, code logic, flow and data flow, built from static AST plus AI interpretation and editable from the conversation.

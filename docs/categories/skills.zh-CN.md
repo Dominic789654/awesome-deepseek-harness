@@ -574,3 +574,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) —— MIT 开源的规范驱动工作流，面向编程智能体：契约先行拆解任务、独立的只读对抗审查与机器校验的交付闸门，可在 DSH、Claude Code、Codex、OpenCode 之间共用。
 
 - [939733580/dsh-skill-library](https://github.com/939733580/dsh-skill-library) —— 技能库管理台：分组搜索、编辑内容、开关调用权限、文件/ZIP/Git 导入、删除进回收站可恢复，输入框 @ 直接唤起技能。
+- [Inupedia/diagram-design-cn](https://github.com/Inupedia/diagram-design-cn) —— 面向编码智能体的中文图表技能：覆盖多种图表类型，输出单文件 HTML/SVG、字体内嵌，可离线打开。
+- [Murphy2000-cyk/literature-search](https://github.com/Murphy2000-cyk/literature-search) —— DSH 的文献检索 skill：以 Semantic Scholar 为主数据源，用内置 BGE 模型筛选排序，只把最终选中的文献交给模型，以节省 token。
+- [pillumina/dsh-skill-atlas](https://github.com/pillumina/dsh-skill-atlas) —— DSH 的「类别优先」技能发现：在 / 菜单中按类别浏览，带维护面板、无感分类与 find_skill 工具。

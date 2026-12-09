@@ -2623,3 +2623,10 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [jjjjjjjjnnjnn/ai-terminal-pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet) — Always-on-top strip that shows which AI coding agent is waiting on you and jumps back to that terminal in one click; supports DSH, Claude Code, OpenCode and Antigravity on Windows, Linux X11 and macOS.
 - [CuillaUI/dsh-workspace-change](https://github.com/CuillaUI/dsh-workspace-change) — DSH workspace plugin: activity-based auto-sorting, per-workspace session defaults and a right-click menu shortcut.
 - [hiJoeLee/dsh-suggest-actions](https://github.com/hiJoeLee/dsh-suggest-actions) — A DSH plugin that adds clickable next-step suggestions under every reply — click to send, or fill the composer and edit before sending.
+- [DDNdles/dsh-turn-rail](https://github.com/DDNdles/dsh-turn-rail) — Native-styled, day-grouped turn navigator rail for long DeepSeek Harness conversations.
+- [JiuYou-hub/dsh-workbench-plugin](https://github.com/JiuYou-hub/dsh-workbench-plugin) — Multi-project workbench plugin for DeepSeek Harness.
+- [moon-ai-kingdom/want-to-type](https://github.com/moon-ai-kingdom/want-to-type) — Theme-matched typing effects, companions, combos and sounds for DSH.
+- [MrLiushimin/dsh-resource-nav](https://github.com/MrLiushimin/dsh-resource-nav) — Sidebar resource navigator for DeepSeek Harness: URLs, files, folders, apps, text and commands in nested groups, each opened with the program you pick.
+- [shaun1911/DSH-StackChan](https://github.com/shaun1911/DSH-StackChan) — Turns an M5Stack StackChan (CoreS3) into a DSH notification terminal: character art, bubble alerts, on-screen approvals, screensaver and camera tracking.
+- [suxoli/dsh-mac-power](https://github.com/suxoli/dsh-mac-power) — Control display sleep, system sleep and lid-closed behavior of a Mac from the DSH session header.
+- [szw0825/dsh-restart-update](https://github.com/szw0825/dsh-restart-update) — Adds Check for updates and Restart buttons to the DSH web sidebar footer: hourly check for @deepseek-ai/dsh releases, bilingual release notes and one-click update with restart, confirming first while tasks are running.

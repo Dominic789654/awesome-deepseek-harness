@@ -511,3 +511,6 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 
 - [modouai/dsh-pr-review-plugin](https://github.com/modouai/dsh-pr-review-plugin) — Reviews Forgejo or GitHub pull requests in the session right sidebar.
 - [FelixJiashengFu/dsh-muse-code](https://github.com/FelixJiashengFu/dsh-muse-code) — Muse Code for DSH: a right-side Muse Code panel toggled from the composer, sharing the same session as the chat tools, with a hard spend cap enabled by default.
+- [keaizuizui/Coderef-Dsh](https://github.com/keaizuizui/Coderef-Dsh) — CodeRef 6.x plugin for DSH: a code-governance assistant that gives coding agents deterministic inspection and produces a readable engineering checkup report.
+- [z3377097916-web/diffbite](https://github.com/z3377097916-web/diffbite) — Zero-dependency diff-scoped mutation testing and evidence gate for AI coding agents, with a CLI, MCP server, native DSH plugin and live dashboard.
+- [z3377097916-web/dotrules](https://github.com/z3377097916-web/dotrules) — Zero-dependency single-source-of-truth compiler, SHA-256 drift guard and health linter for AI coding agent rule files (CLAUDE.md, AGENTS.md, GEMINI.md, Cursor .mdc, Copilot, Windsurf, DSH).

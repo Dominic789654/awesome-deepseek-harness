@@ -1179,3 +1179,15 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [moldkey/dsh-plugin-cadpop](https://github.com/moldkey/dsh-plugin-cadpop) —— cadpop.com 的 DSH 插件：参数化模板、帮助中心、DFM 入口、编辑器与绘图工具；只读、仅联网使用。
 - [yzzshanyin-rgb/dsh-smart-file-butler](https://github.com/yzzshanyin-rgb/dsh-smart-file-butler) —— DSH 智能文件管家插件。
 - [ZjzMisaka/dsh-meeting](https://github.com/ZjzMisaka/dsh-meeting) —— 会议插件：屏幕浮窗实时转写与多语字幕，按声纹区分并标注说话人，生成带时间锚点、可点回原文的会议纪要。
+- [4Nz/dsh-conch](https://github.com/4Nz/dsh-conch) —— 把 DSH 与本机 Claude Code、Codex、Antigravity 会话连接起来：跟踪进度、转发消息并在 agent 之间交接任务。
+- [Archmonger/dsh-user-input-markdown](https://github.com/Archmonger/dsh-user-input-markdown) —— 在 DSH 中把用户已发送的气泡按 Markdown 渲染，复用模型回复所用的原生 MarkdownText 路径。
+- [bit0620/dsh-bilingual-reader](https://github.com/bit0620/dsh-bilingual-reader) —— DSH 的双语阅读工作台：网页与文档转成保留结构的双语对照，附术语表与翻译缓存。
+- [chendaxian78/dsh-prompt-forge-plus](https://github.com/chendaxian78/dsh-prompt-forge-plus) —— DSH 的提示词增强：在模型看到之前把简短草稿补成完整需求。
+- [EthanWang-FYI/dsh-opencode-go-model-updater](https://github.com/EthanWang-FYI/dsh-opencode-go-model-updater) —— 让 DSH 的 OpenCode Go 模型选择器保持最新并展示更多信息。
+- [kingOfSoySauce/dsh-extra-folders](https://github.com/kingOfSoySauce/dsh-extra-folders) —— 给 DSH 工作区添加额外文件夹。
+- [omdsh-dev/dsh-ego-browser](https://github.com/omdsh-dev/dsh-ego-browser) —— 把面向 AI Agent 的 ego-lite 浏览器接入 DSH：提供文本语义快照、语义定位点击、表单填充、截图、CDP 控制与任务空间隔离等结构化 ego_* 工具，内置 Linux + Chrome 可用的 ego 运行时。
+- [Onenightcarnival/dsh-toolkit](https://github.com/Onenightcarnival/dsh-toolkit) —— DSH 插件包：数据库工作台、S3 存储、OpenTelemetry 导出与浏览器控制，可单独或全部安装。
+- [qcy-good/visible-output](https://github.com/qcy-good/visible-output) —— DSH 的系统提示词 section，让 agent 边做边说：每次工具结果返回后先写一行判断；纯 Host、零依赖。
+- [rubyzhao666/dsh-paper2html](https://github.com/rubyzhao666/dsh-paper2html) —— DSH 的 Paper2HTML：把 arXiv 论文或 PDF 转成可分享、可交互的 HTML 阅读页，无需 API key。
+- [ToMyAF/dsh-plan-workbench](https://github.com/ToMyAF/dsh-plan-workbench) —— DSH 插件：带行内评论的计划评审工作台，并提供对 Git 隐藏的逐回合走查基线。
+- [wzvx/dsh-market-dog](https://github.com/wzvx/dsh-market-dog) —— DSH 插件市场搜索插件：一句话描述需求，支持中英双语语义匹配与类别、时间、Star 筛选。
