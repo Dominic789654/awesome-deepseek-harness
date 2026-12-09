@@ -315,3 +315,6 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [FGCGDroid/dsh-craft-anything-mode](https://github.com/FGCGDroid/dsh-craft-anything-mode) —— DSH 的「复刻模式（Craft Anything）」预设：Study → Build → Check → Ready 的净室复刻闭环，带证据记录与量化检查项。
 
 - [kings0527/dsh-max-effort](https://github.com/kings0527/dsh-max-effort) —— DSH bundle：每次切换模型时默认使用该模型支持的最高推理强度。
+
+- [QuanhuZeYu/dsh-compaction-zh](https://github.com/QuanhuZeYu/dsh-compaction-zh) —— DeepSeek Harness 的 cordis 热挂载插件：把压缩检查点本地化为中文，只改写压缩辅助调用的尾部指令，不改 harness 源码。
+- [QuanhuZeYu/dsh-session-header](https://github.com/QuanhuZeYu/dsh-session-header) —— cordis 热挂载插件：给每次模型请求补上稳定的 x-session-id 会话头，让自建网关能把真实会话 id 转发给上游（不改 harness 源码）。

@@ -1102,3 +1102,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [simonartt/dsh-peerlink](https://github.com/simonartt/dsh-peerlink) —— 基于 ZeroTier 或局域网的 DSH 联机插件：在侧栏列出其它 DSH 机器，按对端工作区分组展示会话，并可在本机继续这些会话。
 - [SleepNap/dsh-session-inbox](https://github.com/SleepNap/dsh-session-inbox) —— DSH 会话收件箱：为其他 agent 提供向 DSH 会话发送消息的入口。
 - [Stoveqin/dsh-edit-send](https://github.com/Stoveqin/dsh-edit-send) —— 在 DeepSeek Harness 中编辑或删除已发送的用户消息：编辑会原地改写问题并重新回答，删除会从模型历史中同时移除问题与回答。
+
+- [Elysia-laoda/dsh-dialogue-search](https://github.com/Elysia-laoda/dsh-dialogue-search) —— DSH 左侧「对话净搜」：只检索真实用户与 AI 消息的本地会话搜索（FTS5 trigram、中文子串匹配、净对话预览）。
+- [natgurlain/dsh-queue-keeper](https://github.com/natgurlain/dsh-queue-keeper) —— 让排队消息在 DSH 重启后不丢：会话停止时被丢弃的队列，在该会话恢复时重新放回。
+- [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) —— DeepSeek Harness 的本地数字孪生与跨会话人格记忆：以 Markdown 保存人格档案并逐字溯源，另有多人格群聊。
+- [theGu218/dsh-plan-md](https://github.com/theGu218/dsh-plan-md) —— DeepSeek Harness 的项目级记忆插件：重要内容写进 agent.md，每次请求自动注入，长任务不再失忆。

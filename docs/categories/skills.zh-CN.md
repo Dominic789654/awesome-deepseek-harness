@@ -580,3 +580,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 
 - [HatsuneMiku030/dsh-skills-manager](https://github.com/HatsuneMiku030/dsh-skills-manager) —— DSH 插件：管理全部非官方技能，支持分组树、全局/工作区作用域与按会话选择。
 - [zx2021210538/dsh-skills-mcp-manager](https://github.com/zx2021210538/dsh-skills-mcp-manager) —— DSH 插件：在设置面板管理技能（SKILL.md）与 MCP 服务器，区分全局/项目级，改完即生效。
+
+- [Elysia-laoda/dsh-skills](https://github.com/Elysia-laoda/dsh-skills) —— DSH 个人技能库：一组 SKILL.md，覆盖提示词模式、视觉、视频、闸门与验证纪律，并附第三方技能的上游指引。
+- [geluoruixilan444-jpg/dsh-skillgarden](https://github.com/geluoruixilan444-jpg/dsh-skillgarden) —— DeepSeek Harness 的技能花园：一次任务换了路线才跑通时，把那条经验并进对应的主题 skill（而不是每次存一个新文件），写盘前先问你保不保留。

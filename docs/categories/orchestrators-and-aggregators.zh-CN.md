@@ -329,3 +329,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [xiaoshuai-007/dsh-session-hall](https://github.com/xiaoshuai-007/dsh-session-hall) —— DSH 的跨会话大厅：各会话在一个共享工作区碰面、发布与领取任务，然后回到各自的工作目录。
 
 - [Fish-under-sea/Prismux](https://github.com/Fish-under-sea/Prismux) —— 本地 SuperAgent 编排工作台：面向全天候循环任务，统一驱动 Claude、Codex、AGY、DSH、OpenCode 与 Pi。
+
+- [febshhy/dsh-software-engineer](https://github.com/febshhy/dsh-software-engineer) —— 面向 DeepSeek Harness 的波次式工程编排器与模型护栏。

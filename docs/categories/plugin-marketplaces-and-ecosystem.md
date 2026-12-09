@@ -298,3 +298,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [oxmumu3/dsh-ecosystem-feed](https://github.com/oxmumu3/dsh-ecosystem-feed) — Third-party DSH ecosystem feed: a public feed plus lightweight subscription through a Personal Agent.
 
 - [dsh-teamwork/dsh-teamwork](https://github.com/dsh-teamwork/dsh-teamwork) — DSH Teamwork: publish team models, agent presets and approved plugins once, then sync them to every member; also exposes your DSH to phone and browser.
+
+- [LetDshGreatAgain/dsh-plugin-scout](https://github.com/LetDshGreatAgain/dsh-plugin-scout) — Plugin selection advisor for DSH: turns a one-line need into which plugin or skill to install, why, and whether it is already installed — search, decision, install and verification in one flow.

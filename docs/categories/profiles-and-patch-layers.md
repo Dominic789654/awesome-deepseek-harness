@@ -314,3 +314,6 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [FGCGDroid/dsh-craft-anything-mode](https://github.com/FGCGDroid/dsh-craft-anything-mode) — Craft Anything replica-mode preset for DSH: a Study → Build → Check → Ready clean-room loop with evidence records and quantitative check items.
 
 - [kings0527/dsh-max-effort](https://github.com/kings0527/dsh-max-effort) — DSH bundle that makes every model switch default to the highest reasoning effort the model supports.
+
+- [QuanhuZeYu/dsh-compaction-zh](https://github.com/QuanhuZeYu/dsh-compaction-zh) — Cordis hot-mount plugin for DeepSeek Harness that localizes the compaction checkpoint into Chinese by rewriting only the tail instructions of the auxiliary compaction call, without touching harness source.
+- [QuanhuZeYu/dsh-session-header](https://github.com/QuanhuZeYu/dsh-session-header) — Cordis hot-mount plugin that adds a stable x-session-id header to every model request, so a self-hosted gateway can forward the real session id upstream, without changing harness source.

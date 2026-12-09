@@ -100,3 +100,5 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [zeroandcat/dsh-plugin-deposon](https://github.com/zeroandcat/dsh-plugin-deposon) — Pre-registered memory-probe experiment harness: frozen criteria, self-contained readings packages, a dual-review evidence chain and Lean + Python gate implementations (preview).
 
 - [Missher12/Missher-MSE-Learning](https://github.com/Missher12/Missher-MSE-Learning) — Persistent learning product for DSH and other agents: keeps long-term corrections and failure experience available in later related tasks (standalone, no personal learning data).
+
+- [ALexoyXD/dsh-free-time](https://github.com/ALexoyXD/dsh-free-time) — Gives DSH a block of free time: real-world hours act as a budget, and the agent starts the next round of work on its own until the window ends.
