@@ -2630,3 +2630,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [shaun1911/DSH-StackChan](https://github.com/shaun1911/DSH-StackChan) — Turns an M5Stack StackChan (CoreS3) into a DSH notification terminal: character art, bubble alerts, on-screen approvals, screensaver and camera tracking.
 - [suxoli/dsh-mac-power](https://github.com/suxoli/dsh-mac-power) — Control display sleep, system sleep and lid-closed behavior of a Mac from the DSH session header.
 - [szw0825/dsh-restart-update](https://github.com/szw0825/dsh-restart-update) — Adds Check for updates and Restart buttons to the DSH web sidebar footer: hourly check for @deepseek-ai/dsh releases, bilingual release notes and one-click update with restart, confirming first while tasks are running.
+
+- [bluelychee/dsh-desktop-pet](https://github.com/bluelychee/dsh-desktop-pet) — Windows desktop pet that shows the live DSH session state (idle, working, waiting for confirmation); Electron, no install.
+- [qzc1314/dsh-screen-control](https://github.com/qzc1314/dsh-screen-control) — Computer-use for DeepSeek Harness on Windows: zero dependencies and a small resident footprint.
+- [redwood9/dsh-a2ui](https://github.com/redwood9/dsh-a2ui) — Real-time generative UI for DSH Web and Desktop: the model emits A2UI v0.9 messages that render incrementally as native Web components, with user interactions sent back to the agent.
+- [regrevia/adb-mobile-use](https://github.com/regrevia/adb-mobile-use) — Bring a real phone into DSH: a live mirror in the right panel with direct tapping and circled annotations, plus a UI text tree the model can read without screenshots; no MCP, traffic stays on the local loopback, requires adb and ffmpeg on the host.
+- [Shirakawa-ori/dsh-load-rings](https://github.com/Shirakawa-ori/dsh-load-rings) — Four composer rings showing CPU, memory, GPU and VRAM load of the machine running DSH, with exact figures on hover.

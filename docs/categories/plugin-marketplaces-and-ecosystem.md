@@ -296,3 +296,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 
 - [github-yousen/dsh-plugins](https://github.com/github-yousen/dsh-plugins) — Personal DSH plugin bundle in one repository: browser control, novel writing, session bridge, model sync, task orchestration and quizzes.
 - [oxmumu3/dsh-ecosystem-feed](https://github.com/oxmumu3/dsh-ecosystem-feed) — Third-party DSH ecosystem feed: a public feed plus lightweight subscription through a Personal Agent.
+
+- [dsh-teamwork/dsh-teamwork](https://github.com/dsh-teamwork/dsh-teamwork) — DSH Teamwork: publish team models, agent presets and approved plugins once, then sync them to every member; also exposes your DSH to phone and browser.

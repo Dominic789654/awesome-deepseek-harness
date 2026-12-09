@@ -512,3 +512,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [dawn-471/MMCAS](https://github.com/dawn-471/MMCAS) — Math-modeling contest collaboration system for three-person teams: three-role agents, task-card DAG, vector memory, direct A2A links, dual-role experts and git sync.
 
 - [XiaoleC05/dsh-game-sim](https://github.com/XiaoleC05/dsh-game-sim) — Multi-role game simulation: agents take turns giving best responses through pluggable LLM channels; works offline.
+
+- [JasonSong0215/dsh-advisor-mode](https://github.com/JasonSong0215/dsh-advisor-mode) — Read-only advisor for DeepSeek Harness: a second agent reviews the whole conversation and the result images before each turn.

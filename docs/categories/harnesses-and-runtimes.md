@@ -1205,3 +1205,7 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [guyu233/dsh-update-checker](https://github.com/guyu233/dsh-update-checker) — Desktop development-channel update checker that ignores staged rollout.
 - [Reichenau/dsh-rescue-kit](https://github.com/Reichenau/dsh-rescue-kit) — One-click DSH crash-evidence collection: system info, processes, ports, logs and recent errors; tokens, keys and cookies redacted; read-only, offline, changes nothing; packs one zip to hand to any AI or developer.
 - [snoworwind/pocket-harness-ohos](https://github.com/snoworwind/pocket-harness-ohos) — Native HarmonyOS version of DeepSeek Harness: the official web GUI plus a native execution core and a libvterm terminal.
+
+- [Jacendev/dsh-timewindow-runner](https://github.com/Jacendev/dsh-timewindow-runner) — Time-window executor for DeepSeek Harness: queues chat and Goal tasks until a configured window opens, with no model requests while it is closed.
+- [natgurlain/dsh-backup-model](https://github.com/natgurlain/dsh-backup-model) — Backup model for DeepSeek Harness: when a model server cannot be reached, requests go to a model you chose.
+- [natgurlain/dsh-health-check](https://github.com/natgurlain/dsh-health-check) — Health check for DeepSeek Harness: one page showing whether models, plugins, SSH hosts and the browser work.

@@ -1206,3 +1206,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [guyu233/dsh-update-checker](https://github.com/guyu233/dsh-update-checker) —— 桌面版开发通道更新检查，忽略灰度分批推送。
 - [Reichenau/dsh-rescue-kit](https://github.com/Reichenau/dsh-rescue-kit) —— 一键收齐 DSH 崩溃现场：系统信息、进程、端口、日志与最近错误；自动打码 token/key/cookie，只读、离线、不改文件，最后打包成一个 zip 交给任意 AI 或开发者排查。
 - [snoworwind/pocket-harness-ohos](https://github.com/snoworwind/pocket-harness-ohos) —— DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI 加原生执行核与 libvterm 终端。
+
+- [Jacendev/dsh-timewindow-runner](https://github.com/Jacendev/dsh-timewindow-runner) —— DeepSeek Harness 时间窗执行器：把对话与 Goal 任务排队到设定的时间窗开启后执行，窗口关闭期间不产生模型请求。
+- [natgurlain/dsh-backup-model](https://github.com/natgurlain/dsh-backup-model) —— DeepSeek Harness 备用模型：模型服务器不可达时，请求转给你选定的模型。
+- [natgurlain/dsh-health-check](https://github.com/natgurlain/dsh-health-check) —— DeepSeek Harness 健康检查：一页展示模型、插件、SSH 主机与浏览器是否正常。

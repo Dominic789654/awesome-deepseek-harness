@@ -577,3 +577,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Inupedia/diagram-design-cn](https://github.com/Inupedia/diagram-design-cn) —— 面向编码智能体的中文图表技能：覆盖多种图表类型，输出单文件 HTML/SVG、字体内嵌，可离线打开。
 - [Murphy2000-cyk/literature-search](https://github.com/Murphy2000-cyk/literature-search) —— DSH 的文献检索 skill：以 Semantic Scholar 为主数据源，用内置 BGE 模型筛选排序，只把最终选中的文献交给模型，以节省 token。
 - [pillumina/dsh-skill-atlas](https://github.com/pillumina/dsh-skill-atlas) —— DSH 的「类别优先」技能发现：在 / 菜单中按类别浏览，带维护面板、无感分类与 find_skill 工具。
+
+- [HatsuneMiku030/dsh-skills-manager](https://github.com/HatsuneMiku030/dsh-skills-manager) —— DSH 插件：管理全部非官方技能，支持分组树、全局/工作区作用域与按会话选择。
+- [zx2021210538/dsh-skills-mcp-manager](https://github.com/zx2021210538/dsh-skills-mcp-manager) —— DSH 插件：在设置面板管理技能（SKILL.md）与 MCP 服务器，区分全局/项目级，改完即生效。

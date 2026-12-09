@@ -98,3 +98,5 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [Qingzhu093/greatwall-agent](https://github.com/Qingzhu093/greatwall-agent) — Open-source multi-agent base for long-horizon autonomous scientific discovery (AI for Science), built on DSH, MCP and a Python single-writer control plane.
 
 - [zeroandcat/dsh-plugin-deposon](https://github.com/zeroandcat/dsh-plugin-deposon) — Pre-registered memory-probe experiment harness: frozen criteria, self-contained readings packages, a dual-review evidence chain and Lean + Python gate implementations (preview).
+
+- [Missher12/Missher-MSE-Learning](https://github.com/Missher12/Missher-MSE-Learning) — Persistent learning product for DSH and other agents: keeps long-term corrections and failure experience available in later related tasks (standalone, no personal learning data).

@@ -1191,3 +1191,8 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [rubyzhao666/dsh-paper2html](https://github.com/rubyzhao666/dsh-paper2html) —— DSH 的 Paper2HTML：把 arXiv 论文或 PDF 转成可分享、可交互的 HTML 阅读页，无需 API key。
 - [ToMyAF/dsh-plan-workbench](https://github.com/ToMyAF/dsh-plan-workbench) —— DSH 插件：带行内评论的计划评审工作台，并提供对 Git 隐藏的逐回合走查基线。
 - [wzvx/dsh-market-dog](https://github.com/wzvx/dsh-market-dog) —— DSH 插件市场搜索插件：一句话描述需求，支持中英双语语义匹配与类别、时间、Star 筛选。
+
+- [Aimang2002/dsh-bridge](https://github.com/Aimang2002/dsh-bridge) —— 桥接插件：让另一个 agent（Claude Code、Codex 或任意 MCP 客户端）驱动一段可见的 DeepSeek Harness 对话。
+- [Chsw-CC/dsh-lazy-tools](https://github.com/Chsw-CC/dsh-lazy-tools) —— DeepSeek Harness 的工具按需加载插件：核心工具保持原生，长尾工具收进一个 toolbox 入口，避免庞大的工具 schema 随每次请求进入上下文。
+- [mingyuezai0/dsh-noname](https://github.com/mingyuezai0/dsh-noname) —— 无名杀武将工坊：DSH 插件，把一句技能描述变成可运行的无名杀武将包，含技能参考库、AI 模仿生成、版本迭代与回退、立绘裁剪与后台任务。
+- [seagoat/poe-copilot](https://github.com/seagoat/poe-copilot) —— 流放之路 1/2 配装副驾：共享运行时、MCP 应用服务器、DSH bundle、独立 Web 托管与 React 面板。

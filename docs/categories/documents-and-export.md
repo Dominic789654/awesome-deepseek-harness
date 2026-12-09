@@ -100,3 +100,8 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [k19810703/dsh-mineru-reader](https://github.com/k19810703/dsh-mineru-reader) — DSH plugin that parses local documents and remote URLs through the MinerU API (v4, vlm): Markdown output, block-level reading and search, page reading and a content-addressed cache.
 
 - [tendo518/scholia](https://github.com/tendo518/scholia) — Annotate LaTeX, Typst and PDF documents in DSH and ask the agent to revise them.
+
+- [lcgash/dsh-guide-hub](https://github.com/lcgash/dsh-guide-hub) — Local-first help-manual generator for DSH: real Chrome walkthroughs, screen-fact verification, and a static help site plus PDF.
+- [LHGL0309/dsh-technical-bid-lite](https://github.com/LHGL0309/dsh-technical-bid-lite) — Construction technical bid (construction organization design) generation plugin, public lite edition: delivery methodology guide, SKILL routing and an engine skeleton, without client samples or the evidence library.
+- [LuoShanHui/dsh-doc-ledger](https://github.com/LuoShanHui/dsh-doc-ledger) — DSH sidebar document ledger: which documents a session read, created or modified, with time ordering, type grouping, search, two preview modes and a cross-session view (Windows).
+- [Read-Land/dsh-knowledge-base](https://github.com/Read-Land/dsh-knowledge-base) — Local-first Markdown knowledge base plugin for DSH: panel, search, editing, file and session import, originals, and agent tools.

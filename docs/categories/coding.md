@@ -514,3 +514,7 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [keaizuizui/Coderef-Dsh](https://github.com/keaizuizui/Coderef-Dsh) — CodeRef 6.x plugin for DSH: a code-governance assistant that gives coding agents deterministic inspection and produces a readable engineering checkup report.
 - [z3377097916-web/diffbite](https://github.com/z3377097916-web/diffbite) — Zero-dependency diff-scoped mutation testing and evidence gate for AI coding agents, with a CLI, MCP server, native DSH plugin and live dashboard.
 - [z3377097916-web/dotrules](https://github.com/z3377097916-web/dotrules) — Zero-dependency single-source-of-truth compiler, SHA-256 drift guard and health linter for AI coding agent rule files (CLAUDE.md, AGENTS.md, GEMINI.md, Cursor .mdc, Copilot, Windsurf, DSH).
+
+- [natgurlain/dsh-code-checker](https://github.com/natgurlain/dsh-code-checker) — Code checks for DeepSeek Harness: the agent sees type errors and missing imports introduced by an edit right after the edit.
+- [pilot1992/dsh-android-forge](https://github.com/pilot1992/dsh-android-forge) — Android workshop for DeepSeek Harness: a core plugin plus optional AVD, build, toolchain, MuMu and third-party emulator packages.
+- [wang-yi-bit64/dsh-parallel-worktree](https://github.com/wang-yi-bit64/dsh-parallel-worktree) — Parallel Git worktree plugin for DSH: /worktree command, worktree_create/list/status tools, a composer-dock panel and an offline installer.

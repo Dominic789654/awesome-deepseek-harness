@@ -2601,3 +2601,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [shaun1911/DSH-StackChan](https://github.com/shaun1911/DSH-StackChan) —— 把 M5Stack StackChan（CoreS3）变成 DSH 通知终端：立绘、气泡提醒、屏上审批、屏保与摄像头跟踪。
 - [suxoli/dsh-mac-power](https://github.com/suxoli/dsh-mac-power) —— 在 DSH 会话头部控制 Mac 的显示器休眠、系统休眠与合盖行为。
 - [szw0825/dsh-restart-update](https://github.com/szw0825/dsh-restart-update) —— 在 DSH Web 侧边栏底部加入「检查更新」与「重启」按钮：每小时检查 @deepseek-ai/dsh 新版本，提供中英双语更新说明，一键更新并重启；有任务运行时先确认。
+
+- [bluelychee/dsh-desktop-pet](https://github.com/bluelychee/dsh-desktop-pet) —— Windows 桌面宠物：实时显示 DSH 会话状态（空闲、工作中、待确认）；Electron 实现，免安装。
+- [qzc1314/dsh-screen-control](https://github.com/qzc1314/dsh-screen-control) —— Windows 上的 DeepSeek Harness 计算机操作插件：零依赖、常驻占用小。
+- [redwood9/dsh-a2ui](https://github.com/redwood9/dsh-a2ui) —— 面向 DSH Web 与桌面的实时生成式 UI：模型输出 A2UI v0.9 消息，增量渲染为原生 Web 组件，用户交互回传给 agent。
+- [regrevia/adb-mobile-use](https://github.com/regrevia/adb-mobile-use) —— 把真手机接入 DSH：右栏实时镜像可直接点按与圈选标注，模型无需截图即可读取界面文本树；免 MCP，画面只走本机回环，宿主需有 adb 与 ffmpeg。
+- [Shirakawa-ori/dsh-load-rings](https://github.com/Shirakawa-ori/dsh-load-rings) —— 输入区四个加载环，显示运行 DSH 机器的 CPU、内存、GPU 与显存负载，悬停可见精确数值。
