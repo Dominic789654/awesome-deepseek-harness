@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Star history for Dominic789654/awesome-deepseek-harness">
-  <title>Star history for Dominic789654/awesome-deepseek-harness — 458 stars as of 2026-12-08</title>
+  <title>Star history for Dominic789654/awesome-deepseek-harness — 461 stars as of 2026-12-09</title>
   <defs>
     <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#2563eb" stop-opacity="0.22"/>
@@ -8,15 +8,15 @@
   </defs>
   <rect width="600" height="300" fill="#ffffff"/>
   <text x="58" y="15" font-size="12" font-weight="600" fill="#111827">Dominic789654/awesome-deepseek-harness</text>
-  <text x="582" y="15" text-anchor="end" font-size="12" fill="#2563eb">458 ★</text>
+  <text x="582" y="15" text-anchor="end" font-size="12" fill="#2563eb">461 ★</text>
   <line x1="58" y1="260.0" x2="582" y2="260.0" stroke="#e5e7eb" stroke-width="1"/>
   <line x1="58" y1="200.5" x2="582" y2="200.5" stroke="#e5e7eb" stroke-width="1"/>
   <line x1="58" y1="141.0" x2="582" y2="141.0" stroke="#e5e7eb" stroke-width="1"/>
   <line x1="58" y1="81.5" x2="582" y2="81.5" stroke="#e5e7eb" stroke-width="1"/>
   <line x1="58" y1="22.0" x2="582" y2="22.0" stroke="#e5e7eb" stroke-width="1"/>
-  <polygon points="58,260 58.0,260.0 62.5,259.5 75.9,203.8 80.4,190.5 84.9,186.7 577.5,42.5 582.0,42.0 582.0,260" fill="url(#fill)"/>
-  <polyline points="58.0,260.0 62.5,259.5 75.9,203.8 80.4,190.5 84.9,186.7 577.5,42.5 582.0,42.0" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="58.0" cy="260.0" r="2.5" fill="#2563eb"/><circle cx="62.5" cy="259.5" r="2.5" fill="#2563eb"/><circle cx="75.9" cy="203.8" r="2.5" fill="#2563eb"/><circle cx="80.4" cy="190.5" r="2.5" fill="#2563eb"/><circle cx="84.9" cy="186.7" r="2.5" fill="#2563eb"/><circle cx="577.5" cy="42.5" r="2.5" fill="#2563eb"/><circle cx="582.0" cy="42.0" r="2.5" fill="#2563eb"/>
+  <polygon points="58,260 58.0,260.0 62.4,259.5 75.8,203.8 80.2,190.5 84.6,186.7 573.1,42.5 577.6,42.0 582.0,40.6 582.0,260" fill="url(#fill)"/>
+  <polyline points="58.0,260.0 62.4,259.5 75.8,203.8 80.2,190.5 84.6,186.7 573.1,42.5 577.6,42.0 582.0,40.6" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="58.0" cy="260.0" r="2.5" fill="#2563eb"/><circle cx="62.4" cy="259.5" r="2.5" fill="#2563eb"/><circle cx="75.8" cy="203.8" r="2.5" fill="#2563eb"/><circle cx="80.2" cy="190.5" r="2.5" fill="#2563eb"/><circle cx="84.6" cy="186.7" r="2.5" fill="#2563eb"/><circle cx="573.1" cy="42.5" r="2.5" fill="#2563eb"/><circle cx="577.6" cy="42.0" r="2.5" fill="#2563eb"/><circle cx="582.0" cy="40.6" r="2.5" fill="#2563eb"/>
   <line x1="58" y1="260" x2="582" y2="260" stroke="#9ca3af" stroke-width="1"/>
   <line x1="58" y1="22" x2="58" y2="260" stroke="#9ca3af" stroke-width="1"/>
   <text x="48" y="264.0" text-anchor="end" font-size="11" fill="#6b7280">0</text>
@@ -25,7 +25,7 @@
   <text x="48" y="85.5" text-anchor="end" font-size="11" fill="#6b7280">375</text>
   <text x="48" y="26.0" text-anchor="end" font-size="11" fill="#6b7280">500</text>
   <text x="58.0" y="280" text-anchor="start" font-size="11" fill="#6b7280">Aug 13</text>
-  <text x="80.4" y="280" text-anchor="middle" font-size="11" fill="#6b7280">Aug 18</text>
-  <text x="582.0" y="280" text-anchor="end" font-size="11" fill="#6b7280">Dec 08</text>
+  <text x="84.6" y="280" text-anchor="middle" font-size="11" fill="#6b7280">Aug 19</text>
+  <text x="582.0" y="280" text-anchor="end" font-size="11" fill="#6b7280">Dec 09</text>
   <text x="582" y="292" text-anchor="end" font-size="9" fill="#9ca3af">self-hosted · daily sample</text>
 </svg>
