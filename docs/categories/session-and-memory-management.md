@@ -1095,3 +1095,4 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [xCube007/dsh-message-rewind](https://github.com/xCube007/dsh-message-rewind) — Edits sent messages and rolls back the following turns in DSH, optionally restoring the recorded file changes.
 - [ADkun/dsh-adg-compact](https://github.com/ADkun/dsh-adg-compact) — Context-folding plugin for DSH with a Rust kernel: folds a finished stretch of conversation into a single note, reusing the session cache prefix on the hot path and switching to a cheaper model on the cold path.
 - [plastic-labs/dsh-honcho](https://github.com/plastic-labs/dsh-honcho) — Honcho integration for DeepSeek Harness.
+- [zhiruiai/dsh-livo-mind-mem-plugin](https://github.com/zhiruiai/dsh-livo-mind-mem-plugin) — Stores conversational facts and preferences in local SQLite and retrieves the original statements across sessions in Chinese and English (MIT).
