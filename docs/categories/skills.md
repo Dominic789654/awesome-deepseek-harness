@@ -573,3 +573,6 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [LumioGames/LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) — MIT-licensed spec-driven workflow for coding agents: contract-first task planning, independent read-only adversarial review and a machine-checked closeout gate, shared across DSH, Claude Code, Codex and OpenCode.
 
 - [939733580/dsh-skill-library](https://github.com/939733580/dsh-skill-library) — Skill library manager: grouped search, content editing, per-skill invocation toggles, import from file, ZIP or Git, a restorable trash, and @-mention to invoke a skill from the composer.
+- [Inupedia/diagram-design-cn](https://github.com/Inupedia/diagram-design-cn) — Chinese diagram skill for coding agents: a broad set of diagram types rendered as single-file offline HTML/SVG with embedded fonts.
+- [Murphy2000-cyk/literature-search](https://github.com/Murphy2000-cyk/literature-search) — Literature-search skill for DeepSeek Harness: Semantic Scholar as the main source, bundled BGE model for filtering and ranking, and only the final selected papers are passed to the model.
+- [pillumina/dsh-skill-atlas](https://github.com/pillumina/dsh-skill-atlas) — Category-first skill discovery for DeepSeek Harness: categories in the / menu, a maintenance panel, zero-perception classification and a find_skill tool.

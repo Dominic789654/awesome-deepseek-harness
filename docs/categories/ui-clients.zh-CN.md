@@ -2594,3 +2594,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [jjjjjjjjnnjnn/ai-terminal-pet](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet) —— 常驻置顶的小条：显示哪个 AI 编码 agent 正在等你，并能一键跳回对应终端；支持 DSH、Claude Code、OpenCode、Antigravity，覆盖 Windows、Linux X11 与 macOS。
 - [CuillaUI/dsh-workspace-change](https://github.com/CuillaUI/dsh-workspace-change) —— DSH 工作区插件：按活跃度自动排序、为每个工作区设置会话默认值，并提供右键菜单快捷入口。
 - [hiJoeLee/dsh-suggest-actions](https://github.com/hiJoeLee/dsh-suggest-actions) —— DSH 插件：在每条回复下方给出可点击的下一步建议，点击即发送，或填入输入框后再编辑发送。
+- [DDNdles/dsh-turn-rail](https://github.com/DDNdles/dsh-turn-rail) —— DSH 长对话的原生风格回合导航侧轨，按日期分组。
+- [JiuYou-hub/dsh-workbench-plugin](https://github.com/JiuYou-hub/dsh-workbench-plugin) —— 把 DeepSeek Harness 变成多项目工作台的插件。
+- [moon-ai-kingdom/want-to-type](https://github.com/moon-ai-kingdom/want-to-type) —— 与主题匹配的输入特效、伙伴、连击与音效。
+- [MrLiushimin/dsh-resource-nav](https://github.com/MrLiushimin/dsh-resource-nav) —— DSH 侧栏资源导航：把网址、文件、文件夹、应用、文本与命令分组嵌套，每项都用你指定的程序打开。
+- [shaun1911/DSH-StackChan](https://github.com/shaun1911/DSH-StackChan) —— 把 M5Stack StackChan（CoreS3）变成 DSH 通知终端：立绘、气泡提醒、屏上审批、屏保与摄像头跟踪。
+- [suxoli/dsh-mac-power](https://github.com/suxoli/dsh-mac-power) —— 在 DSH 会话头部控制 Mac 的显示器休眠、系统休眠与合盖行为。
+- [szw0825/dsh-restart-update](https://github.com/szw0825/dsh-restart-update) —— 在 DSH Web 侧边栏底部加入「检查更新」与「重启」按钮：每小时检查 @deepseek-ai/dsh 新版本，提供中英双语更新说明，一键更新并重启；有任务运行时先确认。

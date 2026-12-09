@@ -1205,3 +1205,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [xiang-deng/moumantai](https://github.com/xiang-deng/moumantai) —— 用 DSH 插件交付的自托管个人应用运行时：schema 与代码负责状态和行为，Agent 补充语言与判断，同一应用可投射到浏览器、手机、手表与嵌入式屏幕。
 - [guyu233/dsh-update-checker](https://github.com/guyu233/dsh-update-checker) —— 桌面版开发通道更新检查，忽略灰度分批推送。
 - [Reichenau/dsh-rescue-kit](https://github.com/Reichenau/dsh-rescue-kit) —— 一键收齐 DSH 崩溃现场：系统信息、进程、端口、日志与最近错误；自动打码 token/key/cookie，只读、离线、不改文件，最后打包成一个 zip 交给任意 AI 或开发者排查。
+- [snoworwind/pocket-harness-ohos](https://github.com/snoworwind/pocket-harness-ohos) —— DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI 加原生执行核与 libvterm 终端。
