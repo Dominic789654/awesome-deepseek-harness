@@ -324,3 +324,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [627150795/dsh-swarm](https://github.com/627150795/dsh-swarm) —— 面向 Antigravity 的 DSH 异构多模型蜂群插件：Swarm MCP 插件与 UI 面板，worker 由多家模型承担，编排模型留在 DeepSeek 一侧。
 
 - [evolution301/agent-control-tower](https://github.com/evolution301/agent-control-tower) —— 面向 AI Agent 团队的本地控制塔：异步派单、强制自审门、对抗式评审、验收核验与技能沉淀，含 CLI、DSH 插件与实时仪表盘。
+- [chishan-ai/openpals](https://github.com/chishan-ai/openpals) —— 面向 DeepSeek Harness 的本地优先端到端加密多人多 Agent 协作房间：支持共享频道、话题、Git Worktree 隔离、CAS 任务板与本机主权审批，可通过局域网、隧道或盲中继跨网直连。
