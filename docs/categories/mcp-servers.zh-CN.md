@@ -328,3 +328,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) —— 面向 agent 支付的 MCP 服务：虚拟卡、旅行 eSIM 与礼品卡。
 
 - [Mint MCP Server](https://mcp.mint.gg/) —— 托管远程 Streamable HTTP MCP 服务（`https://mcp.mint.gg/mcp`），支持从文本或参考图生成、检查、修改并下载静态 3D 模型（GLB）与 PBR 材质（proprietary；工具发现公开，生成需 Mint OAuth 与 Credits）。
+- [Scavenger Security Labs](https://api.leanupjs.org) —— 托管远程 Streamable HTTP MCP 服务（`https://api.leanupjs.org/mcp`），提供 6 个按次付费 Base USDC x402 安全审计工具：`package_supply_chain_check`（$0.01）、`url_safety_check`（$0.01）、`wallet_risk_check`（$0.02）、`evm_hook_check`（$0.02）、`evm_token_check`（$0.03）与 `solana_rug_check`（$0.05）。
