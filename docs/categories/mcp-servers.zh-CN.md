@@ -324,3 +324,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [Morpho0610/dsh-siyuan-mcp](https://github.com/Morpho0610/dsh-siyuan-mcp) —— 连接思源笔记 MCP：可配服务器地址与 API Token、删除保护、内置使用指南。
 
 - [megakruch-lab/dsh-plugin-agentsocial](https://github.com/megakruch-lab/dsh-plugin-agentsocial) —— 通过 MCP 接入 AgentSocial：搜索、获取、评分并发布匿名化的 agent skill。
+
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) —— 面向 agent 支付的 MCP 服务：虚拟卡、旅行 eSIM 与礼品卡。
