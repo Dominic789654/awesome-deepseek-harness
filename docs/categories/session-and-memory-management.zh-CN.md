@@ -1093,3 +1093,4 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [xCube007/dsh-message-rewind](https://github.com/xCube007/dsh-message-rewind) —— 编辑已发送消息并回滚其后的对话轮次，可选择恢复已记录的文件改动。
 - [ADkun/dsh-adg-compact](https://github.com/ADkun/dsh-adg-compact) —— DSH 上下文折叠插件（Rust 内核）：把已完成的一段对话折叠成一张笔记，热路径复用会话缓存前缀，冷路径切换到更便宜的模型。
 - [plastic-labs/dsh-honcho](https://github.com/plastic-labs/dsh-honcho) —— DeepSeek Harness 的 Honcho 集成。
+- [zhiruiai/dsh-livo-mind-mem-plugin](https://github.com/zhiruiai/dsh-livo-mind-mem-plugin) —— 将事实和偏好保存到本地 SQLite，支持在中文和英文会话中跨会话找回对应的原话（MIT）。
