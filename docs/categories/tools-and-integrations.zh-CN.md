@@ -1064,6 +1064,7 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [KunKun24/dsh-global-prompt](https://github.com/KunKun24/dsh-global-prompt) —— 把一段全局提示词或人设自动注入每条新对话。
 - [natgurlain/dsh-free-web-search](https://github.com/natgurlain/dsh-free-web-search) —— `ctx.web` 的免费网页搜索提供方：支持 Tavily、Brave Search、SearXNG 以及无需密钥的 Wikipedia/Hacker News 兜底。
 - [natgurlain/dsh-remote](https://github.com/natgurlain/dsh-remote) —— DSH 的 SSH 远程工作插件：界面、模型与密钥留在本地，文件、shell、搜索与沙箱在远程主机运行。
+- [natgurlain/dsh-prompt-improver](https://github.com/natgurlain/dsh-prompt-improver) —— 输入框“改进”按钮：结合匹配的项目文件和当前对话，就地改写键入或听写的草稿，检查链接、数字和代码是否保留、提到的文件是否存在，并可撤销。可选在发送时自动改进，短回复直接发送。MIT。
 - [uumit-ai/dsh-uumit-remote](https://github.com/uumit-ai/dsh-uumit-remote) —— DSH 远程访问插件。
 - [Xujiayao/dsh-openai-responses-search](https://github.com/Xujiayao/dsh-openai-responses-search) —— 为 DSH 增加 OpenAI Responses 原生联网搜索。
 - [fanyingnie2163663/dsh-whale-care](https://github.com/fanyingnie2163663/dsh-whale-care) —— 给 DeepSeek Harness 的关心引擎，天气是第一个来源：体感温度与湿度、穿衣与带伞建议、跟随作息的每日关心、极端天气预警；偏好只存本地。
