@@ -443,3 +443,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [DDL095/dsh-depth-tool-gate](https://github.com/DDL095/dsh-depth-tool-gate) —— DSH agent 的拒绝列表式工具面管控：限定子 agent 与主会话可见的工具、拦截新出现的工具、按需组合最小工具集，并审计每次决策。
 - [Fanqi89/dsh-safe-anything](https://github.com/Fanqi89/dsh-safe-anything) —— 面向 DSH 的 safe-anything：通过 MCP 工具扫描代码、密钥、移动端与云配置、脆弱依赖及不安全的 AI agent 配置，带双语面板、一键安装、工具开关与插件自更新。
 - [LytharaLab/DSH-Cons-Auto-Review](https://github.com/LytharaLab/DSH-Cons-Auto-Review) —— DCAR —— DSH 的确定性优先自动审核：CAutoR 权限模式下常规操作由程序直接放行，疑难情况按需交给 LLM 判断。
+
+- [amazon-yu/dsh-skill-link-sentinel](https://github.com/amazon-yu/dsh-skill-link-sentinel) —— 面向 SKILL.md 仓库与 DSH 插件的零依赖静态审计器：检查联盟/佣金归属与外发披露；提供 CLI、DSH 插件与 GitHub Action。

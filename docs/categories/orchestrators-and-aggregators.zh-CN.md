@@ -327,3 +327,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [chishan-ai/openpals](https://github.com/chishan-ai/openpals) —— 面向 DeepSeek Harness 的本地优先端到端加密多人多 Agent 协作房间：支持共享频道、话题、Git Worktree 隔离、CAS 任务板与本机主权审批，可通过局域网、隧道或盲中继跨网直连。
 - [hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects) —— 开源 DSH 插件，探索人与 AI 的协作方式：一句话说出目标，它先问清不明确之处，并行执行任务，再把完成的工作交回给你。
 - [xiaoshuai-007/dsh-session-hall](https://github.com/xiaoshuai-007/dsh-session-hall) —— DSH 的跨会话大厅：各会话在一个共享工作区碰面、发布与领取任务，然后回到各自的工作目录。
+
+- [Fish-under-sea/Prismux](https://github.com/Fish-under-sea/Prismux) —— 本地 SuperAgent 编排工作台：面向全天候循环任务，统一驱动 Claude、Codex、AGY、DSH、OpenCode 与 Pi。

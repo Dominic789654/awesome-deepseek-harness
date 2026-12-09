@@ -511,3 +511,7 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [keaizuizui/Coderef-Dsh](https://github.com/keaizuizui/Coderef-Dsh) —— 面向 DSH 的 CodeRef 6.x 插件：把代码治理做成常驻助理，为编程 agent 提供确定性检查，并生成面向非编程人员、可读的工程体检报告。
 - [z3377097916-web/diffbite](https://github.com/z3377097916-web/diffbite) —— 面向 AI 编码 agent 的零依赖、按 diff 限定范围的变异测试与证据闸门，含 CLI、MCP server、原生 DSH 插件与实时仪表盘。
 - [z3377097916-web/dotrules](https://github.com/z3377097916-web/dotrules) —— 面向 AI 编码 agent 规则文件的零依赖单一事实源编译器、SHA-256 漂移守卫与健康检查器，覆盖 CLAUDE.md、AGENTS.md、GEMINI.md、Cursor .mdc、Copilot、Windsurf 与 DSH。
+
+- [natgurlain/dsh-code-checker](https://github.com/natgurlain/dsh-code-checker) —— DeepSeek Harness 代码检查：编辑后立即向 agent 显示该次编辑引入的类型错误与缺失导入。
+- [pilot1992/dsh-android-forge](https://github.com/pilot1992/dsh-android-forge) —— DeepSeek Harness 的 Android 工坊：核心插件加可选的 AVD、构建、工具链、MuMu 与第三方模拟器包。
+- [wang-yi-bit64/dsh-parallel-worktree](https://github.com/wang-yi-bit64/dsh-parallel-worktree) —— DSH 并行 Git worktree 插件：/worktree 命令、worktree_create/list/status 工具、输入区停靠面板与离线安装器。

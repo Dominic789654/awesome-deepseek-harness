@@ -301,3 +301,5 @@ _插件市场、安装管理器、索引与生态工具。_
 
 - [github-yousen/dsh-plugins](https://github.com/github-yousen/dsh-plugins) —— 个人 DSH 插件合集仓库：浏览器控制、小说写作、会话桥接、模型同步、任务编排与问答小游戏。
 - [oxmumu3/dsh-ecosystem-feed](https://github.com/oxmumu3/dsh-ecosystem-feed) —— 第三方 DSH 生态精选 feed：公共订阅源，并可通过 Personal Agent 轻量订阅。
+
+- [dsh-teamwork/dsh-teamwork](https://github.com/dsh-teamwork/dsh-teamwork) —— DSH Teamwork：一次发布团队模型、agent 预设与审核通过的插件，成员自动同步；并让 DSH 可从手机与浏览器访问。

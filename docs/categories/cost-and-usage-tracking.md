@@ -568,3 +568,5 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [WXYS1209/dsh-quota-cordis](https://github.com/WXYS1209/dsh-quota-cordis) — Multi-provider quota and usage dashboard for DSH, plus multi-provider model management.
 
 - [DDNdles/dsh-usage](https://github.com/DDNdles/dsh-usage) — Local-first DSH token-usage sidebar with live upstream pricing and TPS/TTFT analytics.
+
+- [LaoYueHanNi/dsh-token-usage](https://github.com/LaoYueHanNi/dsh-token-usage) — Token usage plugin in the DSH visual style: records each request's usage and cost, with trend charts, per-model pricing detail and provider quota in the Web UI.

@@ -312,3 +312,5 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [miorin-chan/dsh-atlas-atlas](https://github.com/miorin-chan/dsh-atlas-atlas) — Install and manage the workspace, session, list, plugin and mobile Atlas bundles from one page in DSH.
 
 - [FGCGDroid/dsh-craft-anything-mode](https://github.com/FGCGDroid/dsh-craft-anything-mode) — Craft Anything replica-mode preset for DSH: a Study → Build → Check → Ready clean-room loop with evidence records and quantitative check items.
+
+- [kings0527/dsh-max-effort](https://github.com/kings0527/dsh-max-effort) — DSH bundle that makes every model switch default to the highest reasoning effort the model supports.

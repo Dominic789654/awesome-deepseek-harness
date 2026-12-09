@@ -569,3 +569,5 @@ _token 用量、成本看板与预算告警插件。_
 - [WXYS1209/dsh-quota-cordis](https://github.com/WXYS1209/dsh-quota-cordis) —— 面向 DSH 的多 provider 额度与用量看板，附带多 provider 模型管理。
 
 - [DDNdles/dsh-usage](https://github.com/DDNdles/dsh-usage) —— 本地优先的 DSH token 用量侧栏：实时上游价格，以及 TPS/TTFT 分析。
+
+- [LaoYueHanNi/dsh-token-usage](https://github.com/LaoYueHanNi/dsh-token-usage) —— 贴近 DSH 原生风格的 token 用量插件：记录每次请求的用量与费用，在 Web UI 提供趋势图、按模型定价明细与供应商配额。

@@ -100,3 +100,8 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [k19810703/dsh-mineru-reader](https://github.com/k19810703/dsh-mineru-reader) —— DSH 插件：用 MinerU API（v4，vlm）解析本地文档与远程 URL，Markdown 输出，支持按块精读/检索、按页读取与内容寻址缓存。
 
 - [tendo518/scholia](https://github.com/tendo518/scholia) —— 在 DSH 里批注 LaTeX、Typst 与 PDF 文档，并让 Agent 据此修订。
+
+- [lcgash/dsh-guide-hub](https://github.com/lcgash/dsh-guide-hub) —— DSH 本地优先帮助手册生成器：真实 Chrome 操作走查、界面事实核验，输出静态帮助站点与 PDF。
+- [LHGL0309/dsh-technical-bid-lite](https://github.com/LHGL0309/dsh-technical-bid-lite) —— 施工技术标（施工组织设计）生成插件公开精简版：包含出件方法论执行本、SKILL 路由与引擎骨架，不含客户样本与证据库。
+- [LuoShanHui/dsh-doc-ledger](https://github.com/LuoShanHui/dsh-doc-ledger) —— DSH 侧栏文档台账：记录每个会话读取、创建或修改过哪些文档，支持时间排序、类型分组、搜索、两种预览与跨会话汇总（Windows）。
+- [Read-Land/dsh-knowledge-base](https://github.com/Read-Land/dsh-knowledge-base) —— DSH 本地优先 Markdown 知识库插件：面板、搜索、编辑、文件与会话导入、原文保留与 agent 工具。

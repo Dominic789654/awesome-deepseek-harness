@@ -1191,3 +1191,8 @@ _Plugins that give the agent tools for external services (container registries, 
 - [rubyzhao666/dsh-paper2html](https://github.com/rubyzhao666/dsh-paper2html) — Paper2HTML for DSH: turns arXiv papers or PDFs into shareable, interactive HTML reading pages, with no API key required.
 - [ToMyAF/dsh-plan-workbench](https://github.com/ToMyAF/dsh-plan-workbench) — DSH plugin: plan-review workbench with inline comments, plus git-hidden per-turn walkthrough baselines.
 - [wzvx/dsh-market-dog](https://github.com/wzvx/dsh-market-dog) — Marketplace search plugin for DSH: describe a need in one sentence, with bilingual semantic matching and category, time and star filters.
+
+- [Aimang2002/dsh-bridge](https://github.com/Aimang2002/dsh-bridge) — Bridge plugin that lets another agent (Claude Code, Codex or any MCP client) drive a visible DeepSeek Harness conversation.
+- [Chsw-CC/dsh-lazy-tools](https://github.com/Chsw-CC/dsh-lazy-tools) — On-demand tool loading for DeepSeek Harness: the core tool set stays native while the long tail sits behind one toolbox entry, keeping large tool schemas out of each request.
+- [mingyuezai0/dsh-noname](https://github.com/mingyuezai0/dsh-noname) — Noname general workshop plugin for DSH: turns a one-line skill description into a playable Noname general pack, with a skill reference library, AI imitation, version iteration and rollback, portrait cropping and background tasks.
+- [seagoat/poe-copilot](https://github.com/seagoat/poe-copilot) — Path of Exile 1/2 build copilot: shared runtime, an MCP app server, a DSH bundle, a standalone web host and a React panel.

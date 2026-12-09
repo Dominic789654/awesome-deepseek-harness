@@ -310,3 +310,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [chishan-ai/openpals](https://github.com/chishan-ai/openpals) — Local-first E2EE multiplayer multi-agent rooms for DeepSeek Harness: shared channels, threads, Git worktree isolation, CAS task board, and machine-owner tool approvals over LAN, tunnel, or blind relay.
 - [hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects) — An open-source DSH plugin for human-AI collaboration: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.
 - [xiaoshuai-007/dsh-session-hall](https://github.com/xiaoshuai-007/dsh-session-hall) — Cross-session hall for DeepSeek Harness: sessions meet in one shared workspace, post and claim tasks, then return to their own working directories.
+
+- [Fish-under-sea/Prismux](https://github.com/Fish-under-sea/Prismux) — Local SuperAgent loop workbench for orchestrating around-the-clock runs: drives Claude, Codex, AGY, DSH, OpenCode and Pi from one place.

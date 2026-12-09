@@ -1096,3 +1096,9 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [zhiruiai/dsh-livo-mind-mem-plugin](https://github.com/zhiruiai/dsh-livo-mind-mem-plugin) —— 将事实和偏好保存到本地 SQLite，支持在中文和英文会话中跨会话找回对应的原话（MIT）。
 - [strongterman-hub/dsh-without-waiting-for-compaction](https://github.com/strongterman-hub/dsh-without-waiting-for-compaction) —— DSH 的上下文策展器：为长会话主动审查并卸载上下文，不必等到压缩触发。
 - [z3377097916-web/agentrewind](https://github.com/z3377097916-web/agentrewind) —— 面向 AI 编码 agent 的零依赖、脱离 Git 的内容寻址时光机：SHA-256 去重快照、纯 JS 统一 diff、单文件定点恢复、删除激增告警，并提供 MCP server、原生 DSH 插件与时间旅行界面。
+
+- [gosutry/dsh-message-amend](https://github.com/gosutry/dsh-message-amend) —— DSH 会话编辑器：可原地改写用户正文、助手回复与思考、工具输出、交付卡片与图片，改动会安全写入会话日志，下一次模型请求即可看到。
+- [nomadop/session-watcher](https://github.com/nomadop/session-watcher) —— DSH 会话看守：监视长会话，在携带上下文的成本高于重建时交接会话并清空上下文，且不改写会话日志。
+- [simonartt/dsh-peerlink](https://github.com/simonartt/dsh-peerlink) —— 基于 ZeroTier 或局域网的 DSH 联机插件：在侧栏列出其它 DSH 机器，按对端工作区分组展示会话，并可在本机继续这些会话。
+- [SleepNap/dsh-session-inbox](https://github.com/SleepNap/dsh-session-inbox) —— DSH 会话收件箱：为其他 agent 提供向 DSH 会话发送消息的入口。
+- [Stoveqin/dsh-edit-send](https://github.com/Stoveqin/dsh-edit-send) —— 在 DeepSeek Harness 中编辑或删除已发送的用户消息：编辑会原地改写问题并重新回答，删除会从模型历史中同时移除问题与回答。
