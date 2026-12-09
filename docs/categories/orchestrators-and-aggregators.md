@@ -307,3 +307,4 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [627150795/dsh-swarm](https://github.com/627150795/dsh-swarm) — Multi-model Swarm MCP plugin and UI panel for Antigravity powered by DSH: heterogeneous worker agents collaborate while the orchestrating model stays on DeepSeek.
 
 - [evolution301/agent-control-tower](https://github.com/evolution301/agent-control-tower) — Local control tower for AI-agent teams: async dispatch, a mandatory self-review gate, adversarial review, verified acceptance and compounding skills, as a CLI, DSH plugin and live dashboard.
+- [chishan-ai/openpals](https://github.com/chishan-ai/openpals) — Local-first E2EE multiplayer multi-agent rooms for DeepSeek Harness: shared channels, threads, Git worktree isolation, CAS task board, and machine-owner tool approvals over LAN, tunnel, or blind relay.
