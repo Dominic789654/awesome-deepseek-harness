@@ -328,3 +328,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) —— 面向 agent 支付的 MCP 服务：虚拟卡、旅行 eSIM 与礼品卡。
 
 - [Mint MCP Server](https://mcp.mint.gg/) —— 托管远程 Streamable HTTP MCP 服务（`https://mcp.mint.gg/mcp`），支持从文本或参考图生成、检查、修改并下载静态 3D 模型（GLB）与 PBR 材质（proprietary；工具发现公开，生成需 Mint OAuth 与 Credits）。
+
+- [gogoymh/meta-agentic-mcp](https://github.com/gogoymh/meta-agentic-mcp) —— 通用单入口 MCP 聚合路由与本地共享守护进程，将本地 (stdio) 与远程 (Streamable HTTP/SSE) MCP 整合为仅 4 个元工具（`agentic_ask`、`agentic_call`、`agentic_manage`、`agentic_status`），支持轻量模型智能路由、无重启热更新与自动回滚、环境变量隔离、4 级风险标注、只读模式与 SHA-256 Rug-Pull 检测（TypeScript / Node.js >= 20，MIT）。
