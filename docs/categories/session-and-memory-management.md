@@ -1104,3 +1104,8 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [simonartt/dsh-peerlink](https://github.com/simonartt/dsh-peerlink) — DSH networking plugin over ZeroTier or LAN: lists other DSH instances in a sidebar area, groups their sessions by remote workspace, and lets you continue those sessions locally.
 - [SleepNap/dsh-session-inbox](https://github.com/SleepNap/dsh-session-inbox) — Session inbox for DSH: gives other agents an entry point to send messages into a DSH session.
 - [Stoveqin/dsh-edit-send](https://github.com/Stoveqin/dsh-edit-send) — Edit or delete already-sent user messages in DeepSeek Harness: edits rewrite the question in place and re-answer; deletes remove the question and its answer from model history.
+
+- [Elysia-laoda/dsh-dialogue-search](https://github.com/Elysia-laoda/dsh-dialogue-search) — Clean dialogue search in the DSH left sidebar: local session search over real user and AI messages only (FTS5 trigram, Chinese substring matching, clean preview).
+- [natgurlain/dsh-queue-keeper](https://github.com/natgurlain/dsh-queue-keeper) — Queued messages survive DSH restarts: a conversation's queue that DeepSeek Harness drops on stop is restored when the conversation returns.
+- [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) — Local-first digital twin and cross-session persona memory for DeepSeek Harness: persona profiles in Markdown with verbatim evidence tracing, plus multi-persona group chat.
+- [theGu218/dsh-plan-md](https://github.com/theGu218/dsh-plan-md) — Project-level memory plugin for DeepSeek Harness: important notes go into agent.md and are injected on every request, so long tasks keep their context.

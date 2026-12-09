@@ -579,3 +579,6 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 
 - [HatsuneMiku030/dsh-skills-manager](https://github.com/HatsuneMiku030/dsh-skills-manager) — DSH plugin for managing non-official skills: group tree, global and workspace scope, per-conversation picker.
 - [zx2021210538/dsh-skills-mcp-manager](https://github.com/zx2021210538/dsh-skills-mcp-manager) — DSH plugin to manage skills (SKILL.md) and MCP servers from the settings panel, with global and project-level layers and changes applied immediately.
+
+- [Elysia-laoda/dsh-skills](https://github.com/Elysia-laoda/dsh-skills) — Personal skill library for DSH: SKILL.md files covering prompt patterns, visuals, video, gates and verification discipline, with pointers to upstream third-party skills.
+- [geluoruixilan444-jpg/dsh-skillgarden](https://github.com/geluoruixilan444-jpg/dsh-skillgarden) — Skill garden for DeepSeek Harness: when a task only succeeds after switching routes, the lesson is merged into the matching topic skill instead of saved as a new file, and you are asked before anything is written.

@@ -312,3 +312,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [xiaoshuai-007/dsh-session-hall](https://github.com/xiaoshuai-007/dsh-session-hall) — Cross-session hall for DeepSeek Harness: sessions meet in one shared workspace, post and claim tasks, then return to their own working directories.
 
 - [Fish-under-sea/Prismux](https://github.com/Fish-under-sea/Prismux) — Local SuperAgent loop workbench for orchestrating around-the-clock runs: drives Claude, Codex, AGY, DSH, OpenCode and Pi from one place.
+
+- [febshhy/dsh-software-engineer](https://github.com/febshhy/dsh-software-engineer) — Wave-based engineering orchestrator and model guardrails for DeepSeek Harness.

@@ -2607,3 +2607,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [redwood9/dsh-a2ui](https://github.com/redwood9/dsh-a2ui) —— 面向 DSH Web 与桌面的实时生成式 UI：模型输出 A2UI v0.9 消息，增量渲染为原生 Web 组件，用户交互回传给 agent。
 - [regrevia/adb-mobile-use](https://github.com/regrevia/adb-mobile-use) —— 把真手机接入 DSH：右栏实时镜像可直接点按与圈选标注，模型无需截图即可读取界面文本树；免 MCP，画面只走本机回环，宿主需有 adb 与 ffmpeg。
 - [Shirakawa-ori/dsh-load-rings](https://github.com/Shirakawa-ori/dsh-load-rings) —— 输入区四个加载环，显示运行 DSH 机器的 CPU、内存、GPU 与显存负载，悬停可见精确数值。
+
+- [colin4k/dsh-workboard](https://github.com/colin4k/dsh-workboard) —— DeepSeek Harness 只读工作总览面板：从本地 DSH 数据汇总会话、任务、日程与目标。
+- [LodyAI/Lody](https://github.com/LodyAI/Lody) —— 面向团队已有 coding agent 的共享工作区：通过 ACP 连接机器，共享对话，并从桌面端、移动端、网页或 CLI 派发任务。
+- [LXYCWDMGS/dsh-embedded-browser-next](https://github.com/LXYCWDMGS/dsh-embedded-browser-next) —— 活在 DeepSeek Harness 里的浏览器：每个会话一个标签页，支持侧栏／浮窗／真实窗口三种人工接管；imroc/dsh-embedded-browser 的 AI 维护分支。
+- [tm5452/dsh-workspace-explorer](https://github.com/tm5452/dsh-workspace-explorer) —— DeepSeek Harness 的跨平台资源管理器，适配 Windows、macOS 与 Linux：多标签文件浏览、独立预览窗口和本地 PDF、Office 预览。

@@ -1196,3 +1196,18 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Chsw-CC/dsh-lazy-tools](https://github.com/Chsw-CC/dsh-lazy-tools) —— DeepSeek Harness 的工具按需加载插件：核心工具保持原生，长尾工具收进一个 toolbox 入口，避免庞大的工具 schema 随每次请求进入上下文。
 - [mingyuezai0/dsh-noname](https://github.com/mingyuezai0/dsh-noname) —— 无名杀武将工坊：DSH 插件，把一句技能描述变成可运行的无名杀武将包，含技能参考库、AI 模仿生成、版本迭代与回退、立绘裁剪与后台任务。
 - [seagoat/poe-copilot](https://github.com/seagoat/poe-copilot) —— 流放之路 1/2 配装副驾：共享运行时、MCP 应用服务器、DSH bundle、独立 Web 托管与 React 面板。
+
+- [16bh/dsh-netease-lyrics](https://github.com/16bh/dsh-netease-lyrics) —— DSH 插件：在底栏中央显示网易云音乐的同步歌词与播放控制。
+- [Aliboder/dsh-music-panel](https://github.com/Aliboder/dsh-music-panel) —— DeepSeek Harness 本地音乐面板：扫描文件夹，按封面与标签浏览曲目，在侧栏播放器中播放，支持歌单与同步歌词。
+- [Archmonger/dsh-video-input](https://github.com/Archmonger/dsh-video-input) —— DeepSeek Harness 插件：提供 watch_video 工具，支持原生视频输入、视频转帧与本地音频转写。
+- [Eatosin/dshify](https://github.com/Eatosin/dshify) —— 从 OpenCode 迁移到 DeepSeek Harness 的工具：转换技能、命令、人格与 MCP 服务器，输出确定、写入受控，并做实时组合校验。
+- [Elysia-laoda/dsh-repair-plugins](https://github.com/Elysia-laoda/dsh-repair-plugins) —— DSH 修理插件：提问预算闸门、隐藏「上下文注入」行、思考翻译在主备 API 间回退。
+- [GoldenLoaf24h/browserpaw](https://github.com/GoldenLoaf24h/browserpaw) —— BrowserPaw：本地优先的 AI agent 控制，驱动你真实的 Chrome 会话；提供 Chrome 应用商店扩展与开源 CLI。
+- [jiuhe-9425/dsh-windows-toolkit](https://github.com/jiuhe-9425/dsh-windows-toolkit) —— 在 Windows 11 上部署 DeepSeek Harness 的 PowerShell 工具包：本地 Ollama 模型、零依赖长期记忆 MCP 服务器、开机自启、Defender 加固，并附带踩坑手册。
+- [MaRi23333/dsh-gpt-kit](https://github.com/MaRi23333/dsh-gpt-kit) —— 第三方非官方插件：在 Windows 版 DeepSeek Harness 中使用自己的 ChatGPT 订阅，管理账号、Token 用量与提示词缓存。
+- [nazharmooduto37-hue/dsh-kezhou](https://github.com/nazharmooduto37-hue/dsh-kezhou) —— 刻舟求剑：DSH 插件，划词弹出解析／提问浮层，答案不进对话上下文。
+- [NoNameLeGo/dsh-stock-pet](https://github.com/NoNameLeGo/dsh-stock-pet) —— 侧栏三市场实时行情，并让 dsh-pet 的大肥鱼模拟炒股（纯娱乐模拟盘，无真实交易）。
+- [StriveCode/dsh-xiaobai](https://github.com/StriveCode/dsh-xiaobai) —— 小白模式：让 AI 把话说到你听得懂为止。DeepSeek Harness 插件。
+- [tooeast/dsh-native-snip](https://github.com/tooeast/dsh-native-snip) —— DeepSeek Harness 截图插件：输入框一键调起 Windows 原生框选浮层，截图直接进对话。
+- [yuyu654/dsh-drop-by](https://github.com/yuyu654/dsh-drop-by) —— 陪伴插件：按桌面在线状态、课表日程、记忆、心情与上下文判断时机主动发起对话，支持节假日避让与谷时自主探索。
+- [zhang-1239/dsh-positions](https://github.com/zhang-1239/dsh-positions) —— DSH 插件：管理自己持仓成本的工作台（不含行情报价）。

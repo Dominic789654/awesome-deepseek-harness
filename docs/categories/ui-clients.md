@@ -2636,3 +2636,8 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [redwood9/dsh-a2ui](https://github.com/redwood9/dsh-a2ui) — Real-time generative UI for DSH Web and Desktop: the model emits A2UI v0.9 messages that render incrementally as native Web components, with user interactions sent back to the agent.
 - [regrevia/adb-mobile-use](https://github.com/regrevia/adb-mobile-use) — Bring a real phone into DSH: a live mirror in the right panel with direct tapping and circled annotations, plus a UI text tree the model can read without screenshots; no MCP, traffic stays on the local loopback, requires adb and ffmpeg on the host.
 - [Shirakawa-ori/dsh-load-rings](https://github.com/Shirakawa-ori/dsh-load-rings) — Four composer rings showing CPU, memory, GPU and VRAM load of the machine running DSH, with exact figures on hover.
+
+- [colin4k/dsh-workboard](https://github.com/colin4k/dsh-workboard) — Read-only work overview dashboard for DeepSeek Harness: sessions, tasks, schedules and goals aggregated from local DSH data.
+- [LodyAI/Lody](https://github.com/LodyAI/Lody) — Shared workspace for the coding agents a team already uses: connect machines over ACP, share conversations and dispatch work from desktop, mobile, web or CLI.
+- [LXYCWDMGS/dsh-embedded-browser-next](https://github.com/LXYCWDMGS/dsh-embedded-browser-next) — A browser living inside DeepSeek Harness: one tab per session, with sidebar / float / real-window human takeover — an AI-maintained fork of imroc/dsh-embedded-browser.
+- [tm5452/dsh-workspace-explorer](https://github.com/tm5452/dsh-workspace-explorer) — Cross-platform resource explorer for DeepSeek Harness on Windows, macOS and Linux: multi-tab file browsing, separate preview windows and local PDF / Office preview.

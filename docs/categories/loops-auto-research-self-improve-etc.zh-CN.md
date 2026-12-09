@@ -104,3 +104,5 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [zeroandcat/dsh-plugin-deposon](https://github.com/zeroandcat/dsh-plugin-deposon) —— 预注册式的记忆探针实验框架：冻结的判据、自包含的读取包、双人复核证据链，以及 Lean + Python 双闸门实现（预览版）。
 
 - [Missher12/Missher-MSE-Learning](https://github.com/Missher12/Missher-MSE-Learning) —— 面向 DSH 及其他 agent 的持久学习产品：让长期纠正与失败经验在后续相关任务中复用（独立运行，不依赖个人学习数据）。
+
+- [ALexoyXD/dsh-free-time](https://github.com/ALexoyXD/dsh-free-time) —— 给 DSH 一段自由时间：拿现实世界的小时当预算，一轮一轮往下做事，窗口走完自动停。
