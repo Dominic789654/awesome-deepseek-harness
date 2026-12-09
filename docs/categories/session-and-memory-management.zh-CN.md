@@ -1091,3 +1091,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [sheenisme/dsh-conversation-sync](https://github.com/sheenisme/dsh-conversation-sync) —— 从 Claude Code、Codex、WorkBuddy、TRAE、Antigravity、OpenCode、JSONL 与 DeepSeek 导出文件导入对话并双向同步；可走本地磁盘或 SSH。
 - [tekon2003/dsh-hotcold-memory](https://github.com/tekon2003/dsh-hotcold-memory) —— 给 DSH 的「热/冷」分层伙伴记忆：全量归档、逐级降温，只注入预算内的热记忆，并在用户给出线索时召回冷库。
 - [xCube007/dsh-message-rewind](https://github.com/xCube007/dsh-message-rewind) —— 编辑已发送消息并回滚其后的对话轮次，可选择恢复已记录的文件改动。
+- [ADkun/dsh-adg-compact](https://github.com/ADkun/dsh-adg-compact) —— DSH 上下文折叠插件（Rust 内核）：把已完成的一段对话折叠成一张笔记，热路径复用会话缓存前缀，冷路径切换到更便宜的模型。
+- [plastic-labs/dsh-honcho](https://github.com/plastic-labs/dsh-honcho) —— DeepSeek Harness 的 Honcho 集成。

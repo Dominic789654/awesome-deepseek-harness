@@ -325,3 +325,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 
 - [evolution301/agent-control-tower](https://github.com/evolution301/agent-control-tower) —— 面向 AI Agent 团队的本地控制塔：异步派单、强制自审门、对抗式评审、验收核验与技能沉淀，含 CLI、DSH 插件与实时仪表盘。
 - [chishan-ai/openpals](https://github.com/chishan-ai/openpals) —— 面向 DeepSeek Harness 的本地优先端到端加密多人多 Agent 协作房间：支持共享频道、话题、Git Worktree 隔离、CAS 任务板与本机主权审批，可通过局域网、隧道或盲中继跨网直连。
+- [hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects) —— 开源 DSH 插件，探索人与 AI 的协作方式：一句话说出目标，它先问清不明确之处，并行执行任务，再把完成的工作交回给你。

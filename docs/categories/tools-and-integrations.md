@@ -1173,3 +1173,9 @@ _Plugins that give the agent tools for external services (container registries, 
 - [xkzm123/dsh-browser-pilot](https://github.com/xkzm123/dsh-browser-pilot) — Lets DSH drive the Edge/Chrome window you already have open via an MV3 extension and a loopback WebSocket, with no CDP port and no browser restart.
 - [ygz77/dsh-writing-style-learner](https://github.com/ygz77/dsh-writing-style-learner) — A DSH plugin that learns arbitrary writing styles.
 - [ZachZou-logs/dsh-task-alerts](https://github.com/ZachZou-logs/dsh-task-alerts) — Desktop notifications from DSH when a long task finishes or stops to wait for you; supports Windows and macOS.
+- [EasyJoy-Technologies/omnifire-dsh-plugin](https://github.com/EasyJoy-Technologies/omnifire-dsh-plugin) — OmniFire plugin for DSH: draft, schedule and publish social media posts, reply to comments and reviews, and track results.
+- [Firefox2100/dsh-ai-providers](https://github.com/Firefox2100/dsh-ai-providers) — DSH plugins for unified AI provider support that fill in capabilities missing from the main framework.
+- [Goblin151/goblin-armor](https://github.com/Goblin151/goblin-armor) — Portable desktop toolkit that writes instruction-layer prompts, skills and MCP configuration into several local AI clients, including DSH, and can remove them cleanly.
+- [moldkey/dsh-plugin-cadpop](https://github.com/moldkey/dsh-plugin-cadpop) — DSH plugin for cadpop.com: parametric templates, help center, DFM entry, editor and drawing tools; read-only and network-only.
+- [yzzshanyin-rgb/dsh-smart-file-butler](https://github.com/yzzshanyin-rgb/dsh-smart-file-butler) — Smart file butler plugin for DSH.
+- [ZjzMisaka/dsh-meeting](https://github.com/ZjzMisaka/dsh-meeting) — Meeting plugin: live transcription in a floating on-screen window with multilingual subtitles, voiceprint-based speaker separation and labels, and notes with clickable time anchors back to the transcript.
