@@ -79,7 +79,7 @@ Before installing, confirm the target repo carries the **`#dsh`** GitHub topic s
   - [Coding](docs/categories/coding.md) — 472
   - [Agents](docs/categories/agents.md) — 469
   - [Loops (Auto-Research, Self-Improve, etc.)](docs/categories/loops-auto-research-self-improve-etc.md) — 81
-  - [MCP Servers](docs/categories/mcp-servers.md) — 294
+  - [MCP Servers](docs/categories/mcp-servers.md) — 295
   - [Tools & Integrations](docs/categories/tools-and-integrations.md) — 1095
   - [Orchestrators & Aggregators](docs/categories/orchestrators-and-aggregators.md) — 280
   - [UI / Clients](docs/categories/ui-clients.md) — 2536
@@ -190,7 +190,7 @@ _Each category lives in its own file. Edit the file for your language; the catal
 
 ### MCP Servers
 
-294 entries · [English](docs/categories/mcp-servers.md) · [简体中文](docs/categories/mcp-servers.zh-CN.md)
+295 entries · [English](docs/categories/mcp-servers.md) · [简体中文](docs/categories/mcp-servers.zh-CN.md)
 
 ### Tools & Integrations
 
