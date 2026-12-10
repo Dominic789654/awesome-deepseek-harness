@@ -516,3 +516,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [JasonSong0215/dsh-advisor-mode](https://github.com/JasonSong0215/dsh-advisor-mode) — Read-only advisor for DeepSeek Harness: a second agent reviews the whole conversation and the result images before each turn.
 
 - [dev-bravelo/dsh-open-bots](https://github.com/dev-bravelo/dsh-open-bots) — DeepSeek Harness plugin for lasting bots with their own name, photo, persona, memory, voice and model, configured by talking to them; each bot has a background assistant that follows the conversation and prepares what will help.
+
+- [raj601822-debug/dsh-consult-advisor](https://github.com/raj601822-debug/dsh-consult-advisor) — Advisor plugin for DSH: an independent second model reviews the conversation, with a one-switch UI, /advisor command, redaction and route-contract enforcement.

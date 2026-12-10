@@ -2621,3 +2621,11 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [DSH43/dsh-image-preview](https://github.com/DSH43/dsh-image-preview) —— 让 DeepSeek Harness（dsh）对话正文直接显示本地图片：本地路径自动内联为图片，并附可点击的本地地址行。
 - [Kelsonz/dsh-pulse-harness-plugin](https://github.com/Kelsonz/dsh-pulse-harness-plugin) —— DeepSeek Harness Web UI 的悬浮 DeepSeek Pulse 卡片，是原生 macOS 应用的配套。
 - [vitcourse/dsh-retro-skeuomorphic](https://github.com/vitcourse/dsh-retro-skeuomorphic) —— DeepSeek Harness 的复古拟物主题。
+
+- [akira5646/dsh-teahouse](https://github.com/akira5646/dsh-teahouse) —— DSH 的 AI 茶话会插件：把多款大模型拉进同一个群，支持自定义人设头像、语速滑条、右键引用闲聊与需求开会出纪要。
+- [arealnpc/sdd-hud](https://github.com/arealnpc/sdd-hud) —— 输入框上方的 SDD 流水线 HUD：跟随 agent 实际动作实时显示需求、设计、任务、实现、验证与交付进度。
+- [cnhemiya/dsh-strata-panel](https://github.com/cnhemiya/dsh-strata-panel) —— DSH 的 strata 监视面板插件。
+- [LirxK/dsh-process-management](https://github.com/LirxK/dsh-process-management) —— DSH 右栏过程管理面板：目标进度、计划模式状态、产出、来源、网页、后台任务与 Skill · MCP 状态一屏查看，桌面版与网页版通用。
+- [poyarkoff/dsh-plugins.provider-label](https://github.com/poyarkoff/dsh-plugins.provider-label) —— 在 DSH 模型选择器的模型名旁显示提供方名称与颜色标签。
+- [topmindspace/dsh-super-kanban](https://github.com/topmindspace/dsh-super-kanban) —— DSH 的 AI 任务看板：从会话中提取目标、进度与问题，支持会话交接、子任务、产物，以及整页与侧栏两种界面。
+- [xiaotwu/dsh-cua-look](https://github.com/xiaotwu/dsh-cua-look) —— DSH 官方电脑操作（Computer Use）的外观增强插件。

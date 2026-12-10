@@ -587,3 +587,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [eustin/just-enough-engineering](https://github.com/eustin/just-enough-engineering) —— 一个 agent skill：阻止 agent 添加你并未要求的机制。
 
 - [qianziananfeng-lab/dsh-skill-lister](https://github.com/qianziananfeng-lab/dsh-skill-lister) —— 浏览、搜索并启动 DeepSeek Harness profile 里已安装的 skill：侧栏面板、/skills 命令与一键新对话。
+
+- [Just4Chen/lceda-design-review-agent](https://github.com/Just4Chen/lceda-design-review-agent) —— 嘉立创EDA 设计审查与增量改版 Agent，以 DSH Skill + Workflow 形式提供，基于 lceda-pro CLI。
+- [qiaoxingchong/dsh-skills-panel](https://github.com/qiaoxingchong/dsh-skills-panel) —— DSH 技能库插件：在左侧栏全局面板中按来源仓库列出本机技能，检查上游新版并一键更新。

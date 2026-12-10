@@ -332,3 +332,7 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [z3377097916-web/toolslim](https://github.com/z3377097916-web/toolslim) —— 零依赖的 MCP 上下文瘦身代理与动态工具路由：BM25 发现、schema 压缩与策略防火墙，附原生 DSH 插件与节省量仪表盘。
 
 - [gogoymh/meta-agentic-mcp](https://github.com/gogoymh/meta-agentic-mcp) —— 单入口的 agentic MCP 路由：自动更新，零重启热切换。
+
+- [linyu19872008/rocky-mem](https://github.com/linyu19872008/rocky-mem) —— 面向编码 agent 的记忆与经验账本：经验教训带来源记录、上下文包有预算控制，并提供 stdio 与 HTTP 两种 MCP 接入。
+- [lusihan11/dsh-mcp-dock](https://github.com/lusihan11/dsh-mcp-dock) —— DSH 的 MCP Dock：一份清单统一安装、开关、体检与试调 MCP 服务器（npx / pip-venv / uvx / http），提供面板与 CLI，启动时自动拉起。
+- [tonyw5186-cell/metaso-search-reader](https://github.com/tonyw5186-cell/metaso-search-reader) —— Metaso（秘塔）MCP 的 DSH 集成包：网页搜索、页面阅读、RAG 问答与专题检索。
