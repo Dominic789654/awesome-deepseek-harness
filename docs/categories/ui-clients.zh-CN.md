@@ -2629,3 +2629,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [poyarkoff/dsh-plugins.provider-label](https://github.com/poyarkoff/dsh-plugins.provider-label) —— 在 DSH 模型选择器的模型名旁显示提供方名称与颜色标签。
 - [topmindspace/dsh-super-kanban](https://github.com/topmindspace/dsh-super-kanban) —— DSH 的 AI 任务看板：从会话中提取目标、进度与问题，支持会话交接、子任务、产物，以及整页与侧栏两种界面。
 - [xiaotwu/dsh-cua-look](https://github.com/xiaotwu/dsh-cua-look) —— DSH 官方电脑操作（Computer Use）的外观增强插件。
+
+- [ak471220/dsh-snowbreak-vow](https://github.com/ak471220/dsh-snowbreak-vow) —— 《尘白禁区》主题的 DSH 窗口伴侣，附带双来源额度卡片。
+- [biedongbin/dsh-cli-panel](https://github.com/biedongbin/dsh-cli-panel) —— Claude Code 风格的 DeepSeek Harness 终端面板。
+- [HelloQingTao/dsh-composer-bike-rider](https://github.com/HelloQingTao/dsh-composer-bike-rider) —— DSH 输入框左侧的小动画骑行者，会话运行时会一直骑行。
+- [PleasantGoat17/dsh-ore-ui](https://github.com/PleasantGoat17/dsh-ore-ui) —— Ore UI 风格的 DSH 主题插件（DSH NEXT）。

@@ -342,3 +342,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [linyu19872008/rocky-mem](https://github.com/linyu19872008/rocky-mem) — Memory and experience ledger for coding agents with provenance-backed lessons, budgeted context packs and an MCP server over stdio and HTTP.
 - [lusihan11/dsh-mcp-dock](https://github.com/lusihan11/dsh-mcp-dock) — MCP Dock for DSH: one manifest to install, toggle, doctor and test-call MCP servers (npx / pip-venv / uvx / http), with a panel and CLI and auto-start on launch.
 - [tonyw5186-cell/metaso-search-reader](https://github.com/tonyw5186-cell/metaso-search-reader) — DSH bundle for the Metaso (秘塔) MCP: web search, page reading, RAG chat and topic retrieval.
+
+- [qualixar/dsh-superlocalmemory](https://github.com/qualixar/dsh-superlocalmemory) — DSH bundle that connects SuperLocalMemory over stdio MCP.

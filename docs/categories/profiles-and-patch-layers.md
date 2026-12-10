@@ -319,3 +319,6 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [QuanhuZeYu/dsh-session-header](https://github.com/QuanhuZeYu/dsh-session-header) — Cordis hot-mount plugin that adds a stable x-session-id header to every model request, so a self-hosted gateway can forward the real session id upstream, without changing harness source.
 
 - [qcy-good/dsh-visible-output](https://github.com/qcy-good/dsh-visible-output) — Makes the agent narrate as it works: after each tool result it writes one line of judgment first (a DSH system-prompt section plugin, host-only and dependency-free).
+
+- [1122438/We-Plugin0](https://github.com/1122438/We-Plugin0) — Session-scoped role-play plugin for DSH: each session gets an invisible character card that shapes the agent's persona.
+- [Avatar-stack/dsh-decisive-pack](https://github.com/Avatar-stack/dsh-decisive-pack) — DSH plugin pack: a strict GBNF option pipeline for ask_user_question plus a decisive-execution persona preset.

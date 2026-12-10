@@ -574,3 +574,7 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [maratizna/dsh-expenses](https://github.com/maratizna/dsh-expenses) — Cost, token and tool-call analytics for DeepSeek Harness sessions: per-folder and per-session breakdown, subagent roll-up, multi-currency pricing and a local request journal.
 
 - [douglarek/dsh-statistics](https://github.com/douglarek/dsh-statistics) — Token usage, cost, budget and CPU activity panel for DSH.
+
+- [L-aaaaaaa/dsh-token-cost-usage](https://github.com/L-aaaaaaa/dsh-token-cost-usage) — Per-call token usage and cost panel for DSH: stacked token bars, a cost chart with peak/off-peak pricing, session/today/project scopes, budget alerts and CSV/PNG export.
+- [Lochad2006/dsh-plugin-fenggu](https://github.com/Lochad2006/dsh-plugin-fenggu) — Peak/off-peak scheduler for DSH: mark sessions, pause them (including subagents) during DeepSeek API peak hours and resume them off-peak, via sidebar menu, slash command and agent tool.
+- [ymtao0908-lgtm/dsh-codearts-board](https://github.com/ymtao0908-lgtm/dsh-codearts-board) — Huawei Cloud CodeArts points board for DSH: multi-account selection, a usage ledger and an input budget gate.

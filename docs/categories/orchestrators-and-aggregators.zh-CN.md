@@ -338,3 +338,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 
 - [miorin-chan/dsh-acp-agents](https://github.com/miorin-chan/dsh-acp-agents) —— 把任务委托给外部 ACP agent，并提供可交互的多轮 ACP 会话。
 - [MorseWayne/dsh-octopus](https://github.com/MorseWayne/dsh-octopus) —— DSH 的多 agent 工作台：按账号智能路由、内置 AGY 引擎，支持 Git worktree 审查。
+
+- [guangbin79/agents-agora](https://github.com/guangbin79/agents-agora) —— 面向编码 Agent 的多智能体委派：由服务执行测试并在通过后合并，避免 Agent 自评自过。支持 DSH。

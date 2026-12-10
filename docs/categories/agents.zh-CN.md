@@ -519,3 +519,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [dev-bravelo/dsh-open-bots](https://github.com/dev-bravelo/dsh-open-bots) —— DeepSeek Harness 插件：创建有名字、头像、人设、记忆、声音与模型的长期 bot，靠对话来配置；每个 bot 带一个跟随对话、提前准备有用内容的后台助手。
 
 - [raj601822-debug/dsh-consult-advisor](https://github.com/raj601822-debug/dsh-consult-advisor) —— DSH 顾问插件：由独立的第二模型复核对话，提供一键开关、/advisor 命令、敏感信息脱敏与路由约束。
+
+- [Shen-An/paper-agent-benchmark](https://github.com/Shen-An/paper-agent-benchmark) —— 面向论文研究的 DSH Agent 与 Benchmark 平台：结合本机任务、云端可复跑评测，以及基于 ARSI 的 Prompt 与 Skill 迭代（开发中）。

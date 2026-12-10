@@ -1215,3 +1215,8 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 
 - [DaFeiYu-boop/dsh-termux-alpha](https://github.com/DaFeiYu-boop/dsh-termux-alpha) — Zero-patch Termux runtime for recent DeepSeek Harness (dsh) releases: glibc Node, a preload shim and a browser relay, with no source patches.
 - [thefirmStone/dsh-plugin-basalt](https://github.com/thefirmStone/dsh-plugin-basalt) — Local Basalt inference for DeepSeek Harness: control the server, register it as a model provider, detect the GPU and plan which models fit.
+
+- [cnfatal/dsh-google-ai-ultra](https://github.com/cnfatal/dsh-google-ai-ultra) — Google AI Ultra model provider plugin for DSH: keeps the native agent loop while pi-ai handles OAuth/DPoP sign-in and Gemini Interactions streaming.
+- [cjq99419/dsh-multi-harness](https://github.com/cjq99419/dsh-multi-harness) — DSH community fork with independent Claude Code and Codex harness drivers and a native DSH UI bridge.
+- [frycod128/DSHLocalApi](https://github.com/frycod128/DSHLocalApi) — Local API relay for DSH: routes the harness's model requests through your own API endpoint.
+- [Toushou-114514/dsh-duckai-free](https://github.com/Toushou-114514/dsh-duckai-free) — Adds a Duck.ai free provider to DSH: live model catalog and thinking tiers, plus GPT Image generation through a local Duckai2API relay.

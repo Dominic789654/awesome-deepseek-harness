@@ -1230,3 +1230,6 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [changshiyu12138/dsh-material-assistant](https://github.com/changshiyu12138/dsh-material-assistant) —— DSH 左侧栏插件：粘贴立创商城链接，按你的命名规范生成物料行并写入 Excel 物料表。
 - [rothu-ye/dsh-ssh-pane](https://github.com/rothu-ye/dsh-ssh-pane) —— DSH 的 SSH 面板插件。
 - [yhh-atelier/dsh-gui-control](https://github.com/yhh-atelier/dsh-gui-control) —— 零依赖 MCP 插件：在 Windows 上为 DSH 提供桌面视觉与 GUI 自动化，带动态覆盖层与 ESC 急停。
+
+- [lin1526615/dsh-plugin-gui-approval](https://github.com/lin1526615/dsh-plugin-gui-approval) —— 为 DSH 提供工具，让 AI 在执行任务时向人类发起并指导界面操作请求。
+- [MarecGents/dsh-tool-ocr](https://github.com/MarecGents/dsh-tool-ocr) —— 通过 DeepSeek API 提供 OCR 能力的 DSH 插件。

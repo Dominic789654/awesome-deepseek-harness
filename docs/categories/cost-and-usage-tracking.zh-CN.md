@@ -575,3 +575,7 @@ _token 用量、成本看板与预算告警插件。_
 - [maratizna/dsh-expenses](https://github.com/maratizna/dsh-expenses) —— DeepSeek Harness 会话的成本、token 与工具调用分析：按文件夹 / 按会话拆分、子 agent 汇总、多币种计价与本地请求日志。
 
 - [douglarek/dsh-statistics](https://github.com/douglarek/dsh-statistics) —— DSH 的 Token 用量、费用、预算与 CPU 活动面板。
+
+- [L-aaaaaaa/dsh-token-cost-usage](https://github.com/L-aaaaaaa/dsh-token-cost-usage) —— DSH 的逐次调用 Token 用量与费用面板：堆叠 Token 柱状图、区分峰谷价格的费用图、会话/今日/项目三种范围、预算提醒，以及 CSV 与 PNG 导出。
+- [Lochad2006/dsh-plugin-fenggu](https://github.com/Lochad2006/dsh-plugin-fenggu) —— DSH 的峰谷调度插件：标记会话后，在 DeepSeek API 峰时暂停（含子代理）、谷时恢复；提供侧边栏菜单、斜杠命令与 Agent 工具。
+- [ymtao0908-lgtm/dsh-codearts-board](https://github.com/ymtao0908-lgtm/dsh-codearts-board) —— 华为云 CodeArts 积分看板 DSH 插件：多账号选号、用量账本与输入预算闸门。
