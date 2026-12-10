@@ -1,6 +1,6 @@
 # MCP Servers
 
-294 entries · [← Index](../README.md) · [简体中文](./mcp-servers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
+295 entries · [← Index](../README.md) · [简体中文](./mcp-servers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
 
 _Model Context Protocol servers that contribute tools / prompts / resources to DSH._
 
@@ -344,3 +344,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [tonyw5186-cell/metaso-search-reader](https://github.com/tonyw5186-cell/metaso-search-reader) — DSH bundle for the Metaso (秘塔) MCP: web search, page reading, RAG chat and topic retrieval.
 
 - [qualixar/dsh-superlocalmemory](https://github.com/qualixar/dsh-superlocalmemory) — DSH bundle that connects SuperLocalMemory over stdio MCP.
+
+- [aidrivelab/ai-news-mcp](https://github.com/aidrivelab/ai-news-mcp) — Hosted AI-news MCP (Streamable HTTP, zero-auth): 8 tools for latest items, search, hot topics, daily/weekly/monthly reports and pictures.

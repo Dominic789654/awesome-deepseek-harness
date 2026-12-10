@@ -79,7 +79,7 @@ dsh plugin --profile web add "github:owner/repo#main"
   - [写代码](docs/categories/coding.zh-CN.md) — 472
   - [Agent](docs/categories/agents.zh-CN.md) — 469
   - [循环（自动研究 / 自我改进等）](docs/categories/loops-auto-research-self-improve-etc.zh-CN.md) — 81
-  - [MCP Server](docs/categories/mcp-servers.zh-CN.md) — 294
+  - [MCP Server](docs/categories/mcp-servers.zh-CN.md) — 295
   - [工具与集成](docs/categories/tools-and-integrations.zh-CN.md) — 1095
   - [编排器与聚合器](docs/categories/orchestrators-and-aggregators.zh-CN.md) — 280
   - [UI / 客户端](docs/categories/ui-clients.zh-CN.md) — 2536
@@ -190,7 +190,7 @@ _每个分类一个文件。请编辑对应语言的文件；目录与站点都�
 
 ### MCP Server
 
-294 条 · [简体中文](docs/categories/mcp-servers.zh-CN.md) · [English](docs/categories/mcp-servers.md)
+295 条 · [简体中文](docs/categories/mcp-servers.zh-CN.md) · [English](docs/categories/mcp-servers.md)
 
 ### 工具与集成
 

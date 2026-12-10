@@ -1,6 +1,6 @@
 # MCP Server
 
-294 条 · [← 返回目录](../README.zh-CN.md) · [English](./mcp-servers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
+295 条 · [← 返回目录](../README.zh-CN.md) · [English](./mcp-servers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
 
 _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 
@@ -338,3 +338,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [tonyw5186-cell/metaso-search-reader](https://github.com/tonyw5186-cell/metaso-search-reader) —— Metaso（秘塔）MCP 的 DSH 集成包：网页搜索、页面阅读、RAG 问答与专题检索。
 
 - [qualixar/dsh-superlocalmemory](https://github.com/qualixar/dsh-superlocalmemory) —— 通过 stdio MCP 接入 SuperLocalMemory 的 DSH bundle。
+
+- [aidrivelab/ai-news-mcp](https://github.com/aidrivelab/ai-news-mcp) — 托管 AI 行业新闻 MCP（Streamable HTTP、免密钥）：8 个工具，覆盖最新条目、搜索、热点事件、日报/周报/月报与图集。
