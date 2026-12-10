@@ -1,6 +1,6 @@
 # MCP Server
 
-294 条 · [← 返回目录](../README.zh-CN.md) · [English](./mcp-servers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
+295 条 · [← 返回目录](../README.zh-CN.md) · [English](./mcp-servers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
 
 _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 
@@ -351,3 +351,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [PerryLink/dsh-rep-mcp](https://github.com/PerryLink/dsh-rep-mcp) —— 用于 REP v1 研究记录的 MCP server。
 - [tedcriss/dsh-matlab](https://github.com/tedcriss/dsh-matlab) —— 面向 DSH 的 MATLAB Agentic Toolkit 技能与 MATLAB MCP server 工具。
 - [Fishquito7/dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) —— DSH 插件：Skill 与 MCP 管理面板。
+- [aidrivelab/ai-news-mcp](https://github.com/aidrivelab/ai-news-mcp) —— 托管 AI 行业新闻 MCP（Streamable HTTP、免密钥）：覆盖最新条目、搜索、热点事件、日报/周报/月报与图集。
