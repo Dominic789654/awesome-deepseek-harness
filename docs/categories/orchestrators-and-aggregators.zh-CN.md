@@ -331,3 +331,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [Fish-under-sea/Prismux](https://github.com/Fish-under-sea/Prismux) —— 本地 SuperAgent 编排工作台：面向全天候循环任务，统一驱动 Claude、Codex、AGY、DSH、OpenCode 与 Pi。
 
 - [febshhy/dsh-software-engineer](https://github.com/febshhy/dsh-software-engineer) —— 面向 DeepSeek Harness 的波次式工程编排器与模型护栏。
+
+- [KXL946/dsh-multi-model-council](https://github.com/KXL946/dsh-multi-model-council) —— 在一次对话里同时征询多个模型并把回答折回同一处：并行征询、投票聚合、两轮辩论、串行接力与规则路由。DSH 插件，零运行时依赖。

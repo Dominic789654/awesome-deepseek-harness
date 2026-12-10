@@ -1210,3 +1210,6 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [Jacendev/dsh-timewindow-runner](https://github.com/Jacendev/dsh-timewindow-runner) —— DeepSeek Harness 时间窗执行器：把对话与 Goal 任务排队到设定的时间窗开启后执行，窗口关闭期间不产生模型请求。
 - [natgurlain/dsh-backup-model](https://github.com/natgurlain/dsh-backup-model) —— DeepSeek Harness 备用模型：模型服务器不可达时，请求转给你选定的模型。
 - [natgurlain/dsh-health-check](https://github.com/natgurlain/dsh-health-check) —— DeepSeek Harness 健康检查：一页展示模型、插件、SSH 主机与浏览器是否正常。
+
+- [shuanglongdujian/dsh-doubao-signin](https://github.com/shuanglongdujian/dsh-doubao-signin) —— DeepSeek Harness 的豆包（Doubao）插件与本机 OpenAI/Anthropic 兼容网关：多账号池、低留痕对话与无需 Playwright 的桌面端签到。
+- [stgmt/tokenplan-dsh](https://github.com/stgmt/tokenplan-dsh) —— 把 Tokenplan 订阅作为 DeepSeek Harness（dsh）的模型提供方。

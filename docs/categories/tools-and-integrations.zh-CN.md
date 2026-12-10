@@ -1211,3 +1211,9 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [tooeast/dsh-native-snip](https://github.com/tooeast/dsh-native-snip) —— DeepSeek Harness 截图插件：输入框一键调起 Windows 原生框选浮层，截图直接进对话。
 - [yuyu654/dsh-drop-by](https://github.com/yuyu654/dsh-drop-by) —— 陪伴插件：按桌面在线状态、课表日程、记忆、心情与上下文判断时机主动发起对话，支持节假日避让与谷时自主探索。
 - [zhang-1239/dsh-positions](https://github.com/zhang-1239/dsh-positions) —— DSH 插件：管理自己持仓成本的工作台（不含行情报价）。
+
+- [dshlead3518/dsh-yg-workbench-puls](https://github.com/dshlead3518/dsh-yg-workbench-puls) —— 橙长台 · OrangeDesk：DSH 的个人成长工作台插件：五资本打分（时间 / 注意力 / 健康 / 信用 / 工作）、每日打卡、项目管理、每日记录、30 天计划，以及供 agent 读写的 workbench 工具。
+- [HiAi-gg/dsh-docsmint](https://github.com/HiAi-gg/dsh-docsmint) —— DeepSeek Harness 的 DocsMint：侧栏面板与四个 agent 工具，支持 REST 或 MCP 接入，提供云端 OAuth 与自托管 API Key。
+- [nacivageer/framedelta](https://github.com/nacivageer/framedelta) —— 测量短视频片段内的画面变化（突变、整幅替换、漂移与淡出），输出一张标注联系表、digest.json 与文本时间线；附带 DSH 插件。只报量出来的变化，不判定剪辑点。
+- [sergio-rudenko/dsh-plugins](https://github.com/sergio-rudenko/dsh-plugins) —— DeepSeek Harness 插件集：J-Link 烧录 / RTT 工具，发布到 npm，并附一个插件市场索引。
+- [sparkjokerben/dsh-gooftoken-plugin](https://github.com/sparkjokerben/dsh-gooftoken-plugin) —— DeepSeek Harness 插件：GoofToken OIDC 登录、一键配置 AI API 与会话级远程控制。

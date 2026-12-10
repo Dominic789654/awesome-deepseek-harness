@@ -2612,3 +2612,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [LodyAI/Lody](https://github.com/LodyAI/Lody) —— 面向团队已有 coding agent 的共享工作区：通过 ACP 连接机器，共享对话，并从桌面端、移动端、网页或 CLI 派发任务。
 - [LXYCWDMGS/dsh-embedded-browser-next](https://github.com/LXYCWDMGS/dsh-embedded-browser-next) —— 活在 DeepSeek Harness 里的浏览器：每个会话一个标签页，支持侧栏／浮窗／真实窗口三种人工接管；imroc/dsh-embedded-browser 的 AI 维护分支。
 - [tm5452/dsh-workspace-explorer](https://github.com/tm5452/dsh-workspace-explorer) —— DeepSeek Harness 的跨平台资源管理器，适配 Windows、macOS 与 Linux：多标签文件浏览、独立预览窗口和本地 PDF、Office 预览。
+
+- [cute-aaa/dsh-fish-body](https://github.com/cute-aaa/dsh-fish-body) —— DSH（DeepSeek Harness）的桌宠插件（dsh-pet 的 fork）：提供网页 / 桌面 / 独立三种形态，透明动画、soul 项目人设兼容、作息与外部记忆、语音合成与识别。
+- [gnoooo/dsh-linux-app](https://github.com/gnoooo/dsh-linux-app) —— 为 DeepSeek Harness Web 界面提供轻量原生 Linux 桌面窗口。
+- [juanpimg/unifia](https://github.com/juanpimg/unifia) —— 面向手机的 Web 控制台，统一访问本机 OpenCode 与 DeepSeek Harness（dsh）会话。
+- [Sherling1024/dsh-web-lan-access](https://github.com/Sherling1024/dsh-web-lan-access) —— 让 DSH Web 保留 127.0.0.1 访问的同时，同局域网手机也能打开：trusted-host 处理加字节级 TCP 转发，适用于校园网与家庭网络。

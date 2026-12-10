@@ -305,3 +305,5 @@ _插件市场、安装管理器、索引与生态工具。_
 - [dsh-teamwork/dsh-teamwork](https://github.com/dsh-teamwork/dsh-teamwork) —— DSH Teamwork：一次发布团队模型、agent 预设与审核通过的插件，成员自动同步；并让 DSH 可从手机与浏览器访问。
 
 - [LetDshGreatAgain/dsh-plugin-scout](https://github.com/LetDshGreatAgain/dsh-plugin-scout) —— DSH 选型顾问：把一句诉求变成该装哪个插件／技能、为什么、装没装——检索、裁决、安装、验证一条龙。
+
+- [dsh-teamwork/dsh-teamwork-platform](https://github.com/dsh-teamwork/dsh-teamwork-platform) —— 面向团队 DSH 资源的开源社区服务端与 Web 控制台：管理员统一发布共享模型、agent 预设与精确插件版本，带用量与预算管理；成员通过 DSH 插件接入，团队模型调用走服务端网关。

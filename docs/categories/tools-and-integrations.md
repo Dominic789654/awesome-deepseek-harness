@@ -1211,3 +1211,9 @@ _Plugins that give the agent tools for external services (container registries, 
 - [tooeast/dsh-native-snip](https://github.com/tooeast/dsh-native-snip) — Screenshot plugin for DeepSeek Harness: one click in the composer opens the native Windows region-selection overlay, and the capture goes straight into the conversation.
 - [yuyu654/dsh-drop-by](https://github.com/yuyu654/dsh-drop-by) — Companion plugin that decides when to start a conversation on its own, based on desktop presence, schedule, memory, mood and context, with holiday avoidance and off-peak self-exploration.
 - [zhang-1239/dsh-positions](https://github.com/zhang-1239/dsh-positions) — DSH plugin: a cost-basis workbench for your own positions, without live quotes.
+
+- [dshlead3518/dsh-yg-workbench-puls](https://github.com/dshlead3518/dsh-yg-workbench-puls) — OrangeDesk personal-growth workbench plugin for DSH: five-capital scoring (time, attention, health, credit, work), daily check-ins, project management, daily logs, 30-day plans, and a workbench tool the agent can read and write.
+- [HiAi-gg/dsh-docsmint](https://github.com/HiAi-gg/dsh-docsmint) — DocsMint for DeepSeek Harness: a sidebar panel and four agent tools over REST or MCP, with Cloud OAuth and self-hosted API keys.
+- [nacivageer/framedelta](https://github.com/nacivageer/framedelta) — Measure what changes in a short clip (jumps, swaps, drifts and fades) with a labelled contact sheet, digest.json and a text timeline; ships a DSH plugin. Reports measured change, not cut points.
+- [sergio-rudenko/dsh-plugins](https://github.com/sergio-rudenko/dsh-plugins) — DeepSeek Harness plugins: J-Link flash/RTT tools, published to npm, plus a plugin market index.
+- [sparkjokerben/dsh-gooftoken-plugin](https://github.com/sparkjokerben/dsh-gooftoken-plugin) — DeepSeek Harness plugin: GoofToken OIDC login, one-click AI API setup and per-session remote control.

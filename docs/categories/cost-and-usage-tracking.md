@@ -570,3 +570,5 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [DDNdles/dsh-usage](https://github.com/DDNdles/dsh-usage) — Local-first DSH token-usage sidebar with live upstream pricing and TPS/TTFT analytics.
 
 - [LaoYueHanNi/dsh-token-usage](https://github.com/LaoYueHanNi/dsh-token-usage) — Token usage plugin in the DSH visual style: records each request's usage and cost, with trend charts, per-model pricing detail and provider quota in the Web UI.
+
+- [maratizna/dsh-expenses](https://github.com/maratizna/dsh-expenses) — Cost, token and tool-call analytics for DeepSeek Harness sessions: per-folder and per-session breakdown, subagent roll-up, multi-currency pricing and a local request journal.

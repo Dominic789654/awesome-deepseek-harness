@@ -1107,3 +1107,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [natgurlain/dsh-queue-keeper](https://github.com/natgurlain/dsh-queue-keeper) —— 让排队消息在 DSH 重启后不丢：会话停止时被丢弃的队列，在该会话恢复时重新放回。
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) —— DeepSeek Harness 的本地数字孪生与跨会话人格记忆：以 Markdown 保存人格档案并逐字溯源，另有多人格群聊。
 - [theGu218/dsh-plan-md](https://github.com/theGu218/dsh-plan-md) —— DeepSeek Harness 的项目级记忆插件：重要内容写进 agent.md，每次请求自动注入，长任务不再失忆。
+
+- [MingMaple/dsh-handover](https://github.com/MingMaple/dsh-handover) —— DeepSeek Harness 插件：会话水位提示、交接文档体检与上下文压缩后续跑。
+- [Quan-Robin/dsh-fish-core](https://github.com/Quan-Robin/dsh-fish-core) —— 面向 DeepSeek Harness 的零依赖伴侣人格与三层记忆核心：本地优先的 SQLite 存储、带图式召回的分层记忆、KV 缓存友好的上下文、DeepSeek 峰谷计费提示、Persona Studio 与 QQ OneBot v11 防污染保护。
+- [terry2010/dsh-loop-recover](https://github.com/terry2010/dsh-loop-recover) —— DeepSeek Harness 的防护插件：在流式输出中打断模型重复循环，裁剪并压缩上下文后继续任务。

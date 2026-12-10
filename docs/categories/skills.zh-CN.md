@@ -583,3 +583,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 
 - [Elysia-laoda/dsh-skills](https://github.com/Elysia-laoda/dsh-skills) —— DSH 个人技能库：一组 SKILL.md，覆盖提示词模式、视觉、视频、闸门与验证纪律，并附第三方技能的上游指引。
 - [geluoruixilan444-jpg/dsh-skillgarden](https://github.com/geluoruixilan444-jpg/dsh-skillgarden) —— DeepSeek Harness 的技能花园：一次任务换了路线才跑通时，把那条经验并进对应的主题 skill（而不是每次存一个新文件），写盘前先问你保不保留。
+
+- [eustin/just-enough-engineering](https://github.com/eustin/just-enough-engineering) —— 一个 agent skill：阻止 agent 添加你并未要求的机制。

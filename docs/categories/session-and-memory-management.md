@@ -1109,3 +1109,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [natgurlain/dsh-queue-keeper](https://github.com/natgurlain/dsh-queue-keeper) — Queued messages survive DSH restarts: a conversation's queue that DeepSeek Harness drops on stop is restored when the conversation returns.
 - [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) — Local-first digital twin and cross-session persona memory for DeepSeek Harness: persona profiles in Markdown with verbatim evidence tracing, plus multi-persona group chat.
 - [theGu218/dsh-plan-md](https://github.com/theGu218/dsh-plan-md) — Project-level memory plugin for DeepSeek Harness: important notes go into agent.md and are injected on every request, so long tasks keep their context.
+
+- [MingMaple/dsh-handover](https://github.com/MingMaple/dsh-handover) — DeepSeek Harness plugin: session water-level indicator, handover-document checks and context-compaction resume.
+- [Quan-Robin/dsh-fish-core](https://github.com/Quan-Robin/dsh-fish-core) — Zero-dependency companion persona and three-layer memory core for DeepSeek Harness: local-first SQLite storage, tiered memory with graph recall, KV-cache-friendly context, DeepSeek peak/off-peak billing awareness, a Persona Studio and a QQ OneBot v11 anti-pollution shield.
+- [terry2010/dsh-loop-recover](https://github.com/terry2010/dsh-loop-recover) — A guard for DeepSeek Harness: stops model repeat loops mid-stream, prunes and compacts context, then resumes the task.

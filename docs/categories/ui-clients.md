@@ -2641,3 +2641,8 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [LodyAI/Lody](https://github.com/LodyAI/Lody) — Shared workspace for the coding agents a team already uses: connect machines over ACP, share conversations and dispatch work from desktop, mobile, web or CLI.
 - [LXYCWDMGS/dsh-embedded-browser-next](https://github.com/LXYCWDMGS/dsh-embedded-browser-next) — A browser living inside DeepSeek Harness: one tab per session, with sidebar / float / real-window human takeover — an AI-maintained fork of imroc/dsh-embedded-browser.
 - [tm5452/dsh-workspace-explorer](https://github.com/tm5452/dsh-workspace-explorer) — Cross-platform resource explorer for DeepSeek Harness on Windows, macOS and Linux: multi-tab file browsing, separate preview windows and local PDF / Office preview.
+
+- [cute-aaa/dsh-fish-body](https://github.com/cute-aaa/dsh-fish-body) — Desktop-pet plugin for DSH (a fork of dsh-pet): web, desktop and standalone modes, transparent sprite animations, soul-project persona compatibility, schedule and external memory, and speech synthesis and recognition.
+- [gnoooo/dsh-linux-app](https://github.com/gnoooo/dsh-linux-app) — Lightweight native Linux desktop window for the DeepSeek Harness web GUI.
+- [juanpimg/unifia](https://github.com/juanpimg/unifia) — Mobile-first web hub for your local OpenCode and DeepSeek Harness (dsh) sessions.
+- [Sherling1024/dsh-web-lan-access](https://github.com/Sherling1024/dsh-web-lan-access) — Keep DSH Web on 127.0.0.1 while letting phones on the same LAN open it: trusted-host handling plus byte-level TCP forwarding, aimed at campus and home networks.
