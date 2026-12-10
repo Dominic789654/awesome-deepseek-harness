@@ -1228,6 +1228,5 @@ _Plugins that give the agent tools for external services (container registries, 
 
 - [alkalik/dsh-api-autofix](https://github.com/alkalik/dsh-api-autofix) — Compatibility check and automatic error-repair plugin for DSH relay APIs: L1-L4 capability probing, pre-connect fixes and runtime 400/422 fallback.
 - [changshiyu12138/dsh-material-assistant](https://github.com/changshiyu12138/dsh-material-assistant) — DSH sidebar plugin: paste an LCSC (立创商城) link to generate material rows under your naming convention and write them into an Excel BOM sheet.
-- [KillPeterZhu/dsh-sandai-video](https://github.com/KillPeterZhu/dsh-sandai-video) — Standalone video-generation plugin for DSH: connects Sand AI (MAGI-2) and custom multi-vendor APIs, with an infinite canvas, reference-image mentions and a prompt helper.
 - [rothu-ye/dsh-ssh-pane](https://github.com/rothu-ye/dsh-ssh-pane) — SSH pane plugin for DSH.
 - [yhh-atelier/dsh-gui-control](https://github.com/yhh-atelier/dsh-gui-control) — Zero-dependency MCP plugin that gives DSH desktop vision and GUI automation on Windows, with an animated overlay and an ESC kill switch.

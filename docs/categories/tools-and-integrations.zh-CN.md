@@ -1228,6 +1228,5 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 
 - [alkalik/dsh-api-autofix](https://github.com/alkalik/dsh-api-autofix) —— DSH 中转 API 兼容体检与报错自动修复插件：L1-L4 能力探测、接入前置纠错与运行时 400/422 降级处理。
 - [changshiyu12138/dsh-material-assistant](https://github.com/changshiyu12138/dsh-material-assistant) —— DSH 左侧栏插件：粘贴立创商城链接，按你的命名规范生成物料行并写入 Excel 物料表。
-- [KillPeterZhu/dsh-sandai-video](https://github.com/KillPeterZhu/dsh-sandai-video) —— DSH 的独立视频生成插件：接入 Sand AI（MAGI-2）与自定义多厂商 API，支持无限画布、@参考图引用与提示词助手。
 - [rothu-ye/dsh-ssh-pane](https://github.com/rothu-ye/dsh-ssh-pane) —— DSH 的 SSH 面板插件。
 - [yhh-atelier/dsh-gui-control](https://github.com/yhh-atelier/dsh-gui-control) —— 零依赖 MCP 插件：在 Windows 上为 DSH 提供桌面视觉与 GUI 自动化，带动态覆盖层与 ESC 急停。
