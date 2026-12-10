@@ -1213,3 +1213,6 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 
 - [shuanglongdujian/dsh-doubao-signin](https://github.com/shuanglongdujian/dsh-doubao-signin) —— DeepSeek Harness 的豆包（Doubao）插件与本机 OpenAI/Anthropic 兼容网关：多账号池、低留痕对话与无需 Playwright 的桌面端签到。
 - [stgmt/tokenplan-dsh](https://github.com/stgmt/tokenplan-dsh) —— 把 Tokenplan 订阅作为 DeepSeek Harness（dsh）的模型提供方。
+
+- [DaFeiYu-boop/dsh-termux-alpha](https://github.com/DaFeiYu-boop/dsh-termux-alpha) —— 面向近期 DeepSeek Harness（dsh）版本的零补丁 Termux 运行时：glibc Node、preload shim 与浏览器中继，无需改动源码。
+- [thefirmStone/dsh-plugin-basalt](https://github.com/thefirmStone/dsh-plugin-basalt) —— DeepSeek Harness 的本地 Basalt 推理：控制服务、把服务注册为模型提供方、检测 GPU，并规划适合的模型。

@@ -343,3 +343,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [GaoYangBenYang/dsh-plugin-link](https://github.com/GaoYangBenYang/dsh-plugin-link) — Talk to your local DSH from WeChat or QQ: scan to connect, outbound-only, no public network exposure needed.
 
 - [YLG-WX/dsh-qq-video](https://github.com/YLG-WX/dsh-qq-video) — QQ to DSH video bridge: splits QQ videos into storyboard grids, subtitles, transcripts and loudness measurements for the model, leaving comprehension and judgement to the model and doing only transcoding and sampling.
+
+- [colin4k/dsh-gowa-whatsapp-mcp](https://github.com/colin4k/dsh-gowa-whatsapp-mcp) — DeepSeek Harness bundle that bridges the local GoWA WhatsApp gateway over MCP (mcp__whatsapp__* tools).

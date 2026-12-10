@@ -2646,3 +2646,7 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [gnoooo/dsh-linux-app](https://github.com/gnoooo/dsh-linux-app) — Lightweight native Linux desktop window for the DeepSeek Harness web GUI.
 - [juanpimg/unifia](https://github.com/juanpimg/unifia) — Mobile-first web hub for your local OpenCode and DeepSeek Harness (dsh) sessions.
 - [Sherling1024/dsh-web-lan-access](https://github.com/Sherling1024/dsh-web-lan-access) — Keep DSH Web on 127.0.0.1 while letting phones on the same LAN open it: trusted-host handling plus byte-level TCP forwarding, aimed at campus and home networks.
+
+- [DSH43/dsh-image-preview](https://github.com/DSH43/dsh-image-preview) — Renders local images inline in DeepSeek Harness (dsh) conversation text: local paths become inline images plus a clickable local-address line.
+- [Kelsonz/dsh-pulse-harness-plugin](https://github.com/Kelsonz/dsh-pulse-harness-plugin) — Floating DeepSeek Pulse card for the DeepSeek Harness Web UI; companion to the native macOS app.
+- [vitcourse/dsh-retro-skeuomorphic](https://github.com/vitcourse/dsh-retro-skeuomorphic) — Retro skeuomorphic theme for DeepSeek Harness.

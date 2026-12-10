@@ -318,3 +318,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 
 - [QuanhuZeYu/dsh-compaction-zh](https://github.com/QuanhuZeYu/dsh-compaction-zh) —— DeepSeek Harness 的 cordis 热挂载插件：把压缩检查点本地化为中文，只改写压缩辅助调用的尾部指令，不改 harness 源码。
 - [QuanhuZeYu/dsh-session-header](https://github.com/QuanhuZeYu/dsh-session-header) —— cordis 热挂载插件：给每次模型请求补上稳定的 x-session-id 会话头，让自建网关能把真实会话 id 转发给上游（不改 harness 源码）。
+
+- [qcy-good/dsh-visible-output](https://github.com/qcy-good/dsh-visible-output) —— 让 agent 边做边说：每次工具结果返回后先写一行判断（DSH 系统提示词 section 插件，纯 Host、零依赖）。

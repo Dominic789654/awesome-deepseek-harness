@@ -1212,3 +1212,6 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 
 - [shuanglongdujian/dsh-doubao-signin](https://github.com/shuanglongdujian/dsh-doubao-signin) — Doubao plugin and local OpenAI/Anthropic-compatible gateway for DeepSeek Harness: multi-account pool, low-trace chat and desktop sign-in without Playwright.
 - [stgmt/tokenplan-dsh](https://github.com/stgmt/tokenplan-dsh) — Use a Tokenplan subscription as a model provider in DeepSeek Harness (dsh).
+
+- [DaFeiYu-boop/dsh-termux-alpha](https://github.com/DaFeiYu-boop/dsh-termux-alpha) — Zero-patch Termux runtime for recent DeepSeek Harness (dsh) releases: glibc Node, a preload shim and a browser relay, with no source patches.
+- [thefirmStone/dsh-plugin-basalt](https://github.com/thefirmStone/dsh-plugin-basalt) — Local Basalt inference for DeepSeek Harness: control the server, register it as a model provider, detect the GPU and plan which models fit.

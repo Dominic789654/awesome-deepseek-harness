@@ -1217,3 +1217,11 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [nacivageer/framedelta](https://github.com/nacivageer/framedelta) —— 测量短视频片段内的画面变化（突变、整幅替换、漂移与淡出），输出一张标注联系表、digest.json 与文本时间线；附带 DSH 插件。只报量出来的变化，不判定剪辑点。
 - [sergio-rudenko/dsh-plugins](https://github.com/sergio-rudenko/dsh-plugins) —— DeepSeek Harness 插件集：J-Link 烧录 / RTT 工具，发布到 npm，并附一个插件市场索引。
 - [sparkjokerben/dsh-gooftoken-plugin](https://github.com/sparkjokerben/dsh-gooftoken-plugin) —— DeepSeek Harness 插件：GoofToken OIDC 登录、一键配置 AI API 与会话级远程控制。
+
+- [CodandoTV/codando-monitor](https://github.com/CodandoTV/codando-monitor) —— CodandoTV 的 DeepSeek Harness GitHub 监控插件：按里程碑查看未关闭 issue、star 与贡献者。
+- [dustleafwjl/dsh-projdict](https://github.com/dustleafwjl/dsh-projdict) —— 在 DSH 对话里选中一个词，先给出它在当前项目中的含义，再给通用义与可核对的依据。
+- [fangfang19/dsh-plugin-weisheng-scrm](https://github.com/fangfang19/dsh-plugin-weisheng-scrm) —— 微盛企微管家 SCRM 的 DeepSeek Harness 插件：挂载 MCP 端点，通过 OAuth 授权。
+- [NJU-SOARLAB/oh-my-beni](https://github.com/NJU-SOARLAB/oh-my-beni) —— 面向 Mondo Beni 机器人的跨平台 Rust 实时栈：相机 HUD 与 3D 数字孪生、全双工 DSP AEC 语音、15 状态 ESKF 里程计、基于 DSH 的 ClawSpine agent 与原生 ROS 2 DDS 桥接。
+- [paipiange/gongzuotai](https://github.com/paipiange/gongzuotai) —— 面向 DeepSeek Harness 的本地优先 AI 内容创作工作台：公众号、小红书、知乎、头条多平台文案、配图与视频，以及 Q 版情侣漫画，从选题到发布。
+- [ttxs69/dsh-auto-update](https://github.com/ttxs69/dsh-auto-update) —— 让 DeepSeek Harness（dsh）保持在最新 npm dist-tag 的 launchd 任务：仅在空闲时更新，做健康检查，失败时回滚。
+- [xua123/dsh-server-monitor](https://github.com/xua123/dsh-server-monitor) —— DeepSeek Harness 服务器资源监控：CPU、内存、磁盘、GPU/NPU/DCU、进程与 Docker。

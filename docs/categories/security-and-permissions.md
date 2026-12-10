@@ -440,3 +440,5 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [LytharaLab/DSH-Cons-Auto-Review](https://github.com/LytharaLab/DSH-Cons-Auto-Review) — DCAR — deterministic-first auto review for DSH: a permission mode that lets routine actions through programmatically and escalates hard cases to an LLM on demand.
 
 - [amazon-yu/dsh-skill-link-sentinel](https://github.com/amazon-yu/dsh-skill-link-sentinel) — Zero-dependency static auditor for SKILL.md repositories and DSH plugins: checks affiliate and commission attribution plus egress disclosure; ships a CLI, a DSH plugin and a GitHub Action.
+
+- [dantetest/dsh-plugin-sanitized-data](https://github.com/dantetest/dsh-plugin-sanitized-data) — DSH plugin for Sanitized Data: local redaction exposed as MCP tool cards, plus a workbench entry.

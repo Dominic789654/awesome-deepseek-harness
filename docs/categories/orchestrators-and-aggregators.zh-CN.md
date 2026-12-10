@@ -333,3 +333,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [febshhy/dsh-software-engineer](https://github.com/febshhy/dsh-software-engineer) —— 面向 DeepSeek Harness 的波次式工程编排器与模型护栏。
 
 - [KXL946/dsh-multi-model-council](https://github.com/KXL946/dsh-multi-model-council) —— 在一次对话里同时征询多个模型并把回答折回同一处：并行征询、投票聚合、两轮辩论、串行接力与规则路由。DSH 插件，零运行时依赖。
+
+- [aporb/dsh-hermes-acp](https://github.com/aporb/dsh-hermes-acp) —— 把 DeepSeek Harness 会话通过 Agent Client Protocol（ACP）桥接到 Hermes Agent，支持本地或跨 SSH 连接，提供工具、命名会话与 MCP shim。

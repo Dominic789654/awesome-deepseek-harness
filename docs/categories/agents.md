@@ -514,3 +514,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [XiaoleC05/dsh-game-sim](https://github.com/XiaoleC05/dsh-game-sim) — Multi-role game simulation: agents take turns giving best responses through pluggable LLM channels; works offline.
 
 - [JasonSong0215/dsh-advisor-mode](https://github.com/JasonSong0215/dsh-advisor-mode) — Read-only advisor for DeepSeek Harness: a second agent reviews the whole conversation and the result images before each turn.
+
+- [dev-bravelo/dsh-open-bots](https://github.com/dev-bravelo/dsh-open-bots) — DeepSeek Harness plugin for lasting bots with their own name, photo, persona, memory, voice and model, configured by talking to them; each bot has a background assistant that follows the conversation and prepares what will help.

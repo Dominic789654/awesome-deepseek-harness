@@ -1217,3 +1217,11 @@ _Plugins that give the agent tools for external services (container registries, 
 - [nacivageer/framedelta](https://github.com/nacivageer/framedelta) — Measure what changes in a short clip (jumps, swaps, drifts and fades) with a labelled contact sheet, digest.json and a text timeline; ships a DSH plugin. Reports measured change, not cut points.
 - [sergio-rudenko/dsh-plugins](https://github.com/sergio-rudenko/dsh-plugins) — DeepSeek Harness plugins: J-Link flash/RTT tools, published to npm, plus a plugin market index.
 - [sparkjokerben/dsh-gooftoken-plugin](https://github.com/sparkjokerben/dsh-gooftoken-plugin) — DeepSeek Harness plugin: GoofToken OIDC login, one-click AI API setup and per-session remote control.
+
+- [CodandoTV/codando-monitor](https://github.com/CodandoTV/codando-monitor) — CodandoTV GitHub monitor for DeepSeek Harness: open issues by milestone, stars and contributors.
+- [dustleafwjl/dsh-projdict](https://github.com/dustleafwjl/dsh-projdict) — Select a word in a DSH conversation to see its meaning in the current project first, then the general meaning with evidence you can check.
+- [fangfang19/dsh-plugin-weisheng-scrm](https://github.com/fangfang19/dsh-plugin-weisheng-scrm) — DeepSeek Harness plugin for Weisheng WeCom SCRM: mounts the MCP endpoint and authorizes over OAuth.
+- [NJU-SOARLAB/oh-my-beni](https://github.com/NJU-SOARLAB/oh-my-beni) — Cross-platform Rust stack for the Mondo Beni robot: camera HUD and 3D digital twin, full-duplex DSP AEC voice, 15-state ESKF odometry, a ClawSpine agent built on DSH and a native ROS 2 DDS bridge.
+- [paipiange/gongzuotai](https://github.com/paipiange/gongzuotai) — Local-first AI content-creation workbench for DeepSeek Harness: copy, images and video for WeChat Official Account, Xiaohongshu, Zhihu and Toutiao, plus chibi couple comics, from topic selection to publishing.
+- [ttxs69/dsh-auto-update](https://github.com/ttxs69/dsh-auto-update) — launchd job that keeps DeepSeek Harness (dsh) on the latest npm dist-tag: updates only while idle, health-checks and rolls back on failure.
+- [xua123/dsh-server-monitor](https://github.com/xua123/dsh-server-monitor) — Server resource monitor for DeepSeek Harness: CPU, memory, disk, GPU/NPU/DCU, processes and Docker.

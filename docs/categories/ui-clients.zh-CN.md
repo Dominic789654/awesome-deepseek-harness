@@ -2617,3 +2617,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [gnoooo/dsh-linux-app](https://github.com/gnoooo/dsh-linux-app) —— 为 DeepSeek Harness Web 界面提供轻量原生 Linux 桌面窗口。
 - [juanpimg/unifia](https://github.com/juanpimg/unifia) —— 面向手机的 Web 控制台，统一访问本机 OpenCode 与 DeepSeek Harness（dsh）会话。
 - [Sherling1024/dsh-web-lan-access](https://github.com/Sherling1024/dsh-web-lan-access) —— 让 DSH Web 保留 127.0.0.1 访问的同时，同局域网手机也能打开：trusted-host 处理加字节级 TCP 转发，适用于校园网与家庭网络。
+
+- [DSH43/dsh-image-preview](https://github.com/DSH43/dsh-image-preview) —— 让 DeepSeek Harness（dsh）对话正文直接显示本地图片：本地路径自动内联为图片，并附可点击的本地地址行。
+- [Kelsonz/dsh-pulse-harness-plugin](https://github.com/Kelsonz/dsh-pulse-harness-plugin) —— DeepSeek Harness Web UI 的悬浮 DeepSeek Pulse 卡片，是原生 macOS 应用的配套。
+- [vitcourse/dsh-retro-skeuomorphic](https://github.com/vitcourse/dsh-retro-skeuomorphic) —— DeepSeek Harness 的复古拟物主题。

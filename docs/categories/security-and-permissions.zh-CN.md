@@ -445,3 +445,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [LytharaLab/DSH-Cons-Auto-Review](https://github.com/LytharaLab/DSH-Cons-Auto-Review) —— DCAR —— DSH 的确定性优先自动审核：CAutoR 权限模式下常规操作由程序直接放行，疑难情况按需交给 LLM 判断。
 
 - [amazon-yu/dsh-skill-link-sentinel](https://github.com/amazon-yu/dsh-skill-link-sentinel) —— 面向 SKILL.md 仓库与 DSH 插件的零依赖静态审计器：检查联盟/佣金归属与外发披露；提供 CLI、DSH 插件与 GitHub Action。
+
+- [dantetest/dsh-plugin-sanitized-data](https://github.com/dantetest/dsh-plugin-sanitized-data) —— Sanitized Data 的 DSH 插件：把本地脱敏能力做成 MCP 工具卡片，并提供工作台入口。
