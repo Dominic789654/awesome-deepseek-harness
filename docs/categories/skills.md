@@ -584,3 +584,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [geluoruixilan444-jpg/dsh-skillgarden](https://github.com/geluoruixilan444-jpg/dsh-skillgarden) — Skill garden for DeepSeek Harness: when a task only succeeds after switching routes, the lesson is merged into the matching topic skill instead of saved as a new file, and you are asked before anything is written.
 
 - [eustin/just-enough-engineering](https://github.com/eustin/just-enough-engineering) — An agent skill that stops agents from adding machinery you did not ask for.
+
+- [qianziananfeng-lab/dsh-skill-lister](https://github.com/qianziananfeng-lab/dsh-skill-lister) — Browse, search and launch the skills installed on a DeepSeek Harness profile: sidebar panel, /skills command and one-click new chat.

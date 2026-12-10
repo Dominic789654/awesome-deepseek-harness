@@ -316,3 +316,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [febshhy/dsh-software-engineer](https://github.com/febshhy/dsh-software-engineer) — Wave-based engineering orchestrator and model guardrails for DeepSeek Harness.
 
 - [KXL946/dsh-multi-model-council](https://github.com/KXL946/dsh-multi-model-council) — Ask several models at once in one conversation and fold the answers back into one place: parallel polling, vote aggregation, two-round debate, serial relay and rule-based routing. DSH plugin with zero runtime dependencies.
+
+- [aporb/dsh-hermes-acp](https://github.com/aporb/dsh-hermes-acp) — Bridges DeepSeek Harness sessions to a Hermes Agent over the Agent Client Protocol (ACP), locally or across SSH, with tools, named sessions and an MCP shim.

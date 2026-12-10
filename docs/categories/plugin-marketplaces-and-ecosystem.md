@@ -302,3 +302,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [LetDshGreatAgain/dsh-plugin-scout](https://github.com/LetDshGreatAgain/dsh-plugin-scout) — Plugin selection advisor for DSH: turns a one-line need into which plugin or skill to install, why, and whether it is already installed — search, decision, install and verification in one flow.
 
 - [dsh-teamwork/dsh-teamwork-platform](https://github.com/dsh-teamwork/dsh-teamwork-platform) — Open-source community server and web console for team DSH resources: administrators publish shared models, agent presets and exact plugin versions, with usage and budget controls; members connect through the DSH plugin and route team model calls through the server gateway.
+
+- [Delthin/dsh-plugins](https://github.com/Delthin/dsh-plugins) — Independently versioned DeepSeek Harness plugins maintained by Delthin.

@@ -585,3 +585,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [geluoruixilan444-jpg/dsh-skillgarden](https://github.com/geluoruixilan444-jpg/dsh-skillgarden) —— DeepSeek Harness 的技能花园：一次任务换了路线才跑通时，把那条经验并进对应的主题 skill（而不是每次存一个新文件），写盘前先问你保不保留。
 
 - [eustin/just-enough-engineering](https://github.com/eustin/just-enough-engineering) —— 一个 agent skill：阻止 agent 添加你并未要求的机制。
+
+- [qianziananfeng-lab/dsh-skill-lister](https://github.com/qianziananfeng-lab/dsh-skill-lister) —— 浏览、搜索并启动 DeepSeek Harness profile 里已安装的 skill：侧栏面板、/skills 命令与一键新对话。

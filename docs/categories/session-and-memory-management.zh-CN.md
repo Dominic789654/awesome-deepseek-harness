@@ -1111,3 +1111,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [MingMaple/dsh-handover](https://github.com/MingMaple/dsh-handover) —— DeepSeek Harness 插件：会话水位提示、交接文档体检与上下文压缩后续跑。
 - [Quan-Robin/dsh-fish-core](https://github.com/Quan-Robin/dsh-fish-core) —— 面向 DeepSeek Harness 的零依赖伴侣人格与三层记忆核心：本地优先的 SQLite 存储、带图式召回的分层记忆、KV 缓存友好的上下文、DeepSeek 峰谷计费提示、Persona Studio 与 QQ OneBot v11 防污染保护。
 - [terry2010/dsh-loop-recover](https://github.com/terry2010/dsh-loop-recover) —— DeepSeek Harness 的防护插件：在流式输出中打断模型重复循环，裁剪并压缩上下文后继续任务。
+
+- [fuhua7234-lgtm/context-compression-check](https://github.com/fuhua7234-lgtm/context-compression-check) —— 面向长对话的本地归档与上下文续航：引用原话、保留长期规则；适用于 Codex、Claude Code、dsh-go、DSH、MCP 与 CLI。
+- [mycx123/dsh-cleanup-review](https://github.com/mycx123/dsh-cleanup-review) —— DeepSeek Harness 侧栏清理插件：筛选闲置满 7、15 或 30 天的会话，支持归档和删除前预览，也可检查已登记的临时文件；适用于 Windows 桌面版。
+- [qingweimahuadong/dsh-conversation-snapshot-restore-delete](https://github.com/qingweimahuadong/dsh-conversation-snapshot-restore-delete) —— 为每个新会话建立快照，并按变更账本回滚：只把该会话自己的文件移入回收站，共享、无属主与已安装插件的文件保留；另有回滚预览与可取消的进度。

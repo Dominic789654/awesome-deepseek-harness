@@ -347,3 +347,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [GaoYangBenYang/dsh-plugin-link](https://github.com/GaoYangBenYang/dsh-plugin-link) —— 用微信或 QQ 与本地 DSH 对话：扫码即连，只出站、不需要公网。
 
 - [YLG-WX/dsh-qq-video](https://github.com/YLG-WX/dsh-qq-video) —— QQ → DSH 视频桥：把 QQ 视频拆成拼图、字幕、转写与声音测量交给模型，理解与判断仍在模型侧，插件只做转码与抽样。
+
+- [colin4k/dsh-gowa-whatsapp-mcp](https://github.com/colin4k/dsh-gowa-whatsapp-mcp) —— DeepSeek Harness bundle：通过 MCP 桥接本地 GoWA WhatsApp 网关（mcp__whatsapp__* 工具）。
