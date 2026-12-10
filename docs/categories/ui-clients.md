@@ -2650,3 +2650,11 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [DSH43/dsh-image-preview](https://github.com/DSH43/dsh-image-preview) — Renders local images inline in DeepSeek Harness (dsh) conversation text: local paths become inline images plus a clickable local-address line.
 - [Kelsonz/dsh-pulse-harness-plugin](https://github.com/Kelsonz/dsh-pulse-harness-plugin) — Floating DeepSeek Pulse card for the DeepSeek Harness Web UI; companion to the native macOS app.
 - [vitcourse/dsh-retro-skeuomorphic](https://github.com/vitcourse/dsh-retro-skeuomorphic) — Retro skeuomorphic theme for DeepSeek Harness.
+
+- [akira5646/dsh-teahouse](https://github.com/akira5646/dsh-teahouse) — AI tea-house plugin for DSH: puts several models in one group chat, with custom persona avatars, a speech-speed slider, right-click quoting for casual chat and meeting notes.
+- [arealnpc/sdd-hud](https://github.com/arealnpc/sdd-hud) — Live SDD pipeline HUD above the composer: tracks requirements, design, tasks, implementation, verification and delivery in sync with agent activity.
+- [cnhemiya/dsh-strata-panel](https://github.com/cnhemiya/dsh-strata-panel) — Strata monitoring panel plugin for DSH.
+- [LirxK/dsh-process-management](https://github.com/LirxK/dsh-process-management) — Right-sidebar process management panel for DSH: goal progress, plan-mode state, outputs, sources, web pages, background tasks and Skill / MCP status in one view, for desktop and web.
+- [poyarkoff/dsh-plugins.provider-label](https://github.com/poyarkoff/dsh-plugins.provider-label) — Adds provider name and colour chips next to model names in the DSH model picker.
+- [topmindspace/dsh-super-kanban](https://github.com/topmindspace/dsh-super-kanban) — AI task kanban for DSH: derives goals, progress and issues from sessions, with hand-off, subtasks, artifacts and a full-page / sidebar UI.
+- [xiaotwu/dsh-cua-look](https://github.com/xiaotwu/dsh-cua-look) — Look-and-feel companion for DSH's official Computer Use, restyling its interface.

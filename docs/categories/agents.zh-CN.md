@@ -517,3 +517,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [JasonSong0215/dsh-advisor-mode](https://github.com/JasonSong0215/dsh-advisor-mode) —— DeepSeek Harness 只读顾问：每轮之前由第二个 agent 审阅完整对话与结果图片。
 
 - [dev-bravelo/dsh-open-bots](https://github.com/dev-bravelo/dsh-open-bots) —— DeepSeek Harness 插件：创建有名字、头像、人设、记忆、声音与模型的长期 bot，靠对话来配置；每个 bot 带一个跟随对话、提前准备有用内容的后台助手。
+
+- [raj601822-debug/dsh-consult-advisor](https://github.com/raj601822-debug/dsh-consult-advisor) —— DSH 顾问插件：由独立的第二模型复核对话，提供一键开关、/advisor 命令、敏感信息脱敏与路由约束。

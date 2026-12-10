@@ -309,3 +309,5 @@ _插件市场、安装管理器、索引与生态工具。_
 - [dsh-teamwork/dsh-teamwork-platform](https://github.com/dsh-teamwork/dsh-teamwork-platform) —— 面向团队 DSH 资源的开源社区服务端与 Web 控制台：管理员统一发布共享模型、agent 预设与精确插件版本，带用量与预算管理；成员通过 DSH 插件接入，团队模型调用走服务端网关。
 
 - [Delthin/dsh-plugins](https://github.com/Delthin/dsh-plugins) —— Delthin 维护的一组独立版本化的 DeepSeek Harness 插件。
+
+- [ZNovaDev/dsh-plugin-batch-updater](https://github.com/ZNovaDev/dsh-plugin-batch-updater) —— 在 DSH 插件页新增一个 Updates 标签页，一次更新所有插件。

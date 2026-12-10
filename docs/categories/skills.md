@@ -586,3 +586,6 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [eustin/just-enough-engineering](https://github.com/eustin/just-enough-engineering) — An agent skill that stops agents from adding machinery you did not ask for.
 
 - [qianziananfeng-lab/dsh-skill-lister](https://github.com/qianziananfeng-lab/dsh-skill-lister) — Browse, search and launch the skills installed on a DeepSeek Harness profile: sidebar panel, /skills command and one-click new chat.
+
+- [Just4Chen/lceda-design-review-agent](https://github.com/Just4Chen/lceda-design-review-agent) — Design review and incremental revision agent for LCEDA (嘉立创EDA), packaged as a DSH skill and workflow on top of the lceda-pro CLI.
+- [qiaoxingchong/dsh-skills-panel](https://github.com/qiaoxingchong/dsh-skills-panel) — Skill-library panel for DSH: lists local skills by source repository in the sidebar, checks for upstream updates and updates them in one click.

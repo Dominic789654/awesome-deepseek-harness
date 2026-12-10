@@ -1225,3 +1225,8 @@ _Plugins that give the agent tools for external services (container registries, 
 - [paipiange/gongzuotai](https://github.com/paipiange/gongzuotai) — Local-first AI content-creation workbench for DeepSeek Harness: copy, images and video for WeChat Official Account, Xiaohongshu, Zhihu and Toutiao, plus chibi couple comics, from topic selection to publishing.
 - [ttxs69/dsh-auto-update](https://github.com/ttxs69/dsh-auto-update) — launchd job that keeps DeepSeek Harness (dsh) on the latest npm dist-tag: updates only while idle, health-checks and rolls back on failure.
 - [xua123/dsh-server-monitor](https://github.com/xua123/dsh-server-monitor) — Server resource monitor for DeepSeek Harness: CPU, memory, disk, GPU/NPU/DCU, processes and Docker.
+
+- [alkalik/dsh-api-autofix](https://github.com/alkalik/dsh-api-autofix) — Compatibility check and automatic error-repair plugin for DSH relay APIs: L1-L4 capability probing, pre-connect fixes and runtime 400/422 fallback.
+- [changshiyu12138/dsh-material-assistant](https://github.com/changshiyu12138/dsh-material-assistant) — DSH sidebar plugin: paste an LCSC (立创商城) link to generate material rows under your naming convention and write them into an Excel BOM sheet.
+- [rothu-ye/dsh-ssh-pane](https://github.com/rothu-ye/dsh-ssh-pane) — SSH pane plugin for DSH.
+- [yhh-atelier/dsh-gui-control](https://github.com/yhh-atelier/dsh-gui-control) — Zero-dependency MCP plugin that gives DSH desktop vision and GUI automation on Windows, with an animated overlay and an ESC kill switch.

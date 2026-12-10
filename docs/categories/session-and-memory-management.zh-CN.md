@@ -1115,3 +1115,9 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [fuhua7234-lgtm/context-compression-check](https://github.com/fuhua7234-lgtm/context-compression-check) —— 面向长对话的本地归档与上下文续航：引用原话、保留长期规则；适用于 Codex、Claude Code、dsh-go、DSH、MCP 与 CLI。
 - [mycx123/dsh-cleanup-review](https://github.com/mycx123/dsh-cleanup-review) —— DeepSeek Harness 侧栏清理插件：筛选闲置满 7、15 或 30 天的会话，支持归档和删除前预览，也可检查已登记的临时文件；适用于 Windows 桌面版。
 - [qingweimahuadong/dsh-conversation-snapshot-restore-delete](https://github.com/qingweimahuadong/dsh-conversation-snapshot-restore-delete) —— 为每个新会话建立快照，并按变更账本回滚：只把该会话自己的文件移入回收站，共享、无属主与已安装插件的文件保留；另有回滚预览与可取消的进度。
+
+- [003jia/dsh-four-layer-memory](https://github.com/003jia/dsh-four-layer-memory) —— DSH 四层记忆架构插件：L0 原始证据、L1 规则与事实、L2 场景与 L3 已确认指针，支持跨会话召回与 Dreaming 预览。
+- [columforge/dsh-session-timeline](https://github.com/columforge/dsh-session-timeline) —— DSH 会话鱼骨时间线插件：展示交接谱系并支持手动添加关联链接。
+- [dabaicai001/starhub-user-profile](https://github.com/dabaicai001/starhub-user-profile) —— DSH 的独立 AI 用户画像插件：从对话中学习长期偏好与工作习惯，每次新对话读取最新画像，并可在设置中查看、编辑、锁定与清空。
+- [guo932286-eng/dsh-compact-plugins](https://github.com/guo932286-eng/dsh-compact-plugins) —— 面向 DSH 的长对话非破坏性记忆压缩套件：含优先保留用户原话与日常约定的陪伴版，以及提供 hybrid/work/companion 三档与工具输出精华提取的工作版。
+- [linyu19872008/rocky-mem-dsh](https://github.com/linyu19872008/rocky-mem-dsh) —— rocky-mem 的 DSH 集成包：会话启动注入上下文、任务时检索，并附带可移植的 agent skill。

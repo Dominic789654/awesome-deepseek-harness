@@ -1225,3 +1225,8 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [paipiange/gongzuotai](https://github.com/paipiange/gongzuotai) —— 面向 DeepSeek Harness 的本地优先 AI 内容创作工作台：公众号、小红书、知乎、头条多平台文案、配图与视频，以及 Q 版情侣漫画，从选题到发布。
 - [ttxs69/dsh-auto-update](https://github.com/ttxs69/dsh-auto-update) —— 让 DeepSeek Harness（dsh）保持在最新 npm dist-tag 的 launchd 任务：仅在空闲时更新，做健康检查，失败时回滚。
 - [xua123/dsh-server-monitor](https://github.com/xua123/dsh-server-monitor) —— DeepSeek Harness 服务器资源监控：CPU、内存、磁盘、GPU/NPU/DCU、进程与 Docker。
+
+- [alkalik/dsh-api-autofix](https://github.com/alkalik/dsh-api-autofix) —— DSH 中转 API 兼容体检与报错自动修复插件：L1-L4 能力探测、接入前置纠错与运行时 400/422 降级处理。
+- [changshiyu12138/dsh-material-assistant](https://github.com/changshiyu12138/dsh-material-assistant) —— DSH 左侧栏插件：粘贴立创商城链接，按你的命名规范生成物料行并写入 Excel 物料表。
+- [rothu-ye/dsh-ssh-pane](https://github.com/rothu-ye/dsh-ssh-pane) —— DSH 的 SSH 面板插件。
+- [yhh-atelier/dsh-gui-control](https://github.com/yhh-atelier/dsh-gui-control) —— 零依赖 MCP 插件：在 Windows 上为 DSH 提供桌面视觉与 GUI 自动化，带动态覆盖层与 ESC 急停。
