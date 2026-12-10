@@ -102,3 +102,5 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [Missher12/Missher-MSE-Learning](https://github.com/Missher12/Missher-MSE-Learning) — Persistent learning product for DSH and other agents: keeps long-term corrections and failure experience available in later related tasks (standalone, no personal learning data).
 
 - [ALexoyXD/dsh-free-time](https://github.com/ALexoyXD/dsh-free-time) — Gives DSH a block of free time: real-world hours act as a budget, and the agent starts the next round of work on its own until the window ends.
+
+- [yancanny/dsh-plugin-melete](https://github.com/yancanny/dsh-plugin-melete) — Melete for DSH: a DeepSeek Harness plugin to debrief and reflect on your AI collaboration habits and literacy.

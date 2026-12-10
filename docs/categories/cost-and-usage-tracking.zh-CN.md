@@ -571,3 +571,5 @@ _token 用量、成本看板与预算告警插件。_
 - [DDNdles/dsh-usage](https://github.com/DDNdles/dsh-usage) —— 本地优先的 DSH token 用量侧栏：实时上游价格，以及 TPS/TTFT 分析。
 
 - [LaoYueHanNi/dsh-token-usage](https://github.com/LaoYueHanNi/dsh-token-usage) —— 贴近 DSH 原生风格的 token 用量插件：记录每次请求的用量与费用，在 Web UI 提供趋势图、按模型定价明细与供应商配额。
+
+- [maratizna/dsh-expenses](https://github.com/maratizna/dsh-expenses) —— DeepSeek Harness 会话的成本、token 与工具调用分析：按文件夹 / 按会话拆分、子 agent 汇总、多币种计价与本地请求日志。

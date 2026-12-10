@@ -582,3 +582,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 
 - [Elysia-laoda/dsh-skills](https://github.com/Elysia-laoda/dsh-skills) — Personal skill library for DSH: SKILL.md files covering prompt patterns, visuals, video, gates and verification discipline, with pointers to upstream third-party skills.
 - [geluoruixilan444-jpg/dsh-skillgarden](https://github.com/geluoruixilan444-jpg/dsh-skillgarden) — Skill garden for DeepSeek Harness: when a task only succeeds after switching routes, the lesson is merged into the matching topic skill instead of saved as a new file, and you are asked before anything is written.
+
+- [eustin/just-enough-engineering](https://github.com/eustin/just-enough-engineering) — An agent skill that stops agents from adding machinery you did not ask for.

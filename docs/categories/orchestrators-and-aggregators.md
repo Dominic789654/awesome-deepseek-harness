@@ -314,3 +314,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [Fish-under-sea/Prismux](https://github.com/Fish-under-sea/Prismux) — Local SuperAgent loop workbench for orchestrating around-the-clock runs: drives Claude, Codex, AGY, DSH, OpenCode and Pi from one place.
 
 - [febshhy/dsh-software-engineer](https://github.com/febshhy/dsh-software-engineer) — Wave-based engineering orchestrator and model guardrails for DeepSeek Harness.
+
+- [KXL946/dsh-multi-model-council](https://github.com/KXL946/dsh-multi-model-council) — Ask several models at once in one conversation and fold the answers back into one place: parallel polling, vote aggregation, two-round debate, serial relay and rule-based routing. DSH plugin with zero runtime dependencies.

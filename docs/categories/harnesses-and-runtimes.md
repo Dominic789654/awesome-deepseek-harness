@@ -1209,3 +1209,6 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [Jacendev/dsh-timewindow-runner](https://github.com/Jacendev/dsh-timewindow-runner) — Time-window executor for DeepSeek Harness: queues chat and Goal tasks until a configured window opens, with no model requests while it is closed.
 - [natgurlain/dsh-backup-model](https://github.com/natgurlain/dsh-backup-model) — Backup model for DeepSeek Harness: when a model server cannot be reached, requests go to a model you chose.
 - [natgurlain/dsh-health-check](https://github.com/natgurlain/dsh-health-check) — Health check for DeepSeek Harness: one page showing whether models, plugins, SSH hosts and the browser work.
+
+- [shuanglongdujian/dsh-doubao-signin](https://github.com/shuanglongdujian/dsh-doubao-signin) — Doubao plugin and local OpenAI/Anthropic-compatible gateway for DeepSeek Harness: multi-account pool, low-trace chat and desktop sign-in without Playwright.
+- [stgmt/tokenplan-dsh](https://github.com/stgmt/tokenplan-dsh) — Use a Tokenplan subscription as a model provider in DeepSeek Harness (dsh).
