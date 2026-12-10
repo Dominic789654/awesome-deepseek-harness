@@ -2658,3 +2658,8 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [poyarkoff/dsh-plugins.provider-label](https://github.com/poyarkoff/dsh-plugins.provider-label) — Adds provider name and colour chips next to model names in the DSH model picker.
 - [topmindspace/dsh-super-kanban](https://github.com/topmindspace/dsh-super-kanban) — AI task kanban for DSH: derives goals, progress and issues from sessions, with hand-off, subtasks, artifacts and a full-page / sidebar UI.
 - [xiaotwu/dsh-cua-look](https://github.com/xiaotwu/dsh-cua-look) — Look-and-feel companion for DSH's official Computer Use, restyling its interface.
+
+- [ak471220/dsh-snowbreak-vow](https://github.com/ak471220/dsh-snowbreak-vow) — Snowbreak-themed window companion for DSH with a dual-source quota card.
+- [biedongbin/dsh-cli-panel](https://github.com/biedongbin/dsh-cli-panel) — Claude Code-style terminal panel for DeepSeek Harness.
+- [HelloQingTao/dsh-composer-bike-rider](https://github.com/HelloQingTao/dsh-composer-bike-rider) — Small animated bike rider at the left edge of the DSH composer that pedals while a session is running.
+- [PleasantGoat17/dsh-ore-ui](https://github.com/PleasantGoat17/dsh-ore-ui) — Ore UI style theme plugin for DSH (DSH NEXT).

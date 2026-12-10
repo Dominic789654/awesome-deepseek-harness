@@ -336,3 +336,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [linyu19872008/rocky-mem](https://github.com/linyu19872008/rocky-mem) —— 面向编码 agent 的记忆与经验账本：经验教训带来源记录、上下文包有预算控制，并提供 stdio 与 HTTP 两种 MCP 接入。
 - [lusihan11/dsh-mcp-dock](https://github.com/lusihan11/dsh-mcp-dock) —— DSH 的 MCP Dock：一份清单统一安装、开关、体检与试调 MCP 服务器（npx / pip-venv / uvx / http），提供面板与 CLI，启动时自动拉起。
 - [tonyw5186-cell/metaso-search-reader](https://github.com/tonyw5186-cell/metaso-search-reader) —— Metaso（秘塔）MCP 的 DSH 集成包：网页搜索、页面阅读、RAG 问答与专题检索。
+
+- [qualixar/dsh-superlocalmemory](https://github.com/qualixar/dsh-superlocalmemory) —— 通过 stdio MCP 接入 SuperLocalMemory 的 DSH bundle。

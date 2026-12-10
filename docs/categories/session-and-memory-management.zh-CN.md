@@ -1121,3 +1121,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [dabaicai001/starhub-user-profile](https://github.com/dabaicai001/starhub-user-profile) —— DSH 的独立 AI 用户画像插件：从对话中学习长期偏好与工作习惯，每次新对话读取最新画像，并可在设置中查看、编辑、锁定与清空。
 - [guo932286-eng/dsh-compact-plugins](https://github.com/guo932286-eng/dsh-compact-plugins) —— 面向 DSH 的长对话非破坏性记忆压缩套件：含优先保留用户原话与日常约定的陪伴版，以及提供 hybrid/work/companion 三档与工具输出精华提取的工作版。
 - [linyu19872008/rocky-mem-dsh](https://github.com/linyu19872008/rocky-mem-dsh) —— rocky-mem 的 DSH 集成包：会话启动注入上下文、任务时检索，并附带可移植的 agent skill。
+
+- [HluckyRing/dsh-memory](https://github.com/HluckyRing/dsh-memory) —— DSH 的纯文本跨会话记忆插件：每轮对话自动记为 Markdown，新会话按相关度注入 MEMORY/PROGRESS/历史与索引，并提供 memory_note / memory_search / memory_status 工具；无数据库、无网络请求。
+- [Miopsyduck/dsh-session-manager](https://github.com/Miopsyduck/dsh-session-manager) —— DSH 会话管理插件：单个会话删除、锁定保护，以及带回恢复的回收站。
+- [wenshui330/dsh-memory-lite](https://github.com/wenshui330/dsh-memory-lite) —— DSH 的分层长期记忆插件：递归分类、三档作用域与注入级别、AI 整理，轻量且无外部依赖。

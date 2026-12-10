@@ -590,3 +590,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 
 - [Just4Chen/lceda-design-review-agent](https://github.com/Just4Chen/lceda-design-review-agent) —— 嘉立创EDA 设计审查与增量改版 Agent，以 DSH Skill + Workflow 形式提供，基于 lceda-pro CLI。
 - [qiaoxingchong/dsh-skills-panel](https://github.com/qiaoxingchong/dsh-skills-panel) —— DSH 技能库插件：在左侧栏全局面板中按来源仓库列出本机技能，检查上游新版并一键更新。
+
+- [sikadi233-hub/minecraft-dev](https://github.com/sikadi233-hub/minecraft-dev) —— 面向 DSH 的 Minecraft 开发技能：覆盖多版本 Paper/Spigot/Fabric/Forge/NeoForge、离线 API 签名索引与确定性分片仲裁流程。Apache-2.0。
+- [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) —— 面向 AI Agent 的 STM32 开发技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，附带引脚分配表、接线表、静态纪律检查器，以及含 arm-gcc 真实编译的 CI 防线。

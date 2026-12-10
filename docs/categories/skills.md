@@ -589,3 +589,6 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 
 - [Just4Chen/lceda-design-review-agent](https://github.com/Just4Chen/lceda-design-review-agent) — Design review and incremental revision agent for LCEDA (嘉立创EDA), packaged as a DSH skill and workflow on top of the lceda-pro CLI.
 - [qiaoxingchong/dsh-skills-panel](https://github.com/qiaoxingchong/dsh-skills-panel) — Skill-library panel for DSH: lists local skills by source repository in the sidebar, checks for upstream updates and updates them in one click.
+
+- [sikadi233-hub/minecraft-dev](https://github.com/sikadi233-hub/minecraft-dev) — Minecraft development skill for DSH: Paper/Spigot/Fabric/Forge/NeoForge work across MC versions, offline API signature indexes and a deterministic sharded arbitration pipeline. Apache-2.0.
+- [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) — STM32 development skill for AI agents: SPL/HAL across bare-metal and FreeRTOS, pin-assignment and wiring tables, a static discipline checker and CI-verified arm-gcc compilation.

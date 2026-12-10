@@ -321,3 +321,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 
 - [miorin-chan/dsh-acp-agents](https://github.com/miorin-chan/dsh-acp-agents) — Delegates tasks to external ACP agents and provides interactive multi-turn ACP sessions.
 - [MorseWayne/dsh-octopus](https://github.com/MorseWayne/dsh-octopus) — Multi-agent workbench for DSH with account-aware smart routing, an embedded AGY engine and Git worktree review.
+
+- [guangbin79/agents-agora](https://github.com/guangbin79/agents-agora) — Multi-agent delegation for coding agents: a service runs your tests and merges only after they pass, so agents do not grade their own homework. Supports DSH.

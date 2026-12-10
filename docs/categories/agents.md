@@ -518,3 +518,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [dev-bravelo/dsh-open-bots](https://github.com/dev-bravelo/dsh-open-bots) — DeepSeek Harness plugin for lasting bots with their own name, photo, persona, memory, voice and model, configured by talking to them; each bot has a background assistant that follows the conversation and prepares what will help.
 
 - [raj601822-debug/dsh-consult-advisor](https://github.com/raj601822-debug/dsh-consult-advisor) — Advisor plugin for DSH: an independent second model reviews the conversation, with a one-switch UI, /advisor command, redaction and route-contract enforcement.
+
+- [Shen-An/paper-agent-benchmark](https://github.com/Shen-An/paper-agent-benchmark) — Paper-research DSH agent and benchmark platform: local tasks, re-runnable cloud evaluation, and ARSI-based iteration on prompts and skills (in development).

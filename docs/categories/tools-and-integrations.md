@@ -1230,3 +1230,6 @@ _Plugins that give the agent tools for external services (container registries, 
 - [changshiyu12138/dsh-material-assistant](https://github.com/changshiyu12138/dsh-material-assistant) — DSH sidebar plugin: paste an LCSC (立创商城) link to generate material rows under your naming convention and write them into an Excel BOM sheet.
 - [rothu-ye/dsh-ssh-pane](https://github.com/rothu-ye/dsh-ssh-pane) — SSH pane plugin for DSH.
 - [yhh-atelier/dsh-gui-control](https://github.com/yhh-atelier/dsh-gui-control) — Zero-dependency MCP plugin that gives DSH desktop vision and GUI automation on Windows, with an animated overlay and an ESC kill switch.
+
+- [lin1526615/dsh-plugin-gui-approval](https://github.com/lin1526615/dsh-plugin-gui-approval) — Gives DSH a tool to ask a human to perform or guide GUI operations during the agent's work.
+- [MarecGents/dsh-tool-ocr](https://github.com/MarecGents/dsh-tool-ocr) — OCR plugin for DSH that performs recognition through the DeepSeek API.

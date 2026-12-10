@@ -320,3 +320,6 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [QuanhuZeYu/dsh-session-header](https://github.com/QuanhuZeYu/dsh-session-header) —— cordis 热挂载插件：给每次模型请求补上稳定的 x-session-id 会话头，让自建网关能把真实会话 id 转发给上游（不改 harness 源码）。
 
 - [qcy-good/dsh-visible-output](https://github.com/qcy-good/dsh-visible-output) —— 让 agent 边做边说：每次工具结果返回后先写一行判断（DSH 系统提示词 section 插件，纯 Host、零依赖）。
+
+- [1122438/We-Plugin0](https://github.com/1122438/We-Plugin0) —— DSH 会话级角色扮演插件：每个会话绑定一张不可见的角色卡，用来塑造 Agent 的人设。
+- [Avatar-stack/dsh-decisive-pack](https://github.com/Avatar-stack/dsh-decisive-pack) —— DSH 插件包：为 ask_user_question 提供严格的 GBNF 选项处理，并附带果断执行风格的人设预设。
