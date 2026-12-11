@@ -1135,3 +1135,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [Liz7707/dsh-memnote](https://github.com/Liz7707/dsh-memnote) —— DSH 跨会话记忆：项目级索引快照、零 LLM 的失败捕获、垃圾回收与设置面板。
 - [Old-Friends-Gathering/sedimem](https://github.com/Old-Friends-Gathering/sedimem) —— DSH、Codex CLI 与 Claude Code 共用的本地跨会话记忆层：只追加的真相层，重点处理冗余、重复、冲突与过时，提供 MCP、写入卫生检查与 Agent 裁决闭环。
 - [ruochen361/dsh-handover](https://github.com/ruochen361/dsh-handover) —— 把已完成的对话整理成自包含的任务简报，在新会话中作为可编辑草稿打开，交接工作而不必携带完整历史。
+- [him-steve/dsh-rem](https://github.com/him-steve/dsh-rem) —— 给 DSH 的分层记忆：L1 常驻记忆每轮注入，L2 存结论，L3 存原文按需检索。
+- [shengsheng778/dsh-ark-lore](https://github.com/shengsheng778/dsh-ark-lore) —— DeepSeek Harness 的明日方舟设定记忆：阵营档案、别名路由、世界观时间线、完整剧情库、PRTS 实时查询与动态更新。
+- [zaozi-bilp/memory-constellation](https://github.com/zaozi-bilp/memory-constellation) —— DeepSeek Harness 的跨会话记忆，配有星系图视图。

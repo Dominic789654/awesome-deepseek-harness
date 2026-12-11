@@ -525,3 +525,7 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [freezeLUO/DSH-rules](https://github.com/freezeLUO/DSH-rules) —— DSH 规则管理插件：用户规则（全工作区生效）与工作区规则（仅当前工作区生效），启用后自动注入 Agent 系统提示词，附设置页与 Agent 工具。
 - [Lean-Duong/dsh-model-per-mode](https://github.com/Lean-Duong/dsh-model-per-mode) —— 为每个 plan/build 模式指定独立的模型与思考强度；/mode 同时切换二者，附顶部选择器与设置页（无需改 YAML）。
 - [WeiQiLuo-HIAS/dsh-exoskeleton](https://github.com/WeiQiLuo-HIAS/dsh-exoskeleton) —— DSH 可视化多 Agent 外骨骼工作台：小模型的支撑骨架、大模型的外挂工具箱。
+- [gumustudio/XiaHuaAgentForGameDesigner](https://github.com/gumustudio/XiaHuaAgentForGameDesigner) —— 面向游戏策划的 AI Agent 工作台（基于 DeepSeek Harness）。源码非商用可用，衍生开源须署名，商用须付费授权。
+- [JoreyYan/dsh-durable-work](https://github.com/JoreyYan/dsh-durable-work) —— 让 DSH agent 可以放心长时间运行的插件：崩溃安全的任务、回读校验的写入回执，以及不会重复发送的消息。
+- [ParNal3355/dsh-fish-brain](https://github.com/ParNal3355/dsh-fish-brain) —— （设计中）DeepSeek Harness 的模型拟人化插件：整合背景、性格、情绪、记忆、上下文管理与睡眠，实现“鱼的大脑”设计理念。
+- [WeepHon/dsh-zero-refusal](https://github.com/WeepHon/dsh-zero-refusal) —— DeepSeek Harness 的宿主插件：减少模板化拒答，提升对合法指令的遵从；仅供研究，仓库中说明了账号受限风险。

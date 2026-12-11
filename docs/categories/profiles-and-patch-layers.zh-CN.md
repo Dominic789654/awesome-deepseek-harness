@@ -328,3 +328,4 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [skyle1995/dsh-unarmor](https://github.com/skyle1995/dsh-unarmor) —— 解甲（Unarmor）：TUI/Web 双端能力面板，配自研破甲引擎（配置优先、补丁兜底、写入可回滚）与 MCP/技能在线仓库。
 - [pscly/dsh-api](https://github.com/pscly/dsh-api) —— 把 DSH 接入 New API 中转站：站点账号登录后自动创建令牌、同步模型与价格，并在一个面板集中额度、用量、充值与诊断。
 - [SkylerFee/dsh-llm-opencode-go-live](https://github.com/SkylerFee/dsh-llm-opencode-go-live) —— DSH 的 OpenCode Go 动态模型目录插件：从 Models.dev 读取 `opencode-go` 目录，并注册独立的 `opencode-go-live` 路由。
+- [fyjgtddco/DSH-SW-and-CAD](https://github.com/fyjgtddco/DSH-SW-and-CAD) —— 面向 CAD / SolidWorks 机械设计的 DeepSeek Harness 工程模式预设：需求访谈、三维建模、有限元校核与出图交付，关键闸门由 Python 脚本强制。
