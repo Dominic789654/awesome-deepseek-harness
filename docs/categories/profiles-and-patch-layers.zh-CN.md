@@ -326,3 +326,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 
 - [bruc3van/dsh-desktop-pro](https://github.com/bruc3van/dsh-desktop-pro) —— DSH 企业级配置发行版：统一分发模型、插件、Skill 与工具权限，自带管理控制台、模型网关与防篡改审计，个人也可直接使用。
 - [skyle1995/dsh-unarmor](https://github.com/skyle1995/dsh-unarmor) —— 解甲（Unarmor）：TUI/Web 双端能力面板，配自研破甲引擎（配置优先、补丁兜底、写入可回滚）与 MCP/技能在线仓库。
+- [pscly/dsh-api](https://github.com/pscly/dsh-api) —— 把 DSH 接入 New API 中转站：站点账号登录后自动创建令牌、同步模型与价格，并在一个面板集中额度、用量、充值与诊断。
+- [SkylerFee/dsh-llm-opencode-go-live](https://github.com/SkylerFee/dsh-llm-opencode-go-live) —— DSH 的 OpenCode Go 动态模型目录插件：从 Models.dev 读取 `opencode-go` 目录，并注册独立的 `opencode-go-live` 路由。

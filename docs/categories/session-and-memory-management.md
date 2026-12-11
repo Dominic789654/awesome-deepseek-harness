@@ -1129,3 +1129,6 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [wenshui330/dsh-memory-lite](https://github.com/wenshui330/dsh-memory-lite) — Layered long-term memory plugin for DSH: recursive categorization, three scopes with injection levels, AI-assisted organizing, and no external dependencies.
 
 - [fyhbauyg/dsh-session-call](https://github.com/fyhbauyg/dsh-session-call) — Cross-session call channel: one DSH session dials another, wakes the callee with a real signal and exchanges ordered in-call messages between both sides.
+- [JackLiKa/jacklika-agent-plugins-repo](https://github.com/JackLiKa/jacklika-agent-plugins-repo) — DSH memory plugin suite: an Obsidian-compatible Markdown vault with curated capture, tag-driven categories, a grouped index, a link graph and per-agent namespaces.
+- [ZadAnthony/DSH-Projects](https://github.com/ZadAnthony/DSH-Projects) — Local project collaboration plugin for DSH: multi-session collaboration, long-term context, chat history and shared memory.
+- [Tranquillitatis-Lab/dsh-live-compact](https://github.com/Tranquillitatis-Lab/dsh-live-compact) — Live Compact: compresses a finished turn in place while keeping the prefix cache.

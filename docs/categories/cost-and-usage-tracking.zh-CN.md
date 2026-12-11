@@ -580,3 +580,4 @@ _token 用量、成本看板与预算告警插件。_
 - [Lochad2006/dsh-plugin-fenggu](https://github.com/Lochad2006/dsh-plugin-fenggu) —— DSH 的峰谷调度插件：标记会话后，在 DeepSeek API 峰时暂停（含子代理）、谷时恢复；提供侧边栏菜单、斜杠命令与 Agent 工具。
 - [ymtao0908-lgtm/dsh-codearts-board](https://github.com/ymtao0908-lgtm/dsh-codearts-board) —— 华为云 CodeArts 积分看板 DSH 插件：多账号选号、用量账本与输入预算闸门。
 - [AdekSisn215/dsh-openrouter-quota](https://github.com/AdekSisn215/dsh-openrouter-quota) —— 在 DSH 模型选择器旁显示 OpenRouter 每日免费请求的剩余量，带颜色提示、详情悬停卡片与 30 秒自动刷新。(MIT)
+- [happy256/dsh-model-monitor](https://github.com/happy256/dsh-model-monitor) —— DSH 监控面板：当前模型、token 速度、按模型的用量与费用，以及 CPU/GPU 温度；数据只留本机。

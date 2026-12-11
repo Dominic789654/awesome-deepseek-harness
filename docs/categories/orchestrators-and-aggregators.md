@@ -328,3 +328,4 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [kaibi-dev/dsh-fleet](https://github.com/kaibi-dev/dsh-fleet) — Tailnet control plane for DSH hosts, Cursor and Grok Bot: reaches and manages harness instances over a private tailnet.
 - [lpc0387/dsh-peer](https://github.com/lpc0387/dsh-peer) — Multi-device peer link for DSH: floating breathing orb, cross-device sessions, task-ownership routing, shared ledger and SSH dispatch.
 - [miorin-chan/dsh-atlas-runtime](https://github.com/miorin-chan/dsh-atlas-runtime) — Bridges external service hosts (herdr, wezterm, tmux, pm2) and external ACP coding agents on demand, keeping each runtime opt-in.
+- [Lh1314-China/dsh-shiori-bridge](https://github.com/Lh1314-China/dsh-shiori-bridge) — Bridge across DSH sessions: list, read, relay and dispatch to subagents, plus a small project board.

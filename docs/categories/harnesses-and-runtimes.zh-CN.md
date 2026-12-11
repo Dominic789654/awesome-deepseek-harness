@@ -1221,3 +1221,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [cjq99419/dsh-multi-harness](https://github.com/cjq99419/dsh-multi-harness) —— DSH 社区分支：提供独立的 Claude Code / Codex harness 驱动，以及原生 DSH UI 桥接。
 - [frycod128/DSHLocalApi](https://github.com/frycod128/DSHLocalApi) —— DSH 本地 API 中转：让 Harness 的模型请求走你自己的 API 接口。
 - [Toushou-114514/dsh-duckai-free](https://github.com/Toushou-114514/dsh-duckai-free) —— 为 DSH 加入 Duck.ai 免费提供商：实时模型目录与思考档位，并通过本地 Duckai2API 中继生成图片。
+- [Mooling0602/dsh-termux-fix](https://github.com/Mooling0602/dsh-termux-fix) —— 一组补丁与幂等安装脚本，让 @deepseek-ai/dsh 跑在 Termux/Android 上。

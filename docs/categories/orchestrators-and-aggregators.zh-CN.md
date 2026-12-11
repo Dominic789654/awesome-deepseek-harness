@@ -345,3 +345,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [kaibi-dev/dsh-fleet](https://github.com/kaibi-dev/dsh-fleet) —— 面向 DSH 主机、Cursor 与 Grok Bot 的 tailnet 控制面：在私有 tailnet 上纳管各 Harness 实例。
 - [lpc0387/dsh-peer](https://github.com/lpc0387/dsh-peer) —— 多台 DSH 之间的对等连接层：悬浮呼吸球、跨设备会话、任务归属路由、共享台账与 SSH 派活。
 - [miorin-chan/dsh-atlas-runtime](https://github.com/miorin-chan/dsh-atlas-runtime) —— 按需桥接外部 Service Host（herdr、wezterm、tmux、pm2）与外部 ACP 编码 Agent，每个运行时都需显式启用。
+- [Lh1314-China/dsh-shiori-bridge](https://github.com/Lh1314-China/dsh-shiori-bridge) —— 跨 DSH 会话的桥：列出、读取、转发与派发子代理，并附带小型项目看板（汐儿的桥）。

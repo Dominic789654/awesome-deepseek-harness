@@ -346,3 +346,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [qualixar/dsh-superlocalmemory](https://github.com/qualixar/dsh-superlocalmemory) — DSH bundle that connects SuperLocalMemory over stdio MCP.
 
 - [kyrofs/codex-dsh-hands](https://github.com/kyrofs/codex-dsh-hands) — MCP bridge that lets Codex on Windows drive dsh on Linux over SSH.
+- [walkinginw/caibaoct](https://github.com/walkinginw/caibaoct) — Free remote MCP server and Agent Skill for A-share statutory financial-report screening, TTM cash-flow calibration and a futures spread radar, with OpenAPI 3.0 docs.
+- [Lyl101010/antigravity-codex-monitor](https://github.com/Lyl101010/antigravity-codex-monitor) — Native MCP App side panel for Antigravity that dispatches, steers and monitors Codex CLI / DSH concurrently without CDP.
