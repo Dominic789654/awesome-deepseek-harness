@@ -450,3 +450,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 
 - [dhjohan/tono](https://github.com/dhjohan/tono) —— Membrane：在不可信原生扩展执行前，为受支持的编码 Agent 宿主提供 fail-closed 启动包装；DSH/Cordis 的保护组合仍处于验证与设计阶段。
 - [scstar0405-stack/dsh-ops-preset](https://github.com/scstar0405-stack/dsh-ops-preset) —— DSH 运维模式预设与安全护栏。
+- [puyunfeng/dsh-desensitize](https://github.com/puyunfeng/dsh-desensitize) —— DSH 脱敏代理插件：模型调用前把敏感字符串替换为稳定标记，回复中再还原真实内容。
+- [zhiyuanvision-lang/ShipShield](https://github.com/zhiyuanvision-lang/ShipShield) —— 上线前代码安全检查：脱敏密钥扫描、AI slopsquatting 供应链门禁、CWE SAST 与 CycloneDX SBOM 合规，全程本地；支持 DSH。

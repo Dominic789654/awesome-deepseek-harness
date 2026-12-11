@@ -1220,3 +1220,4 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [cjq99419/dsh-multi-harness](https://github.com/cjq99419/dsh-multi-harness) — DSH community fork with independent Claude Code and Codex harness drivers and a native DSH UI bridge.
 - [frycod128/DSHLocalApi](https://github.com/frycod128/DSHLocalApi) — Local API relay for DSH: routes the harness's model requests through your own API endpoint.
 - [Toushou-114514/dsh-duckai-free](https://github.com/Toushou-114514/dsh-duckai-free) — Adds a Duck.ai free provider to DSH: live model catalog and thinking tiers, plus GPT Image generation through a local Duckai2API relay.
+- [Mooling0602/dsh-termux-fix](https://github.com/Mooling0602/dsh-termux-fix) — Patches and an idempotent installer to run @deepseek-ai/dsh on Termux/Android.

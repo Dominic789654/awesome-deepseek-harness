@@ -357,3 +357,5 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [Jingxuan-WH/dsh-model-rank](https://github.com/Jingxuan-WH/dsh-model-rank) —— DSH 侧栏「模型排行」：合并 LMArena、Artificial Analysis、LiveBench 与 OpenRouter 用量数据，附本机用量仪表盘、详情抽屉与 CSV 导出；每日快照，无需 API key。
 - [kasanir/dsh-agent-office](https://github.com/kasanir/dsh-agent-office) —— DSH Agent Teams 的像素动画办公室：agent 各坐工位，带实时任务板、agent 聊天与每个 agent 的当前动作。
 - [Sauomore/dsh-ariadne](https://github.com/Sauomore/dsh-ariadne) —— DSH 插件：把 vibe coding 出来的黑箱拆成可交互的结构图——总览、交互层、代码逻辑、流程与数据流，基于静态 AST 加 AI 解读，可直接在对话里改图。
+- [sonhoang23/dsh-mermaid-studio](https://github.com/sonhoang23/dsh-mermaid-studio) —— 面向 DSH 的原生 Mermaid Studio 插件：可视化图表编辑、实时预览、工作区集成与 Markdown 支持。
+- [sonhoang23/dsh-mindmap](https://github.com/sonhoang23/dsh-mindmap) —— 面向 DSH Better Sidebar 的 Markdown 优先交互式思维导图查看器，支持响应式布局与可配置的节点换行。

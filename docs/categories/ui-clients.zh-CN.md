@@ -2639,3 +2639,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [pipefactory/dsh-plugin-btw](https://github.com/pipefactory/dsh-plugin-btw) —— 在 DSH 输入框里旁问一句，答案进浮层卡片，不打断主 Agent，也不写入对话与会话日志。
 - [tryqylz/dsh-jingjing-sticky-notes](https://github.com/tryqylz/dsh-jingjing-sticky-notes) —— 鲸鲸便签：把 DSH 对话中的回复、选区或整段对话收藏为本地 Markdown 便签，可在右侧栏或浮窗查看并插回会话。
 - [yuuuuu778/dsh-reader-disguise](https://github.com/yuuuuu778/dsh-reader-disguise) —— 在 DSH 对话栏内阅读 txt/epub：阅读面板覆盖对话记录，外观像一整段很长的助手回复。
+- [GarinZ/dsh-favorites](https://github.com/GarinZ/dsh-favorites) —— 面向 DSH 的全局收藏页：给助手最终回答或划选片段加星，支持搜索、标签、分组，并可跳回原会话。
+- [Lisa521520/Curia](https://github.com/Lisa521520/Curia) —— Curia：Windows 上的本地桌面工作区，用于 AI 对话、团队与任务。
+- [StarKnight1994/dsh-session-groups](https://github.com/StarKnight1994/dsh-session-groups) —— DSH 的只读会话分组：侧栏中的嵌套虚拟文件夹、拖放、颜色与状态灯；不改动磁盘内容。
+- [YuYia222/dsh-bili-music](https://github.com/YuYia222/dsh-bili-music) —— DSH 侧栏的 Bilibili 音乐播放器：扫码登录、关注、收藏、搜索、歌词与歌单。

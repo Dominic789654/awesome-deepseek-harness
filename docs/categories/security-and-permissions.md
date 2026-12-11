@@ -445,3 +445,5 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 
 - [dhjohan/tono](https://github.com/dhjohan/tono) — Membrane: fail-closed launch wrappers that ensure supported coding-agent hosts reach trusted adapter initialization before untrusted native extensions run; DSH/Cordis protected composition is still in the proof and design stage.
 - [scstar0405-stack/dsh-ops-preset](https://github.com/scstar0405-stack/dsh-ops-preset) — Ops-mode preset and safety guardrails for DSH.
+- [puyunfeng/dsh-desensitize](https://github.com/puyunfeng/dsh-desensitize) — DSH desensitization proxy plugin: replaces sensitive strings with stable markers before model calls and restores them in replies.
+- [zhiyuanvision-lang/ShipShield](https://github.com/zhiyuanvision-lang/ShipShield) — Pre-flight code security: redacted secret scanning, an AI slopsquatting supply-chain gate, CWE SAST and CycloneDX SBOM compliance, all local; supports DSH.

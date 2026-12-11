@@ -340,3 +340,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [qualixar/dsh-superlocalmemory](https://github.com/qualixar/dsh-superlocalmemory) —— 通过 stdio MCP 接入 SuperLocalMemory 的 DSH bundle。
 
 - [kyrofs/codex-dsh-hands](https://github.com/kyrofs/codex-dsh-hands) —— MCP 桥：让 Windows 上的 Codex 通过 SSH 驱动 Linux 上的 dsh。
+- [walkinginw/caibaoct](https://github.com/walkinginw/caibaoct) —— 面向 A 股公开法定财报的排雷体检、TTM 现金流校准与期货价差雷达，提供免费远程 MCP Server、OpenAPI 3.0 文档与 Agent Skill。
+- [Lyl101010/antigravity-codex-monitor](https://github.com/Lyl101010/antigravity-codex-monitor) —— 面向 Antigravity 的原生 MCP App 侧边面板：无需 CDP 即可并行派发、操控与监控 Codex CLI / DSH。

@@ -515,3 +515,10 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [natgurlain/dsh-code-checker](https://github.com/natgurlain/dsh-code-checker) —— DeepSeek Harness 代码检查：编辑后立即向 agent 显示该次编辑引入的类型错误与缺失导入。
 - [pilot1992/dsh-android-forge](https://github.com/pilot1992/dsh-android-forge) —— DeepSeek Harness 的 Android 工坊：核心插件加可选的 AVD、构建、工具链、MuMu 与第三方模拟器包。
 - [wang-yi-bit64/dsh-parallel-worktree](https://github.com/wang-yi-bit64/dsh-parallel-worktree) —— DSH 并行 Git worktree 插件：/worktree 命令、worktree_create/list/status 工具、输入区停靠面板与离线安装器。
+- [zhanyao/dsh-code-view](https://github.com/zhanyao/dsh-code-view) —— IDEA 风格的 Java 代码阅读器，也是 DSH Agent 可用的 Java 代码索引：定义/引用跳转、调用链与影响面分析、改动审阅、语义合并预检、测试选择与执行。
+- [zhiyuanvision-lang/ArchLens](https://github.com/zhiyuanvision-lang/ArchLens) —— 代码库架构图、N 跳重构影响面、Tarjan SCC 环与分层违规审计，以及 PageRank 上手导览，支持 TypeScript、Python、Go 与 Rust，全程本地。
+- [zhiyuanvision-lang/DomCraft](https://github.com/zhiyuanvision-lang/DomCraft) —— 可视化 UI 工艺检查器：精确的 sRGB WCAG 对比度审计、HTML/JSX/Vue/CSS 源码定位，以及本地编译补丁差异的商用设计系统预设。
+- [zhiyuanvision-lang/GlotGrid](https://github.com/zhiyuanvision-lang/GlotGrid) —— 本地优先的 i18n 矩阵、硬编码字符串扫描与多道关卡的语言包同步，支持 JSON、YAML、ARB、XCStrings 与 XML，按锁定词表分批处理。
+- [zhiyuanvision-lang/PactPulse](https://github.com/zhiyuanvision-lang/PactPulse) —— 本地优先的 API 客户端：后端、OpenAPI 与前端三方契约漂移检测，带密钥掩码的 .http/SSE 运行器与确定性本地 mock 服务；支持 DSH。
+- [zhiyuanvision-lang/ProofStage](https://github.com/zhiyuanvision-lang/ProofStage) —— 本地可视化回归比对（含边界框）、Playwright 旅程编译器、DOM 选择器修复与基于 trace 的根因证明。
+- [zhiyuanvision-lang/SchemaDock](https://github.com/zhiyuanvision-lang/SchemaDock) —— 本地数据库 GUI：ER 图、迁移风险评分与 SQLite savepoint 演练沙箱，支持 SQL DDL、Prisma 与 Drizzle；支持 DSH。

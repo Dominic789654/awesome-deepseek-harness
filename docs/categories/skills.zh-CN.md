@@ -595,4 +595,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [sikadi233-hub/minecraft-dev](https://github.com/sikadi233-hub/minecraft-dev) —— 面向 DSH 的 Minecraft 开发技能：覆盖多版本 Paper/Spigot/Fabric/Forge/NeoForge、离线 API 签名索引与确定性分片仲裁流程。Apache-2.0。
 - [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) —— 面向 AI Agent 的 STM32 开发技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，附带引脚分配表、接线表、静态纪律检查器，以及含 arm-gcc 真实编译的 CI 防线。
 
+- [kuailexiaozixin/fasthtml-skill](https://github.com/kuailexiaozixin/fasthtml-skill) —— FastHTML + pywebview 桌面应用全生命周期技能：本地 HTTP、WebView2 外壳与 PyInstaller 打包。
 - [Trash-guy-coder/ai-site-builder](https://github.com/Trash-guy-coder/ai-site-builder) —— Agent Skill：借助 Codex、Antigravity、DeepSeek Harness 或 WorkBuddy 一键部署 AI 会员代理分站。

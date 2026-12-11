@@ -325,3 +325,5 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 
 - [bruc3van/dsh-desktop-pro](https://github.com/bruc3van/dsh-desktop-pro) — DSH enterprise configuration pack: centrally distributes models, plugins, skills and tool permissions, with an admin console, model gateway and tamper-evident audit; usable by individuals too.
 - [skyle1995/dsh-unarmor](https://github.com/skyle1995/dsh-unarmor) — Unarmor: TUI and web capability panel plus a patch engine (config-first, patch fallback, reversible writes) and an MCP/skill repository for trimming DSH's extra layers.
+- [pscly/dsh-api](https://github.com/pscly/dsh-api) — Connects DSH to a New API relay: site-account login creates a token automatically, syncs models and prices, and centralizes quota, usage, top-up and diagnostics in one panel.
+- [SkylerFee/dsh-llm-opencode-go-live](https://github.com/SkylerFee/dsh-llm-opencode-go-live) — OpenCode Go live model catalog plugin for DSH: reads the `opencode-go` catalog from Models.dev and registers a separate `opencode-go-live` route.

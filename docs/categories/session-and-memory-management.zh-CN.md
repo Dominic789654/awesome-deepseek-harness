@@ -1127,3 +1127,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [wenshui330/dsh-memory-lite](https://github.com/wenshui330/dsh-memory-lite) —— DSH 的分层长期记忆插件：递归分类、三档作用域与注入级别、AI 整理，轻量且无外部依赖。
 
 - [fyhbauyg/dsh-session-call](https://github.com/fyhbauyg/dsh-session-call) —— 跨会话呼叫通道：一个会话呼叫另一个会话，用真实信号唤醒被叫方，双方按序交换会话内消息。
+- [JackLiKa/jacklika-agent-plugins-repo](https://github.com/JackLiKa/jacklika-agent-plugins-repo) —— DSH 记忆插件套件：兼容 Obsidian 的 Markdown 仓库，含摘录沉淀、标签分类、分组索引、链接图谱与按 agent 划分的命名空间。
+- [ZadAnthony/DSH-Projects](https://github.com/ZadAnthony/DSH-Projects) —— DSH 的本地项目协作插件：多会话协作、长期上下文、聊天记录与共享记忆。
+- [Tranquillitatis-Lab/dsh-live-compact](https://github.com/Tranquillitatis-Lab/dsh-live-compact) —— Live Compact：就地压缩已完成的对话轮次，并保留前缀缓存。

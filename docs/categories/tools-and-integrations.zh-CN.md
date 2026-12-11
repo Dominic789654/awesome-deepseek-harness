@@ -1237,3 +1237,6 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [miorin-chan/dsh-byo-service-hosts](https://github.com/miorin-chan/dsh-byo-service-hosts) —— 把开发服务器与长驻服务交给自己的终端或进程宿主，短任务仍留在 DSH 内执行。
 - [wxsimon2022/metaontic-video](https://github.com/wxsimon2022/metaontic-video) —— AI 视频创作插件：通过对话完成文生视频/图生视频，支持分段续拍、断点续做与本地合并，面向长视频工作流。
 - [ZeaoZhang/dsh-remote](https://github.com/ZeaoZhang/dsh-remote) —— 透明模式远程开发：标准 read/write/edit/bash/glob/grep、Skill 与 MCP 直接跑在 SSH 主机上，配本地镜像、远端文件树与按需导入本机附件。
+- [yangkaimiaoyy/dsh-todo-transfer](https://github.com/yangkaimiaoyy/dsh-todo-transfer) —— DSH 侧栏插件：待办管理与手机跨设备文件传输；iOS 风格滑动操作、iMessage 风格气泡，无前端依赖。
+- [zhiyuanvision-lang/SheetForge](https://github.com/zhiyuanvision-lang/SheetForge) —— 本地数据整理与统计剖析工具：连接不变量审计、真正的 .xlsx 公式引擎与 SVG BI 工作室，支持 CSV、TSV、JSONL、Markdown 与 Excel。
+- [zth211/dsh-nexus-reader](https://github.com/zth211/dsh-nexus-reader) —— DSH 插件：通过 Nexus Mods 官方 API 读取 mod 信息，支持文件列表与可选预览图。
