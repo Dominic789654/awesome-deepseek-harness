@@ -106,3 +106,4 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [LuoShanHui/dsh-doc-ledger](https://github.com/LuoShanHui/dsh-doc-ledger) — DSH sidebar document ledger: which documents a session read, created or modified, with time ordering, type grouping, search, two preview modes and a cross-session view (Windows).
 - [Read-Land/dsh-knowledge-base](https://github.com/Read-Land/dsh-knowledge-base) — Local-first Markdown knowledge base plugin for DSH: panel, search, editing, file and session import, originals, and agent tools.
 - [shawlj/dsh-data-export](https://github.com/shawlj/dsh-data-export) — Export DSH sessions filtered by workspace and session/conversation date to Excel reports, JSON data, Markdown transcripts or zip session bundles.
+- [16bh/dsh-pdf-study](https://github.com/16bh/dsh-pdf-study) — Read and manage local PDFs inside DeepSeek Harness, with continuous reading, inline annotations and in-place Q&A.

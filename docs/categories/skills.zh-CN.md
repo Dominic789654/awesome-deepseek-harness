@@ -600,3 +600,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Casper-Mars/github-skill](https://github.com/Casper-Mars/github-skill) —— 写给 Agent 的 GitHub 作业规程：读得准、写得像人；同一份内容源适配 DSH、Claude Code、Codex 与 OpenClaw。
 - [muzlin00-sketch/agent-system-bootstrap](https://github.com/muzlin00-sketch/agent-system-bootstrap) —— 零依赖的 Agent 治理脚手架：唯一真源全局提示词、分层技能与索引化知识库、确定性守卫与工程治理支柱。
 - [oversea/dsh-exam-sentence-parser](https://github.com/oversea/dsh-exam-sentence-parser) —— DSH 插件：注册 exam-sentence-parser 技能，用于考研英语长难句解析。
+- [fubai-fenzhi/dsh-procedures-community](https://github.com/fubai-fenzhi/dsh-procedures-community) —— dsh-procedures 的社区经验卡。
+- [SiliconNomadLucas/Connect-My-Service](https://github.com/SiliconNomadLucas/Connect-My-Service) —— 一句话接管阿里云 ECS 的 Agent Skill：安装插件与 CLI、扫码登录、发现实例、写入锚点并执行只读体检。

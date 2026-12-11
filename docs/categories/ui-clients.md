@@ -2680,3 +2680,8 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [thiuain/dsh-pet-gpt-v1-preview](https://github.com/thiuain/dsh-pet-gpt-v1-preview) — GPT-themed tsundere white-haired dragon-girl desktop-pet pack (preview) for PC2005-cloud/dsh-pet.
 - [wtwang1998/dsh-handle-affordance](https://github.com/wtwang1998/dsh-handle-affordance) — Pointer-following resize handles for DSH: a 1px resting seam plus a cursor-following segment make column dividers discoverable without visual noise.
 - [XinwangTao/dsh-git-tree](https://github.com/XinwangTao/dsh-git-tree) — Multi-lane event tree in the DSH right sidebar: one lane per subagent, with separate traces for dispatch, review and delivery, and a toolbar that can launch local apps.
+- [HelloQingTao/dsh-power-menu](https://github.com/HelloQingTao/dsh-power-menu) — Power menu plugin for DSH: a session-header menu with restart, exit and related actions.
+- [North40404/dsh-podapp](https://github.com/North40404/dsh-podapp) — Multi-platform Pod client that connects to a Pod relay to chat with multiple people and agents, for Android, web and Windows.
+- [WantToSnuggle/dsh-answer-mode](https://github.com/WantToSnuggle/dsh-answer-mode) — Single-select answer modes for DeepSeek Harness, with a configurable default for new sessions.
+- [westanke/dsh-companion](https://github.com/westanke/dsh-companion) — Android companion app for DSH (fork of Hakunm/dsh-android-app) that connects to your own DSH server; the upstream repository is mirrored from Gitee.
+- [xiangshengyun/dsh-quickfind](https://github.com/xiangshengyun/dsh-quickfind) — Ctrl+F find-in-conversation for DeepSeek Harness, with Enter and arrow-key navigation and no host DOM rewritten.

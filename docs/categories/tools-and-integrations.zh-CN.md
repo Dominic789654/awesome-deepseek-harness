@@ -1247,3 +1247,9 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [pscly/a-api](https://github.com/pscly/a-api) —— New API 中转站接入 DSH（npm 包 a-apis）：站点账号登录即自动建令牌并同步模型与价格，额度、用量、充值、诊断集中在一个面板。
 - [pscly/cn-api](https://github.com/pscly/cn-api) —— AI 网关接入 DSH（npm 包 cn-apis）：站点账号登录即签发令牌并同步模型、价格与上下文窗口，额度、用量、充值、诊断集中在一个控制台。
 - [regrevia/Oxrail](https://github.com/regrevia/Oxrail) —— 浏览器控制插件与 MCP Server，驱动已登录的 Chrome：单个可见标签组、按预算读取页面、控件带编号并按编号点击，指向其他标签页的请求会被拒绝。
+- [han0han0le0ni/dsh-comfyui-desk](https://github.com/han0han0le0ni/dsh-comfyui-desk) —— DeepSeek Harness 的本地 ComfyUI 工作台：系统与队列状态、生成进度、本地图库、提示词编辑与 AI 写词、可选双向同步的工作流画布，以及一组 agent 工具。
+- [jiahui-huang1/dsh-linked-workspace](https://github.com/jiahui-huang1/dsh-linked-workspace) —— 为 DeepSeek Harness 提供基于 SSH 的远程目录，以及本地到远端可编辑的链接工作区。
+- [Niobium-41-nb/dsh-workspace-search](https://github.com/Niobium-41-nb/dsh-workspace-search) —— 只读的 DeepSeek Harness 插件：通过一个 agent 工具按标题或目录路径查找工作区，并显示会话数与最近会话标题。
+- [steelunicorn/dsh-db-tool-ru](https://github.com/steelunicorn/dsh-db-tool-ru) —— dsh-db-tool 的 DSH 插件分支：俄语界面、英文服务层，并为每种授权提供数据库白名单，覆盖九种数据库引擎。
+- [wyf0931/dsh-story-board](https://github.com/wyf0931/dsh-story-board) —— DSH 的用户故事板插件：按产品、项目与迭代组织故事，并提供创建、导入与移动故事的 agent 工具。
+- [yebing137-cmd/dsh-plugin-github-repos](https://github.com/yebing137-cmd/dsh-plugin-github-repos) —— DeepSeek Harness 的只读 GitHub 仓库工具：搜索仓库、查看仓库信息与读取 README。

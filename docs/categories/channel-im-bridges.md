@@ -345,3 +345,4 @@ _Bridges DSH into chat platforms and messaging channels._
 - [YLG-WX/dsh-qq-video](https://github.com/YLG-WX/dsh-qq-video) — QQ to DSH video bridge: splits QQ videos into storyboard grids, subtitles, transcripts and loudness measurements for the model, leaving comprehension and judgement to the model and doing only transcoding and sampling.
 
 - [colin4k/dsh-gowa-whatsapp-mcp](https://github.com/colin4k/dsh-gowa-whatsapp-mcp) — DeepSeek Harness bundle that bridges the local GoWA WhatsApp gateway over MCP (mcp__whatsapp__* tools).
+- [pgg-www/dsh-feishu-agent](https://github.com/pgg-www/dsh-feishu-agent) — Feishu agent assistant that connects DeepSeek Harness to Feishu direct and group chats, with original-message replies, human review, delayed delivery, fine-grained authorization and a visual panel.

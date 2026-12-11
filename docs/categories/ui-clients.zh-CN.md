@@ -2651,3 +2651,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [thiuain/dsh-pet-gpt-v1-preview](https://github.com/thiuain/dsh-pet-gpt-v1-preview) —— 适配 PC2005-cloud/dsh-pet 的 GPT 风格傲娇白发龙娘桌宠扩展包（预览版）。
 - [wtwang1998/dsh-handle-affordance](https://github.com/wtwang1998/dsh-handle-affordance) —— DSH 跟随指针的拖拽手柄：静止时是 1px 细线，指针靠近时出现跟随光段，让列分隔线可发现又不喧宾夺主。
 - [XinwangTao/dsh-git-tree](https://github.com/XinwangTao/dsh-git-tree) —— DSH 右侧栏多泳道事件树：一个子 Agent 一条泳道，派活、审查、交付各留痕迹；顶部工具条可直接启动本机软件。
+- [HelloQingTao/dsh-power-menu](https://github.com/HelloQingTao/dsh-power-menu) —— DSH 电源菜单插件：在会话头部提供重启、退出等操作。
+- [North40404/dsh-podapp](https://github.com/North40404/dsh-podapp) —— 多端 Pod 客户端：连接 Pod 中继，与多个人和 agent 聊天，支持安卓、网页与 Windows。
+- [WantToSnuggle/dsh-answer-mode](https://github.com/WantToSnuggle/dsh-answer-mode) —— DeepSeek Harness 的单选回答模式，可配置新会话的默认模式。
+- [westanke/dsh-companion](https://github.com/westanke/dsh-companion) —— DSH 的 Android 伴侣端（fork 自 Hakunm/dsh-android-app），连接自建的 DSH 服务端；主仓库镜像自 Gitee。
+- [xiangshengyun/dsh-quickfind](https://github.com/xiangshengyun/dsh-quickfind) —— DeepSeek Harness 的会话内 Ctrl+F 查找：支持 Enter 与方向键导航，不重写宿主 DOM。

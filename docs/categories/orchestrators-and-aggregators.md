@@ -332,3 +332,6 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [Artenx/dsh-queue-pro](https://github.com/Artenx/dsh-queue-pro) — Queue a message to start as a background subagent lane: run on the current branch when safe, or on its own branch when it would conflict.
 - [Jon-Gaara/dsh-agent-orchestrator](https://github.com/Jon-Gaara/dsh-agent-orchestrator) — Router/worker super-agent orchestration for DSH.
 - [kasonTz/kai-align-first](https://github.com/kasonTz/kai-align-first) — Make the agent state its understanding before acting: two confirmation gates plus sharded execution.
+- [cjh235142-svg/dsh-trigger](https://github.com/cjh235142-svg/dsh-trigger) — Task-style trigger engine plugin for DeepSeek Harness.
+- [EtienneLescot/one-chat-project](https://github.com/EtienneLescot/one-chat-project) — Run an entire project from one conversation: a coordinator hub with parallel sub-conversations, shared memory and a visual cockpit for Antigravity, Codex, OpenCode, DeepSeek Harness and more.
+- [scxai-top/xinqiao-dsh-workbench](https://github.com/scxai-top/xinqiao-dsh-workbench) — DSH-native delegation workbench where a main AI dispatches multiple CLIs, with separate execution windows, relationship graphs, event timelines, result collection and trade-offs; also includes CLI environment management, plugin extensions and report export.
