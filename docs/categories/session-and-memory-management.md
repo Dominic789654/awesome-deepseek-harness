@@ -1127,3 +1127,5 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [HluckyRing/dsh-memory](https://github.com/HluckyRing/dsh-memory) — Plain-text cross-session memory plugin for DSH: records each turn as Markdown and injects relevant MEMORY/PROGRESS/history into new sessions, with memory_note, memory_search and memory_status tools. No database or network.
 - [Miopsyduck/dsh-session-manager](https://github.com/Miopsyduck/dsh-session-manager) — Session management plugin for DSH: single-session deletion, lock protection, and a recycle bin with restore.
 - [wenshui330/dsh-memory-lite](https://github.com/wenshui330/dsh-memory-lite) — Layered long-term memory plugin for DSH: recursive categorization, three scopes with injection levels, AI-assisted organizing, and no external dependencies.
+
+- [fyhbauyg/dsh-session-call](https://github.com/fyhbauyg/dsh-session-call) — Cross-session call channel: one DSH session dials another, wakes the callee with a real signal and exchanges ordered in-call messages between both sides.

@@ -311,3 +311,5 @@ _插件市场、安装管理器、索引与生态工具。_
 - [Delthin/dsh-plugins](https://github.com/Delthin/dsh-plugins) —— Delthin 维护的一组独立版本化的 DeepSeek Harness 插件。
 
 - [ZNovaDev/dsh-plugin-batch-updater](https://github.com/ZNovaDev/dsh-plugin-batch-updater) —— 在 DSH 插件页新增一个 Updates 标签页，一次更新所有插件。
+
+- [121212165/dsh-market-data](https://github.com/121212165/dsh-market-data) —— dsh-plugin-market 背后的数据仓库：插件目录、分组列表、投票快照与 Pages 数据。

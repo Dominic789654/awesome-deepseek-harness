@@ -338,3 +338,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [tonyw5186-cell/metaso-search-reader](https://github.com/tonyw5186-cell/metaso-search-reader) —— Metaso（秘塔）MCP 的 DSH 集成包：网页搜索、页面阅读、RAG 问答与专题检索。
 
 - [qualixar/dsh-superlocalmemory](https://github.com/qualixar/dsh-superlocalmemory) —— 通过 stdio MCP 接入 SuperLocalMemory 的 DSH bundle。
+
+- [kyrofs/codex-dsh-hands](https://github.com/kyrofs/codex-dsh-hands) —— MCP 桥：让 Windows 上的 Codex 通过 SSH 驱动 Linux 上的 dsh。

@@ -323,3 +323,6 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 
 - [1122438/We-Plugin0](https://github.com/1122438/We-Plugin0) —— DSH 会话级角色扮演插件：每个会话绑定一张不可见的角色卡，用来塑造 Agent 的人设。
 - [Avatar-stack/dsh-decisive-pack](https://github.com/Avatar-stack/dsh-decisive-pack) —— DSH 插件包：为 ask_user_question 提供严格的 GBNF 选项处理，并附带果断执行风格的人设预设。
+
+- [bruc3van/dsh-desktop-pro](https://github.com/bruc3van/dsh-desktop-pro) —— DSH 企业级配置发行版：统一分发模型、插件、Skill 与工具权限，自带管理控制台、模型网关与防篡改审计，个人也可直接使用。
+- [skyle1995/dsh-unarmor](https://github.com/skyle1995/dsh-unarmor) —— 解甲（Unarmor）：TUI/Web 双端能力面板，配自研破甲引擎（配置优先、补丁兜底、写入可回滚）与 MCP/技能在线仓库。

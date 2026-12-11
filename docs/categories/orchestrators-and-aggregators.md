@@ -323,3 +323,8 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [MorseWayne/dsh-octopus](https://github.com/MorseWayne/dsh-octopus) — Multi-agent workbench for DSH with account-aware smart routing, an embedded AGY engine and Git worktree review.
 
 - [guangbin79/agents-agora](https://github.com/guangbin79/agents-agora) — Multi-agent delegation for coding agents: a service runs your tests and merges only after they pass, so agents do not grade their own homework. Supports DSH.
+
+- [AronRolstonAlex/dsh-iamtheboss](https://github.com/AronRolstonAlex/dsh-iamtheboss) — Four-tier orchestration and dynamic multi-provider routing plugin for DSH, combining Codex DOT mode with AGY Orch mode.
+- [kaibi-dev/dsh-fleet](https://github.com/kaibi-dev/dsh-fleet) — Tailnet control plane for DSH hosts, Cursor and Grok Bot: reaches and manages harness instances over a private tailnet.
+- [lpc0387/dsh-peer](https://github.com/lpc0387/dsh-peer) — Multi-device peer link for DSH: floating breathing orb, cross-device sessions, task-ownership routing, shared ledger and SSH dispatch.
+- [miorin-chan/dsh-atlas-runtime](https://github.com/miorin-chan/dsh-atlas-runtime) — Bridges external service hosts (herdr, wezterm, tmux, pm2) and external ACP coding agents on demand, keeping each runtime opt-in.

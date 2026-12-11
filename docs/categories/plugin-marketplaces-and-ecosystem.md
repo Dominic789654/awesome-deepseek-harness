@@ -306,3 +306,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [Delthin/dsh-plugins](https://github.com/Delthin/dsh-plugins) — Independently versioned DeepSeek Harness plugins maintained by Delthin.
 
 - [ZNovaDev/dsh-plugin-batch-updater](https://github.com/ZNovaDev/dsh-plugin-batch-updater) — Adds a single Updates tab on the DSH Plugins page that updates every plugin at once.
+
+- [121212165/dsh-market-data](https://github.com/121212165/dsh-market-data) — Data repository behind dsh-plugin-market: plugin catalog, grouped listings, vote snapshots and Pages content.

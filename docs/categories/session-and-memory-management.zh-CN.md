@@ -1125,3 +1125,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [HluckyRing/dsh-memory](https://github.com/HluckyRing/dsh-memory) —— DSH 的纯文本跨会话记忆插件：每轮对话自动记为 Markdown，新会话按相关度注入 MEMORY/PROGRESS/历史与索引，并提供 memory_note / memory_search / memory_status 工具；无数据库、无网络请求。
 - [Miopsyduck/dsh-session-manager](https://github.com/Miopsyduck/dsh-session-manager) —— DSH 会话管理插件：单个会话删除、锁定保护，以及带回恢复的回收站。
 - [wenshui330/dsh-memory-lite](https://github.com/wenshui330/dsh-memory-lite) —— DSH 的分层长期记忆插件：递归分类、三档作用域与注入级别、AI 整理，轻量且无外部依赖。
+
+- [fyhbauyg/dsh-session-call](https://github.com/fyhbauyg/dsh-session-call) —— 跨会话呼叫通道：一个会话呼叫另一个会话，用真实信号唤醒被叫方，双方按序交换会话内消息。

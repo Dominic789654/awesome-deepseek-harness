@@ -344,3 +344,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [tonyw5186-cell/metaso-search-reader](https://github.com/tonyw5186-cell/metaso-search-reader) — DSH bundle for the Metaso (秘塔) MCP: web search, page reading, RAG chat and topic retrieval.
 
 - [qualixar/dsh-superlocalmemory](https://github.com/qualixar/dsh-superlocalmemory) — DSH bundle that connects SuperLocalMemory over stdio MCP.
+
+- [kyrofs/codex-dsh-hands](https://github.com/kyrofs/codex-dsh-hands) — MCP bridge that lets Codex on Windows drive dsh on Linux over SSH.
