@@ -1233,3 +1233,7 @@ _Plugins that give the agent tools for external services (container registries, 
 
 - [lin1526615/dsh-plugin-gui-approval](https://github.com/lin1526615/dsh-plugin-gui-approval) — Gives DSH a tool to ask a human to perform or guide GUI operations during the agent's work.
 - [MarecGents/dsh-tool-ocr](https://github.com/MarecGents/dsh-tool-ocr) — OCR plugin for DSH that performs recognition through the DeepSeek API.
+
+- [miorin-chan/dsh-byo-service-hosts](https://github.com/miorin-chan/dsh-byo-service-hosts) — Delegates dev servers and long-running services to your own terminal or process host while short jobs stay inside DSH.
+- [wxsimon2022/metaontic-video](https://github.com/wxsimon2022/metaontic-video) — AI video creation plugin: text-to-video and image-to-video through conversation, with segmented continuation, resume-from-checkpoint and local merging for long-video workflows.
+- [ZeaoZhang/dsh-remote](https://github.com/ZeaoZhang/dsh-remote) — Transparent remote development: standard read/write/edit/bash/glob/grep, skills and MCP run on an SSH host, with a local mirror, remote file tree and on-demand import of local attachments.

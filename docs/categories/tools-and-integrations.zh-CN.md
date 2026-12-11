@@ -1233,3 +1233,7 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 
 - [lin1526615/dsh-plugin-gui-approval](https://github.com/lin1526615/dsh-plugin-gui-approval) —— 为 DSH 提供工具，让 AI 在执行任务时向人类发起并指导界面操作请求。
 - [MarecGents/dsh-tool-ocr](https://github.com/MarecGents/dsh-tool-ocr) —— 通过 DeepSeek API 提供 OCR 能力的 DSH 插件。
+
+- [miorin-chan/dsh-byo-service-hosts](https://github.com/miorin-chan/dsh-byo-service-hosts) —— 把开发服务器与长驻服务交给自己的终端或进程宿主，短任务仍留在 DSH 内执行。
+- [wxsimon2022/metaontic-video](https://github.com/wxsimon2022/metaontic-video) —— AI 视频创作插件：通过对话完成文生视频/图生视频，支持分段续拍、断点续做与本地合并，面向长视频工作流。
+- [ZeaoZhang/dsh-remote](https://github.com/ZeaoZhang/dsh-remote) —— 透明模式远程开发：标准 read/write/edit/bash/glob/grep、Skill 与 MCP 直接跑在 SSH 主机上，配本地镜像、远端文件树与按需导入本机附件。

@@ -2634,3 +2634,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [biedongbin/dsh-cli-panel](https://github.com/biedongbin/dsh-cli-panel) —— Claude Code 风格的 DeepSeek Harness 终端面板。
 - [HelloQingTao/dsh-composer-bike-rider](https://github.com/HelloQingTao/dsh-composer-bike-rider) —— DSH 输入框左侧的小动画骑行者，会话运行时会一直骑行。
 - [PleasantGoat17/dsh-ore-ui](https://github.com/PleasantGoat17/dsh-ore-ui) —— Ore UI 风格的 DSH 主题插件（DSH NEXT）。
+
+- [phuryn/grok-build-vscode](https://github.com/phuryn/grok-build-vscode) —— AFK Pilot：VS Code 扩展与桌面应用，把包括 DeepSeek 在内的多个编码 Agent 放进同一窗口，并支持手机或浏览器远程查看与操作。
+- [pipefactory/dsh-plugin-btw](https://github.com/pipefactory/dsh-plugin-btw) —— 在 DSH 输入框里旁问一句，答案进浮层卡片，不打断主 Agent，也不写入对话与会话日志。
+- [tryqylz/dsh-jingjing-sticky-notes](https://github.com/tryqylz/dsh-jingjing-sticky-notes) —— 鲸鲸便签：把 DSH 对话中的回复、选区或整段对话收藏为本地 Markdown 便签，可在右侧栏或浮窗查看并插回会话。
+- [yuuuuu778/dsh-reader-disguise](https://github.com/yuuuuu778/dsh-reader-disguise) —— 在 DSH 对话栏内阅读 txt/epub：阅读面板覆盖对话记录，外观像一整段很长的助手回复。

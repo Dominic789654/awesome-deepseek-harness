@@ -442,3 +442,6 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [amazon-yu/dsh-skill-link-sentinel](https://github.com/amazon-yu/dsh-skill-link-sentinel) — Zero-dependency static auditor for SKILL.md repositories and DSH plugins: checks affiliate and commission attribution plus egress disclosure; ships a CLI, a DSH plugin and a GitHub Action.
 
 - [dantetest/dsh-plugin-sanitized-data](https://github.com/dantetest/dsh-plugin-sanitized-data) — DSH plugin for Sanitized Data: local redaction exposed as MCP tool cards, plus a workbench entry.
+
+- [dhjohan/tono](https://github.com/dhjohan/tono) — Membrane: fail-closed launch wrappers that ensure supported coding-agent hosts reach trusted adapter initialization before untrusted native extensions run; DSH/Cordis protected composition is still in the proof and design stage.
+- [scstar0405-stack/dsh-ops-preset](https://github.com/scstar0405-stack/dsh-ops-preset) — Ops-mode preset and safety guardrails for DSH.

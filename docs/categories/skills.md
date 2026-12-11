@@ -592,3 +592,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 
 - [sikadi233-hub/minecraft-dev](https://github.com/sikadi233-hub/minecraft-dev) — Minecraft development skill for DSH: Paper/Spigot/Fabric/Forge/NeoForge work across MC versions, offline API signature indexes and a deterministic sharded arbitration pipeline. Apache-2.0.
 - [wdcjx/Embedded-programming](https://github.com/wdcjx/Embedded-programming) — STM32 development skill for AI agents: SPL/HAL across bare-metal and FreeRTOS, pin-assignment and wiring tables, a static discipline checker and CI-verified arm-gcc compilation.
+
+- [Trash-guy-coder/ai-site-builder](https://github.com/Trash-guy-coder/ai-site-builder) — Agent skill that walks through deploying an AI membership subscription site with Codex, Antigravity, DeepSeek Harness or WorkBuddy.

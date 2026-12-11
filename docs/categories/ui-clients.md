@@ -2663,3 +2663,8 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [biedongbin/dsh-cli-panel](https://github.com/biedongbin/dsh-cli-panel) — Claude Code-style terminal panel for DeepSeek Harness.
 - [HelloQingTao/dsh-composer-bike-rider](https://github.com/HelloQingTao/dsh-composer-bike-rider) — Small animated bike rider at the left edge of the DSH composer that pedals while a session is running.
 - [PleasantGoat17/dsh-ore-ui](https://github.com/PleasantGoat17/dsh-ore-ui) — Ore UI style theme plugin for DSH (DSH NEXT).
+
+- [phuryn/grok-build-vscode](https://github.com/phuryn/grok-build-vscode) — AFK Pilot: VS Code extension and desktop app that put several coding agents, including DeepSeek, in one window, with remote control from a phone or browser.
+- [pipefactory/dsh-plugin-btw](https://github.com/pipefactory/dsh-plugin-btw) — Ask a side question from the DSH input box and read the answer in a floating card, without interrupting the main agent or writing to the conversation and session logs.
+- [tryqylz/dsh-jingjing-sticky-notes](https://github.com/tryqylz/dsh-jingjing-sticky-notes) — Jingjing Sticky Notes: saves replies, selections or whole conversations as local Markdown notes, viewed in the sidebar or a floating window and insertable back into the session.
+- [yuuuuu778/dsh-reader-disguise](https://github.com/yuuuuu778/dsh-reader-disguise) — Reads txt/epub files inside the DSH conversation column; the reading pane covers the chat transcript and looks like one long assistant answer.

@@ -322,3 +322,6 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 
 - [1122438/We-Plugin0](https://github.com/1122438/We-Plugin0) — Session-scoped role-play plugin for DSH: each session gets an invisible character card that shapes the agent's persona.
 - [Avatar-stack/dsh-decisive-pack](https://github.com/Avatar-stack/dsh-decisive-pack) — DSH plugin pack: a strict GBNF option pipeline for ask_user_question plus a decisive-execution persona preset.
+
+- [bruc3van/dsh-desktop-pro](https://github.com/bruc3van/dsh-desktop-pro) — DSH enterprise configuration pack: centrally distributes models, plugins, skills and tool permissions, with an admin console, model gateway and tamper-evident audit; usable by individuals too.
+- [skyle1995/dsh-unarmor](https://github.com/skyle1995/dsh-unarmor) — Unarmor: TUI and web capability panel plus a patch engine (config-first, patch fallback, reversible writes) and an MCP/skill repository for trimming DSH's extra layers.

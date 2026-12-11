@@ -340,3 +340,8 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [MorseWayne/dsh-octopus](https://github.com/MorseWayne/dsh-octopus) —— DSH 的多 agent 工作台：按账号智能路由、内置 AGY 引擎，支持 Git worktree 审查。
 
 - [guangbin79/agents-agora](https://github.com/guangbin79/agents-agora) —— 面向编码 Agent 的多智能体委派：由服务执行测试并在通过后合并，避免 Agent 自评自过。支持 DSH。
+
+- [AronRolstonAlex/dsh-iamtheboss](https://github.com/AronRolstonAlex/dsh-iamtheboss) —— 我就是老板：把 Codex DOT 模式与 AGY Orch 模式组合起来的四层编排与动态多模型路由插件。
+- [kaibi-dev/dsh-fleet](https://github.com/kaibi-dev/dsh-fleet) —— 面向 DSH 主机、Cursor 与 Grok Bot 的 tailnet 控制面：在私有 tailnet 上纳管各 Harness 实例。
+- [lpc0387/dsh-peer](https://github.com/lpc0387/dsh-peer) —— 多台 DSH 之间的对等连接层：悬浮呼吸球、跨设备会话、任务归属路由、共享台账与 SSH 派活。
+- [miorin-chan/dsh-atlas-runtime](https://github.com/miorin-chan/dsh-atlas-runtime) —— 按需桥接外部 Service Host（herdr、wezterm、tmux、pm2）与外部 ACP 编码 Agent，每个运行时都需显式启用。
