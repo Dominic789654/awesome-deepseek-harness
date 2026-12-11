@@ -520,3 +520,7 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [raj601822-debug/dsh-consult-advisor](https://github.com/raj601822-debug/dsh-consult-advisor) — Advisor plugin for DSH: an independent second model reviews the conversation, with a one-switch UI, /advisor command, redaction and route-contract enforcement.
 
 - [Shen-An/paper-agent-benchmark](https://github.com/Shen-An/paper-agent-benchmark) — Paper-research DSH agent and benchmark platform: local tasks, re-runnable cloud evaluation, and ARSI-based iteration on prompts and skills (in development).
+- [brighticy-williams/dsh-persona-circle](https://github.com/brighticy-williams/dsh-persona-circle) — Persona circle for DSH: each session gets a persona and capability card, can chat with or delegate to peer sessions, keeps impressions, spawns clones, and ships a web panel.
+- [freezeLUO/DSH-rules](https://github.com/freezeLUO/DSH-rules) — Rules manager for DSH: user-wide rules and workspace-scoped rules, enabled rules injected into the agent system prompt, with a settings page and agent tools.
+- [Lean-Duong/dsh-model-per-mode](https://github.com/Lean-Duong/dsh-model-per-mode) — Give each plan/build mode its own model and reasoning effort; /mode switches both, with a header picker and a Settings page (no YAML).
+- [WeiQiLuo-HIAS/dsh-exoskeleton](https://github.com/WeiQiLuo-HIAS/dsh-exoskeleton) — Visual multi-agent exoskeleton workbench for DSH: scaffolding for smaller models and an external toolbox for larger ones.

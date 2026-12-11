@@ -1130,3 +1130,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [JackLiKa/jacklika-agent-plugins-repo](https://github.com/JackLiKa/jacklika-agent-plugins-repo) —— DSH 记忆插件套件：兼容 Obsidian 的 Markdown 仓库，含摘录沉淀、标签分类、分组索引、链接图谱与按 agent 划分的命名空间。
 - [ZadAnthony/DSH-Projects](https://github.com/ZadAnthony/DSH-Projects) —— DSH 的本地项目协作插件：多会话协作、长期上下文、聊天记录与共享记忆。
 - [Tranquillitatis-Lab/dsh-live-compact](https://github.com/Tranquillitatis-Lab/dsh-live-compact) —— Live Compact：就地压缩已完成的对话轮次，并保留前缀缓存。
+- [gehuhu/dsh-claude-bridge-sync](https://github.com/gehuhu/dsh-claude-bridge-sync) —— DSH 0.2.x 的 Claude Code 记忆与技能桥接：同步实现，修正项目路径编码并提供分层记忆注入。
+- [iamwuzhanglin/dsh-session-recycler-cross](https://github.com/iamwuzhanglin/dsh-session-recycler-cross) —— DSH 会话真实删除：在 Web UI 中删除对话记录，并提供回收站用于恢复或彻底清除。
+- [Liz7707/dsh-memnote](https://github.com/Liz7707/dsh-memnote) —— DSH 跨会话记忆：项目级索引快照、零 LLM 的失败捕获、垃圾回收与设置面板。
+- [Old-Friends-Gathering/sedimem](https://github.com/Old-Friends-Gathering/sedimem) —— DSH、Codex CLI 与 Claude Code 共用的本地跨会话记忆层：只追加的真相层，重点处理冗余、重复、冲突与过时，提供 MCP、写入卫生检查与 Agent 裁决闭环。
+- [ruochen361/dsh-handover](https://github.com/ruochen361/dsh-handover) —— 把已完成的对话整理成自包含的任务简报，在新会话中作为可编辑草稿打开，交接工作而不必携带完整历史。

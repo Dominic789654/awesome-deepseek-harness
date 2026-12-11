@@ -597,3 +597,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 
 - [kuailexiaozixin/fasthtml-skill](https://github.com/kuailexiaozixin/fasthtml-skill) —— FastHTML + pywebview 桌面应用全生命周期技能：本地 HTTP、WebView2 外壳与 PyInstaller 打包。
 - [Trash-guy-coder/ai-site-builder](https://github.com/Trash-guy-coder/ai-site-builder) —— Agent Skill：借助 Codex、Antigravity、DeepSeek Harness 或 WorkBuddy 一键部署 AI 会员代理分站。
+- [Casper-Mars/github-skill](https://github.com/Casper-Mars/github-skill) —— 写给 Agent 的 GitHub 作业规程：读得准、写得像人；同一份内容源适配 DSH、Claude Code、Codex 与 OpenClaw。
+- [muzlin00-sketch/agent-system-bootstrap](https://github.com/muzlin00-sketch/agent-system-bootstrap) —— 零依赖的 Agent 治理脚手架：唯一真源全局提示词、分层技能与索引化知识库、确定性守卫与工程治理支柱。
+- [oversea/dsh-exam-sentence-parser](https://github.com/oversea/dsh-exam-sentence-parser) —— DSH 插件：注册 exam-sentence-parser 技能，用于考研英语长难句解析。

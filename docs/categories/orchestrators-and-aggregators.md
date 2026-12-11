@@ -329,3 +329,6 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [lpc0387/dsh-peer](https://github.com/lpc0387/dsh-peer) — Multi-device peer link for DSH: floating breathing orb, cross-device sessions, task-ownership routing, shared ledger and SSH dispatch.
 - [miorin-chan/dsh-atlas-runtime](https://github.com/miorin-chan/dsh-atlas-runtime) — Bridges external service hosts (herdr, wezterm, tmux, pm2) and external ACP coding agents on demand, keeping each runtime opt-in.
 - [Lh1314-China/dsh-shiori-bridge](https://github.com/Lh1314-China/dsh-shiori-bridge) — Bridge across DSH sessions: list, read, relay and dispatch to subagents, plus a small project board.
+- [Artenx/dsh-queue-pro](https://github.com/Artenx/dsh-queue-pro) — Queue a message to start as a background subagent lane: run on the current branch when safe, or on its own branch when it would conflict.
+- [Jon-Gaara/dsh-agent-orchestrator](https://github.com/Jon-Gaara/dsh-agent-orchestrator) — Router/worker super-agent orchestration for DSH.
+- [kasonTz/kai-align-first](https://github.com/kasonTz/kai-align-first) — Make the agent state its understanding before acting: two confirmation gates plus sharded execution.

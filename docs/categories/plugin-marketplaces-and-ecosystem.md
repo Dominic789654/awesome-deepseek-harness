@@ -308,3 +308,4 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [ZNovaDev/dsh-plugin-batch-updater](https://github.com/ZNovaDev/dsh-plugin-batch-updater) — Adds a single Updates tab on the DSH Plugins page that updates every plugin at once.
 
 - [121212165/dsh-market-data](https://github.com/121212165/dsh-market-data) — Data repository behind dsh-plugin-market: plugin catalog, grouped listings, vote snapshots and Pages content.
+- [yangmeituqi2004/dsh-yids-plugin-console](https://github.com/yangmeituqi2004/dsh-yids-plugin-console) — A full-page plugin manager for DSH.

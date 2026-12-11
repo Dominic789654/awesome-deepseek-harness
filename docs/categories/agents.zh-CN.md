@@ -521,3 +521,7 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [raj601822-debug/dsh-consult-advisor](https://github.com/raj601822-debug/dsh-consult-advisor) —— DSH 顾问插件：由独立的第二模型复核对话，提供一键开关、/advisor 命令、敏感信息脱敏与路由约束。
 
 - [Shen-An/paper-agent-benchmark](https://github.com/Shen-An/paper-agent-benchmark) —— 面向论文研究的 DSH Agent 与 Benchmark 平台：结合本机任务、云端可复跑评测，以及基于 ARSI 的 Prompt 与 Skill 迭代（开发中）。
+- [brighticy-williams/dsh-persona-circle](https://github.com/brighticy-williams/dsh-persona-circle) —— DSH 人设圈：每个会话获得人设与能力卡片，可与同伴会话闲聊或派活，保留印象、生成克隆，并附带 Web 面板。
+- [freezeLUO/DSH-rules](https://github.com/freezeLUO/DSH-rules) —— DSH 规则管理插件：用户规则（全工作区生效）与工作区规则（仅当前工作区生效），启用后自动注入 Agent 系统提示词，附设置页与 Agent 工具。
+- [Lean-Duong/dsh-model-per-mode](https://github.com/Lean-Duong/dsh-model-per-mode) —— 为每个 plan/build 模式指定独立的模型与思考强度；/mode 同时切换二者，附顶部选择器与设置页（无需改 YAML）。
+- [WeiQiLuo-HIAS/dsh-exoskeleton](https://github.com/WeiQiLuo-HIAS/dsh-exoskeleton) —— DSH 可视化多 Agent 外骨骼工作台：小模型的支撑骨架、大模型的外挂工具箱。
