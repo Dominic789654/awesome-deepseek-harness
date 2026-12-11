@@ -346,3 +346,6 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [lpc0387/dsh-peer](https://github.com/lpc0387/dsh-peer) —— 多台 DSH 之间的对等连接层：悬浮呼吸球、跨设备会话、任务归属路由、共享台账与 SSH 派活。
 - [miorin-chan/dsh-atlas-runtime](https://github.com/miorin-chan/dsh-atlas-runtime) —— 按需桥接外部 Service Host（herdr、wezterm、tmux、pm2）与外部 ACP 编码 Agent，每个运行时都需显式启用。
 - [Lh1314-China/dsh-shiori-bridge](https://github.com/Lh1314-China/dsh-shiori-bridge) —— 跨 DSH 会话的桥：列出、读取、转发与派发子代理，并附带小型项目看板（汐儿的桥）。
+- [Artenx/dsh-queue-pro](https://github.com/Artenx/dsh-queue-pro) —— 把排队中的消息作为后台子 Agent 车道启动：安全时在当前分支执行，可能冲突时改用自己的分支。
+- [Jon-Gaara/dsh-agent-orchestrator](https://github.com/Jon-Gaara/dsh-agent-orchestrator) —— DSH 的 Router/Worker 超级 Agent 编排。
+- [kasonTz/kai-align-first](https://github.com/kasonTz/kai-align-first) —— 让 AI 先说出自己的理解再动手：两道确认门加任务分片执行。

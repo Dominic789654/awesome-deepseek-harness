@@ -596,3 +596,6 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 
 - [kuailexiaozixin/fasthtml-skill](https://github.com/kuailexiaozixin/fasthtml-skill) — Skill for the full lifecycle of FastHTML + pywebview desktop apps: local HTTP server, WebView2 shell and PyInstaller packaging.
 - [Trash-guy-coder/ai-site-builder](https://github.com/Trash-guy-coder/ai-site-builder) — Agent skill that walks through deploying an AI membership subscription site with Codex, Antigravity, DeepSeek Harness or WorkBuddy.
+- [Casper-Mars/github-skill](https://github.com/Casper-Mars/github-skill) — GitHub workmanship skill for agents: read accurately and write like a human; one content source adapted to DSH, Claude Code, Codex and OpenClaw.
+- [muzlin00-sketch/agent-system-bootstrap](https://github.com/muzlin00-sketch/agent-system-bootstrap) — Zero-dependency agent governance scaffold: a single-source global prompt, layered skills and an indexed knowledge base, deterministic guards and engineering-governance pillars.
+- [oversea/dsh-exam-sentence-parser](https://github.com/oversea/dsh-exam-sentence-parser) — DSH plugin that registers an exam-sentence-parser skill for Chinese postgraduate English long-sentence parsing.

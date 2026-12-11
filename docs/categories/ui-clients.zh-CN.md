@@ -2643,3 +2643,11 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Lisa521520/Curia](https://github.com/Lisa521520/Curia) —— Curia：Windows 上的本地桌面工作区，用于 AI 对话、团队与任务。
 - [StarKnight1994/dsh-session-groups](https://github.com/StarKnight1994/dsh-session-groups) —— DSH 的只读会话分组：侧栏中的嵌套虚拟文件夹、拖放、颜色与状态灯；不改动磁盘内容。
 - [YuYia222/dsh-bili-music](https://github.com/YuYia222/dsh-bili-music) —— DSH 侧栏的 Bilibili 音乐播放器：扫码登录、关注、收藏、搜索、歌词与歌单。
+- [dawangjiaowolaixunshan-dot/dsh-finder-reveal](https://github.com/dawangjiaowolaixunshan-dot/dsh-finder-reveal) —— DSH 桌面增强包：Finder 定位与 ZIP 导出、应用内 HTML/SVG/音视频预览、输入栏一键 /compact，以及长表格卡片视图免横向滚动。
+- [dawangjiaowolaixunshan-dot/dsh-go-effort](https://github.com/dawangjiaowolaixunshan-dot/dsh-go-effort) —— DSH Go 与桌面端增强插件：直接选择思考强度的模型选择器、/md 阅读器、模型置顶，以及 /effort 与 /go-status 命令。
+- [Illusion-Countdown/dsh-even-split](https://github.com/Illusion-Countdown/dsh-even-split) —— 让 DSH 右侧栏与对话区保持等宽。
+- [openviewmobile/dshd-android](https://github.com/openviewmobile/dshd-android) —— Android 版 DeepSeek Harness 桌面端：装在手机里的本地 AI 工作台。
+- [thiuain/dsh-pet-gemini-v3](https://github.com/thiuain/dsh-pet-gemini-v3) —— 适配 PC2005-cloud/dsh-pet 的 Gemini 风格 Q 版紫发猫娘桌宠扩展包，支持一键安装与多开同屏。
+- [thiuain/dsh-pet-gpt-v1-preview](https://github.com/thiuain/dsh-pet-gpt-v1-preview) —— 适配 PC2005-cloud/dsh-pet 的 GPT 风格傲娇白发龙娘桌宠扩展包（预览版）。
+- [wtwang1998/dsh-handle-affordance](https://github.com/wtwang1998/dsh-handle-affordance) —— DSH 跟随指针的拖拽手柄：静止时是 1px 细线，指针靠近时出现跟随光段，让列分隔线可发现又不喧宾夺主。
+- [XinwangTao/dsh-git-tree](https://github.com/XinwangTao/dsh-git-tree) —— DSH 右侧栏多泳道事件树：一个子 Agent 一条泳道，派活、审查、交付各留痕迹；顶部工具条可直接启动本机软件。

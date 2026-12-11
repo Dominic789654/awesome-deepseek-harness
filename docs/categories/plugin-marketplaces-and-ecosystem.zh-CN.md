@@ -313,3 +313,4 @@ _插件市场、安装管理器、索引与生态工具。_
 - [ZNovaDev/dsh-plugin-batch-updater](https://github.com/ZNovaDev/dsh-plugin-batch-updater) —— 在 DSH 插件页新增一个 Updates 标签页，一次更新所有插件。
 
 - [121212165/dsh-market-data](https://github.com/121212165/dsh-market-data) —— dsh-plugin-market 背后的数据仓库：插件目录、分组列表、投票快照与 Pages 数据。
+- [yangmeituqi2004/dsh-yids-plugin-console](https://github.com/yangmeituqi2004/dsh-yids-plugin-console) —— DSH 的全页插件管理器。

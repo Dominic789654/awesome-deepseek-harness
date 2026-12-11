@@ -2672,3 +2672,11 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Lisa521520/Curia](https://github.com/Lisa521520/Curia) — Curia: a local desktop workspace on Windows for AI chats, teams and tasks.
 - [StarKnight1994/dsh-session-groups](https://github.com/StarKnight1994/dsh-session-groups) — View-only session grouping for DSH: nested virtual folders, drag and drop, colors and status lights in the sidebar; nothing on disk is changed.
 - [YuYia222/dsh-bili-music](https://github.com/YuYia222/dsh-bili-music) — Bilibili music player for the DSH sidebar: QR login, following, favorites, search, lyrics and playlists.
+- [dawangjiaowolaixunshan-dot/dsh-finder-reveal](https://github.com/dawangjiaowolaixunshan-dot/dsh-finder-reveal) — Desktop power-pack for DSH: Finder reveal and ZIP export, in-app HTML/SVG/audio/video preview, composer-bar one-tap /compact, and Markdown tables that open as cards instead of scrolling.
+- [dawangjiaowolaixunshan-dot/dsh-go-effort](https://github.com/dawangjiaowolaixunshan-dot/dsh-go-effort) — Go and Desktop enhancement plugin: a direct thinking-effort model picker, /md reader, pinned models, and /effort and /go-status commands.
+- [Illusion-Countdown/dsh-even-split](https://github.com/Illusion-Countdown/dsh-even-split) — Keeps the DSH right sidebar and conversation at equal widths.
+- [openviewmobile/dshd-android](https://github.com/openviewmobile/dshd-android) — DeepSeek Harness Desktop for Android: a local AI workstation on your phone.
+- [thiuain/dsh-pet-gemini-v3](https://github.com/thiuain/dsh-pet-gemini-v3) — Gemini-themed Q-version purple-haired catgirl desktop-pet pack for PC2005-cloud/dsh-pet, with one-click installation and multi-instance display.
+- [thiuain/dsh-pet-gpt-v1-preview](https://github.com/thiuain/dsh-pet-gpt-v1-preview) — GPT-themed tsundere white-haired dragon-girl desktop-pet pack (preview) for PC2005-cloud/dsh-pet.
+- [wtwang1998/dsh-handle-affordance](https://github.com/wtwang1998/dsh-handle-affordance) — Pointer-following resize handles for DSH: a 1px resting seam plus a cursor-following segment make column dividers discoverable without visual noise.
+- [XinwangTao/dsh-git-tree](https://github.com/XinwangTao/dsh-git-tree) — Multi-lane event tree in the DSH right sidebar: one lane per subagent, with separate traces for dispatch, review and delivery, and a toolbar that can launch local apps.

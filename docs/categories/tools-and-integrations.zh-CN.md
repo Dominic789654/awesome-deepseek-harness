@@ -1240,3 +1240,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [yangkaimiaoyy/dsh-todo-transfer](https://github.com/yangkaimiaoyy/dsh-todo-transfer) —— DSH 侧栏插件：待办管理与手机跨设备文件传输；iOS 风格滑动操作、iMessage 风格气泡，无前端依赖。
 - [zhiyuanvision-lang/SheetForge](https://github.com/zhiyuanvision-lang/SheetForge) —— 本地数据整理与统计剖析工具：连接不变量审计、真正的 .xlsx 公式引擎与 SVG BI 工作室，支持 CSV、TSV、JSONL、Markdown 与 Excel。
 - [zth211/dsh-nexus-reader](https://github.com/zth211/dsh-nexus-reader) —— DSH 插件：通过 Nexus Mods 官方 API 读取 mod 信息，支持文件列表与可选预览图。
+- [dshanpi/dsh-lynx-releases](https://github.com/dshanpi/dsh-lynx-releases) —— 面向 DSH 的 LYNX（dsh-lynx）嵌入式硬件 AI 工作台插件：公开发行仓库，存放编译发行包、安装说明与问题反馈。
+- [Jacendev/dsh-tailscale-access](https://github.com/Jacendev/dsh-tailscale-access) —— 通过 Tailscale Serve 把本机 DSH Web GUI 发布到自己的 tailnet 设备（不对外公开），附设置面板与 Agent 工具。
+- [JayceHuang/dsh-hxm-bdmx](https://github.com/JayceHuang/dsh-hxm-bdmx) —— DSH 本地模型插件：按电脑配置推荐模型，一键下载、启动并接入 DSH。
+- [no-Lord/dsh-github-console](https://github.com/no-Lord/dsh-github-console) —— DSH 右侧栏 GitHub 控制台：账号/组织/仓库看板、Issue 与 PR、文件浏览、全站搜索与常用操作。
+- [pscly/a-api](https://github.com/pscly/a-api) —— New API 中转站接入 DSH（npm 包 a-apis）：站点账号登录即自动建令牌并同步模型与价格，额度、用量、充值、诊断集中在一个面板。
+- [pscly/cn-api](https://github.com/pscly/cn-api) —— AI 网关接入 DSH（npm 包 cn-apis）：站点账号登录即签发令牌并同步模型、价格与上下文窗口，额度、用量、充值、诊断集中在一个控制台。
+- [regrevia/Oxrail](https://github.com/regrevia/Oxrail) —— 浏览器控制插件与 MCP Server，驱动已登录的 Chrome：单个可见标签组、按预算读取页面、控件带编号并按编号点击，指向其他标签页的请求会被拒绝。
