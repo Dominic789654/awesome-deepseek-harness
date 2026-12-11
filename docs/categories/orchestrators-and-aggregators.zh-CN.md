@@ -351,4 +351,3 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [kasonTz/kai-align-first](https://github.com/kasonTz/kai-align-first) —— 让 AI 先说出自己的理解再动手：两道确认门加任务分片执行。
 - [cjh235142-svg/dsh-trigger](https://github.com/cjh235142-svg/dsh-trigger) —— 面向 DeepSeek Harness 的任务式触发器引擎插件。
 - [EtienneLescot/one-chat-project](https://github.com/EtienneLescot/one-chat-project) —— 用一个会话推进整个项目：协调中枢、并行子会话、共享记忆与可视化驾驶舱，兼容 Antigravity、Codex、OpenCode、DeepSeek Harness 等。
-- [scxai-top/xinqiao-dsh-workbench](https://github.com/scxai-top/xinqiao-dsh-workbench) —— DSH 原生委派工作台：主 AI 调度多个 CLI，提供独立执行窗口、关系图、事件时间线、结果回收与取舍，并含 CLI 环境管理、插件扩展与报告导出。
