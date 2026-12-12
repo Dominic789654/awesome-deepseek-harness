@@ -1,6 +1,6 @@
 # Session & Memory Management
 
-1025 entries · [← Index](../README.md) · [简体中文](./session-and-memory-management.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/session-and-memory-management.html)
+1029 entries · [← Index](../README.md) · [简体中文](./session-and-memory-management.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/session-and-memory-management.html)
 
 - [citydirector/dsh-session-manager](https://github.com/citydirector/dsh-session-manager) — Offline session manager for DeepSeek Harness: upgrade, archive, trash, loop cleanup, broken-tail and hidden-session repair, shipped as a single-file Windows executable.
 - [KeyboardPrince/dsh-session-hub](https://github.com/KeyboardPrince/dsh-session-hub) — Session hub for the DSH sidebar: permanently delete a session (logs, projection cache and rollback snapshots, with cascading child-agent cleanup and orphan sweep) and order workspaces by recent activity.
@@ -1149,3 +1149,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [tvrpdfe/dsh-chat-manager](https://github.com/tvrpdfe/dsh-chat-manager) — Session management plugin for the DSH Web UI and desktop app: chat, delete sessions and manage archived sessions.
 - [wangshouyong/SidecarLedger](https://github.com/wangshouyong/SidecarLedger) — Local SQLite decision ledger for AI coding agents; source-available for academic, personal non-commercial and internal evaluation use.
 - [yaodaojianjing/dsh-session-notes](https://github.com/yaodaojianjing/dsh-session-notes) — Notepad plugin for DSH: an independent scratchpad per conversation.
+- [K-W7/dsh-memory-layer](https://github.com/K-W7/dsh-memory-layer) — Remembers preferences and decisions and brings them back in later sessions; data stays local, viewable and editable.
+- [lij0000-arch/dsh-workspace-migrate](https://github.com/lij0000-arch/dsh-workspace-migrate) — Workspace-scoped DSH migration of conversations, project files and attachments with path remapping.
+- [qcy-good/dsh-session-log](https://github.com/qcy-good/dsh-session-log) — Reads and decodes DSH session logs; decoding returns a temporary JSONL path and prunes its own temp files.
+- [xiaobu573040026/dsh-memory-nexus](https://github.com/xiaobu573040026/dsh-memory-nexus) — "Memory Nexus": context and memory plugin for DSH combining context insight, layered memory, relationship graphs, scoped authorization and a governance console.

@@ -1,6 +1,6 @@
 # Channel / IM 桥接
 
-311 条 · [← 返回目录](../README.zh-CN.md) · [English](./channel-im-bridges.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/channel-im-bridges.html)
+313 条 · [← 返回目录](../README.zh-CN.md) · [English](./channel-im-bridges.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/channel-im-bridges.html)
 
 _把 DSH 桥接到各种聊天平台与消息通道。_
 
@@ -350,3 +350,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 
 - [colin4k/dsh-gowa-whatsapp-mcp](https://github.com/colin4k/dsh-gowa-whatsapp-mcp) —— DeepSeek Harness bundle：通过 MCP 桥接本地 GoWA WhatsApp 网关（mcp__whatsapp__* 工具）。
 - [pgg-www/dsh-feishu-agent](https://github.com/pgg-www/dsh-feishu-agent) —— 飞书智能体助手：把 DeepSeek Harness 接入飞书私聊与群聊，支持原消息回复、人工审核、延迟交付、细粒度授权与可视化面板。
+- [gc233402-blip/dsh-pec-cg](https://github.com/gc233402-blip/dsh-pec-cg) —— dsh-PEC 的非官方增强版（fork）：手机网关、扫码配对、拍照与文件上传、排队消息与来源安全加固。
+- [tihuzushi/dsh-phone-bridge](https://github.com/tihuzushi/dsh-phone-bridge) —— 把手机桥接与移动端界面合为一个 DSH 插件。

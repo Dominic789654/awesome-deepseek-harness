@@ -1,6 +1,6 @@
 # 编排器与聚合器
 
-280 条 · [← 返回目录](../README.zh-CN.md) · [English](./orchestrators-and-aggregators.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/orchestrators-and-aggregators.html)
+282 条 · [← 返回目录](../README.zh-CN.md) · [English](./orchestrators-and-aggregators.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/orchestrators-and-aggregators.html)
 
 _多步 / 多 agent 调度器与输出聚合器。_
 
@@ -352,3 +352,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [cjh235142-svg/dsh-trigger](https://github.com/cjh235142-svg/dsh-trigger) —— 面向 DeepSeek Harness 的任务式触发器引擎插件。
 - [EtienneLescot/one-chat-project](https://github.com/EtienneLescot/one-chat-project) —— 用一个会话推进整个项目：协调中枢、并行子会话、共享记忆与可视化驾驶舱，兼容 Antigravity、Codex、OpenCode、DeepSeek Harness 等。
 - [omdsh-dev/dsh-better-dsh](https://github.com/omdsh-dev/dsh-better-dsh) —— DSH 一站式增强套件，面向更高效的多代理协作，让复杂任务从想法走向交付。
+- [DDNdles/dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) —— 双模型规划/执行编排：只读规划、同轮交接与有界重规划，从原生输入框控件触发。
+- [OldBulls/dsbot-hive](https://github.com/OldBulls/dsbot-hive) —— 为 DSH + DS Bot 配置一支 AI 团队：多 Bot 分工、知识库、工作台、自动备份与巡检。

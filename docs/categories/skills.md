@@ -1,6 +1,6 @@
 # Skills
 
-521 entries · [← Index](../README.md) · [简体中文](./skills.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/skills.html)
+523 entries · [← Index](../README.md) · [简体中文](./skills.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/skills.html)
 
 _Packaged task capabilities (markdown-based skills, tool packs)._
 
@@ -603,3 +603,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [SiliconNomadLucas/Connect-My-Service](https://github.com/SiliconNomadLucas/Connect-My-Service) — Agent Skill that takes over Alibaba Cloud ECS: installs the plugin and CLI, scans a QR code to log in, discovers instances, writes anchors and runs read-only health checks.
 - [Naruto-q/homo-lumo-orbital](https://github.com/Naruto-q/homo-lumo-orbital) — HOMO/LUMO orbital visualization skill and DSH plugin: Multiwfn cubes, VMD isosurfaces and shared energy-axis figures.
 - [Thao6020/dsh-fuck](https://github.com/Thao6020/dsh-fuck) — DSH plugin settings panel with two modes, armor-break and reverse engineering; the reverse mode mounts nine reverse-engineering skills (IDA, x64dbg, Ghidra).
+- [facadefish/dsh-skill-review](https://github.com/facadefish/dsh-skill-review) — Local drill-down statistics on DSH skill usage: overview to skill to session to instance.
+- [lucky95270/skill-hub](https://github.com/lucky95270/skill-hub) — Skill Hub: cross-platform AI skills that teach agents to operate real apps such as food delivery, check-in, alarms, trains and messaging, with multilingual documentation and one-click deploy.

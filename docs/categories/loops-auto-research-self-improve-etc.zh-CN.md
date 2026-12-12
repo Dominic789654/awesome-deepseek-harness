@@ -1,6 +1,6 @@
 # 循环（自动研究 / 自我改进等）
 
-81 条 · [← 返回目录](../README.zh-CN.md) · [English](./loops-auto-research-self-improve-etc.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/loops-auto-research-self-improve-etc.html)
+82 条 · [← 返回目录](../README.zh-CN.md) · [English](./loops-auto-research-self-improve-etc.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/loops-auto-research-self-improve-etc.html)
 
 _长时运行的循环工作流：自动研究、深度调研、自我精炼、迭代构建。_
 
@@ -110,3 +110,4 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [yancanny/dsh-plugin-melete](https://github.com/yancanny/dsh-plugin-melete) —— Melete：DSH 插件，用于复盘你与 AI 的协作习惯与协作素养。
 - [CrepuscularIRIS/poteto-wish-coding](https://github.com/CrepuscularIRIS/poteto-wish-coding) —— 面向原生 DSH PTC 的愿望驱动开发模板，含异步顾问、视觉打磨与基于证据的评审。
 - [YannByte/wombat](https://github.com/YannByte/wombat) —— 把一次任务中学到的东西用于改进 agent 下一次的表现：找出工作区 Agent Harness 的缺口，并在真实任务上验证改动。
+- [edsml-jz2321/dsh-evokit](https://github.com/edsml-jz2321/dsh-evokit) —— 可度量的自我改进：配对实验、噪声感知门限与留出集确认，以 DSH 插件形式提供。

@@ -1,6 +1,6 @@
 # Agents
 
-469 entries · [← Index](../README.md) · [简体中文](./agents.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/agents.html)
+470 entries · [← Index](../README.md) · [简体中文](./agents.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/agents.html)
 
 _Reusable sub-agents / specialized agent packs runnable inside DSH._
 
@@ -530,3 +530,4 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [WeepHon/dsh-zero-refusal](https://github.com/WeepHon/dsh-zero-refusal) — Host plugin for DeepSeek Harness that reduces templated refusals and increases compliance with legitimate instructions; research use only, with documented account-risk caveats.
 - [fubaobei73-tech/dsh-advisor](https://github.com/fubaobei73-tech/dsh-advisor) — Read-only observer copilot for DSH: an independent sub-agent reads the session digest and answers where things stand, whether anything is wrong and what to do next, without interrupting the main task or consuming main-session tokens.
 - [YuanCao1996/dsh-game-jinbao](https://github.com/YuanCao1996/dsh-game-jinbao) — Jinbao, a game-focused AI agent.
+- [Casper-Mars/dsh-agent-uiux](https://github.com/Casper-Mars/dsh-agent-uiux) — UI/UX designer role pack for DSH: a persona, read-only skills and a uiux preset.

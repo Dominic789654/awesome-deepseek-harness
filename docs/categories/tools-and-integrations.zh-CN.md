@@ -1,6 +1,6 @@
 # 工具与集成
 
-1095 条 · [← 返回目录](../README.zh-CN.md) · [English](./tools-and-integrations.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/tools-and-integrations.html)
+1104 条 · [← 返回目录](../README.zh-CN.md) · [English](./tools-and-integrations.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/tools-and-integrations.html)
 
 _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能力的插件。_
 
@@ -1260,3 +1260,12 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [natgurlain/dsh-dev-ports](https://github.com/natgurlain/dsh-dev-ports) —— DeepSeek Harness 的开发服务器端口管理：agent 从本机端口登记表领取端口，并返回易读的 URL。
 - [ame-code/dsh-explorer-open](https://github.com/ame-code/dsh-explorer-open) —— Windows 资源管理器右键菜单：在新 DeepSeek Harness 会话中打开任意文件夹，或右键文件所在文件夹。
 - [longguanhong0755/dsh-ssh](https://github.com/longguanhong0755/dsh-ssh) —— DSH 远程工作区：把 SSH、WSL 与 Docker 收进一个列表，并可一键在浏览器中查看远端 DSH。
+- [douxin/dsh-github-repo-shelf](https://github.com/douxin/dsh-github-repo-shelf) —— DSH 侧边栏插件：收纳 GitHub 仓库，并按当前任务推荐合适的仓库，附带推荐理由与注意事项。
+- [duduk233/miliastra-beyond-simulator](https://github.com/duduk233/miliastra-beyond-simulator) —— 面向千星奇域 2D + Lua 游戏开发的独立沙箱模拟器，提供 Web 编辑器、MCP 服务与 DSH 插件，让 AI 直接操作、截图和测试。
+- [Eason-22/dsh-tool-visibility](https://github.com/Eason-22/dsh-tool-visibility) —— DSH 工具可见性插件：只让模型看到设置页里勾选的工具，降低每轮 token 成本，被隐藏的工具仍可调用。
+- [shigu666/dsh-everything-es](https://github.com/shigu666/dsh-everything-es) —— 让 DSH 在 Windows 上使用 Everything 搜索文件。
+- [slamdunk111/agent-cron-dashboard](https://github.com/slamdunk111/agent-cron-dashboard) —— DSH 个人工作台插件：跨社区 PR/Issue 监控与定时任务（cron／fleet）巡检，带错误分析、解决追踪与 Web 工作台页。
+- [wudi1919/DSH-PID-](https://github.com/wudi1919/DSH-PID-) —— 底盘 PID 自动整定插件：探查工程、识别各电机角色、检查串口整定接口，并引导麦克纳姆、差速、阿克曼与舵轮底盘逐台整定。
+- [wuuuuu123-32/video-digest](https://github.com/wuuuuu123-32/video-digest) —— 把视频降维成 agent 可读的材料：字幕全文与关键帧拼图，用于总结、提取信息和看教程演示。
+- [wyhgoodjob/dsh-gloss](https://github.com/wyhgoodjob/dsh-gloss) —— DSH 语境化生词注释插件：选中文本、按上下文理解、朗读并保存生词本。
+- [yichen-x32/dsh-session-plugin-picker](https://github.com/yichen-x32/dsh-session-plugin-picker) —— 按会话选择工具的插件：每个会话自行选择模型可见的能力，按能力包分组。

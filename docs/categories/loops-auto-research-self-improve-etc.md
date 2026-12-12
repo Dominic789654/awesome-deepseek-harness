@@ -1,6 +1,6 @@
 # Loops (Auto-Research, Self-Improve, etc.)
 
-81 entries · [← Index](../README.md) · [简体中文](./loops-auto-research-self-improve-etc.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/loops-auto-research-self-improve-etc.html)
+82 entries · [← Index](../README.md) · [简体中文](./loops-auto-research-self-improve-etc.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/loops-auto-research-self-improve-etc.html)
 
 _Long-running loop workflows: auto-research, deep-research, self-refine, iterative build._
 
@@ -106,3 +106,4 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [yancanny/dsh-plugin-melete](https://github.com/yancanny/dsh-plugin-melete) — Melete for DSH: a DeepSeek Harness plugin to debrief and reflect on your AI collaboration habits and literacy.
 - [CrepuscularIRIS/poteto-wish-coding](https://github.com/CrepuscularIRIS/poteto-wish-coding) — Wish-driven development template for native DSH PTC, with asynchronous advisors, visual polish and evidence-based review.
 - [YannByte/wombat](https://github.com/YannByte/wombat) — Use what you learn from one task to improve how the agent handles the next: find gaps in the workspace's agent harness and test changes on real tasks.
+- [edsml-jz2321/dsh-evokit](https://github.com/edsml-jz2321/dsh-evokit) — Measured self-improvement for AI systems in DSH: paired experiments, noise-aware gates and holdout confirmation.

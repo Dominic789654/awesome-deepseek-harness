@@ -1,6 +1,6 @@
 # Cost & Usage Tracking
 
-522 entries · [← Index](../README.md) · [简体中文](./cost-and-usage-tracking.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/cost-and-usage-tracking.html)
+525 entries · [← Index](../README.md) · [简体中文](./cost-and-usage-tracking.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/cost-and-usage-tracking.html)
 
 _Token usage, cost dashboards, and budget-alert plugins._
 
@@ -582,3 +582,6 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [happy256/dsh-model-monitor](https://github.com/happy256/dsh-model-monitor) — Monitoring dashboard for DSH: the active model, token speeds, usage and cost by model, plus CPU/GPU temperature; data stays local.
 - [Paroca72/dsh-openrouter-cost-guard](https://github.com/Paroca72/dsh-openrouter-cost-guard) — A green/red dot in front of the composer model name marking OpenRouter calls routed to a provider priced at least twice the cheapest endpoint, plus a per-session routing selector (Standard, Nitro, Floor, Cap, Auto).
 - [CilaWaller/opencodego-buddy](https://github.com/CilaWaller/opencodego-buddy) — Probes an llm-pi-ai route and writes back the usable models: opencode-go catalog refresh, a quota sidebar, and one-click NVIDIA model probing with per-model latency.
+- [better-er/dsh-cache-billing](https://github.com/better-er/dsh-cache-billing) — "DSH Cache Billing": shows token and cost accounting for cache hits, misses and output in the context-ring popover, with automatic peak/off-peak pricing.
+- [better-er/dsh-peak-block](https://github.com/better-er/dsh-peak-block) — "DSH Peak Block": blocks model requests to the official DeepSeek API during the weekday peak-pricing window in Beijing time, and does not block on statutory holidays.
+- [lishibin/dsh-modelops](https://github.com/lishibin/dsh-modelops) — Local model selection for DSH: compares quality, cost per successful task and latency across static and adaptive routing policies.

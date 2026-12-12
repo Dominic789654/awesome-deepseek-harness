@@ -1,6 +1,6 @@
 # 写代码
 
-472 条 · [← 返回目录](../README.zh-CN.md) · [English](./coding.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/coding.html)
+475 条 · [← 返回目录](../README.zh-CN.md) · [English](./coding.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/coding.html)
 
 - [f-e-n-g-0531/dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) —— 跨仓库比较 Git/SVN 版本差异，并导出中文 Markdown 发布报告。
 
@@ -522,3 +522,6 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [zhiyuanvision-lang/PactPulse](https://github.com/zhiyuanvision-lang/PactPulse) —— 本地优先的 API 客户端：后端、OpenAPI 与前端三方契约漂移检测，带密钥掩码的 .http/SSE 运行器与确定性本地 mock 服务；支持 DSH。
 - [zhiyuanvision-lang/ProofStage](https://github.com/zhiyuanvision-lang/ProofStage) —— 本地可视化回归比对（含边界框）、Playwright 旅程编译器、DOM 选择器修复与基于 trace 的根因证明。
 - [zhiyuanvision-lang/SchemaDock](https://github.com/zhiyuanvision-lang/SchemaDock) —— 本地数据库 GUI：ER 图、迁移风险评分与 SQLite savepoint 演练沙箱，支持 SQL DDL、Prisma 与 Drizzle；支持 DSH。
+- [CodeLab629/dsh-diff-workbench](https://github.com/CodeLab629/dsh-diff-workbench) —— DSH Web 侧边栏的代码改动工作台：按对话轮次回看每轮改动的代码，点开文件即可查看 Git 风格的红绿差异与语法着色。
+- [TURIING/dsh-glob-rules](https://github.com/TURIING/dsh-glob-rules) —— Glob 触发的规则提示插件，类似 Claude Code 的 rules.md：规则声明 glob 模式，agent 读写命中文件时以覆盖式规则快照注入会话。
+- [unknowbug/anchorlaw](https://github.com/unknowbug/anchorlaw) —— 跑在 DSH 上的代码验证工具链：协议 Skill、模型工具与 agent preset，提供扫描、报告、噪声卡片与 AI 上下文检查。

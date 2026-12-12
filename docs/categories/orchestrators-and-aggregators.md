@@ -1,6 +1,6 @@
 # Orchestrators & Aggregators
 
-280 entries · [← Index](../README.md) · [简体中文](./orchestrators-and-aggregators.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/orchestrators-and-aggregators.html)
+282 entries · [← Index](../README.md) · [简体中文](./orchestrators-and-aggregators.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/orchestrators-and-aggregators.html)
 
 _Multi-step / multi-agent schedulers and output aggregators._
 
@@ -335,3 +335,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [cjh235142-svg/dsh-trigger](https://github.com/cjh235142-svg/dsh-trigger) — Task-style trigger engine plugin for DeepSeek Harness.
 - [EtienneLescot/one-chat-project](https://github.com/EtienneLescot/one-chat-project) — Run an entire project from one conversation: a coordinator hub with parallel sub-conversations, shared memory and a visual cockpit for Antigravity, Codex, OpenCode, DeepSeek Harness and more.
 - [omdsh-dev/dsh-better-dsh](https://github.com/omdsh-dev/dsh-better-dsh) — All-in-one enhancement suite for DSH aimed at more efficient multi-agent collaboration and taking complex tasks from idea to delivery.
+- [DDNdles/dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) — Dual-model planner and executor orchestration for DSH: read-only planning, same-turn hand-offs and bounded replanning from a native composer control.
+- [OldBulls/dsbot-hive](https://github.com/OldBulls/dsbot-hive) — Installs an AI team on DSH and DS Bot: multi-bot roles, knowledge base, workbench, automatic backups and health patrols.

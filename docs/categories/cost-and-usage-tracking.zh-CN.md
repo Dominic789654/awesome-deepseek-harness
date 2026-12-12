@@ -1,6 +1,6 @@
 # 成本与用量统计
 
-522 条 · [← 返回目录](../README.zh-CN.md) · [English](./cost-and-usage-tracking.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/cost-and-usage-tracking.html)
+525 条 · [← 返回目录](../README.zh-CN.md) · [English](./cost-and-usage-tracking.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/cost-and-usage-tracking.html)
 
 _token 用量、成本看板与预算告警插件。_
 
@@ -583,3 +583,6 @@ _token 用量、成本看板与预算告警插件。_
 - [happy256/dsh-model-monitor](https://github.com/happy256/dsh-model-monitor) —— DSH 监控面板：当前模型、token 速度、按模型的用量与费用，以及 CPU/GPU 温度；数据只留本机。
 - [Paroca72/dsh-openrouter-cost-guard](https://github.com/Paroca72/dsh-openrouter-cost-guard) —— 在输入栏模型名前显示绿/红点，标记被路由到价格至少为最低价两倍的 OpenRouter 供应商；另提供会话级路由选择器（Standard、Nitro、Floor、Cap、Auto）。
 - [CilaWaller/opencodego-buddy](https://github.com/CilaWaller/opencodego-buddy) —— 探测 llm-pi-ai 路由并回写可用模型：opencode-go 目录刷新、配额侧边栏，以及带单模型延迟的一键 NVIDIA 模型探测。
+- [better-er/dsh-cache-billing](https://github.com/better-er/dsh-cache-billing) —— 「DSH 缓存账单」：在上下文圆环弹层实时显示缓存命中、未命中与输出的 token 与金额，峰谷自动计价。
+- [better-er/dsh-peak-block](https://github.com/better-er/dsh-peak-block) —— 在高峰时段拦截发往官方 DeepSeek 的模型请求，避开高峰双倍计价，法定节假日全天不拦。
+- [lishibin/dsh-modelops](https://github.com/lishibin/dsh-modelops) —— DSH 本地选型工具：对比静态与自适应路由策略下的质量、单任务成功成本与延迟。

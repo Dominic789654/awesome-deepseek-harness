@@ -1,6 +1,6 @@
 # Profiles & Patch Layers
 
-277 entries · [← Index](../README.md) · [简体中文](./profiles-and-patch-layers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/profiles-and-patch-layers.html)
+278 entries · [← Index](../README.md) · [简体中文](./profiles-and-patch-layers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/profiles-and-patch-layers.html)
 
 _DSH's core composition mechanism: a **profile** stacks bundle patch layers, then your own `cordis.patch.yml` (profile-level, then `$DSH_HOME`-level, then `--patch` overlays) — letting you reshape the whole plugin tree without forking. This is the layer where **task-specialized runtime configurations** live: a long-horizon profile, a math-reasoning profile, a slides-editing profile are all just a different bundle stack + patch, not a different codebase. Tools and harnesses that operate at this layer (share/export a profile, or run DSH as a specialized backend under a task-specific patch) belong here rather than under generic plugins._
 
@@ -328,3 +328,4 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [pscly/dsh-api](https://github.com/pscly/dsh-api) — Connects DSH to a New API relay: site-account login creates a token automatically, syncs models and prices, and centralizes quota, usage, top-up and diagnostics in one panel.
 - [SkylerFee/dsh-llm-opencode-go-live](https://github.com/SkylerFee/dsh-llm-opencode-go-live) — OpenCode Go live model catalog plugin for DSH: reads the `opencode-go` catalog from Models.dev and registers a separate `opencode-go-live` route.
 - [fyjgtddco/DSH-SW-and-CAD](https://github.com/fyjgtddco/DSH-SW-and-CAD) — Engineering-mode preset for DeepSeek Harness aimed at CAD / SolidWorks mechanical design: requirement interview, 3D modeling, finite-element checks and drawing delivery, with key gates enforced in Python.
+- [Tao-BlueChubbyFish/dsh-ntr-zh-patch](https://github.com/Tao-BlueChubbyFish/dsh-ntr-zh-patch) — Unofficial Chinese UI patch for dsh-ntr: translates the CodeBuddy ACP permission dialogs, permission modes and configuration panel.
