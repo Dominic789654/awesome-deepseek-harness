@@ -1,6 +1,6 @@
 # UI / 客户端
 
-2536 条 · [← 返回目录](../README.zh-CN.md) · [English](./ui-clients.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/ui-clients.html)
+2542 条 · [← 返回目录](../README.zh-CN.md) · [English](./ui-clients.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/ui-clients.html)
 
 - [vecnode/vn-code](https://github.com/vecnode/vn-code) —— 基于 DSH 内核的开源 Node ADE（Agent 开发环境），内置 38 个插件与 64 个 Skill，面向工程与设计工作。
 
@@ -2662,3 +2662,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Voidja/dsh-next-footer](https://github.com/Voidja/dsh-next-footer) —— 轮次结束时的页脚：基于本地目录推荐具体的下一步指令以及要调用的 DSH 工具或插件。
 - [w3286879/deepseek-harness-branding](https://github.com/w3286879/deepseek-harness-branding) —— DSH 轻量级原生侧栏品牌插件。
 - [Young-skyyy/dsh-ding-chime](https://github.com/Young-skyyy/dsh-ding-chime) —— DSH 完成提示音插件：每轮结束响一声、任务栏按钮闪烁、托盘静音与 10 种音色。
+- [BTTLimit/dsh-plugins](https://github.com/BTTLimit/dsh-plugins) —— DSH Web 客户端插件集：会话内容搜索、用本机应用打开文件、按轮跳转与自动展开详情。
+- [DDNdles/dsh-notify](https://github.com/DDNdles/dsh-notify) —— DSH 任务完成时的轻量桌面通知插件。
+- [maboloshi/dsh-tray_rust](https://github.com/maboloshi/dsh-tray_rust) —— DSH Web 服务的原生 Windows 托盘程序。
+- [Panda-myj/dsh-sysmon](https://github.com/Panda-myj/dsh-sysmon) —— DSH Web 界面的 CPU / GPU / 内存状态栏，支持本机与通过 SSH 连接的 dsh-remote 服务器。
+- [xgame1024/dsh-desktop-plus](https://github.com/xgame1024/dsh-desktop-plus) —— 更顺手的 DSH 桌面外壳。
+- [YaeAyako/dsh-cot-zh](https://github.com/YaeAyako/dsh-cot-zh) —— 适用于 Windows 上 DSH 桌面客户端的思考过程翻译插件。

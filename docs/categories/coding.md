@@ -1,6 +1,6 @@
 # Coding
 
-472 entries · [← Index](../README.md) · [简体中文](./coding.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/coding.html)
+475 entries · [← Index](../README.md) · [简体中文](./coding.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/coding.html)
 
 - [f-e-n-g-0531/dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) — Compare Git and SVN revisions across repositories and export Chinese Markdown release reports.
 
@@ -525,3 +525,6 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [zhiyuanvision-lang/PactPulse](https://github.com/zhiyuanvision-lang/PactPulse) — Local-first API client with three-way OpenAPI contract drift detection (backend, OpenAPI, frontend), an .http/SSE runner with secret masking and a deterministic local mock server; supports DSH.
 - [zhiyuanvision-lang/ProofStage](https://github.com/zhiyuanvision-lang/ProofStage) — Local visual regression diffing with bounding boxes, a Playwright journey compiler, DOM selector healing and trace root-cause PR proof.
 - [zhiyuanvision-lang/SchemaDock](https://github.com/zhiyuanvision-lang/SchemaDock) — Local database GUI with ER diagrams, migration risk scoring and a SQLite savepoint dry-run sandbox for SQL DDL, Prisma and Drizzle; supports DSH.
+- [CodeLab629/dsh-diff-workbench](https://github.com/CodeLab629/dsh-diff-workbench) — Code change workbench for the DSH Web sidebar: reviews the code changed in each conversation turn and opens any file as a git-style red/green diff with syntax highlighting.
+- [TURIING/dsh-glob-rules](https://github.com/TURIING/dsh-glob-rules) — Glob-activated rule prompts for DSH in the style of Claude Code rules.md: each rule declares glob patterns and is injected as a superseding rules snapshot when the agent reads or edits a matching file.
+- [unknowbug/anchorlaw](https://github.com/unknowbug/anchorlaw) — Code verification toolchain for AI-assisted coding on DSH: protocol skills, model tools and an agent preset for scan, report, noise-card and AI-context checks.

@@ -1,6 +1,6 @@
 # UI / Clients
 
-2536 entries · [← Index](../README.md) · [简体中文](./ui-clients.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/ui-clients.html)
+2542 entries · [← Index](../README.md) · [简体中文](./ui-clients.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/ui-clients.html)
 
 - [vecnode/vn-code](https://github.com/vecnode/vn-code) — OSS Node ADE (agent development environment) built on core DSH, with 38 plugins and 64 skills for engineering and design work.
 
@@ -2691,3 +2691,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Voidja/dsh-next-footer](https://github.com/Voidja/dsh-next-footer) — Turn-end footer that recommends the concrete next instruction and the DSH tool or plugin to invoke, based on a local catalog.
 - [w3286879/deepseek-harness-branding](https://github.com/w3286879/deepseek-harness-branding) — Native lightweight sidebar branding plugin for DSH.
 - [Young-skyyy/dsh-ding-chime](https://github.com/Young-skyyy/dsh-ding-chime) — Completion chime plugin for DSH: a sound at the end of each turn, taskbar button flashing, tray mute and 10 tones.
+- [BTTLimit/dsh-plugins](https://github.com/BTTLimit/dsh-plugins) — Set of DSH web client plugins: in-conversation content search, opening files in local apps, turn-by-turn navigation and automatic detail expansion.
+- [DDNdles/dsh-notify](https://github.com/DDNdles/dsh-notify) — Lightweight desktop notification plugin for DSH that alerts you when a task completes.
+- [maboloshi/dsh-tray_rust](https://github.com/maboloshi/dsh-tray_rust) — Native Windows tray application for the DSH web service.
+- [Panda-myj/dsh-sysmon](https://github.com/Panda-myj/dsh-sysmon) — CPU, GPU and memory status bar for the DSH Web interface, covering the local machine and dsh-remote servers over SSH.
+- [xgame1024/dsh-desktop-plus](https://github.com/xgame1024/dsh-desktop-plus) — A more comfortable desktop shell for DSH.
+- [YaeAyako/dsh-cot-zh](https://github.com/YaeAyako/dsh-cot-zh) — Thinking-process translation plugin for the DSH desktop client on Windows.

@@ -1,6 +1,6 @@
 # 会话与记忆管理
 
-1025 条 · [← 返回目录](../README.zh-CN.md) · [English](./session-and-memory-management.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/session-and-memory-management.html)
+1029 条 · [← 返回目录](../README.zh-CN.md) · [English](./session-and-memory-management.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/session-and-memory-management.html)
 
 - [citydirector/dsh-session-manager](https://github.com/citydirector/dsh-session-manager) —— 离线会话管理器：升级、归档、回收站、循环清理、断裂尾部与隐藏会话修复，单文件 Windows 可执行程序。
 - [KeyboardPrince/dsh-session-hub](https://github.com/KeyboardPrince/dsh-session-hub) —— DSH 会话管理中枢：在会话行菜单永久删除会话（日志目录、投影缓存与回退快照，级联清理子代理并支持孤儿清扫），并按最近活动排列侧边栏工作区。
@@ -1147,3 +1147,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [tvrpdfe/dsh-chat-manager](https://github.com/tvrpdfe/dsh-chat-manager) —— DSH Web UI 与桌面端的会话管理插件：直接聊天、删除会话、管理已归档会话。
 - [wangshouyong/SidecarLedger](https://github.com/wangshouyong/SidecarLedger) —— 面向 AI 编码 agent 的本地 SQLite 决策账本；源码可用于学术、个人非商业及内部评估用途。
 - [yaodaojianjing/dsh-session-notes](https://github.com/yaodaojianjing/dsh-session-notes) —— DSH 记事本插件：每个对话独立的记事本。
+- [K-W7/dsh-memory-layer](https://github.com/K-W7/dsh-memory-layer) —— 记住偏好与决定，并在下次会话中自动带回；数据只存本机，随时可查可改。
+- [lij0000-arch/dsh-workspace-migrate](https://github.com/lij0000-arch/dsh-workspace-migrate) —— 按工作区迁移 DSH 会话、项目文件与附件，并重映射路径。
+- [qcy-good/dsh-session-log](https://github.com/qcy-good/dsh-session-log) —— 读取与解码 DSH 会话日志；解码返回临时 JSONL 路径并自动清理自身临时文件。
+- [xiaobu573040026/dsh-memory-nexus](https://github.com/xiaobu573040026/dsh-memory-nexus) —— 「忆枢」：DSH 上下文与记忆一体化插件，含上下文洞察、分层记忆、关系图谱、作用域授权与治理控制台。

@@ -1,6 +1,6 @@
 # Tools & Integrations
 
-1095 entries · [← Index](../README.md) · [简体中文](./tools-and-integrations.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/tools-and-integrations.html)
+1104 entries · [← Index](../README.md) · [简体中文](./tools-and-integrations.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/tools-and-integrations.html)
 
 _Plugins that give the agent tools for external services (container registries, incident response, support desks)._
 
@@ -1260,3 +1260,12 @@ _Plugins that give the agent tools for external services (container registries, 
 - [natgurlain/dsh-dev-ports](https://github.com/natgurlain/dsh-dev-ports) — Dev server ports for DeepSeek Harness: agents take ports from your machine's port registry and return friendly URLs.
 - [ame-code/dsh-explorer-open](https://github.com/ame-code/dsh-explorer-open) — Windows Explorer context menu entries that open any folder, or the folder of the right-clicked file, in a new DeepSeek Harness session.
 - [longguanhong0755/dsh-ssh](https://github.com/longguanhong0755/dsh-ssh) — Remote workspaces for DSH: SSH, WSL and Docker in one list, with a one-click browser view of the remote DSH.
+- [douxin/dsh-github-repo-shelf](https://github.com/douxin/dsh-github-repo-shelf) — DSH sidebar plugin that shelves GitHub repositories and recommends the best fit for the current job, with reasons and caveats.
+- [duduk233/miliastra-beyond-simulator](https://github.com/duduk233/miliastra-beyond-simulator) — Standalone 2D and Lua sandbox simulator for Miliastra game development, with a web editor, an MCP service and a DSH plugin so agents can operate, screenshot and test projects.
+- [Eason-22/dsh-tool-visibility](https://github.com/Eason-22/dsh-tool-visibility) — DSH plugin that narrows the tool list the model sees to the tools ticked in settings, cutting per-turn token cost while hidden tools stay callable.
+- [shigu666/dsh-everything-es](https://github.com/shigu666/dsh-everything-es) — Lets DSH use Everything to search files on Windows.
+- [slamdunk111/agent-cron-dashboard](https://github.com/slamdunk111/agent-cron-dashboard) — DSH workbench plugin: cross-community PR and issue monitoring plus scheduled cron/fleet patrols, with error analysis, resolution tracking and a web workbench page.
+- [wudi1919/DSH-PID-](https://github.com/wudi1919/DSH-PID-) — Chassis PID auto-tuning plugin for DSH: probes a project, identifies each motor's role, checks the serial tuning interfaces and guides per-chassis tuning for mecanum, differential, Ackermann and swerve drives.
+- [wuuuuu123-32/video-digest](https://github.com/wuuuuu123-32/video-digest) — Turns videos into agent-readable material: full subtitles plus keyframe montages for summarizing, extracting information and following tutorials.
+- [wyhgoodjob/dsh-gloss](https://github.com/wyhgoodjob/dsh-gloss) — Contextual word glosses for DSH: select text, understand it in context, hear it and keep a glossary.
+- [yichen-x32/dsh-session-plugin-picker](https://github.com/yichen-x32/dsh-session-plugin-picker) — Per-conversation tool picker for DSH: each session chooses which capabilities its model can see, grouped into capability packs.

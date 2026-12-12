@@ -1,6 +1,6 @@
 # 插件市场与生态
 
-270 条 · [← 返回目录](../README.zh-CN.md) · [English](./plugin-marketplaces-and-ecosystem.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/plugin-marketplaces-and-ecosystem.html)
+272 条 · [← 返回目录](../README.zh-CN.md) · [English](./plugin-marketplaces-and-ecosystem.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/plugin-marketplaces-and-ecosystem.html)
 
 _插件市场、安装管理器、索引与生态工具。_
 
@@ -314,3 +314,5 @@ _插件市场、安装管理器、索引与生态工具。_
 
 - [121212165/dsh-market-data](https://github.com/121212165/dsh-market-data) —— dsh-plugin-market 背后的数据仓库：插件目录、分组列表、投票快照与 Pages 数据。
 - [yangmeituqi2004/dsh-yids-plugin-console](https://github.com/yangmeituqi2004/dsh-yids-plugin-console) —— DSH 的全页插件管理器。
+- [2768651338/dsh-plugin-manager](https://github.com/2768651338/dsh-plugin-manager) —— DSH 图形化插件管理插件：在 设置 → 插件 新增「插件管家」标签页，用中文名与说明展示每个插件的用途，并提供一键启停与本地备注编辑。
+- [westwall586/dsh-westwall-plugins](https://github.com/westwall586/dsh-westwall-plugins) —— DSH 插件合集，含友好表达、Feed Ultra 等，各包独立版本、经 npm 安装。

@@ -1,6 +1,6 @@
 # Profile 与 Patch 层
 
-277 条 · [← 返回目录](../README.zh-CN.md) · [English](./profiles-and-patch-layers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/profiles-and-patch-layers.html)
+278 条 · [← 返回目录](../README.zh-CN.md) · [English](./profiles-and-patch-layers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/profiles-and-patch-layers.html)
 
 _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层，再叠加你自己的 `cordis.patch.yml`（profile 级 → `$DSH_HOME` 级 → `--patch` overlay），无需 fork 就能重新编排整棵插件树。**任务专精的运行时配方**就活在这一层：长程任务 profile、数学推理 profile、幻灯片编辑 profile，本质都只是不同的 bundle 组合 + patch，不是不同的代码库。凡是在这一层操作的工具/harness（分享或导出整套 profile，或用任务专属 patch 把 DSH 跑成专用后端）都归在这里，而不是塞进通用插件堆里。_
 
@@ -329,3 +329,4 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [pscly/dsh-api](https://github.com/pscly/dsh-api) —— 把 DSH 接入 New API 中转站：站点账号登录后自动创建令牌、同步模型与价格，并在一个面板集中额度、用量、充值与诊断。
 - [SkylerFee/dsh-llm-opencode-go-live](https://github.com/SkylerFee/dsh-llm-opencode-go-live) —— DSH 的 OpenCode Go 动态模型目录插件：从 Models.dev 读取 `opencode-go` 目录，并注册独立的 `opencode-go-live` 路由。
 - [fyjgtddco/DSH-SW-and-CAD](https://github.com/fyjgtddco/DSH-SW-and-CAD) —— 面向 CAD / SolidWorks 机械设计的 DeepSeek Harness 工程模式预设：需求访谈、三维建模、有限元校核与出图交付，关键闸门由 Python 脚本强制。
+- [Tao-BlueChubbyFish/dsh-ntr-zh-patch](https://github.com/Tao-BlueChubbyFish/dsh-ntr-zh-patch) —— dsh-ntr 的非官方中文补丁：翻译 CodeBuddy ACP 的权限弹窗、权限模式与配置面板。

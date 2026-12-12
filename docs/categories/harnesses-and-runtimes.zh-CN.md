@@ -1,6 +1,6 @@
 # Harness 与运行时
 
-1165 条 · [← 返回目录](../README.zh-CN.md) · [English](./harnesses-and-runtimes.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/harnesses-and-runtimes.html)
+1166 条 · [← 返回目录](../README.zh-CN.md) · [English](./harnesses-and-runtimes.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/harnesses-and-runtimes.html)
 
 _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运行时级基建（诊断、运维、会话管理、审批策略）。_
 
@@ -1226,3 +1226,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [boldandigital/dsh-minimax-native-tool-leak-guard](https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard) —— 防止 MiniMax 原生工具调用标记泄漏进 DSH 会话：提供方未能把它转换成工具调用时，暂扣该段原始文本并重试请求。
 - [citydirector/DSH-build](https://github.com/citydirector/DSH-build) —— DeepSeek Harness 的 Windows 便携版与桌面版构建：跟随上游打补丁、做冒烟测试并发布。
 - [xiaobu573040026/dsh-perf-doctor](https://github.com/xiaobu573040026/dsh-perf-doctor) —— DSH 客户端性能诊断插件：静态体检各插件在浏览器端的体积与定时器/观察器数量，实时测量帧预算（LoAF 拆成脚本、样式与强制同步布局三段）并归因到具体插件，可一键暂停可疑插件做前后对比，导出带实测数据的 Markdown 报告。
+- [dshfast/dshfast](https://github.com/dshfast/dshfast) —— 基于 DSH 的开源脚手架，遵循「一切皆插件」：内置认证、数据库、文件存储、支付、多语言、邮件、订阅、运维看板与 SEO，便于构建并部署 AI 产品。

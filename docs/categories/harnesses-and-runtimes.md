@@ -1,6 +1,6 @@
 # Harnesses & Runtimes
 
-1165 entries · [← Index](../README.md) · [简体中文](./harnesses-and-runtimes.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/harnesses-and-runtimes.html)
+1166 entries · [← Index](../README.md) · [简体中文](./harnesses-and-runtimes.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/harnesses-and-runtimes.html)
 
 _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime-level infrastructure (diagnostics, ops, session management, approval policies)._
 
@@ -1225,3 +1225,4 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [boldandigital/dsh-minimax-native-tool-leak-guard](https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard) — Keeps MiniMax raw tool-call markup out of the DSH session: withholds the text when the provider fails to convert it into a tool call and retries the request.
 - [citydirector/DSH-build](https://github.com/citydirector/DSH-build) — Portable and desktop Windows builds of DeepSeek Harness, patched, smoke-tested and released following upstream.
 - [xiaobu573040026/dsh-perf-doctor](https://github.com/xiaobu573040026/dsh-perf-doctor) — Client-side performance diagnostics for DSH: static checks of each plugin's browser-side size and timer/observer counts, live frame-budget measurement (LoAF split into script, style and forced-layout parts) attributed to plugins, one-click pause for A/B comparison, and a Markdown report with measurements.
+- [dshfast/dshfast](https://github.com/dshfast/dshfast) — Open-source boilerplate built on DSH following the "everything is a plugin" principle, bundling authentication, database, file storage, payments, i18n, email, newsletter, an ops dashboard and SEO for building AI products and SaaS.

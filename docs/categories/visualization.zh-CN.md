@@ -1,6 +1,6 @@
 # 可视化
 
-332 条 · [← 返回目录](../README.zh-CN.md) · [English](./visualization.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/visualization.html)
+333 条 · [← 返回目录](../README.zh-CN.md) · [English](./visualization.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/visualization.html)
 
 _把数据 / 结果变成图表、图形、看板的插件。_
 
@@ -362,3 +362,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [dawangjiaowolaixunshan-dot/dsh-banana-canvas](https://github.com/dawangjiaowolaixunshan-dot/dsh-banana-canvas) —— DSH 多引擎无限画布插件：Nano Banana、Gemini Web、ChatGPT Web、OpenAI 兼容接口（GPT Image / 豆包 / FLUX）与 LocalAI。
 - [FtShare-Lab/SuperKLine](https://github.com/FtShare-Lab/SuperKLine) —— 面向 DeepSeek Harness 与 Codex 的交互式 K 线分析插件：多市场行情、技术指标、支撑压力位、新闻与基本面，并在原生侧栏中展示。
 - [iyidgnaw/dsh-agentic-canvas](https://github.com/iyidgnaw/dsh-agentic-canvas) —— 由 agent 操作的本地优先讨论画布：一问一答一个节点，可从 DSH 侧栏或独立界面驱动，无需第二个模型循环。
+- [Sauomore/dsh-codemind](https://github.com/Sauomore/dsh-codemind) —— 把 vibe coding 出来的黑箱拆成五张可交互结构图：总览、交互层、代码逻辑、流程与数据流，以静态 AST 打底，对话中的 agent 可增删节点与连线。

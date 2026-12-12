@@ -1,6 +1,6 @@
 # Channel / IM Bridges
 
-311 entries · [← Index](../README.md) · [简体中文](./channel-im-bridges.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/channel-im-bridges.html)
+313 entries · [← Index](../README.md) · [简体中文](./channel-im-bridges.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/channel-im-bridges.html)
 
 _Bridges DSH into chat platforms and messaging channels._
 
@@ -346,3 +346,5 @@ _Bridges DSH into chat platforms and messaging channels._
 
 - [colin4k/dsh-gowa-whatsapp-mcp](https://github.com/colin4k/dsh-gowa-whatsapp-mcp) — DeepSeek Harness bundle that bridges the local GoWA WhatsApp gateway over MCP (mcp__whatsapp__* tools).
 - [pgg-www/dsh-feishu-agent](https://github.com/pgg-www/dsh-feishu-agent) — Feishu agent assistant that connects DeepSeek Harness to Feishu direct and group chats, with original-message replies, human review, delayed delivery, fine-grained authorization and a visual panel.
+- [gc233402-blip/dsh-pec-cg](https://github.com/gc233402-blip/dsh-pec-cg) — Unofficial enhanced fork of dsh-PEC: phone gateway, QR pairing, photo and file upload, queued messages and source hardening.
+- [tihuzushi/dsh-phone-bridge](https://github.com/tihuzushi/dsh-phone-bridge) — Phone bridge and mobile shell UI packaged as a single DSH plugin.

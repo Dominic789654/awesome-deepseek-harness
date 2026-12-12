@@ -1,6 +1,6 @@
 # Agent
 
-469 条 · [← 返回目录](../README.zh-CN.md) · [English](./agents.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/agents.html)
+470 条 · [← 返回目录](../README.zh-CN.md) · [English](./agents.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/agents.html)
 
 _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 
@@ -531,3 +531,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [WeepHon/dsh-zero-refusal](https://github.com/WeepHon/dsh-zero-refusal) —— DeepSeek Harness 的宿主插件：减少模板化拒答，提升对合法指令的遵从；仅供研究，仓库中说明了账号受限风险。
 - [fubaobei73-tech/dsh-advisor](https://github.com/fubaobei73-tech/dsh-advisor) —— DSH 只读观察副驾：独立子代理读取会话摘要，回答现在到哪了、有没有问题、下一步做什么，不打断主任务，也不占主会话 token。
 - [YuanCao1996/dsh-game-jinbao](https://github.com/YuanCao1996/dsh-game-jinbao) —— 金宝，真正懂游戏的 AI 智能体。
+- [Casper-Mars/dsh-agent-uiux](https://github.com/Casper-Mars/dsh-agent-uiux) —— UI/UX 设计师 DSH 角色包：人设、只读 Skill 与 uiux preset。

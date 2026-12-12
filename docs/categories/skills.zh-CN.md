@@ -1,6 +1,6 @@
 # Skill
 
-521 条 · [← 返回目录](../README.zh-CN.md) · [English](./skills.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/skills.html)
+523 条 · [← 返回目录](../README.zh-CN.md) · [English](./skills.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/skills.html)
 
 _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 
@@ -604,3 +604,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [SiliconNomadLucas/Connect-My-Service](https://github.com/SiliconNomadLucas/Connect-My-Service) —— 一句话接管阿里云 ECS 的 Agent Skill：安装插件与 CLI、扫码登录、发现实例、写入锚点并执行只读体检。
 - [Naruto-q/homo-lumo-orbital](https://github.com/Naruto-q/homo-lumo-orbital) —— HOMO/LUMO 轨道可视化 Skill 与 DSH 插件：Multiwfn 立方体、VMD 等值面与共享能量轴图。
 - [Thao6020/dsh-fuck](https://github.com/Thao6020/dsh-fuck) —— DSH 插件设置面板，含破甲与逆向两套模式；逆向模式动态挂载 9 个逆向技能（IDA / x64dbg / Ghidra）。
+- [facadefish/dsh-skill-review](https://github.com/facadefish/dsh-skill-review) —— 本地查看 DSH Skill 使用情况的逐层明细：总览 → Skill → 会话 → 实例。
+- [lucky95270/skill-hub](https://github.com/lucky95270/skill-hub) —— Skill Hub 技能中枢：教智能体操作真实应用的跨平台技能，覆盖外卖、签到、闹钟、火车与消息等场景，提供多语言文档与一键部署。

@@ -1,6 +1,6 @@
 # Visualization
 
-332 entries · [← Index](../README.md) · [简体中文](./visualization.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/visualization.html)
+333 entries · [← Index](../README.md) · [简体中文](./visualization.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/visualization.html)
 
 _Plugins that turn data / results into charts, diagrams, dashboards._
 
@@ -368,3 +368,4 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [dawangjiaowolaixunshan-dot/dsh-banana-canvas](https://github.com/dawangjiaowolaixunshan-dot/dsh-banana-canvas) — Multi-engine infinite canvas plugin for DSH: Nano Banana, Gemini Web, ChatGPT Web, OpenAI-compatible APIs (GPT Image / Doubao / FLUX) and LocalAI.
 - [FtShare-Lab/SuperKLine](https://github.com/FtShare-Lab/SuperKLine) — Interactive K-line analysis plugin for DeepSeek Harness and Codex: multi-market quotes, technical indicators, support and resistance levels, news and fundamentals, displayed in the native sidebar.
 - [iyidgnaw/dsh-agentic-canvas](https://github.com/iyidgnaw/dsh-agentic-canvas) — Local-first discussion canvas operated by the agent: one node per question and answer, driven from the DSH sidebar or standalone, without a second model loop.
+- [Sauomore/dsh-codemind](https://github.com/Sauomore/dsh-codemind) — Turns vibe-coded black boxes into five interactive structure maps (overview, interaction layers, code logic, flow and data flow) on a static AST basis, with agent-editable nodes and edges.
