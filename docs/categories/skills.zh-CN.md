@@ -602,3 +602,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [oversea/dsh-exam-sentence-parser](https://github.com/oversea/dsh-exam-sentence-parser) —— DSH 插件：注册 exam-sentence-parser 技能，用于考研英语长难句解析。
 - [fubai-fenzhi/dsh-procedures-community](https://github.com/fubai-fenzhi/dsh-procedures-community) —— dsh-procedures 的社区经验卡。
 - [SiliconNomadLucas/Connect-My-Service](https://github.com/SiliconNomadLucas/Connect-My-Service) —— 一句话接管阿里云 ECS 的 Agent Skill：安装插件与 CLI、扫码登录、发现实例、写入锚点并执行只读体检。
+- [Naruto-q/homo-lumo-orbital](https://github.com/Naruto-q/homo-lumo-orbital) —— HOMO/LUMO 轨道可视化 Skill 与 DSH 插件：Multiwfn 立方体、VMD 等值面与共享能量轴图。
+- [Thao6020/dsh-fuck](https://github.com/Thao6020/dsh-fuck) —— DSH 插件设置面板，含破甲与逆向两套模式；逆向模式动态挂载 9 个逆向技能（IDA / x64dbg / Ghidra）。

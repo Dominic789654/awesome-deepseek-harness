@@ -104,3 +104,5 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [ALexoyXD/dsh-free-time](https://github.com/ALexoyXD/dsh-free-time) — Gives DSH a block of free time: real-world hours act as a budget, and the agent starts the next round of work on its own until the window ends.
 
 - [yancanny/dsh-plugin-melete](https://github.com/yancanny/dsh-plugin-melete) — Melete for DSH: a DeepSeek Harness plugin to debrief and reflect on your AI collaboration habits and literacy.
+- [CrepuscularIRIS/poteto-wish-coding](https://github.com/CrepuscularIRIS/poteto-wish-coding) — Wish-driven development template for native DSH PTC, with asynchronous advisors, visual polish and evidence-based review.
+- [YannByte/wombat](https://github.com/YannByte/wombat) — Use what you learn from one task to improve how the agent handles the next: find gaps in the workspace's agent harness and test changes on real tasks.

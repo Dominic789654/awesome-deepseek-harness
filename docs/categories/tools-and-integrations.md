@@ -1258,3 +1258,5 @@ _Plugins that give the agent tools for external services (container registries, 
 - [boldandigital/dsh-mailgun](https://github.com/boldandigital/dsh-mailgun) — Send email through the Mailgun HTTP API from DeepSeek Harness, with per-message open and click tracking and delivery/engagement events.
 - [longjoel/dsh-tiiny](https://github.com/longjoel/dsh-tiiny) — Tiiny Pocket tools for DeepSeek Harness: models, images, 3D and described voices.
 - [natgurlain/dsh-dev-ports](https://github.com/natgurlain/dsh-dev-ports) — Dev server ports for DeepSeek Harness: agents take ports from your machine's port registry and return friendly URLs.
+- [ame-code/dsh-explorer-open](https://github.com/ame-code/dsh-explorer-open) — Windows Explorer context menu entries that open any folder, or the folder of the right-clicked file, in a new DeepSeek Harness session.
+- [longguanhong0755/dsh-ssh](https://github.com/longguanhong0755/dsh-ssh) — Remote workspaces for DSH: SSH, WSL and Docker in one list, with a one-click browser view of the remote DSH.

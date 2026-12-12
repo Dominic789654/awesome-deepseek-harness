@@ -2687,3 +2687,7 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [xiangshengyun/dsh-quickfind](https://github.com/xiangshengyun/dsh-quickfind) — Ctrl+F find-in-conversation for DeepSeek Harness, with Enter and arrow-key navigation and no host DOM rewritten.
 
 - [boldandigital/dsh-plan-quota-chip](https://github.com/boldandigital/dsh-plan-quota-chip) — Plan quota chip for the DSH composer dock: shows the tightest remaining MiniMax or OpenDesign plan quota.
+- [junmaing/dsh-ui-tweaks](https://github.com/junmaing/dsh-ui-tweaks) — Presentation-only UI polish for the DSH Web GUI; no change to server interaction, tool calls or model output.
+- [Voidja/dsh-next-footer](https://github.com/Voidja/dsh-next-footer) — Turn-end footer that recommends the concrete next instruction and the DSH tool or plugin to invoke, based on a local catalog.
+- [w3286879/deepseek-harness-branding](https://github.com/w3286879/deepseek-harness-branding) — Native lightweight sidebar branding plugin for DSH.
+- [Young-skyyy/dsh-ding-chime](https://github.com/Young-skyyy/dsh-ding-chime) — Completion chime plugin for DSH: a sound at the end of each turn, taskbar button flashing, tray mute and 10 tones.

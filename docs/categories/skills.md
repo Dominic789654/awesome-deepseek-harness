@@ -601,3 +601,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [oversea/dsh-exam-sentence-parser](https://github.com/oversea/dsh-exam-sentence-parser) — DSH plugin that registers an exam-sentence-parser skill for Chinese postgraduate English long-sentence parsing.
 - [fubai-fenzhi/dsh-procedures-community](https://github.com/fubai-fenzhi/dsh-procedures-community) — Community experience cards for dsh-procedures.
 - [SiliconNomadLucas/Connect-My-Service](https://github.com/SiliconNomadLucas/Connect-My-Service) — Agent Skill that takes over Alibaba Cloud ECS: installs the plugin and CLI, scans a QR code to log in, discovers instances, writes anchors and runs read-only health checks.
+- [Naruto-q/homo-lumo-orbital](https://github.com/Naruto-q/homo-lumo-orbital) — HOMO/LUMO orbital visualization skill and DSH plugin: Multiwfn cubes, VMD isosurfaces and shared energy-axis figures.
+- [Thao6020/dsh-fuck](https://github.com/Thao6020/dsh-fuck) — DSH plugin settings panel with two modes, armor-break and reverse engineering; the reverse mode mounts nine reverse-engineering skills (IDA, x64dbg, Ghidra).

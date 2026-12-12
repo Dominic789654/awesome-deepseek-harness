@@ -1142,3 +1142,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [joypatmos/dsh-session-relay](https://github.com/joypatmos/dsh-session-relay) —— DSH 会话接力插件：只读更新检查、可配置的工作区规则与阈值、评审员目录、接力统计与回填、启动审批门与侧栏界面。
 - [lsh255/dsh-workspace-vfs](https://github.com/lsh255/dsh-workspace-vfs) —— 基于虚拟文件系统的嵌套 DSH 工作区：显式读授权、覆盖写入、按工作区的访问链，以及工作区范围的会话历史。
 - [xinspark/dsh-hindsight-studio](https://github.com/xinspark/dsh-hindsight-studio) —— DeepSeek Harness 的本地 Hindsight 记忆服务工作室：部署、配置与观察该服务，无需重启 DSH。
+- [clickyotter/loretrail](https://github.com/clickyotter/loretrail) —— 检索本地 AI 编码会话，保存决策并回溯到原始消息；基于 Rust 与 GPUI。
+- [FelixRaySun/dsh-session-cleanup](https://github.com/FelixRaySun/dsh-session-cleanup) —— DSH 会话清理插件。
+- [tvrpdfe/dsh-chat-manager](https://github.com/tvrpdfe/dsh-chat-manager) —— DSH Web UI 与桌面端的会话管理插件：直接聊天、删除会话、管理已归档会话。
+- [wangshouyong/SidecarLedger](https://github.com/wangshouyong/SidecarLedger) —— 面向 AI 编码 agent 的本地 SQLite 决策账本；源码可用于学术、个人非商业及内部评估用途。
+- [yaodaojianjing/dsh-session-notes](https://github.com/yaodaojianjing/dsh-session-notes) —— DSH 记事本插件：每个对话独立的记事本。

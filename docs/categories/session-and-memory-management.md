@@ -1144,3 +1144,8 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [joypatmos/dsh-session-relay](https://github.com/joypatmos/dsh-session-relay) — DSH session-relay plugin: read-only update check, configurable workspace rules and thresholds, reviewer catalog, relay statistics and backfill, a bootstrap approval gate and a sidebar GUI.
 - [lsh255/dsh-workspace-vfs](https://github.com/lsh255/dsh-workspace-vfs) — Nested DSH workspaces over a virtual filesystem: explicit read grants, overlay writes, a per-workspace access chain and workspace-scoped session history.
 - [xinspark/dsh-hindsight-studio](https://github.com/xinspark/dsh-hindsight-studio) — Studio for the local Hindsight memory service in DeepSeek Harness: deploy, configure and observe it without restarting DSH.
+- [clickyotter/loretrail](https://github.com/clickyotter/loretrail) — Search local AI coding sessions, save decisions and trace them back to the original messages; built with Rust and GPUI.
+- [FelixRaySun/dsh-session-cleanup](https://github.com/FelixRaySun/dsh-session-cleanup) — Session cleanup plugin for DeepSeek Harness.
+- [tvrpdfe/dsh-chat-manager](https://github.com/tvrpdfe/dsh-chat-manager) — Session management plugin for the DSH Web UI and desktop app: chat, delete sessions and manage archived sessions.
+- [wangshouyong/SidecarLedger](https://github.com/wangshouyong/SidecarLedger) — Local SQLite decision ledger for AI coding agents; source-available for academic, personal non-commercial and internal evaluation use.
+- [yaodaojianjing/dsh-session-notes](https://github.com/yaodaojianjing/dsh-session-notes) — Notepad plugin for DSH: an independent scratchpad per conversation.
