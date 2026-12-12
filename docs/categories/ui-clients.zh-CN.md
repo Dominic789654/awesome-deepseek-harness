@@ -2668,3 +2668,13 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Panda-myj/dsh-sysmon](https://github.com/Panda-myj/dsh-sysmon) —— DSH Web 界面的 CPU / GPU / 内存状态栏，支持本机与通过 SSH 连接的 dsh-remote 服务器。
 - [xgame1024/dsh-desktop-plus](https://github.com/xgame1024/dsh-desktop-plus) —— 更顺手的 DSH 桌面外壳。
 - [YaeAyako/dsh-cot-zh](https://github.com/YaeAyako/dsh-cot-zh) —— 适用于 Windows 上 DSH 桌面客户端的思考过程翻译插件。
+
+- [hluica/dsh-agent-preset-text](https://github.com/hluica/dsh-agent-preset-text) —— 在显示时按语言、预设与运行时条件覆盖 Agent 预设的名称和描述，不修改预设本身。
+- [hluica/dsh-custom-css](https://github.com/hluica/dsh-custom-css) —— 编辑自定义 CSS 片段并实时应用到 DSH 界面，仅允许引用本地文件。
+- [hluica/dsh-enhanced-prompt](https://github.com/hluica/dsh-enhanced-prompt) —— 用与助手回复相同的 GFM 管线把用户提示词渲染成 Markdown，保留引用芯片与选中文本的引用预览。
+- [HonestShine/dsh-desktop-notify](https://github.com/HonestShine/dsh-desktop-notify) —— DSH 原生桌面通知：通知内可直接审批，音效可自定义。
+- [MEALSEA/dsh-prompt-enhance](https://github.com/MEALSEA/dsh-prompt-enhance) —— DSH 一键提示词改进：预览后再应用，可选模型，并适配主题与语言。
+- [Mizar-Silexeth/dsh-settings-hub](https://github.com/Mizar-Silexeth/dsh-settings-hub) —— DSH 设置中心插件：把埋在深处的开关提到面板顶层。
+- [nf102/dsh-model-menu-collapse](https://github.com/nf102/dsh-model-menu-collapse) —— 面向 DSH 输入框模型菜单的按厂商折叠开关：把某个厂商的模型列表收起到标题行。
+- [Stijnus/dsh-prompt-rewrite](https://github.com/Stijnus/dsh-prompt-rewrite) —— DSH 提示词重写：以三种风格预览、应用与撤销输入框重写（npm 上发布为 dsh-prompt-rewrite）。
+- [Stijnus/dsh-workspace-studio](https://github.com/Stijnus/dsh-workspace-studio) —— DSH 侧栏整理插件：可折叠的工作区分区、AI 整理器、会话移动、批量整理与会话删除。

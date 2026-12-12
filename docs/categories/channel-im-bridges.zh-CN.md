@@ -352,3 +352,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [pgg-www/dsh-feishu-agent](https://github.com/pgg-www/dsh-feishu-agent) —— 飞书智能体助手：把 DeepSeek Harness 接入飞书私聊与群聊，支持原消息回复、人工审核、延迟交付、细粒度授权与可视化面板。
 - [gc233402-blip/dsh-pec-cg](https://github.com/gc233402-blip/dsh-pec-cg) —— dsh-PEC 的非官方增强版（fork）：手机网关、扫码配对、拍照与文件上传、排队消息与来源安全加固。
 - [tihuzushi/dsh-phone-bridge](https://github.com/tihuzushi/dsh-phone-bridge) —— 把手机桥接与移动端界面合为一个 DSH 插件。
+
+- [foxsave1015/qq-bridge-toolkit](https://github.com/foxsave1015/qq-bridge-toolkit) —— 把 QQ 账号接入 OpenAI 兼容聊天模型的桥接工具包：OneBot 11 与 Telegram 适配器、富消息段、唤醒策略、记忆与定时。

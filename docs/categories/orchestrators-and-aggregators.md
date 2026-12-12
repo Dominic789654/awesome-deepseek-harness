@@ -337,3 +337,6 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [omdsh-dev/dsh-better-dsh](https://github.com/omdsh-dev/dsh-better-dsh) — All-in-one enhancement suite for DSH aimed at more efficient multi-agent collaboration and taking complex tasks from idea to delivery.
 - [DDNdles/dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) — Dual-model planner and executor orchestration for DSH: read-only planning, same-turn hand-offs and bounded replanning from a native composer control.
 - [OldBulls/dsbot-hive](https://github.com/OldBulls/dsbot-hive) — Installs an AI team on DSH and DS Bot: multi-bot roles, knowledge base, workbench, automatic backups and health patrols.
+
+- [Midnight-1991/dsh-project-supervisor](https://github.com/Midnight-1991/dsh-project-supervisor) — Project supervisor for DSH: a resident rules pack, parallel conversation panels (Agent Teams) and a web supervisor dashboard, with automatic work, read-only queue messages, team and task boards, model collaboration, environment checks, one-click acceptance and handoff notes (MIT).
+- [Mu-1221/dsh-agent-orchestrator](https://github.com/Mu-1221/dsh-agent-orchestrator) — DSH plugin for agent role division and downstream model dispatch through an injected llm service.

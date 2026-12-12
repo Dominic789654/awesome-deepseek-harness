@@ -348,3 +348,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [pgg-www/dsh-feishu-agent](https://github.com/pgg-www/dsh-feishu-agent) — Feishu agent assistant that connects DeepSeek Harness to Feishu direct and group chats, with original-message replies, human review, delayed delivery, fine-grained authorization and a visual panel.
 - [gc233402-blip/dsh-pec-cg](https://github.com/gc233402-blip/dsh-pec-cg) — Unofficial enhanced fork of dsh-PEC: phone gateway, QR pairing, photo and file upload, queued messages and source hardening.
 - [tihuzushi/dsh-phone-bridge](https://github.com/tihuzushi/dsh-phone-bridge) — Phone bridge and mobile shell UI packaged as a single DSH plugin.
+
+- [foxsave1015/qq-bridge-toolkit](https://github.com/foxsave1015/qq-bridge-toolkit) — QQ bridge toolkit for OpenAI-compatible chat models: OneBot 11 and Telegram adapters, rich message segments, wake policy, memory and scheduling.

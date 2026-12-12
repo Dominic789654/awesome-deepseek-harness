@@ -1269,3 +1269,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [wuuuuu123-32/video-digest](https://github.com/wuuuuu123-32/video-digest) —— 把视频降维成 agent 可读的材料：字幕全文与关键帧拼图，用于总结、提取信息和看教程演示。
 - [wyhgoodjob/dsh-gloss](https://github.com/wyhgoodjob/dsh-gloss) —— DSH 语境化生词注释插件：选中文本、按上下文理解、朗读并保存生词本。
 - [yichen-x32/dsh-session-plugin-picker](https://github.com/yichen-x32/dsh-session-plugin-picker) —— 按会话选择工具的插件：每个会话自行选择模型可见的能力，按能力包分组。
+
+- [brungcm/dsh-smart-notes](https://github.com/brungcm/dsh-smart-notes) —— DSH 智能笔记：收藏文章、视频与 PDF，生成 AI 摘要，并用知识图谱串联笔记。
+- [ccgo26/dsh-app-updater](https://github.com/ccgo26/dsh-app-updater) —— DSH 插件：检测本机已安装应用的新版本，用厂商全量安装包一键静默更新（Windows/winget、macOS/Homebrew，按 ARM64/x64 选包）。
+- [DDNdles/dsh-study](https://github.com/DDNdles/dsh-study) —— DSH 通用刷题插件：刷题、错题复盘，并生成试卷与讲评（LaTeX PDF、PPT），支持 /study 协作。
+- [horizon383/dsh-capmap](https://github.com/horizon383/dsh-capmap) —— DSH 能力地图：枚举可用工具、组合工具，并找出还缺什么。
+- [HTREF1638/dsh-browser-live](https://github.com/HTREF1638/dsh-browser-live) —— DSH 插件：agent 与人类共用同一个 Chromium 实例，左侧抽屉实时操作并提供 browser_* 工具。
+- [ityyq777/dsh-workbench](https://github.com/ityyq777/dsh-workbench) —— DSH 个人工作台：本地优先的任务、标签与站点插件。
+- [Kopchan/chadAI-connect](https://github.com/Kopchan/chadAI-connect) —— 把 ChadAI 模型接入 OpenCode 与 DeepSeek Harness。
+- [Mizar-Silexeth/dsh-quality-gauge](https://github.com/Mizar-Silexeth/dsh-quality-gauge) —— DSH 执行质量评估插件：L1 确定性检查加 L2 语义评分，逐轮给会话打分。
+- [pengivy-yan/dsh-mail](https://github.com/pengivy-yan/dsh-mail) —— DSH 邮件插件：多账户 IMAP 收件、Gmail API、OAuth 网页登录、纯文本发信与安全阅读。

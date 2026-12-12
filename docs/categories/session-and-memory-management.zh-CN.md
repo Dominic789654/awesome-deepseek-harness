@@ -1151,3 +1151,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [lij0000-arch/dsh-workspace-migrate](https://github.com/lij0000-arch/dsh-workspace-migrate) —— 按工作区迁移 DSH 会话、项目文件与附件，并重映射路径。
 - [qcy-good/dsh-session-log](https://github.com/qcy-good/dsh-session-log) —— 读取与解码 DSH 会话日志；解码返回临时 JSONL 路径并自动清理自身临时文件。
 - [xiaobu573040026/dsh-memory-nexus](https://github.com/xiaobu573040026/dsh-memory-nexus) —— 「忆枢」：DSH 上下文与记忆一体化插件，含上下文洞察、分层记忆、关系图谱、作用域授权与治理控制台。
+
+- [hluica/dsh-session-deleater](https://github.com/hluica/dsh-session-deleater) —— 安全删除本地 DSH 会话及其投影缓存、工作区引用与可选媒体文件。
+- [JinRuiAMOPhy/dsh-branch-handoff](https://github.com/JinRuiAMOPhy/dsh-branch-handoff) —— 把长 DSH 会话剪成可移植的种子，并把材料带入新对话。
+- [Mizar-Silexeth/dsh-session-lock](https://github.com/Mizar-Silexeth/dsh-session-lock) —— DSH 会话互斥锁：基于浏览器原生 Web Locks API，防止同一会话被多个标签页或窗口并发编辑，与 DSH 的进程级会话锁互补。
+- [swenbo1-web/agents-learning](https://github.com/swenbo1-web/agents-learning) —— 面向 Codex、Antigravity 与 DSH 的本地优先记忆引擎：结论优先的渐进检索、工具报错自动跟进、压缩后存活、反例熔断与可视化界面。

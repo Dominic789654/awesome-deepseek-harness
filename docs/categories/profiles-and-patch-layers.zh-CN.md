@@ -330,3 +330,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [SkylerFee/dsh-llm-opencode-go-live](https://github.com/SkylerFee/dsh-llm-opencode-go-live) —— DSH 的 OpenCode Go 动态模型目录插件：从 Models.dev 读取 `opencode-go` 目录，并注册独立的 `opencode-go-live` 路由。
 - [fyjgtddco/DSH-SW-and-CAD](https://github.com/fyjgtddco/DSH-SW-and-CAD) —— 面向 CAD / SolidWorks 机械设计的 DeepSeek Harness 工程模式预设：需求访谈、三维建模、有限元校核与出图交付，关键闸门由 Python 脚本强制。
 - [Tao-BlueChubbyFish/dsh-ntr-zh-patch](https://github.com/Tao-BlueChubbyFish/dsh-ntr-zh-patch) —— dsh-ntr 的非官方中文补丁：翻译 CodeBuddy ACP 的权限弹窗、权限模式与配置面板。
+
+- [hluica/dsh-preset-workspace-hook](https://github.com/hluica/dsh-preset-workspace-hook) —— DSH 插件：按工作区路径为新会话切换 Agent 预设。

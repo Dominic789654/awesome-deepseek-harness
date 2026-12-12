@@ -2697,3 +2697,13 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Panda-myj/dsh-sysmon](https://github.com/Panda-myj/dsh-sysmon) — CPU, GPU and memory status bar for the DSH Web interface, covering the local machine and dsh-remote servers over SSH.
 - [xgame1024/dsh-desktop-plus](https://github.com/xgame1024/dsh-desktop-plus) — A more comfortable desktop shell for DSH.
 - [YaeAyako/dsh-cot-zh](https://github.com/YaeAyako/dsh-cot-zh) — Thinking-process translation plugin for the DSH desktop client on Windows.
+
+- [hluica/dsh-agent-preset-text](https://github.com/hluica/dsh-agent-preset-text) — Overrides Agent preset names and descriptions at display time by locale, preset and runtime conditions, without modifying the presets.
+- [hluica/dsh-custom-css](https://github.com/hluica/dsh-custom-css) — Edits a custom CSS fragment and applies it to the DSH interface live; only local files can be referenced.
+- [hluica/dsh-enhanced-prompt](https://github.com/hluica/dsh-enhanced-prompt) — Renders the user prompt as Markdown with the same GFM pipeline used for assistant replies, keeping reference chips and selected-text quote previews.
+- [HonestShine/dsh-desktop-notify](https://github.com/HonestShine/dsh-desktop-notify) — Native desktop notifications for DSH with inline approval buttons and customizable sounds.
+- [MEALSEA/dsh-prompt-enhance](https://github.com/MEALSEA/dsh-prompt-enhance) — One-click prompt improvement for DSH with preview-and-apply, model selection, and theme and language awareness.
+- [Mizar-Silexeth/dsh-settings-hub](https://github.com/Mizar-Silexeth/dsh-settings-hub) — Settings hub for DSH that moves deeply buried switches to the top level of the panel.
+- [nf102/dsh-model-menu-collapse](https://github.com/nf102/dsh-model-menu-collapse) — Per-provider collapse toggles for the DSH composer model menu: folds a vendor's model list down to its heading line.
+- [Stijnus/dsh-prompt-rewrite](https://github.com/Stijnus/dsh-prompt-rewrite) — Prompt rewriting for DSH: preview, apply and undo composer rewrites in three styles (also published on npm as dsh-prompt-rewrite).
+- [Stijnus/dsh-workspace-studio](https://github.com/Stijnus/dsh-workspace-studio) — Organizes the DSH sidebar: collapsible workspace sections, an AI organizer, conversation moves, bulk organize and conversation deletion.

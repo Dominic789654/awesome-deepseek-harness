@@ -1153,3 +1153,8 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [lij0000-arch/dsh-workspace-migrate](https://github.com/lij0000-arch/dsh-workspace-migrate) — Workspace-scoped DSH migration of conversations, project files and attachments with path remapping.
 - [qcy-good/dsh-session-log](https://github.com/qcy-good/dsh-session-log) — Reads and decodes DSH session logs; decoding returns a temporary JSONL path and prunes its own temp files.
 - [xiaobu573040026/dsh-memory-nexus](https://github.com/xiaobu573040026/dsh-memory-nexus) — "Memory Nexus": context and memory plugin for DSH combining context insight, layered memory, relationship graphs, scoped authorization and a governance console.
+
+- [hluica/dsh-session-deleater](https://github.com/hluica/dsh-session-deleater) — Safely deletes a local DSH session together with its projection cache, workspace references and optional media.
+- [JinRuiAMOPhy/dsh-branch-handoff](https://github.com/JinRuiAMOPhy/dsh-branch-handoff) — Cuts long DSH sessions into portable seeds and carries materials into a fresh conversation.
+- [Mizar-Silexeth/dsh-session-lock](https://github.com/Mizar-Silexeth/dsh-session-lock) — Cross-tab mutex for DSH sessions built on the browser Web Locks API, preventing concurrent editing of one session from multiple tabs or windows; complements the process-level session lock in DSH.
+- [swenbo1-web/agents-learning](https://github.com/swenbo1-web/agents-learning) — Local-first governed memory engine for Codex, Antigravity and DSH: conclusion-first progressive retrieval, automatic follow-up on tool errors, compaction survival, counterexample circuit breakers and a visual UI.
