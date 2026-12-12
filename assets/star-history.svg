@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Star history for Dominic789654/awesome-deepseek-harness">
-  <title>Star history for Dominic789654/awesome-deepseek-harness — 461 stars as of 2026-12-10</title>
+  <title>Star history for Dominic789654/awesome-deepseek-harness — 461 stars as of 2026-12-11</title>
   <defs>
     <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#2563eb" stop-opacity="0.22"/>
@@ -14,9 +14,9 @@
   <line x1="58" y1="141.0" x2="582" y2="141.0" stroke="#e5e7eb" stroke-width="1"/>
   <line x1="58" y1="81.5" x2="582" y2="81.5" stroke="#e5e7eb" stroke-width="1"/>
   <line x1="58" y1="22.0" x2="582" y2="22.0" stroke="#e5e7eb" stroke-width="1"/>
-  <polygon points="58,260 58.0,260.0 62.4,259.5 75.6,203.8 80.0,190.5 84.4,186.7 568.8,42.5 573.2,42.0 577.6,40.6 582.0,40.6 582.0,260" fill="url(#fill)"/>
-  <polyline points="58.0,260.0 62.4,259.5 75.6,203.8 80.0,190.5 84.4,186.7 568.8,42.5 573.2,42.0 577.6,40.6 582.0,40.6" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="58.0" cy="260.0" r="2.5" fill="#2563eb"/><circle cx="62.4" cy="259.5" r="2.5" fill="#2563eb"/><circle cx="75.6" cy="203.8" r="2.5" fill="#2563eb"/><circle cx="80.0" cy="190.5" r="2.5" fill="#2563eb"/><circle cx="84.4" cy="186.7" r="2.5" fill="#2563eb"/><circle cx="568.8" cy="42.5" r="2.5" fill="#2563eb"/><circle cx="573.2" cy="42.0" r="2.5" fill="#2563eb"/><circle cx="577.6" cy="40.6" r="2.5" fill="#2563eb"/><circle cx="582.0" cy="40.6" r="2.5" fill="#2563eb"/>
+  <polygon points="58,260 58.0,260.0 62.4,259.5 75.5,203.8 79.8,190.5 84.2,186.7 564.5,42.5 568.9,42.0 573.3,40.6 577.6,40.6 582.0,40.6 582.0,260" fill="url(#fill)"/>
+  <polyline points="58.0,260.0 62.4,259.5 75.5,203.8 79.8,190.5 84.2,186.7 564.5,42.5 568.9,42.0 573.3,40.6 577.6,40.6 582.0,40.6" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="58.0" cy="260.0" r="2.5" fill="#2563eb"/><circle cx="62.4" cy="259.5" r="2.5" fill="#2563eb"/><circle cx="75.5" cy="203.8" r="2.5" fill="#2563eb"/><circle cx="79.8" cy="190.5" r="2.5" fill="#2563eb"/><circle cx="84.2" cy="186.7" r="2.5" fill="#2563eb"/><circle cx="564.5" cy="42.5" r="2.5" fill="#2563eb"/><circle cx="568.9" cy="42.0" r="2.5" fill="#2563eb"/><circle cx="573.3" cy="40.6" r="2.5" fill="#2563eb"/><circle cx="577.6" cy="40.6" r="2.5" fill="#2563eb"/><circle cx="582.0" cy="40.6" r="2.5" fill="#2563eb"/>
   <line x1="58" y1="260" x2="582" y2="260" stroke="#9ca3af" stroke-width="1"/>
   <line x1="58" y1="22" x2="58" y2="260" stroke="#9ca3af" stroke-width="1"/>
   <text x="48" y="264.0" text-anchor="end" font-size="11" fill="#6b7280">0</text>
@@ -25,7 +25,7 @@
   <text x="48" y="85.5" text-anchor="end" font-size="11" fill="#6b7280">375</text>
   <text x="48" y="26.0" text-anchor="end" font-size="11" fill="#6b7280">500</text>
   <text x="58.0" y="280" text-anchor="start" font-size="11" fill="#6b7280">Aug 13</text>
-  <text x="84.4" y="280" text-anchor="middle" font-size="11" fill="#6b7280">Aug 19</text>
-  <text x="582.0" y="280" text-anchor="end" font-size="11" fill="#6b7280">Dec 10</text>
+  <text x="564.5" y="280" text-anchor="middle" font-size="11" fill="#6b7280">Dec 07</text>
+  <text x="582.0" y="280" text-anchor="end" font-size="11" fill="#6b7280">Dec 11</text>
   <text x="582" y="292" text-anchor="end" font-size="9" fill="#9ca3af">self-hosted · daily sample</text>
 </svg>
