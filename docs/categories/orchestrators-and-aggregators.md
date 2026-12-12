@@ -334,3 +334,4 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [kasonTz/kai-align-first](https://github.com/kasonTz/kai-align-first) — Make the agent state its understanding before acting: two confirmation gates plus sharded execution.
 - [cjh235142-svg/dsh-trigger](https://github.com/cjh235142-svg/dsh-trigger) — Task-style trigger engine plugin for DeepSeek Harness.
 - [EtienneLescot/one-chat-project](https://github.com/EtienneLescot/one-chat-project) — Run an entire project from one conversation: a coordinator hub with parallel sub-conversations, shared memory and a visual cockpit for Antigravity, Codex, OpenCode, DeepSeek Harness and more.
+- [omdsh-dev/dsh-better-dsh](https://github.com/omdsh-dev/dsh-better-dsh) — All-in-one enhancement suite for DSH aimed at more efficient multi-agent collaboration and taking complex tasks from idea to delivery.

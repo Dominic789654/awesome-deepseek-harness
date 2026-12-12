@@ -108,3 +108,5 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [ALexoyXD/dsh-free-time](https://github.com/ALexoyXD/dsh-free-time) —— 给 DSH 一段自由时间：拿现实世界的小时当预算，一轮一轮往下做事，窗口走完自动停。
 
 - [yancanny/dsh-plugin-melete](https://github.com/yancanny/dsh-plugin-melete) —— Melete：DSH 插件，用于复盘你与 AI 的协作习惯与协作素养。
+- [CrepuscularIRIS/poteto-wish-coding](https://github.com/CrepuscularIRIS/poteto-wish-coding) —— 面向原生 DSH PTC 的愿望驱动开发模板，含异步顾问、视觉打磨与基于证据的评审。
+- [YannByte/wombat](https://github.com/YannByte/wombat) —— 把一次任务中学到的东西用于改进 agent 下一次的表现：找出工作区 Agent Harness 的缺口，并在真实任务上验证改动。

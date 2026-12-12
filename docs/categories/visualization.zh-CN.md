@@ -360,3 +360,5 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [sonhoang23/dsh-mermaid-studio](https://github.com/sonhoang23/dsh-mermaid-studio) —— 面向 DSH 的原生 Mermaid Studio 插件：可视化图表编辑、实时预览、工作区集成与 Markdown 支持。
 - [sonhoang23/dsh-mindmap](https://github.com/sonhoang23/dsh-mindmap) —— 面向 DSH Better Sidebar 的 Markdown 优先交互式思维导图查看器，支持响应式布局与可配置的节点换行。
 - [dawangjiaowolaixunshan-dot/dsh-banana-canvas](https://github.com/dawangjiaowolaixunshan-dot/dsh-banana-canvas) —— DSH 多引擎无限画布插件：Nano Banana、Gemini Web、ChatGPT Web、OpenAI 兼容接口（GPT Image / 豆包 / FLUX）与 LocalAI。
+- [FtShare-Lab/SuperKLine](https://github.com/FtShare-Lab/SuperKLine) —— 面向 DeepSeek Harness 与 Codex 的交互式 K 线分析插件：多市场行情、技术指标、支撑压力位、新闻与基本面，并在原生侧栏中展示。
+- [iyidgnaw/dsh-agentic-canvas](https://github.com/iyidgnaw/dsh-agentic-canvas) —— 由 agent 操作的本地优先讨论画布：一问一答一个节点，可从 DSH 侧栏或独立界面驱动，无需第二个模型循环。

@@ -2658,3 +2658,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [xiangshengyun/dsh-quickfind](https://github.com/xiangshengyun/dsh-quickfind) —— DeepSeek Harness 的会话内 Ctrl+F 查找：支持 Enter 与方向键导航，不重写宿主 DOM。
 
 - [boldandigital/dsh-plan-quota-chip](https://github.com/boldandigital/dsh-plan-quota-chip) —— DSH 输入区停靠栏里的套餐额度小挂件：显示 MiniMax 或 OpenDesign 套餐中最紧的剩余额度。
+- [junmaing/dsh-ui-tweaks](https://github.com/junmaing/dsh-ui-tweaks) —— 仅作用于界面的 DSH Web GUI 显示增强，不改变与服务器的交互、工具调用或模型输出。
+- [Voidja/dsh-next-footer](https://github.com/Voidja/dsh-next-footer) —— 轮次结束时的页脚：基于本地目录推荐具体的下一步指令以及要调用的 DSH 工具或插件。
+- [w3286879/deepseek-harness-branding](https://github.com/w3286879/deepseek-harness-branding) —— DSH 轻量级原生侧栏品牌插件。
+- [Young-skyyy/dsh-ding-chime](https://github.com/Young-skyyy/dsh-ding-chime) —— DSH 完成提示音插件：每轮结束响一声、任务栏按钮闪烁、托盘静音与 10 种音色。
