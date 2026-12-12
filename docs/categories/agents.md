@@ -531,3 +531,6 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [fubaobei73-tech/dsh-advisor](https://github.com/fubaobei73-tech/dsh-advisor) — Read-only observer copilot for DSH: an independent sub-agent reads the session digest and answers where things stand, whether anything is wrong and what to do next, without interrupting the main task or consuming main-session tokens.
 - [YuanCao1996/dsh-game-jinbao](https://github.com/YuanCao1996/dsh-game-jinbao) — Jinbao, a game-focused AI agent.
 - [Casper-Mars/dsh-agent-uiux](https://github.com/Casper-Mars/dsh-agent-uiux) — UI/UX designer role pack for DSH: a persona, read-only skills and a uiux preset.
+
+- [hluica/dsh-chat-mode](https://github.com/hluica/dsh-chat-mode) — Conversation-first Agent preset for DSH: reads files only on request, keeps shell and web search opt-in, and limits permissions to read-only or workspace-write.
+- [hluica/dsh-parent-instructions](https://github.com/hluica/dsh-parent-instructions) — Parent-workspace AGENTS.md guidance for nested workspaces in DeepSeek Harness.

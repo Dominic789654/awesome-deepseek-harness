@@ -585,3 +585,8 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [better-er/dsh-cache-billing](https://github.com/better-er/dsh-cache-billing) — "DSH Cache Billing": shows token and cost accounting for cache hits, misses and output in the context-ring popover, with automatic peak/off-peak pricing.
 - [better-er/dsh-peak-block](https://github.com/better-er/dsh-peak-block) — "DSH Peak Block": blocks model requests to the official DeepSeek API during the weekday peak-pricing window in Beijing time, and does not block on statutory holidays.
 - [lishibin/dsh-modelops](https://github.com/lishibin/dsh-modelops) — Local model selection for DSH: compares quality, cost per successful task and latency across static and adaptive routing policies.
+
+- [emopig/dsh-thrift-mode](https://github.com/emopig/dsh-thrift-mode) — Thrift agent preset with ¥0.50 spend confirmations for DeepSeek Harness.
+- [Mizar-Silexeth/dsh-cost-meter](https://github.com/Mizar-Silexeth/dsh-cost-meter) — Session cost meter for DSH: counts tokens and requests by model and channel and shows the result in the interface.
+- [Mizar-Silexeth/dsh-peak-gate](https://github.com/Mizar-Silexeth/dsh-peak-gate) — Request gate for DSH: suspends model requests during peak hours to save cost, waits and retries after network or connection failures without ending the session, and allows per-conversation or timed bypass.
+- [Mizar-Silexeth/dsh-usage-guard](https://github.com/Mizar-Silexeth/dsh-usage-guard) — Usage guard for DSH: probes and guards quota through real model API calls.

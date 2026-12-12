@@ -1269,3 +1269,13 @@ _Plugins that give the agent tools for external services (container registries, 
 - [wuuuuu123-32/video-digest](https://github.com/wuuuuu123-32/video-digest) — Turns videos into agent-readable material: full subtitles plus keyframe montages for summarizing, extracting information and following tutorials.
 - [wyhgoodjob/dsh-gloss](https://github.com/wyhgoodjob/dsh-gloss) — Contextual word glosses for DSH: select text, understand it in context, hear it and keep a glossary.
 - [yichen-x32/dsh-session-plugin-picker](https://github.com/yichen-x32/dsh-session-plugin-picker) — Per-conversation tool picker for DSH: each session chooses which capabilities its model can see, grouped into capability packs.
+
+- [brungcm/dsh-smart-notes](https://github.com/brungcm/dsh-smart-notes) — Smart Notes for DSH: capture articles, videos and PDFs, generate AI summaries and connect notes in a knowledge graph.
+- [ccgo26/dsh-app-updater](https://github.com/ccgo26/dsh-app-updater) — Detects installed applications with new versions and updates them with the vendor's full installer (Windows/winget, macOS/Homebrew, ARM64/x64 package selection).
+- [DDNdles/dsh-study](https://github.com/DDNdles/dsh-study) — General-purpose study plugin for DSH: question drilling, wrong-answer review, and exam paper / review-deck generation (LaTeX PDF, PPT) with /study collaboration.
+- [horizon383/dsh-capmap](https://github.com/horizon383/dsh-capmap) — Capability map for DSH: enumerate available tools, compose them, and see what is missing.
+- [HTREF1638/dsh-browser-live](https://github.com/HTREF1638/dsh-browser-live) — DSH plugin where the agent and the human share one Chromium instance: a live drawer on the left plus browser_* tools.
+- [ityyq777/dsh-workbench](https://github.com/ityyq777/dsh-workbench) — Personal workbench for DSH: local-first tasks, tags and sites plugins.
+- [Kopchan/chadAI-connect](https://github.com/Kopchan/chadAI-connect) — Connects ChadAI models to OpenCode and DeepSeek Harness.
+- [Mizar-Silexeth/dsh-quality-gauge](https://github.com/Mizar-Silexeth/dsh-quality-gauge) — Execution-quality gauge for DSH: L1 deterministic checks plus L2 semantic scoring, scoring each turn of a session.
+- [pengivy-yan/dsh-mail](https://github.com/pengivy-yan/dsh-mail) — Mail plugin for DSH: multi-account IMAP inbox, Gmail API, OAuth web sign-in, plain-text sending and safe reading.

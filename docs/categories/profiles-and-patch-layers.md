@@ -329,3 +329,5 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [SkylerFee/dsh-llm-opencode-go-live](https://github.com/SkylerFee/dsh-llm-opencode-go-live) — OpenCode Go live model catalog plugin for DSH: reads the `opencode-go` catalog from Models.dev and registers a separate `opencode-go-live` route.
 - [fyjgtddco/DSH-SW-and-CAD](https://github.com/fyjgtddco/DSH-SW-and-CAD) — Engineering-mode preset for DeepSeek Harness aimed at CAD / SolidWorks mechanical design: requirement interview, 3D modeling, finite-element checks and drawing delivery, with key gates enforced in Python.
 - [Tao-BlueChubbyFish/dsh-ntr-zh-patch](https://github.com/Tao-BlueChubbyFish/dsh-ntr-zh-patch) — Unofficial Chinese UI patch for dsh-ntr: translates the CodeBuddy ACP permission dialogs, permission modes and configuration panel.
+
+- [hluica/dsh-preset-workspace-hook](https://github.com/hluica/dsh-preset-workspace-hook) — DSH plugin that switches the Agent preset for new sessions according to workspace path.

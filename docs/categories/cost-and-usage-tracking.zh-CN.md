@@ -586,3 +586,8 @@ _token 用量、成本看板与预算告警插件。_
 - [better-er/dsh-cache-billing](https://github.com/better-er/dsh-cache-billing) —— 「DSH 缓存账单」：在上下文圆环弹层实时显示缓存命中、未命中与输出的 token 与金额，峰谷自动计价。
 - [better-er/dsh-peak-block](https://github.com/better-er/dsh-peak-block) —— 在高峰时段拦截发往官方 DeepSeek 的模型请求，避开高峰双倍计价，法定节假日全天不拦。
 - [lishibin/dsh-modelops](https://github.com/lishibin/dsh-modelops) —— DSH 本地选型工具：对比静态与自适应路由策略下的质量、单任务成功成本与延迟。
+
+- [emopig/dsh-thrift-mode](https://github.com/emopig/dsh-thrift-mode) —— DeepSeek Harness 的省钱 agent 预设：单次消费超过 ¥0.50 需确认。
+- [Mizar-Silexeth/dsh-cost-meter](https://github.com/Mizar-Silexeth/dsh-cost-meter) —— DSH 会话费用计量插件：按模型与通道统计 token 与请求数，直接在界面读数。
+- [Mizar-Silexeth/dsh-peak-gate](https://github.com/Mizar-Silexeth/dsh-peak-gate) —— DSH 请求闸门：高峰时段自动挂起模型请求省钱；断网或连接失败时挂起等待并自动重试，会话不中断；可按对话放行或限时免拦。
+- [Mizar-Silexeth/dsh-usage-guard](https://github.com/Mizar-Silexeth/dsh-usage-guard) —— DSH 用量守卫插件：通过实际调用模型 API 消耗额度来做探测与守护。

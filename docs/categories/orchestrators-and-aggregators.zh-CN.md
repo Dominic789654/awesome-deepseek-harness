@@ -354,3 +354,6 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [omdsh-dev/dsh-better-dsh](https://github.com/omdsh-dev/dsh-better-dsh) —— DSH 一站式增强套件，面向更高效的多代理协作，让复杂任务从想法走向交付。
 - [DDNdles/dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) —— 双模型规划/执行编排：只读规划、同轮交接与有界重规划，从原生输入框控件触发。
 - [OldBulls/dsbot-hive](https://github.com/OldBulls/dsbot-hive) —— 为 DSH + DS Bot 配置一支 AI 团队：多 Bot 分工、知识库、工作台、自动备份与巡检。
+
+- [Midnight-1991/dsh-project-supervisor](https://github.com/Midnight-1991/dsh-project-supervisor) —— DSH 项目主管：常驻规则包、并行对话框（Agent Teams）与 Web 主管面板，含自动工作、只读队列消息、团队与任务看板、模型协作、环境体检、一键验收与交接单（MIT）。
+- [Mu-1221/dsh-agent-orchestrator](https://github.com/Mu-1221/dsh-agent-orchestrator) —— DSH 插件：做 agent 角色分工，并通过注入的 llm 服务向下游派发模型请求。
