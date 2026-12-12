@@ -1253,3 +1253,8 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [steelunicorn/dsh-db-tool-ru](https://github.com/steelunicorn/dsh-db-tool-ru) —— dsh-db-tool 的 DSH 插件分支：俄语界面、英文服务层，并为每种授权提供数据库白名单，覆盖九种数据库引擎。
 - [wyf0931/dsh-story-board](https://github.com/wyf0931/dsh-story-board) —— DSH 的用户故事板插件：按产品、项目与迭代组织故事，并提供创建、导入与移动故事的 agent 工具。
 - [yebing137-cmd/dsh-plugin-github-repos](https://github.com/yebing137-cmd/dsh-plugin-github-repos) —— DeepSeek Harness 的只读 GitHub 仓库工具：搜索仓库、查看仓库信息与读取 README。
+
+- [boldandigital/dsh-google-drive](https://github.com/boldandigital/dsh-google-drive) —— DeepSeek Harness 的 Google Drive 集成：可用自己的 Google 账号登录或连接服务账号，在右侧栏浏览文件，并把文件直接拖进对话。
+- [boldandigital/dsh-mailgun](https://github.com/boldandigital/dsh-mailgun) —— 在 DeepSeek Harness 中通过 Mailgun HTTP API 发信：支持单条消息的打开与点击跟踪，并可读取投递与互动事件。
+- [longjoel/dsh-tiiny](https://github.com/longjoel/dsh-tiiny) —— 面向 DeepSeek Harness 的 Tiiny Pocket 工具：模型、图片、3D 与语音描述。
+- [natgurlain/dsh-dev-ports](https://github.com/natgurlain/dsh-dev-ports) —— DeepSeek Harness 的开发服务器端口管理：agent 从本机端口登记表领取端口，并返回易读的 URL。

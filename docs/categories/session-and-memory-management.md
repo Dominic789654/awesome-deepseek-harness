@@ -1140,3 +1140,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [him-steve/dsh-rem](https://github.com/him-steve/dsh-rem) — Layered memory for DeepSeek Harness: L1 resident memory injected each turn, L2 stored conclusions, and L3 full text retrieved on demand.
 - [shengsheng778/dsh-ark-lore](https://github.com/shengsheng778/dsh-ark-lore) — Arknights lore memory for DeepSeek Harness: faction files, alias routing, an in-world timeline, a full story archive, PRTS live lookup and dynamic updates.
 - [zaozi-bilp/memory-constellation](https://github.com/zaozi-bilp/memory-constellation) — Cross-session memory for DeepSeek Harness with a galaxy map view.
+
+- [joypatmos/dsh-session-relay](https://github.com/joypatmos/dsh-session-relay) — DSH session-relay plugin: read-only update check, configurable workspace rules and thresholds, reviewer catalog, relay statistics and backfill, a bootstrap approval gate and a sidebar GUI.
+- [lsh255/dsh-workspace-vfs](https://github.com/lsh255/dsh-workspace-vfs) — Nested DSH workspaces over a virtual filesystem: explicit read grants, overlay writes, a per-workspace access chain and workspace-scoped session history.
+- [xinspark/dsh-hindsight-studio](https://github.com/xinspark/dsh-hindsight-studio) — Studio for the local Hindsight memory service in DeepSeek Harness: deploy, configure and observe it without restarting DSH.

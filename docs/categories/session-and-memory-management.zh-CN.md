@@ -1138,3 +1138,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [him-steve/dsh-rem](https://github.com/him-steve/dsh-rem) —— 给 DSH 的分层记忆：L1 常驻记忆每轮注入，L2 存结论，L3 存原文按需检索。
 - [shengsheng778/dsh-ark-lore](https://github.com/shengsheng778/dsh-ark-lore) —— DeepSeek Harness 的明日方舟设定记忆：阵营档案、别名路由、世界观时间线、完整剧情库、PRTS 实时查询与动态更新。
 - [zaozi-bilp/memory-constellation](https://github.com/zaozi-bilp/memory-constellation) —— DeepSeek Harness 的跨会话记忆，配有星系图视图。
+
+- [joypatmos/dsh-session-relay](https://github.com/joypatmos/dsh-session-relay) —— DSH 会话接力插件：只读更新检查、可配置的工作区规则与阈值、评审员目录、接力统计与回填、启动审批门与侧栏界面。
+- [lsh255/dsh-workspace-vfs](https://github.com/lsh255/dsh-workspace-vfs) —— 基于虚拟文件系统的嵌套 DSH 工作区：显式读授权、覆盖写入、按工作区的访问链，以及工作区范围的会话历史。
+- [xinspark/dsh-hindsight-studio](https://github.com/xinspark/dsh-hindsight-studio) —— DeepSeek Harness 的本地 Hindsight 记忆服务工作室：部署、配置与观察该服务，无需重启 DSH。
