@@ -1221,3 +1221,7 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [frycod128/DSHLocalApi](https://github.com/frycod128/DSHLocalApi) — Local API relay for DSH: routes the harness's model requests through your own API endpoint.
 - [Toushou-114514/dsh-duckai-free](https://github.com/Toushou-114514/dsh-duckai-free) — Adds a Duck.ai free provider to DSH: live model catalog and thinking tiers, plus GPT Image generation through a local Duckai2API relay.
 - [Mooling0602/dsh-termux-fix](https://github.com/Mooling0602/dsh-termux-fix) — Patches and an idempotent installer to run @deepseek-ai/dsh on Termux/Android.
+
+- [boldandigital/dsh-minimax-native-tool-leak-guard](https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard) — Keeps MiniMax raw tool-call markup out of the DSH session: withholds the text when the provider fails to convert it into a tool call and retries the request.
+- [citydirector/DSH-build](https://github.com/citydirector/DSH-build) — Portable and desktop Windows builds of DeepSeek Harness, patched, smoke-tested and released following upstream.
+- [xiaobu573040026/dsh-perf-doctor](https://github.com/xiaobu573040026/dsh-perf-doctor) — Client-side performance diagnostics for DSH: static checks of each plugin's browser-side size and timer/observer counts, live frame-budget measurement (LoAF split into script, style and forced-layout parts) attributed to plugins, one-click pause for A/B comparison, and a Markdown report with measurements.

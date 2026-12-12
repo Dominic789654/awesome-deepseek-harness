@@ -107,3 +107,5 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [Read-Land/dsh-knowledge-base](https://github.com/Read-Land/dsh-knowledge-base) —— DSH 本地优先 Markdown 知识库插件：面板、搜索、编辑、文件与会话导入、原文保留与 agent 工具。
 - [shawlj/dsh-data-export](https://github.com/shawlj/dsh-data-export) —— 按工作区与会话/对话日期筛选导出 DSH 会话：Excel 报表、JSON 数据、Markdown 对话稿或 zip 会话包。
 - [16bh/dsh-pdf-study](https://github.com/16bh/dsh-pdf-study) —— 在 DeepSeek Harness 内阅读和管理本地 PDF，支持连续阅读、划线批注与就地问答。
+
+- [riverai/dsh-calibre-ebook-translator](https://github.com/riverai/dsh-calibre-ebook-translator) —— 把 Calibre 的电子书翻译能力适配到现代化 agent 工作流，供 DeepSeek Harness 使用。

@@ -1253,3 +1253,8 @@ _Plugins that give the agent tools for external services (container registries, 
 - [steelunicorn/dsh-db-tool-ru](https://github.com/steelunicorn/dsh-db-tool-ru) — DSH plugin fork of dsh-db-tool with a Russian UI and an English server layer, adding per-grant database allowlists across nine database engines.
 - [wyf0931/dsh-story-board](https://github.com/wyf0931/dsh-story-board) — DSH plugin for user story boards across products, projects and iterations, with agent tools to create, import and move stories.
 - [yebing137-cmd/dsh-plugin-github-repos](https://github.com/yebing137-cmd/dsh-plugin-github-repos) — Read-only GitHub repository tools for DeepSeek Harness: search repositories, inspect a repository and read its README.
+
+- [boldandigital/dsh-google-drive](https://github.com/boldandigital/dsh-google-drive) — Google Drive for DeepSeek Harness: sign in with your own Google account or connect a service account, browse files in the right sidebar and drag a file into the conversation.
+- [boldandigital/dsh-mailgun](https://github.com/boldandigital/dsh-mailgun) — Send email through the Mailgun HTTP API from DeepSeek Harness, with per-message open and click tracking and delivery/engagement events.
+- [longjoel/dsh-tiiny](https://github.com/longjoel/dsh-tiiny) — Tiiny Pocket tools for DeepSeek Harness: models, images, 3D and described voices.
+- [natgurlain/dsh-dev-ports](https://github.com/natgurlain/dsh-dev-ports) — Dev server ports for DeepSeek Harness: agents take ports from your machine's port registry and return friendly URLs.

@@ -2685,3 +2685,5 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [WantToSnuggle/dsh-answer-mode](https://github.com/WantToSnuggle/dsh-answer-mode) — Single-select answer modes for DeepSeek Harness, with a configurable default for new sessions.
 - [westanke/dsh-companion](https://github.com/westanke/dsh-companion) — Android companion app for DSH (fork of Hakunm/dsh-android-app) that connects to your own DSH server; the upstream repository is mirrored from Gitee.
 - [xiangshengyun/dsh-quickfind](https://github.com/xiangshengyun/dsh-quickfind) — Ctrl+F find-in-conversation for DeepSeek Harness, with Enter and arrow-key navigation and no host DOM rewritten.
+
+- [boldandigital/dsh-plan-quota-chip](https://github.com/boldandigital/dsh-plan-quota-chip) — Plan quota chip for the DSH composer dock: shows the tightest remaining MiniMax or OpenDesign plan quota.

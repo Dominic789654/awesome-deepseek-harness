@@ -2656,3 +2656,5 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [WantToSnuggle/dsh-answer-mode](https://github.com/WantToSnuggle/dsh-answer-mode) —— DeepSeek Harness 的单选回答模式，可配置新会话的默认模式。
 - [westanke/dsh-companion](https://github.com/westanke/dsh-companion) —— DSH 的 Android 伴侣端（fork 自 Hakunm/dsh-android-app），连接自建的 DSH 服务端；主仓库镜像自 Gitee。
 - [xiangshengyun/dsh-quickfind](https://github.com/xiangshengyun/dsh-quickfind) —— DeepSeek Harness 的会话内 Ctrl+F 查找：支持 Enter 与方向键导航，不重写宿主 DOM。
+
+- [boldandigital/dsh-plan-quota-chip](https://github.com/boldandigital/dsh-plan-quota-chip) —— DSH 输入区停靠栏里的套餐额度小挂件：显示 MiniMax 或 OpenDesign 套餐中最紧的剩余额度。

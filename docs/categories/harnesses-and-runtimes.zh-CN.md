@@ -1222,3 +1222,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [frycod128/DSHLocalApi](https://github.com/frycod128/DSHLocalApi) —— DSH 本地 API 中转：让 Harness 的模型请求走你自己的 API 接口。
 - [Toushou-114514/dsh-duckai-free](https://github.com/Toushou-114514/dsh-duckai-free) —— 为 DSH 加入 Duck.ai 免费提供商：实时模型目录与思考档位，并通过本地 Duckai2API 中继生成图片。
 - [Mooling0602/dsh-termux-fix](https://github.com/Mooling0602/dsh-termux-fix) —— 一组补丁与幂等安装脚本，让 @deepseek-ai/dsh 跑在 Termux/Android 上。
+
+- [boldandigital/dsh-minimax-native-tool-leak-guard](https://github.com/boldandigital/dsh-minimax-native-tool-leak-guard) —— 防止 MiniMax 原生工具调用标记泄漏进 DSH 会话：提供方未能把它转换成工具调用时，暂扣该段原始文本并重试请求。
+- [citydirector/DSH-build](https://github.com/citydirector/DSH-build) —— DeepSeek Harness 的 Windows 便携版与桌面版构建：跟随上游打补丁、做冒烟测试并发布。
+- [xiaobu573040026/dsh-perf-doctor](https://github.com/xiaobu573040026/dsh-perf-doctor) —— DSH 客户端性能诊断插件：静态体检各插件在浏览器端的体积与定时器/观察器数量，实时测量帧预算（LoAF 拆成脚本、样式与强制同步布局三段）并归因到具体插件，可一键暂停可疑插件做前后对比，导出带实测数据的 Markdown 报告。
