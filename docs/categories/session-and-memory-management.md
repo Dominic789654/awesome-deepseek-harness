@@ -1158,3 +1158,8 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [JinRuiAMOPhy/dsh-branch-handoff](https://github.com/JinRuiAMOPhy/dsh-branch-handoff) — Cuts long DSH sessions into portable seeds and carries materials into a fresh conversation.
 - [Mizar-Silexeth/dsh-session-lock](https://github.com/Mizar-Silexeth/dsh-session-lock) — Cross-tab mutex for DSH sessions built on the browser Web Locks API, preventing concurrent editing of one session from multiple tabs or windows; complements the process-level session lock in DSH.
 - [swenbo1-web/agents-learning](https://github.com/swenbo1-web/agents-learning) — Local-first governed memory engine for Codex, Antigravity and DSH: conclusion-first progressive retrieval, automatic follow-up on tool errors, compaction survival, counterexample circuit breakers and a visual UI.
+
+- [JoblessJoe/cognitex](https://github.com/JoblessJoe/cognitex) — Lets the DSH model compact its own context at a safe point and reports real token usage.
+- [LIghtJUNction/dsh-recall](https://github.com/LIghtJUNction/dsh-recall) — Searchable project conversation excerpts for DSH.
+- [Neboy72/nexus-memory](https://github.com/Neboy72/nexus-memory) — Universal shared memory for AI agents that works across Hermes, OpenClaw, Claude Code, DeepSeek Harness and Cursor, running fully local.
+- [SangonomiyaSomi/dsh-session-manager-enhanced](https://github.com/SangonomiyaSomi/dsh-session-manager-enhanced) — Session and message manager for the DeepSeek Harness Web UI.

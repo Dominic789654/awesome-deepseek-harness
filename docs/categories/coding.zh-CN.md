@@ -525,3 +525,9 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [CodeLab629/dsh-diff-workbench](https://github.com/CodeLab629/dsh-diff-workbench) —— DSH Web 侧边栏的代码改动工作台：按对话轮次回看每轮改动的代码，点开文件即可查看 Git 风格的红绿差异与语法着色。
 - [TURIING/dsh-glob-rules](https://github.com/TURIING/dsh-glob-rules) —— Glob 触发的规则提示插件，类似 Claude Code 的 rules.md：规则声明 glob 模式，agent 读写命中文件时以覆盖式规则快照注入会话。
 - [unknowbug/anchorlaw](https://github.com/unknowbug/anchorlaw) —— 跑在 DSH 上的代码验证工具链：协议 Skill、模型工具与 agent preset，提供扫描、报告、噪声卡片与 AI 上下文检查。
+
+- [LIghtJUNction/dsh-compass](https://github.com/LIghtJUNction/dsh-compass) —— 为 DSH 提供仓库代码地图与导航。
+- [LIghtJUNction/dsh-file-context](https://github.com/LIghtJUNction/dsh-file-context) —— 为 DSH 提供不可变的文件与差异上下文快照。
+- [LIghtJUNction/dsh-hashline](https://github.com/LIghtJUNction/dsh-hashline) —— 为 DSH 提供防过期的哈希锚定行编辑。
+- [LIghtJUNction/dsh-red-green](https://github.com/LIghtJUNction/dsh-red-green) —— 为 DSH 提供证据驱动的 RED-GREEN-REFACTOR 工作流。
+- [LIghtJUNction/dsh-rewind](https://github.com/LIghtJUNction/dsh-rewind) —— 为 DSH 提供非破坏性 Git 检查点与文件回退。

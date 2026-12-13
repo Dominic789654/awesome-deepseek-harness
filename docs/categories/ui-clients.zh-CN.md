@@ -2678,3 +2678,11 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [nf102/dsh-model-menu-collapse](https://github.com/nf102/dsh-model-menu-collapse) —— 面向 DSH 输入框模型菜单的按厂商折叠开关：把某个厂商的模型列表收起到标题行。
 - [Stijnus/dsh-prompt-rewrite](https://github.com/Stijnus/dsh-prompt-rewrite) —— DSH 提示词重写：以三种风格预览、应用与撤销输入框重写（npm 上发布为 dsh-prompt-rewrite）。
 - [Stijnus/dsh-workspace-studio](https://github.com/Stijnus/dsh-workspace-studio) —— DSH 侧栏整理插件：可折叠的工作区分区、AI 整理器、会话移动、批量整理与会话删除。
+
+- [afnath-ahamed/dsh-project-icons](https://github.com/afnath-ahamed/dsh-project-icons) —— 为每个 DeepSeek Harness 工作区提供项目图标、颜色与 emoji，使用完整的 Lucide 图标集，资源离线可用。
+- [Ayase34/wallpaper-plugin](https://github.com/Ayase34/wallpaper-plugin) —— DeepSeek Harness 壁纸管理插件。
+- [joesl3epy-cloud/dsh-hide-time](https://github.com/joesl3epy-cloud/dsh-hide-time) —— 在 macOS 上隐藏 DSH 会话侧栏的相对时间戳。
+- [joesl3epy-cloud/dsh-pet-approval](https://github.com/joesl3epy-cloud/dsh-pet-approval) —— DeepSeek Harness 桌宠：在 macOS 上处理一次性权限审批与人工复核。
+- [joesl3epy-cloud/dsh-sidebar-marks](https://github.com/joesl3epy-cloud/dsh-sidebar-marks) —— 在 macOS 上收藏 DSH 会话并标记待回看，可跨工作区使用。
+- [xiaobu573040026/dsh-cursor-ui](https://github.com/xiaobu573040026/dsh-cursor-ui) —— 把 DSH 对话界面改造成 Cursor / ChatGPT 观感：纯 CSS 注入、零运行时依赖、深浅双主题，并处理若干 CSS 静默失效场景。
+- [Zer0xPoint/dsh-session-title-regen](https://github.com/Zer0xPoint/dsh-session-title-regen) —— 从侧栏右键菜单重新生成 DSH 会话标题：解除手动设置的标题固定，恢复自动命名。

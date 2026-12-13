@@ -450,3 +450,5 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [baiye24/Proposal-Guard](https://github.com/baiye24/Proposal-Guard) — Design-proposal gate for DSH, also adapted to Claude Code, Codex and Antigravity: forces a search of existing open-source options before design, reviews claims by evidence strength, and blocks submission when the gate is not met.
 
 - [natgurlain/dsh-approvals-relay](https://github.com/natgurlain/dsh-approvals-relay) — Approval cards for DeepSeek Harness that reach you: subagent approvals in the lead conversation, plus a Mac or phone notification while you are away.
+
+- [GooDAnDReaDY/dsh-shadow-auditor](https://github.com/GooDAnDReaDY/dsh-shadow-auditor) — Background security audits, secret-leakage detection and command-safety checks for DSH.

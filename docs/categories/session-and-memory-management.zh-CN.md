@@ -1156,3 +1156,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [JinRuiAMOPhy/dsh-branch-handoff](https://github.com/JinRuiAMOPhy/dsh-branch-handoff) —— 把长 DSH 会话剪成可移植的种子，并把材料带入新对话。
 - [Mizar-Silexeth/dsh-session-lock](https://github.com/Mizar-Silexeth/dsh-session-lock) —— DSH 会话互斥锁：基于浏览器原生 Web Locks API，防止同一会话被多个标签页或窗口并发编辑，与 DSH 的进程级会话锁互补。
 - [swenbo1-web/agents-learning](https://github.com/swenbo1-web/agents-learning) —— 面向 Codex、Antigravity 与 DSH 的本地优先记忆引擎：结论优先的渐进检索、工具报错自动跟进、压缩后存活、反例熔断与可视化界面。
+
+- [JoblessJoe/cognitex](https://github.com/JoblessJoe/cognitex) —— 让 DSH 模型在安全时机自行压缩上下文，并查看真实 token 用量。
+- [LIghtJUNction/dsh-recall](https://github.com/LIghtJUNction/dsh-recall) —— 为 DSH 提供可搜索的项目会话片段。
+- [Neboy72/nexus-memory](https://github.com/Neboy72/nexus-memory) —— 面向 AI agent 的通用共享记忆：可在 Hermes、OpenClaw、Claude Code、DeepSeek Harness 与 Cursor 间共用，完全本地运行。
+- [SangonomiyaSomi/dsh-session-manager-enhanced](https://github.com/SangonomiyaSomi/dsh-session-manager-enhanced) —— DeepSeek Harness Web UI 的会话与消息管理器。

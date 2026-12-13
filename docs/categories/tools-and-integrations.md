@@ -1279,3 +1279,13 @@ _Plugins that give the agent tools for external services (container registries, 
 - [Kopchan/chadAI-connect](https://github.com/Kopchan/chadAI-connect) — Connects ChadAI models to OpenCode and DeepSeek Harness.
 - [Mizar-Silexeth/dsh-quality-gauge](https://github.com/Mizar-Silexeth/dsh-quality-gauge) — Execution-quality gauge for DSH: L1 deterministic checks plus L2 semantic scoring, scoring each turn of a session.
 - [pengivy-yan/dsh-mail](https://github.com/pengivy-yan/dsh-mail) — Mail plugin for DSH: multi-account IMAP inbox, Gmail API, OAuth web sign-in, plain-text sending and safe reading.
+
+- [GooDAnDReaDY/dsh-smart-restart](https://github.com/GooDAnDReaDY/dsh-smart-restart) — Verified restart for DeepSeek Harness with recovery confirmation and session handoff.
+- [GooDAnDReaDY/dsh-web-gateway](https://github.com/GooDAnDReaDY/dsh-web-gateway) — Resilient web search and page-extraction tools for DeepSeek Harness with provider fallback and SSRF-safe extraction.
+- [JoblessJoe/dsh-restart-anywhere](https://github.com/JoblessJoe/dsh-restart-anywhere) — A restart button for the DSH web GUI that works with systemd, Docker, Kubernetes, pm2, launchd, terminal and Windows setups, restarting in place without dependencies.
+- [LIghtJUNction/dsh-caffeinate](https://github.com/LIghtJUNction/dsh-caffeinate) — Keeps the computer awake while DSH agents run.
+- [LIghtJUNction/dsh-dotenv](https://github.com/LIghtJUNction/dsh-dotenv) — Explicit dotenv loading for DSH without overwriting inherited environment variables.
+- [LIghtJUNction/dsh-rtk-optimizer](https://github.com/LIghtJUNction/dsh-rtk-optimizer) — RTK command optimization for DSH.
+- [youyang145/dsh-plugin-local-kb](https://github.com/youyang145/dsh-plugin-local-kb) — Brings a local experience knowledge base into DSH, with model tools, per-turn index injection, a bottom-right widget and MCP.
+- [ytlog/mobile-dev-preview](https://github.com/ytlog/mobile-dev-preview) — Mobile device preview, control and UI annotations for DeepSeek Harness.
+- [yuchen-wj/dsh-auto-answer](https://github.com/yuchen-wj/dsh-auto-answer) — Auto-fills answers for DSH: reads questions through Windows UI automation (without injection), recognizes question text with system OCR, clicks options by question number and reads back each answer, filling only without submitting.

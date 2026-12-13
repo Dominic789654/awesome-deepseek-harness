@@ -350,3 +350,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [tihuzushi/dsh-phone-bridge](https://github.com/tihuzushi/dsh-phone-bridge) — Phone bridge and mobile shell UI packaged as a single DSH plugin.
 
 - [foxsave1015/qq-bridge-toolkit](https://github.com/foxsave1015/qq-bridge-toolkit) — QQ bridge toolkit for OpenAI-compatible chat models: OneBot 11 and Telegram adapters, rich message segments, wake policy, memory and scheduling.
+
+- [jixishi/dsh-adapter-qq](https://github.com/jixishi/dsh-adapter-qq) — QQ Official Bot adapter for DeepSeek Harness with C2C chat, interactive action boards, workspace session management and real-time Web UI sync.

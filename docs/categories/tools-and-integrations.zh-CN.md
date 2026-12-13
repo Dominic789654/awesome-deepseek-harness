@@ -1279,3 +1279,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Kopchan/chadAI-connect](https://github.com/Kopchan/chadAI-connect) —— 把 ChadAI 模型接入 OpenCode 与 DeepSeek Harness。
 - [Mizar-Silexeth/dsh-quality-gauge](https://github.com/Mizar-Silexeth/dsh-quality-gauge) —— DSH 执行质量评估插件：L1 确定性检查加 L2 语义评分，逐轮给会话打分。
 - [pengivy-yan/dsh-mail](https://github.com/pengivy-yan/dsh-mail) —— DSH 邮件插件：多账户 IMAP 收件、Gmail API、OAuth 网页登录、纯文本发信与安全阅读。
+
+- [GooDAnDReaDY/dsh-smart-restart](https://github.com/GooDAnDReaDY/dsh-smart-restart) —— DeepSeek Harness 的可验证重启：带恢复确认与会话交接。
+- [GooDAnDReaDY/dsh-web-gateway](https://github.com/GooDAnDReaDY/dsh-web-gateway) —— 面向 DeepSeek Harness 的稳健网页搜索与正文提取工具：支持多供应商回退与防 SSRF 的提取。
+- [JoblessJoe/dsh-restart-anywhere](https://github.com/JoblessJoe/dsh-restart-anywhere) —— DSH Web GUI 的通用重启按钮：适配 systemd、Docker、Kubernetes、pm2、launchd、终端与 Windows，就地重启且无需依赖。
+- [LIghtJUNction/dsh-caffeinate](https://github.com/LIghtJUNction/dsh-caffeinate) —— 在 DSH agent 运行时保持电脑不休眠。
+- [LIghtJUNction/dsh-dotenv](https://github.com/LIghtJUNction/dsh-dotenv) —— 为 DSH 显式加载 dotenv，且不覆盖已继承的环境变量。
+- [LIghtJUNction/dsh-rtk-optimizer](https://github.com/LIghtJUNction/dsh-rtk-optimizer) —— 为 DSH 提供 RTK 命令优化。
+- [youyang145/dsh-plugin-local-kb](https://github.com/youyang145/dsh-plugin-local-kb) —— 把本地经验库接入 DSH：提供模型工具、每轮索引注入、右下角挂件与 MCP。
+- [ytlog/mobile-dev-preview](https://github.com/ytlog/mobile-dev-preview) —— 为 DeepSeek Harness 提供移动设备预览、控制与 UI 标注。
+- [yuchen-wj/dsh-auto-answer](https://github.com/yuchen-wj/dsh-auto-answer) —— DSH 答题自动填充插件：通过 Windows UI 自动化读题（不注入）、系统 OCR 识别题干、按题号点选选项并逐题回读，只填充不提交。

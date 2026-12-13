@@ -351,3 +351,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [xhj-cloud/dxf-cad-mcp](https://github.com/xhj-cloud/dxf-cad-mcp) — Lightweight DXF CAD MCP server: draw engineering drawings through MCP without a CAD GUI, covering entities, annotations, layers, area measurement, DXF-to-DWG conversion and PNG/PDF output.
 
 - [Kandecho/Video-Reader](https://github.com/Kandecho/Video-Reader) — MCP video reader for Bilibili, YouTube and local files, with queues and history, plus a Scroll Agent for an independent Bilibili account, inbox and authorized delivery.
+
+- [WeiXiangde1145/pi-dsh-bridge](https://github.com/WeiXiangde1145/pi-dsh-bridge) — MCP bridge that gives Pi the purge patch manager and razor preset from DeepSeek Harness, plus one-command wiring for the dsh-free-search and dsh-bili-subagent MCP servers.
