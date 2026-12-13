@@ -452,3 +452,5 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [natgurlain/dsh-approvals-relay](https://github.com/natgurlain/dsh-approvals-relay) — Approval cards for DeepSeek Harness that reach you: subagent approvals in the lead conversation, plus a Mac or phone notification while you are away.
 
 - [GooDAnDReaDY/dsh-shadow-auditor](https://github.com/GooDAnDReaDY/dsh-shadow-auditor) — Background security audits, secret-leakage detection and command-safety checks for DSH.
+
+- [ClawGuard](https://github.com/ApatheticMioz/clawguard) - Zero-dependency security scanner for agent infrastructure: audits harness configs, MCP server definitions, and skills for plaintext credentials, unpinned packages, curl-piped installs, and permission wildcards. 26 rules, SARIF output. MIT.
