@@ -1171,3 +1171,5 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [DDNdles/dsh-session-import](https://github.com/DDNdles/dsh-session-import) — Local session and project importer for DSH that reads sessions from other coding harnesses such as Codex, Claude Code, Cursor, OpenCode, Kiro and Kimi Code.
 - [ZilongYang/dsh-session-mng](https://github.com/ZilongYang/dsh-session-mng) — Session management for DSH: unified list, titles, archive/restore, cross-workspace move and permanent delete.
 - [ZilongYang/dsh-session-titler](https://github.com/ZilongYang/dsh-session-titler) — Generates a title for a whole DSH session on demand, then asks for confirmation before applying it.
+- [LuckyXYJ/dsh-session-delete](https://github.com/LuckyXYJ/dsh-session-delete) — Permanently delete archived sessions from DeepSeek Harness.
+- [xinming-chenniang/dsh-closeout](https://github.com/xinming-chenniang/dsh-closeout) — Before closing an AI coding session, gives one verdict on whether to archive or delete it, based on dirty repos, unpushed commits, scratch files and whether a handoff is needed.

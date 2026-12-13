@@ -115,3 +115,4 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [Fuuuuuji/dsh-plugin-markdown-editor](https://github.com/Fuuuuuji/dsh-plugin-markdown-editor) —— DeepSeek Harness 原生所见即所得 Markdown 编辑器：在对话旁编辑、排版并预览笔记。
 - [Illusion-Countdown/dsh-editable-files](https://github.com/Illusion-Countdown/dsh-editable-files) —— 在 DSH 右侧栏直接编辑工作区文本文件。
 - [DDNdles/dsh-share](https://github.com/DDNdles/dsh-share) —— 按轮次与自定义标题选择性导出会话日志，并提供 DSH 原生会话导入。
+- [xinming-chenniang/dsh-outcomes](https://github.com/xinming-chenniang/dsh-outcomes) —— DSH 交付物登记册：把报告、页面、文档、表格、图片与数据集汇成一个可搜索、可预览、可恢复的列表。

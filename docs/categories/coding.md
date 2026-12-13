@@ -537,3 +537,4 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [CookieJobs/dsh-git-activity](https://github.com/CookieJobs/dsh-git-activity) — Project activity board for DeepSeek Harness: recent commits, uncommitted changes and session activity for every workspace project.
 - [cuteG41cute/dsh-file-history](https://github.com/cuteG41cute/dsh-file-history) — Backs up a file before an agent write or edit overwrites it: per-project `.dsh-backup` snapshots, a file_history restore tool, a top-bar status panel and a per-project switch.
 - [Sven-LI-sankyuu/QRS](https://github.com/Sven-LI-sankyuu/QRS) — QRS — a quant research workspace for coding agents: VN.py, factor research, and DeepSeek Harness / Claude Code / Codex integration.
+- [xinming-chenniang/dsh-syntax-gate](https://github.com/xinming-chenniang/dsh-syntax-gate) — Syntax gate for AI edits: after write/edit, runs the real parser and injects parse errors into the next step; observes only, never blocks.

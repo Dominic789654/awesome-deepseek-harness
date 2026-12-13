@@ -114,3 +114,4 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [Aampidy/dsh-mcmp](https://github.com/Aampidy/dsh-mcmp) —— 数学建模竞赛论文全自动撰写流水线插件。
 - [Sinkear/pstack-for-dsh](https://github.com/Sinkear/pstack-for-dsh) —— pstack（面向严谨 Agent 工作流）的 DSH 非官方移植版，附可复用的提示词栏。
 - [kuaizhongqiang/dsh-novel](https://github.com/kuaizhongqiang/dsh-novel) —— 用 DSH 写网络小说的模式：探讨 / 大纲 / 写作 / 审核 的智能体循环，附阅读器设计。
+- [NANA7MI0/dsh-loop-breaker](https://github.com/NANA7MI0/dsh-loop-breaker) —— DSH 思考复读拦截：查表与周期性两套判定，连续多轮被打断时提醒先落盘再压缩上下文。

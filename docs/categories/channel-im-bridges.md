@@ -352,3 +352,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [foxsave1015/qq-bridge-toolkit](https://github.com/foxsave1015/qq-bridge-toolkit) — QQ bridge toolkit for OpenAI-compatible chat models: OneBot 11 and Telegram adapters, rich message segments, wake policy, memory and scheduling.
 
 - [jixishi/dsh-adapter-qq](https://github.com/jixishi/dsh-adapter-qq) — QQ Official Bot adapter for DeepSeek Harness with C2C chat, interactive action boards, workspace session management and real-time Web UI sync.
+- [OMSociety/dsh-xiaoai-bridge](https://github.com/OMSociety/dsh-xiaoai-bridge) — Bridge the Xiaoai smart speaker into DeepSeek Harness: wake-word trigger, voice capture and speaker playback.
+- [phoenixyun/dsh-feishu-group](https://github.com/phoenixyun/dsh-feishu-group) — Feishu (Lark) channel plugin for DSH: talk to the agent on your computer from Feishu on your phone, with two-way file transfer.

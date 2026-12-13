@@ -1306,3 +1306,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Gnatnaituy/dsh-android](https://github.com/Gnatnaituy/dsh-android) —— 在 DSH 中接入实时 Android 设备：设备硬件 H.264 编码经 WebCodecs 解码，并提供 adb 驱动的 agent 工具来查看与控制模拟器或 USB 手机。
 - [LeoAndJellyfish/dsh-super-agent-source-wechat](https://github.com/LeoAndJellyfish/dsh-super-agent-source-wechat) —— Super Agent 系列第 01 篇：在 DSH 中通过 WeFlow API v2 读取本地微信聊天记录。
 - [llifco/dsh-plugin-reverse-proxy](https://github.com/llifco/dsh-plugin-reverse-proxy) —— DSH Web 局域网/公网访问插件：内置反向代理与免 Token 登录，含设备识别、黑名单、永久白名单、多端口转发、防扫描拦截，以及实验性的手机 ADB 控制。
+- [DanOrLove/dsh-audiogen-eng-ru](https://github.com/DanOrLove/dsh-audiogen-eng-ru) —— DSH Web GUI 的 AI 音频生成插件——经 MiniMax、ElevenLabs、Stability AI 与 OpenAI 兼容通道提供文本转语音、音乐、音效与音色设计；shimingming520/dsh-audiogen 的英/俄语分支。
+- [HCY-PNG-png/dsh-auto-cad](https://github.com/HCY-PNG-png/dsh-auto-cad) —— 面向 AutoCAD 2026 的 DSH 自动化插件：查询、绘图、编辑、打印、PDF 交付、LISP 桥接、审图、BOM 与控制面板。
+- [luchiwanzi/dsh-tunnel](https://github.com/luchiwanzi/dsh-tunnel) —— 基于本地 mihomo 内核的 DSH Harness 进程级出站代理插件，含 SSRF 防护、内核 SHA256 校验、订阅凭据脱敏与证书校验风险提示。
+- [Magica-Chen/kicad-guided-routing](https://github.com/Magica-Chen/kicad-guided-routing) —— 面向 Codex、Claude Code 与 DSH 的 KiCad PCB 引导式布线与校验。
+- [maxadrom/dsh-plugin-gigaam-stt](https://github.com/maxadrom/dsh-plugin-gigaam-stt) —— 基于 GigaAM v4 的 DSH 本地俄语/英语听写插件，Rust worker 实现，占用小于重型 GPU 方案、启动更快。
+- [Roozenlz/dsh-connect-workbuddy-gateway](https://github.com/Roozenlz/dsh-connect-workbuddy-gateway) —— 把 WorkBuddy 模型暴露为 DSH 可用的本地 API：同一 base URL 上提供 OpenAI Chat/Responses、Anthropic Messages 与 Gemini，并可给每个 API key 绑定路由策略。
+- [sleepy-zone/sleepy-character-lab](https://github.com/sleepy-zone/sleepy-character-lab) —— 本地优先的 DSH 角色设计工作台：角色卡、发型/服装/鞋/姿态素材库与角色渲染。

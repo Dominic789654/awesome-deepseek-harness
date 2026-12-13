@@ -356,3 +356,4 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [Parado-D/stata-copilot](https://github.com/Parado-D/stata-copilot) — MCP server plus skill pack that turns a coding agent into a disciplined Stata analyst: structured results, command safety rails and a reproducible run ledger, zero dependencies.
 - [PerryLink/dsh-rep-mcp](https://github.com/PerryLink/dsh-rep-mcp) — MCP server for REP v1 research records.
 - [tedcriss/dsh-matlab](https://github.com/tedcriss/dsh-matlab) — MATLAB Agentic Toolkit skills and MATLAB MCP server tools for DSH.
+- [Fishquito7/dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) — DSH plugin: a skill and MCP management panel.

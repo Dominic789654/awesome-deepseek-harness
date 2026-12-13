@@ -534,3 +534,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [CookieJobs/dsh-git-activity](https://github.com/CookieJobs/dsh-git-activity) —— DeepSeek Harness 的项目活动看板：展示每个工作区项目的近期提交、未提交改动与会话活动。
 - [cuteG41cute/dsh-file-history](https://github.com/cuteG41cute/dsh-file-history) —— 在 agent 写入或编辑覆盖文件前自动备份：按项目保存 `.dsh-backup` 快照，提供 file_history 恢复工具、顶栏状态面板与按项目开关。
 - [Sven-LI-sankyuu/QRS](https://github.com/Sven-LI-sankyuu/QRS) —— QRS：为编程 agent 构建的量化研究工作区（VN.py、因子研究，兼容 DeepSeek Harness、Claude Code、Codex）。
+- [xinming-chenniang/dsh-syntax-gate](https://github.com/xinming-chenniang/dsh-syntax-gate) —— AI 编辑的语法闸门：写入/编辑后运行真实解析器，把解析错误注入下一步；只观察、不阻断。

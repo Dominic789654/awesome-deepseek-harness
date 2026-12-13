@@ -2695,3 +2695,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [kleinklein0824/dsh-official-skin](https://github.com/kleinklein0824/dsh-official-skin) —— 非官方社区主题插件，官网风格：深色模式含极光、粒子鲸鱼与星座网格，浅色模式为蓝色 Hero 渐变与琉璃玻璃面板，跟随 DSH 深浅色设置切换。
 - [SiriusWJ/dsh-screenshot-button](https://github.com/SiriusWJ/dsh-screenshot-button) —— 在 DSH 输入面板下方添加截图按钮：调用系统自带截图工具（Windows/macOS/Linux），截图后粘贴进输入框。
 - [wphhyan/dsh-window-keeper-mac](https://github.com/wphhyan/dsh-window-keeper-mac) —— 在 macOS 上恢复上次的 DSH 桌面窗口尺寸，并通过一个设置开关在 DSH 升级后重新应用主进程补丁。
+- [Cenballad/dsh-cy-boot](https://github.com/Cenballad/dsh-cy-boot) —— DSH 桌面端开机自启动开关，可选启动延迟（直接启动 / 5s / 10s / 20s / 30s）。
+- [duty25/dsh-aemeath-theme](https://github.com/duty25/dsh-aemeath-theme) —— 鸣潮·爱弥斯像素风全局主题：像素伙伴、星空背景、像素按钮、共鸣柱设置与极星滑块；非官方同人作品。
+- [gosutry/dsh-conversation-virtualize](https://github.com/gosutry/dsh-conversation-virtualize) —— 提升 DSH 长会话的界面帧率：视口外的消息停止渲染，历史再长界面也保持流畅。
+- [KhalilYamber/dsh-footer-manager](https://github.com/KhalilYamber/dsh-footer-manager) —— DSH 侧栏底部入口管理器：统一入口、逐条开关与布局修复。
+- [thundreclap/dsh-sidebar-group-tree](https://github.com/thundreclap/dsh-sidebar-group-tree) —— DSH Web GUI 插件：Workspace → 分组 → 会话三级侧栏树，以更低优先级覆盖 sidebar.workspaces，官方服务保持挂载。
+- [unielevotor/dsh-askanywhere](https://github.com/unielevotor/dsh-askanywhere) —— DSH 的置顶快速提问窗口：全局快捷键、按工作区隔离的快速会话与 Office/PDF 阅读。

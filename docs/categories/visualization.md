@@ -370,3 +370,4 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [iyidgnaw/dsh-agentic-canvas](https://github.com/iyidgnaw/dsh-agentic-canvas) — Local-first discussion canvas operated by the agent: one node per question and answer, driven from the DSH sidebar or standalone, without a second model loop.
 - [Sauomore/dsh-codemind](https://github.com/Sauomore/dsh-codemind) — Turns vibe-coded black boxes into five interactive structure maps (overview, interaction layers, code logic, flow and data flow) on a static AST basis, with agent-editable nodes and edges.
 - [leafechoes/dsh-mindmap](https://github.com/leafechoes/dsh-mindmap) — Turns study material into editable mind maps: a card-style knowledge tree, one real session agent per map, built-in study mode and spaced repetition.
+- [livebug/dsh-mermaid](https://github.com/livebug/dsh-mermaid) — Render Mermaid fences in the DSH chat flow as diagrams, with a bundled Mermaid runtime.
