@@ -334,3 +334,7 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [hluica/dsh-preset-workspace-hook](https://github.com/hluica/dsh-preset-workspace-hook) —— DSH 插件：按工作区路径为新会话切换 Agent 预设。
 - [chelseachen007/ai-kit](https://github.com/chelseachen007/ai-kit) —— 开箱即用的 AI 配置：规则、记忆与技能共用单一源，DeepSeek Harness 与 Codex 共享（Windows 与 macOS）。
 - [joezhou172/dsh-crate-web](https://github.com/joezhou172/dsh-crate-web) —— DSH Crate Web 插件：以 .dshcrate 归档导出、检查、导入并校验 DSH 环境。
+- [iStarryDust/dsh-assistant-profile](https://github.com/iStarryDust/dsh-assistant-profile) —— 助理档案：给 DSH 一份全局人格，每个新会话的系统提示都带上它。
+- [MegaPandas/dsh-freehand](https://github.com/MegaPandas/dsh-freehand) —— 受 Microsoft FreeHand 启发的极简执行引导：每步运行说明，并在下一次请求附带单行资源反馈，两者可独立开关。
+- [proktophantasmist/dsh-become-human](https://github.com/proktophantasmist/dsh-become-human) —— 注入明确的思考方式与回复要求，并在输出前检查回复是否合格、不合格自动改写；规则表可逐条编辑，自行设定词句、句式与出现频率。
+- [xia-sc/dsh-language-policy](https://github.com/xia-sc/dsh-language-policy) —— DSH 仅宿主端 bundle：在系统提示末尾固定简体中文的推理与回复策略。

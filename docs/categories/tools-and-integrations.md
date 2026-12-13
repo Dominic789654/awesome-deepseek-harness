@@ -1300,3 +1300,9 @@ _Plugins that give the agent tools for external services (container registries, 
 - [WilShi/dsh-argus](https://github.com/WilShi/dsh-argus) — Argus Windows task manager integration for DSH: in-DSH system panel, agent diagnostics through the official Argus MCP, and confirmation-gated operations.
 - [xiaobbl/dsh-mworks-ai](https://github.com/xiaobbl/dsh-mworks-ai) — Ports MWORKS AI into DSH.
 - [ZSj925/dsh-prompt-enhancer](https://github.com/ZSj925/dsh-prompt-enhancer) — Prompt enhancement plugin for DSH: rewrites the composer draft into a stronger prompt in place and sends it after your confirmation.
+- [cuteG41cute/dsh-api](https://github.com/cuteG41cute/dsh-api) — External HTTP API for DSH: submit tasks, poll status, fetch replies and transcripts, and cancel tasks (plugin plus skill).
+- [DDNdles/dsh-clean](https://github.com/DDNdles/dsh-clean) — Storage usage analyzer and safe disk cleaner for DSH.
+- [DreamRift/dsh-web-search-pool](https://github.com/DreamRift/dsh-web-search-pool) — Web search plugin for DSH: load-balances several Tavily/Exa keys under rate limits, switches keys on 429, and adds a settings page with a Tavily quota overview.
+- [Gnatnaituy/dsh-android](https://github.com/Gnatnaituy/dsh-android) — A live Android device inside DSH: the device's hardware H.264 stream decoded through WebCodecs, plus adb-driven agent tools to inspect and control an emulator or USB phone.
+- [LeoAndJellyfish/dsh-super-agent-source-wechat](https://github.com/LeoAndJellyfish/dsh-super-agent-source-wechat) — Super Agent series, part 01: reads local WeChat message history through the WeFlow API v2 in DSH.
+- [llifco/dsh-plugin-reverse-proxy](https://github.com/llifco/dsh-plugin-reverse-proxy) — LAN/public access plugin for the DSH web UI: built-in reverse proxy with token-free login, device identification, blocklist and permanent allowlist, multi-port forwarding, scan blocking, and experimental phone ADB control.

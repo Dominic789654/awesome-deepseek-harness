@@ -358,3 +358,7 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [Midnight-1991/dsh-project-supervisor](https://github.com/Midnight-1991/dsh-project-supervisor) —— DSH 项目主管：常驻规则包、并行对话框（Agent Teams）与 Web 主管面板，含自动工作、只读队列消息、团队与任务看板、模型协作、环境体检、一键验收与交接单（MIT）。
 - [Mu-1221/dsh-agent-orchestrator](https://github.com/Mu-1221/dsh-agent-orchestrator) —— DSH 插件：做 agent 角色分工，并通过注入的 llm 服务向下游派发模型请求。
 - [qimin-1/DSH-bot](https://github.com/qimin-1/DSH-bot) —— 基于 DeepSeek Harness 原生 Agent Teams 的房间式团队协作插件（dsh-teamkit）。
+- [ChenXu233/dsh-workspace-mesh](https://github.com/ChenXu233/dsh-workspace-mesh) —— DSH 工作区网格：声明每个工作区位于哪台主机，在配对的 DSH 实例之间按工作区派发任务。
+- [DanOrLove/KanbanDSHtraker](https://github.com/DanOrLove/KanbanDSHtraker) —— 在 DSH 右侧边栏以看板展示子代理团队：回答代理提问、接受结果、把任务退回执行，或停止并恢复。
+- [DDNdles/Better-DeepSeek-Harness](https://github.com/DDNdles/Better-DeepSeek-Harness) —— DSH 一体化插件合集：打包多个 `dsh-*` 插件，带按模块热切换、Cordis 故障隔离与原生界面。
+- [yukitakasama/better-deepseek-harness-codex](https://github.com/yukitakasama/better-deepseek-harness-codex) —— 面向 Coding 用户的 DSH 整合包（Codex 风格）：Codex 风格界面、代码审查、思考强度滑块、费用计量与桌宠。

@@ -535,3 +535,6 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 
 - [hluica/dsh-chat-mode](https://github.com/hluica/dsh-chat-mode) —— 对话优先的 DSH Agent 预设：仅在请求时读取文件，shell 与网页搜索按需开启，权限限定为只读或工作区可写。
 - [hluica/dsh-parent-instructions](https://github.com/hluica/dsh-parent-instructions) —— 为 DeepSeek Harness 中的嵌套工作区提供父工作区 AGENTS.md 指引。
+- [DDNdles/dsh-agent-md](https://github.com/DDNdles/dsh-agent-md) —— DSH 原生通用设置编辑器：编辑注入的 AGENTS.md / CLAUDE.md 指令。
+- [mmingji/ai-coding-starter-kit](https://github.com/mmingji/ai-coding-starter-kit) —— 四层模块化 AI 辅助开发起手套件：精简全局规约（AGENTS.md）与首次配置引导、按需 Skills 索引、轻量化两拍开场白，以及拆分架构/界面/避坑知识库，兼容 Antigravity、DSH、Claude Code、Codex、Cursor。
+- [MegaPandas/dsh-advisor](https://github.com/MegaPandas/dsh-advisor) —— 为 DSH 提供第二意见的插件：主模型可在架构取舍、复杂排障、高风险变更复核或用户明确要求时调用 `advisor` 顾问。

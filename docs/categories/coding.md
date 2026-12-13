@@ -535,3 +535,5 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [LIghtJUNction/dsh-red-green](https://github.com/LIghtJUNction/dsh-red-green) — Evidence-driven RED GREEN REFACTOR workflow for DSH.
 - [LIghtJUNction/dsh-rewind](https://github.com/LIghtJUNction/dsh-rewind) — Non-destructive Git checkpoints and file rewind for DSH.
 - [CookieJobs/dsh-git-activity](https://github.com/CookieJobs/dsh-git-activity) — Project activity board for DeepSeek Harness: recent commits, uncommitted changes and session activity for every workspace project.
+- [cuteG41cute/dsh-file-history](https://github.com/cuteG41cute/dsh-file-history) — Backs up a file before an agent write or edit overwrites it: per-project `.dsh-backup` snapshots, a file_history restore tool, a top-bar status panel and a per-project switch.
+- [Sven-LI-sankyuu/QRS](https://github.com/Sven-LI-sankyuu/QRS) — QRS — a quant research workspace for coding agents: VN.py, factor research, and DeepSeek Harness / Claude Code / Codex integration.

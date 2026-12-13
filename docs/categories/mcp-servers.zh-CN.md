@@ -347,3 +347,6 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [Kandecho/Video-Reader](https://github.com/Kandecho/Video-Reader) —— MCP 视频阅读器：支持 B 站、YouTube 与本地文件，带队列与历史，并提供 Scroll Agent 管理独立 B 站账号、收件箱与授权投递。
 
 - [WeiXiangde1145/pi-dsh-bridge](https://github.com/WeiXiangde1145/pi-dsh-bridge) —— MCP 桥：把 DeepSeek Harness 的 purge 补丁管理器与 razor preset 提供给 Pi，并可一键接入 dsh-free-search 与 dsh-bili-subagent 两个 MCP 服务器。
+- [Parado-D/stata-copilot](https://github.com/Parado-D/stata-copilot) —— MCP server + 技能包，把编程 agent 变成有纪律的 Stata 分析师：结构化结果、命令安全护栏与可复现运行记录，零依赖。
+- [PerryLink/dsh-rep-mcp](https://github.com/PerryLink/dsh-rep-mcp) —— 用于 REP v1 研究记录的 MCP server。
+- [tedcriss/dsh-matlab](https://github.com/tedcriss/dsh-matlab) —— 面向 DSH 的 MATLAB Agentic Toolkit 技能与 MATLAB MCP server 工具。

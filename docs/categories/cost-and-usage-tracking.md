@@ -594,3 +594,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [dev2019zheng/dsh-usage-meter](https://github.com/dev2019zheng/dsh-usage-meter) — Provider-agnostic plan usage meter for the DSH Web UI.
 - [multielement/dsh-cultivation-chronicle](https://github.com/multielement/dsh-cultivation-chronicle) — DSH client plugin that turns session token usage into cultivation-realm progress, with usage statistics by model and date.
 - [wangfeng288/magpie-balance](https://github.com/wangfeng288/magpie-balance) — Magpie balance (quota) panel in the DSH sidebar: remaining allowance per account, key balances and daily auto-claim status.
+- [alexey-marochkin/dsh-chatgpt-codex](https://github.com/alexey-marochkin/dsh-chatgpt-codex) — ChatGPT subscription support for DSH: exposes the account's models, remaining limits and available resets as a Developer OS plugin.

@@ -534,3 +534,6 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 
 - [hluica/dsh-chat-mode](https://github.com/hluica/dsh-chat-mode) — Conversation-first Agent preset for DSH: reads files only on request, keeps shell and web search opt-in, and limits permissions to read-only or workspace-write.
 - [hluica/dsh-parent-instructions](https://github.com/hluica/dsh-parent-instructions) — Parent-workspace AGENTS.md guidance for nested workspaces in DeepSeek Harness.
+- [DDNdles/dsh-agent-md](https://github.com/DDNdles/dsh-agent-md) — Native General Settings editor for the injected AGENTS.md / CLAUDE.md instructions in DSH.
+- [mmingji/ai-coding-starter-kit](https://github.com/mmingji/ai-coding-starter-kit) — Four-layer modular starter kit for AI-assisted development: condensed global AGENTS.md conventions with first-run guidance, an on-demand skills index, a two-beat opening prompt, and split architecture/UI/pitfall knowledge bases; works with Antigravity, DSH, Claude Code, Codex and Cursor.
+- [MegaPandas/dsh-advisor](https://github.com/MegaPandas/dsh-advisor) — Second-opinion plugin for DSH: the main model can call an `advisor` tool for architecture trade-offs, complex debugging, high-risk change review or at explicit user request.

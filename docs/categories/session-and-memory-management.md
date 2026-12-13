@@ -1168,3 +1168,6 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [Juptu/relay-turn-compaction](https://github.com/Juptu/relay-turn-compaction) — Experimental long-task history compaction plugin for the MagPie relay, off by default.
 - [Lixxcn/dsh-compaction-ratio](https://github.com/Lixxcn/dsh-compaction-ratio) — Adjusts the context-usage percentage at which DeepSeek Harness automatically compacts a conversation.
 - [TeFuirnever/dsh-context-mode-pure](https://github.com/TeFuirnever/dsh-context-mode-pure) — Runs context-mode for DeepSeek Harness as published: large tool results are stored and replaced by a one-line pointer, oversized reads are refused, and its index stays separate from a context-mode installed for other tools.
+- [DDNdles/dsh-session-import](https://github.com/DDNdles/dsh-session-import) — Local session and project importer for DSH that reads sessions from other coding harnesses such as Codex, Claude Code, Cursor, OpenCode, Kiro and Kimi Code.
+- [ZilongYang/dsh-session-mng](https://github.com/ZilongYang/dsh-session-mng) — Session management for DSH: unified list, titles, archive/restore, cross-workspace move and permanent delete.
+- [ZilongYang/dsh-session-titler](https://github.com/ZilongYang/dsh-session-titler) — Generates a title for a whole DSH session on demand, then asks for confirmation before applying it.
