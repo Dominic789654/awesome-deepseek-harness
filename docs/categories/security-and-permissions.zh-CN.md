@@ -459,3 +459,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [GooDAnDReaDY/dsh-shadow-auditor](https://github.com/GooDAnDReaDY/dsh-shadow-auditor) —— DSH 后台安全审计插件：检测密钥泄露并检查命令安全性。
 - [ApatheticMioz/clawguard](https://github.com/ApatheticMioz/clawguard) —— 零依赖的 AI agent 配置安全扫描器：检查 skills、MCP server 与 harness 设置，规则对应真实事故，支持 CI 漂移门禁、SARIF 输出与 MCP server。
 - [MDX-Tom/dsh-scratch-workspace](https://github.com/MDX-Tom/dsh-scratch-workspace) —— DSH 会话级沙箱隔离与草稿常态洁净插件：把即兴产生的会话文件隔离在项目目录之外。
+- [elegant01/dsh-honey-guard](https://github.com/elegant01/dsh-honey-guard) —— DSH 蜜罐脱敏插件：扫描出站文本中的 API key、token 与私钥，替换为结构合法的假值，提供显式还原工具，并用金丝雀陷阱发现跨会话泄漏。
+- [JoblessJoe/dsh-vibe-guard](https://github.com/JoblessJoe/dsh-vibe-guard) —— DSH 的确定性工具调用闸门：LLM 审批复核只在调用被拦截时触发。

@@ -609,3 +609,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [LumioGames/vibe-game-publishing](https://github.com/LumioGames/vibe-game-publishing) —— MIT 开源的游戏发行 AI Agent Skill，覆盖多个发行平台，可用于 Claude Code、Codex、Cursor、OpenCode 与 DSH。
 - [DDNdles/dsh-skill-manager](https://github.com/DDNdles/dsh-skill-manager) —— DSH 技能与 MCP server 管理器：按工作区控制技能，并实时探测连通性。
 - [mmingji/ai-coding-skills](https://github.com/mmingji/ai-coding-skills) —— 跨 AI 编程 agent（Antigravity / DSH / Claude Code / Codex / Cursor）的按需技能合集：安全删除守护脚本、本地 Git 备份、双轨只读交互巡检、全项目清理、上游接口对接调研与会话交接。
+- [pxf0797/dsh-orch](https://github.com/pxf0797/dsh-orch) —— DSH 的多 Agent 编排 Skill：DAG 任务图、波次并行调度、断点续跑与独立验收。

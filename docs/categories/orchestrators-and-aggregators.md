@@ -345,3 +345,4 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [DanOrLove/KanbanDSHtraker](https://github.com/DanOrLove/KanbanDSHtraker) — Kanban board of a subagent team in the DSH right sidebar: answer an agent's question, accept a result, return a task to work, or stop and restore it.
 - [DDNdles/Better-DeepSeek-Harness](https://github.com/DDNdles/Better-DeepSeek-Harness) — All-in-one DSH plugin suite bundling multiple `dsh-*` plugins with per-module hot switches, Cordis fault isolation and a native UI.
 - [yukitakasama/better-deepseek-harness-codex](https://github.com/yukitakasama/better-deepseek-harness-codex) — Codex-style integration pack for DSH aimed at coding users: Codex-like interface, code review, reasoning-effort slider, cost metering and a desktop pet.
+- [GnehSizum/dsh-fleet](https://github.com/GnehSizum/dsh-fleet) — Delegate tasks to Codex, Antigravity and DeepSeek in isolated Git worktrees.

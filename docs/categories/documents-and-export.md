@@ -115,3 +115,4 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [Fuuuuuji/dsh-plugin-markdown-editor](https://github.com/Fuuuuuji/dsh-plugin-markdown-editor) — Native WYSIWYG Markdown editor for DeepSeek Harness: edit, format and preview notes beside the conversation.
 - [Illusion-Countdown/dsh-editable-files](https://github.com/Illusion-Countdown/dsh-editable-files) — Edit workspace text files in the DSH right sidebar.
 - [DDNdles/dsh-share](https://github.com/DDNdles/dsh-share) — Selective session log export by turns and custom title, plus native session import for DSH.
+- [xinming-chenniang/dsh-outcomes](https://github.com/xinming-chenniang/dsh-outcomes) — Deliverables registry for DSH: register reports, pages, docs, sheets, images and datasets into one searchable, previewable and recoverable list.

@@ -1169,3 +1169,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [DDNdles/dsh-session-import](https://github.com/DDNdles/dsh-session-import) —— DSH 本地会话与项目导入器：可导入 Codex、Claude Code、Cursor、OpenCode、Kiro、Kimi Code 等其他编程 harness 的会话。
 - [ZilongYang/dsh-session-mng](https://github.com/ZilongYang/dsh-session-mng) —— DSH 会话管理：统一列表、标题、归档/恢复、跨工作区移动与永久删除。
 - [ZilongYang/dsh-session-titler](https://github.com/ZilongYang/dsh-session-titler) —— 按需为整个 DSH 会话生成标题，应用前先确认。
+- [LuckyXYJ/dsh-session-delete](https://github.com/LuckyXYJ/dsh-session-delete) —— 永久删除 DeepSeek Harness 中已归档的会话。
+- [xinming-chenniang/dsh-closeout](https://github.com/xinming-chenniang/dsh-closeout) —— 关闭 AI 编程会话前给出一个结论——归档还是删除，依据是脏仓库、未推送提交、临时文件以及是否需要交接。

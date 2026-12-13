@@ -350,3 +350,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [Parado-D/stata-copilot](https://github.com/Parado-D/stata-copilot) —— MCP server + 技能包，把编程 agent 变成有纪律的 Stata 分析师：结构化结果、命令安全护栏与可复现运行记录，零依赖。
 - [PerryLink/dsh-rep-mcp](https://github.com/PerryLink/dsh-rep-mcp) —— 用于 REP v1 研究记录的 MCP server。
 - [tedcriss/dsh-matlab](https://github.com/tedcriss/dsh-matlab) —— 面向 DSH 的 MATLAB Agentic Toolkit 技能与 MATLAB MCP server 工具。
+- [Fishquito7/dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) —— DSH 插件：Skill 与 MCP 管理面板。
