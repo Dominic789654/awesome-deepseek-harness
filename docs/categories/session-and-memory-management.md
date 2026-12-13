@@ -1163,3 +1163,4 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [LIghtJUNction/dsh-recall](https://github.com/LIghtJUNction/dsh-recall) — Searchable project conversation excerpts for DSH.
 - [Neboy72/nexus-memory](https://github.com/Neboy72/nexus-memory) — Universal shared memory for AI agents that works across Hermes, OpenClaw, Claude Code, DeepSeek Harness and Cursor, running fully local.
 - [SangonomiyaSomi/dsh-session-manager-enhanced](https://github.com/SangonomiyaSomi/dsh-session-manager-enhanced) — Session and message manager for the DeepSeek Harness Web UI.
+- [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) — Quote side chats, follow session branches and track replies across conversations in Harness Desktop (MIT).
