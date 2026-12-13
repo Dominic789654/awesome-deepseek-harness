@@ -2707,3 +2707,11 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [nf102/dsh-model-menu-collapse](https://github.com/nf102/dsh-model-menu-collapse) — Per-provider collapse toggles for the DSH composer model menu: folds a vendor's model list down to its heading line.
 - [Stijnus/dsh-prompt-rewrite](https://github.com/Stijnus/dsh-prompt-rewrite) — Prompt rewriting for DSH: preview, apply and undo composer rewrites in three styles (also published on npm as dsh-prompt-rewrite).
 - [Stijnus/dsh-workspace-studio](https://github.com/Stijnus/dsh-workspace-studio) — Organizes the DSH sidebar: collapsible workspace sections, an AI organizer, conversation moves, bulk organize and conversation deletion.
+
+- [afnath-ahamed/dsh-project-icons](https://github.com/afnath-ahamed/dsh-project-icons) — Project icons, colors and emoji for every DeepSeek Harness workspace, using the full Lucide icon set with offline assets.
+- [Ayase34/wallpaper-plugin](https://github.com/Ayase34/wallpaper-plugin) — Wallpaper management plugin for DeepSeek Harness.
+- [joesl3epy-cloud/dsh-hide-time](https://github.com/joesl3epy-cloud/dsh-hide-time) — Hides relative timestamps in the DeepSeek Harness session sidebar on macOS.
+- [joesl3epy-cloud/dsh-pet-approval](https://github.com/joesl3epy-cloud/dsh-pet-approval) — Desktop pet for DeepSeek Harness that handles one-time permission approval and manual review on macOS.
+- [joesl3epy-cloud/dsh-sidebar-marks](https://github.com/joesl3epy-cloud/dsh-sidebar-marks) — Bookmarks DeepSeek Harness sessions and marks them for revisiting across workspaces on macOS.
+- [xiaobu573040026/dsh-cursor-ui](https://github.com/xiaobu573040026/dsh-cursor-ui) — Restyles the DSH chat interface with a Cursor / ChatGPT look: pure CSS injection, zero runtime dependencies, light and dark themes, and self-checks for silent CSS failures.
+- [Zer0xPoint/dsh-session-title-regen](https://github.com/Zer0xPoint/dsh-session-title-regen) — Regenerates DSH session titles from the sidebar context menu, unpinning manually set titles and resuming automatic titling.

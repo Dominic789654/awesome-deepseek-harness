@@ -528,3 +528,9 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [CodeLab629/dsh-diff-workbench](https://github.com/CodeLab629/dsh-diff-workbench) — Code change workbench for the DSH Web sidebar: reviews the code changed in each conversation turn and opens any file as a git-style red/green diff with syntax highlighting.
 - [TURIING/dsh-glob-rules](https://github.com/TURIING/dsh-glob-rules) — Glob-activated rule prompts for DSH in the style of Claude Code rules.md: each rule declares glob patterns and is injected as a superseding rules snapshot when the agent reads or edits a matching file.
 - [unknowbug/anchorlaw](https://github.com/unknowbug/anchorlaw) — Code verification toolchain for AI-assisted coding on DSH: protocol skills, model tools and an agent preset for scan, report, noise-card and AI-context checks.
+
+- [LIghtJUNction/dsh-compass](https://github.com/LIghtJUNction/dsh-compass) — Repository code maps and navigation for DSH.
+- [LIghtJUNction/dsh-file-context](https://github.com/LIghtJUNction/dsh-file-context) — Immutable file and diff context snapshots for DSH.
+- [LIghtJUNction/dsh-hashline](https://github.com/LIghtJUNction/dsh-hashline) — Stale-safe, hash-anchored line editing for DSH.
+- [LIghtJUNction/dsh-red-green](https://github.com/LIghtJUNction/dsh-red-green) — Evidence-driven RED GREEN REFACTOR workflow for DSH.
+- [LIghtJUNction/dsh-rewind](https://github.com/LIghtJUNction/dsh-rewind) — Non-destructive Git checkpoints and file rewind for DSH.

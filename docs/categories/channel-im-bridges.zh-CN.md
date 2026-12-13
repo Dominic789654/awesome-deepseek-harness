@@ -354,3 +354,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [tihuzushi/dsh-phone-bridge](https://github.com/tihuzushi/dsh-phone-bridge) —— 把手机桥接与移动端界面合为一个 DSH 插件。
 
 - [foxsave1015/qq-bridge-toolkit](https://github.com/foxsave1015/qq-bridge-toolkit) —— 把 QQ 账号接入 OpenAI 兼容聊天模型的桥接工具包：OneBot 11 与 Telegram 适配器、富消息段、唤醒策略、记忆与定时。
+
+- [jixishi/dsh-adapter-qq](https://github.com/jixishi/dsh-adapter-qq) —— DeepSeek Harness 的 QQ 官方机器人适配器：C2C 聊天、互动按钮面板、工作区会话管理与 Web UI 实时同步。

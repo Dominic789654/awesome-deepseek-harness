@@ -109,3 +109,5 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [16bh/dsh-pdf-study](https://github.com/16bh/dsh-pdf-study) — Read and manage local PDFs inside DeepSeek Harness, with continuous reading, inline annotations and in-place Q&A.
 
 - [riverai/dsh-calibre-ebook-translator](https://github.com/riverai/dsh-calibre-ebook-translator) — Calibre ebook translation adapted to modern agent workflows for DeepSeek Harness.
+
+- [LIghtJUNction/dsh-notes](https://github.com/LIghtJUNction/dsh-notes) — Revision-checked Markdown notes for DSH.

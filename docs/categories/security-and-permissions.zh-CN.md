@@ -455,3 +455,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [baiye24/Proposal-Guard](https://github.com/baiye24/Proposal-Guard) —— 适配 Claude Code、Codex、Antigravity 的 DSH 设计提案门禁：设计方案前强制检索现有开源方案，按证据强度审查主张，未通过则不允许提交。
 
 - [natgurlain/dsh-approvals-relay](https://github.com/natgurlain/dsh-approvals-relay) —— 能把审批卡片送到你手上的 DeepSeek Harness 插件：子代理审批出现在主对话里，离开时另外推送 Mac 或手机通知。
+
+- [GooDAnDReaDY/dsh-shadow-auditor](https://github.com/GooDAnDReaDY/dsh-shadow-auditor) —— DSH 后台安全审计插件：检测密钥泄露并检查命令安全性。

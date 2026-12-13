@@ -109,3 +109,5 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [16bh/dsh-pdf-study](https://github.com/16bh/dsh-pdf-study) —— 在 DeepSeek Harness 内阅读和管理本地 PDF，支持连续阅读、划线批注与就地问答。
 
 - [riverai/dsh-calibre-ebook-translator](https://github.com/riverai/dsh-calibre-ebook-translator) —— 把 Calibre 的电子书翻译能力适配到现代化 agent 工作流，供 DeepSeek Harness 使用。
+
+- [LIghtJUNction/dsh-notes](https://github.com/LIghtJUNction/dsh-notes) —— 为 DSH 提供带修订校验的 Markdown 笔记。
