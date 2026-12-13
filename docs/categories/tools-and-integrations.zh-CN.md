@@ -1300,3 +1300,9 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [WilShi/dsh-argus](https://github.com/WilShi/dsh-argus) —— DSH 的 Argus Windows 任务管理器集成：DSH 内系统面板、通过官方 Argus MCP 做 Agent 诊断，以及需确认才执行的操作。
 - [xiaobbl/dsh-mworks-ai](https://github.com/xiaobbl/dsh-mworks-ai) —— 将 MWORKS AI 移植到 DSH 中。
 - [ZSj925/dsh-prompt-enhancer](https://github.com/ZSj925/dsh-prompt-enhancer) —— DSH 提示词增强插件：把输入框草稿就地改写为更强的提示词，经你确认后再发送。
+- [cuteG41cute/dsh-api](https://github.com/cuteG41cute/dsh-api) —— DSH 外部 HTTP API：提交任务、轮询状态、获取回复与对话记录、取消任务（插件 + 技能）。
+- [DDNdles/dsh-clean](https://github.com/DDNdles/dsh-clean) —— DSH 存储占用分析与安全磁盘清理。
+- [DreamRift/dsh-web-search-pool](https://github.com/DreamRift/dsh-web-search-pool) —— DSH 网页搜索插件：多个 Tavily/Exa key 按限流负载均衡，遇到 429 自动换 key，附设置页与 Tavily 额度总览。
+- [Gnatnaituy/dsh-android](https://github.com/Gnatnaituy/dsh-android) —— 在 DSH 中接入实时 Android 设备：设备硬件 H.264 编码经 WebCodecs 解码，并提供 adb 驱动的 agent 工具来查看与控制模拟器或 USB 手机。
+- [LeoAndJellyfish/dsh-super-agent-source-wechat](https://github.com/LeoAndJellyfish/dsh-super-agent-source-wechat) —— Super Agent 系列第 01 篇：在 DSH 中通过 WeFlow API v2 读取本地微信聊天记录。
+- [llifco/dsh-plugin-reverse-proxy](https://github.com/llifco/dsh-plugin-reverse-proxy) —— DSH Web 局域网/公网访问插件：内置反向代理与免 Token 登录，含设备识别、黑名单、永久白名单、多端口转发、防扫描拦截，以及实验性的手机 ADB 控制。

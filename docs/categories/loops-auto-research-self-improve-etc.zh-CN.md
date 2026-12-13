@@ -113,3 +113,4 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [edsml-jz2321/dsh-evokit](https://github.com/edsml-jz2321/dsh-evokit) —— 可度量的自我改进：配对实验、噪声感知门限与留出集确认，以 DSH 插件形式提供。
 - [Aampidy/dsh-mcmp](https://github.com/Aampidy/dsh-mcmp) —— 数学建模竞赛论文全自动撰写流水线插件。
 - [Sinkear/pstack-for-dsh](https://github.com/Sinkear/pstack-for-dsh) —— pstack（面向严谨 Agent 工作流）的 DSH 非官方移植版，附可复用的提示词栏。
+- [kuaizhongqiang/dsh-novel](https://github.com/kuaizhongqiang/dsh-novel) —— 用 DSH 写网络小说的模式：探讨 / 大纲 / 写作 / 审核 的智能体循环，附阅读器设计。

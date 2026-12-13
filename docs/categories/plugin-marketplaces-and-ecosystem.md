@@ -311,3 +311,6 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [yangmeituqi2004/dsh-yids-plugin-console](https://github.com/yangmeituqi2004/dsh-yids-plugin-console) — A full-page plugin manager for DSH.
 - [2768651338/dsh-plugin-manager](https://github.com/2768651338/dsh-plugin-manager) — Graphical plugin manager for DSH: a Plugin Steward tab in Settings lists each plugin with a plain-language name and description, plus one-click enable/disable switches and editable local notes.
 - [westwall586/dsh-westwall-plugins](https://github.com/westwall586/dsh-westwall-plugins) — Collection of independently versioned DSH plugins installed from npm, including friendly expression and Feed Ultra.
+- [PerryLink/dsh-plugin-ci](https://github.com/PerryLink/dsh-plugin-ci) — Cross-version CI matrix and manifest gate for DSH plugins.
+- [PerryLink/dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) — One command for the DSH plugin developer workflow.
+- [PerryLink/dsh-plugin-tools](https://github.com/PerryLink/dsh-plugin-tools) — Lists, diagnoses and installs the DSH plugin developer tools.

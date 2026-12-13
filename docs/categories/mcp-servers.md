@@ -353,3 +353,6 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [Kandecho/Video-Reader](https://github.com/Kandecho/Video-Reader) — MCP video reader for Bilibili, YouTube and local files, with queues and history, plus a Scroll Agent for an independent Bilibili account, inbox and authorized delivery.
 
 - [WeiXiangde1145/pi-dsh-bridge](https://github.com/WeiXiangde1145/pi-dsh-bridge) — MCP bridge that gives Pi the purge patch manager and razor preset from DeepSeek Harness, plus one-command wiring for the dsh-free-search and dsh-bili-subagent MCP servers.
+- [Parado-D/stata-copilot](https://github.com/Parado-D/stata-copilot) — MCP server plus skill pack that turns a coding agent into a disciplined Stata analyst: structured results, command safety rails and a reproducible run ledger, zero dependencies.
+- [PerryLink/dsh-rep-mcp](https://github.com/PerryLink/dsh-rep-mcp) — MCP server for REP v1 research records.
+- [tedcriss/dsh-matlab](https://github.com/tedcriss/dsh-matlab) — MATLAB Agentic Toolkit skills and MATLAB MCP server tools for DSH.

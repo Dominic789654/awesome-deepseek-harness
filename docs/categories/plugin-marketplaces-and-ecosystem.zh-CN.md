@@ -316,3 +316,6 @@ _插件市场、安装管理器、索引与生态工具。_
 - [yangmeituqi2004/dsh-yids-plugin-console](https://github.com/yangmeituqi2004/dsh-yids-plugin-console) —— DSH 的全页插件管理器。
 - [2768651338/dsh-plugin-manager](https://github.com/2768651338/dsh-plugin-manager) —— DSH 图形化插件管理插件：在 设置 → 插件 新增「插件管家」标签页，用中文名与说明展示每个插件的用途，并提供一键启停与本地备注编辑。
 - [westwall586/dsh-westwall-plugins](https://github.com/westwall586/dsh-westwall-plugins) —— DSH 插件合集，含友好表达、Feed Ultra 等，各包独立版本、经 npm 安装。
+- [PerryLink/dsh-plugin-ci](https://github.com/PerryLink/dsh-plugin-ci) —— DSH 插件的跨版本 CI 矩阵与 manifest 门禁。
+- [PerryLink/dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev) —— 一条命令完成 DSH 插件开发工作流。
+- [PerryLink/dsh-plugin-tools](https://github.com/PerryLink/dsh-plugin-tools) —— 列出、诊断并安装 DSH 插件开发工具。

@@ -114,3 +114,4 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [Chriszzx/dsh-bookshelf](https://github.com/Chriszzx/dsh-bookshelf) —— DSH 本地 PDF/EPUB 书架插件，内置阅读器与原生「Books」右侧栏。
 - [Fuuuuuji/dsh-plugin-markdown-editor](https://github.com/Fuuuuuji/dsh-plugin-markdown-editor) —— DeepSeek Harness 原生所见即所得 Markdown 编辑器：在对话旁编辑、排版并预览笔记。
 - [Illusion-Countdown/dsh-editable-files](https://github.com/Illusion-Countdown/dsh-editable-files) —— 在 DSH 右侧栏直接编辑工作区文本文件。
+- [DDNdles/dsh-share](https://github.com/DDNdles/dsh-share) —— 按轮次与自定义标题选择性导出会话日志，并提供 DSH 原生会话导入。

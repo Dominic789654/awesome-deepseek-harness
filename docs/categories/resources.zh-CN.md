@@ -56,3 +56,4 @@
 - [Whiskey-omega/qianwen-dsh-guide](https://github.com/Whiskey-omega/qianwen-dsh-guide) —— 300 元学生券 → 千问 AI 平台 → DSH 接入手册，12 步图文，零成本上手。
 - [YuanCao1996/dsh-agent-course](https://github.com/YuanCao1996/dsh-agent-course) —— 从 0 到 1 学习 Agent 开发与 DSH 插件，面向初学者、大学生和游戏玩家。
 - [alchaincyf/deepseek-harness-orange-book](https://github.com/alchaincyf/deepseek-harness-orange-book) —— DeepSeek Harness 橙皮书：完整系统提示词、启动清单与原始会话日志，提供 PDF/EPUB/HTML 免费下载。
+- [PerryLink/dsh-research-bench](https://github.com/PerryLink/dsh-research-bench) —— PerryLink 研究插件的确定性评测数据：引用、统计与论断。

@@ -109,3 +109,4 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [edsml-jz2321/dsh-evokit](https://github.com/edsml-jz2321/dsh-evokit) — Measured self-improvement for AI systems in DSH: paired experiments, noise-aware gates and holdout confirmation.
 - [Aampidy/dsh-mcmp](https://github.com/Aampidy/dsh-mcmp) — Pipeline plugin for fully automatic mathematical modeling competition paper writing.
 - [Sinkear/pstack-for-dsh](https://github.com/Sinkear/pstack-for-dsh) — Unofficial pstack (rigorous agent workflows) port for DeepSeek Harness, with a reusable prompt bar.
+- [kuaizhongqiang/dsh-novel](https://github.com/kuaizhongqiang/dsh-novel) — Web-novel writing mode for DSH: an agent loop of discussion, outline, writing and review, with a reader design.

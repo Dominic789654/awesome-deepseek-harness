@@ -457,3 +457,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [natgurlain/dsh-approvals-relay](https://github.com/natgurlain/dsh-approvals-relay) —— 能把审批卡片送到你手上的 DeepSeek Harness 插件：子代理审批出现在主对话里，离开时另外推送 Mac 或手机通知。
 
 - [GooDAnDReaDY/dsh-shadow-auditor](https://github.com/GooDAnDReaDY/dsh-shadow-auditor) —— DSH 后台安全审计插件：检测密钥泄露并检查命令安全性。
+- [ApatheticMioz/clawguard](https://github.com/ApatheticMioz/clawguard) —— 零依赖的 AI agent 配置安全扫描器：检查 skills、MCP server 与 harness 设置，规则对应真实事故，支持 CI 漂移门禁、SARIF 输出与 MCP server。
+- [MDX-Tom/dsh-scratch-workspace](https://github.com/MDX-Tom/dsh-scratch-workspace) —— DSH 会话级沙箱隔离与草稿常态洁净插件：把即兴产生的会话文件隔离在项目目录之外。

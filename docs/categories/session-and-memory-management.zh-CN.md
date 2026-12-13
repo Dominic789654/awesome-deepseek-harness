@@ -1166,3 +1166,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [Juptu/relay-turn-compaction](https://github.com/Juptu/relay-turn-compaction) —— 喜鹊/MagPie 中转站的长任务历史压缩实验插件，默认关闭。
 - [Lixxcn/dsh-compaction-ratio](https://github.com/Lixxcn/dsh-compaction-ratio) —— 调整 DeepSeek Harness 自动压缩会话时的上下文占用百分比阈值。
 - [TeFuirnever/dsh-context-mode-pure](https://github.com/TeFuirnever/dsh-context-mode-pure) —— 按发布形态运行 context-mode：大型工具结果被存档并替换为一行指针，超长读取被拒绝，索引与为其他工具安装的 context-mode 相互独立。
+- [DDNdles/dsh-session-import](https://github.com/DDNdles/dsh-session-import) —— DSH 本地会话与项目导入器：可导入 Codex、Claude Code、Cursor、OpenCode、Kiro、Kimi Code 等其他编程 harness 的会话。
+- [ZilongYang/dsh-session-mng](https://github.com/ZilongYang/dsh-session-mng) —— DSH 会话管理：统一列表、标题、归档/恢复、跨工作区移动与永久删除。
+- [ZilongYang/dsh-session-titler](https://github.com/ZilongYang/dsh-session-titler) —— 按需为整个 DSH 会话生成标题，应用前先确认。

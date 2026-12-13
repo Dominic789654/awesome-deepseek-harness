@@ -2692,3 +2692,6 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [SamuelChung2010/dsh-better-chat](https://github.com/SamuelChung2010/dsh-better-chat) —— 为 DeepSeek Harness 提供类似 ChatGPT 的原生聊天体验：联网搜索、深度思考、附件解析、会话管理、长期记忆、跨 AI 记忆迁移、DeepSeek 聊天记录导入、Chat/Agent 模式切换与一键任务交接。
 - [ximizhou/convenient_window_free](https://github.com/ximizhou/convenient_window_free) —— Windows 11 窗口工具：屏幕热角、边缘隐藏、鼠标手势与布局，既可作为独立桌面应用，也可作为 DSH 插件使用。
 - [YOGEMOW/dsh-cyrene-philia093-0](https://github.com/YOGEMOW/dsh-cyrene-philia093-0) —— DSH 人设插件：sealed 角色设定、成长记忆、双模式能力、镜像与恢复，以及设置面板。
+- [kleinklein0824/dsh-official-skin](https://github.com/kleinklein0824/dsh-official-skin) —— 非官方社区主题插件，官网风格：深色模式含极光、粒子鲸鱼与星座网格，浅色模式为蓝色 Hero 渐变与琉璃玻璃面板，跟随 DSH 深浅色设置切换。
+- [SiriusWJ/dsh-screenshot-button](https://github.com/SiriusWJ/dsh-screenshot-button) —— 在 DSH 输入面板下方添加截图按钮：调用系统自带截图工具（Windows/macOS/Linux），截图后粘贴进输入框。
+- [wphhyan/dsh-window-keeper-mac](https://github.com/wphhyan/dsh-window-keeper-mac) —— 在 macOS 上恢复上次的 DSH 桌面窗口尺寸，并通过一个设置开关在 DSH 升级后重新应用主进程补丁。

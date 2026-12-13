@@ -595,3 +595,4 @@ _token 用量、成本看板与预算告警插件。_
 - [dev2019zheng/dsh-usage-meter](https://github.com/dev2019zheng/dsh-usage-meter) —— 面向 DSH Web 的、与供应商无关的套餐用量计量插件。
 - [multielement/dsh-cultivation-chronicle](https://github.com/multielement/dsh-cultivation-chronicle) —— DSH 客户端插件「修仙历世」：把会话 token 用量折算成修仙境界进度，并按模型与日期统计用量。
 - [wangfeng288/magpie-balance](https://github.com/wangfeng288/magpie-balance) —— DSH 侧边栏的 Magpie 余额（额度）面板：显示各账户剩余额度、密钥余额与每日领取状态。
+- [alexey-marochkin/dsh-chatgpt-codex](https://github.com/alexey-marochkin/dsh-chatgpt-codex) —— 为 DSH 接入 ChatGPT 订阅：以 Developer OS 插件形式展示账号可用模型、剩余额度与可用的重置。
