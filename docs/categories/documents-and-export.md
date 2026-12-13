@@ -111,3 +111,6 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [riverai/dsh-calibre-ebook-translator](https://github.com/riverai/dsh-calibre-ebook-translator) — Calibre ebook translation adapted to modern agent workflows for DeepSeek Harness.
 
 - [LIghtJUNction/dsh-notes](https://github.com/LIghtJUNction/dsh-notes) — Revision-checked Markdown notes for DSH.
+- [Chriszzx/dsh-bookshelf](https://github.com/Chriszzx/dsh-bookshelf) — Local PDF/EPUB bookshelf plugin for DSH with built-in readers and a native Books right sidebar.
+- [Fuuuuuji/dsh-plugin-markdown-editor](https://github.com/Fuuuuuji/dsh-plugin-markdown-editor) — Native WYSIWYG Markdown editor for DeepSeek Harness: edit, format and preview notes beside the conversation.
+- [Illusion-Countdown/dsh-editable-files](https://github.com/Illusion-Countdown/dsh-editable-files) — Edit workspace text files in the DSH right sidebar.

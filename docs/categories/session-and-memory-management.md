@@ -1164,3 +1164,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [Neboy72/nexus-memory](https://github.com/Neboy72/nexus-memory) — Universal shared memory for AI agents that works across Hermes, OpenClaw, Claude Code, DeepSeek Harness and Cursor, running fully local.
 - [SangonomiyaSomi/dsh-session-manager-enhanced](https://github.com/SangonomiyaSomi/dsh-session-manager-enhanced) — Session and message manager for the DeepSeek Harness Web UI.
 - [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) — Quote side chats, follow session branches and track replies across conversations in Harness Desktop (MIT).
+- [Alen-Leo/dsh-plugin-sidechat](https://github.com/Alen-Leo/dsh-plugin-sidechat) — Side conversations in the right sidebar that inherit the current session's context.
+- [Juptu/relay-turn-compaction](https://github.com/Juptu/relay-turn-compaction) — Experimental long-task history compaction plugin for the MagPie relay, off by default.
+- [Lixxcn/dsh-compaction-ratio](https://github.com/Lixxcn/dsh-compaction-ratio) — Adjusts the context-usage percentage at which DeepSeek Harness automatically compacts a conversation.
+- [TeFuirnever/dsh-context-mode-pure](https://github.com/TeFuirnever/dsh-context-mode-pure) — Runs context-mode for DeepSeek Harness as published: large tool results are stored and replaced by a one-line pointer, oversized reads are refused, and its index stays separate from a context-mode installed for other tools.

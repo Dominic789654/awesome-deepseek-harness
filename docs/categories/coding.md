@@ -534,3 +534,4 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [LIghtJUNction/dsh-hashline](https://github.com/LIghtJUNction/dsh-hashline) — Stale-safe, hash-anchored line editing for DSH.
 - [LIghtJUNction/dsh-red-green](https://github.com/LIghtJUNction/dsh-red-green) — Evidence-driven RED GREEN REFACTOR workflow for DSH.
 - [LIghtJUNction/dsh-rewind](https://github.com/LIghtJUNction/dsh-rewind) — Non-destructive Git checkpoints and file rewind for DSH.
+- [CookieJobs/dsh-git-activity](https://github.com/CookieJobs/dsh-git-activity) — Project activity board for DeepSeek Harness: recent commits, uncommitted changes and session activity for every workspace project.

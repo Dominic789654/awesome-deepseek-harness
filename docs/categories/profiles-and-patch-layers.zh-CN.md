@@ -332,3 +332,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [Tao-BlueChubbyFish/dsh-ntr-zh-patch](https://github.com/Tao-BlueChubbyFish/dsh-ntr-zh-patch) —— dsh-ntr 的非官方中文补丁：翻译 CodeBuddy ACP 的权限弹窗、权限模式与配置面板。
 
 - [hluica/dsh-preset-workspace-hook](https://github.com/hluica/dsh-preset-workspace-hook) —— DSH 插件：按工作区路径为新会话切换 Agent 预设。
+- [chelseachen007/ai-kit](https://github.com/chelseachen007/ai-kit) —— 开箱即用的 AI 配置：规则、记忆与技能共用单一源，DeepSeek Harness 与 Codex 共享（Windows 与 macOS）。
+- [joezhou172/dsh-crate-web](https://github.com/joezhou172/dsh-crate-web) —— DSH Crate Web 插件：以 .dshcrate 归档导出、检查、导入并校验 DSH 环境。

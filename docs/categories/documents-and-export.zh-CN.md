@@ -111,3 +111,6 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [riverai/dsh-calibre-ebook-translator](https://github.com/riverai/dsh-calibre-ebook-translator) —— 把 Calibre 的电子书翻译能力适配到现代化 agent 工作流，供 DeepSeek Harness 使用。
 
 - [LIghtJUNction/dsh-notes](https://github.com/LIghtJUNction/dsh-notes) —— 为 DSH 提供带修订校验的 Markdown 笔记。
+- [Chriszzx/dsh-bookshelf](https://github.com/Chriszzx/dsh-bookshelf) —— DSH 本地 PDF/EPUB 书架插件，内置阅读器与原生「Books」右侧栏。
+- [Fuuuuuji/dsh-plugin-markdown-editor](https://github.com/Fuuuuuji/dsh-plugin-markdown-editor) —— DeepSeek Harness 原生所见即所得 Markdown 编辑器：在对话旁编辑、排版并预览笔记。
+- [Illusion-Countdown/dsh-editable-files](https://github.com/Illusion-Countdown/dsh-editable-files) —— 在 DSH 右侧栏直接编辑工作区文本文件。

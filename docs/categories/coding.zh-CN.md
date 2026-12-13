@@ -531,3 +531,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [LIghtJUNction/dsh-hashline](https://github.com/LIghtJUNction/dsh-hashline) —— 为 DSH 提供防过期的哈希锚定行编辑。
 - [LIghtJUNction/dsh-red-green](https://github.com/LIghtJUNction/dsh-red-green) —— 为 DSH 提供证据驱动的 RED-GREEN-REFACTOR 工作流。
 - [LIghtJUNction/dsh-rewind](https://github.com/LIghtJUNction/dsh-rewind) —— 为 DSH 提供非破坏性 Git 检查点与文件回退。
+- [CookieJobs/dsh-git-activity](https://github.com/CookieJobs/dsh-git-activity) —— DeepSeek Harness 的项目活动看板：展示每个工作区项目的近期提交、未提交改动与会话活动。

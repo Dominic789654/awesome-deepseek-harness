@@ -2686,3 +2686,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [joesl3epy-cloud/dsh-sidebar-marks](https://github.com/joesl3epy-cloud/dsh-sidebar-marks) —— 在 macOS 上收藏 DSH 会话并标记待回看，可跨工作区使用。
 - [xiaobu573040026/dsh-cursor-ui](https://github.com/xiaobu573040026/dsh-cursor-ui) —— 把 DSH 对话界面改造成 Cursor / ChatGPT 观感：纯 CSS 注入、零运行时依赖、深浅双主题，并处理若干 CSS 静默失效场景。
 - [Zer0xPoint/dsh-session-title-regen](https://github.com/Zer0xPoint/dsh-session-title-regen) —— 从侧栏右键菜单重新生成 DSH 会话标题：解除手动设置的标题固定，恢复自动命名。
+- [3Tiga3/dsh-plugin-namecards](https://github.com/3Tiga3/dsh-plugin-namecards) —— 插件名片：为 DSH 插件更换图标、中文名与说明，按文件夹与收藏整理，支持拖拽排序及列表/铺陈视图。
+- [GGbond553/dsh-better-UI-Motion](https://github.com/GGbond553/dsh-better-UI-Motion) —— 为 DSH 界面加一层动效：缓动的对话行、展开高度、发送时间线、浮层与玻璃质感输入框。
+- [HeQiRuanRuan/dsh-wheel-menu](https://github.com/HeQiRuanRuan/dsh-wheel-menu) —— DSH 轮盘菜单：双环径向菜单，可执行 DSH 命令、打开左侧栏注册的插件页面、触发快捷键与切换会话。
+- [SamuelChung2010/dsh-better-chat](https://github.com/SamuelChung2010/dsh-better-chat) —— 为 DeepSeek Harness 提供类似 ChatGPT 的原生聊天体验：联网搜索、深度思考、附件解析、会话管理、长期记忆、跨 AI 记忆迁移、DeepSeek 聊天记录导入、Chat/Agent 模式切换与一键任务交接。
+- [ximizhou/convenient_window_free](https://github.com/ximizhou/convenient_window_free) —— Windows 11 窗口工具：屏幕热角、边缘隐藏、鼠标手势与布局，既可作为独立桌面应用，也可作为 DSH 插件使用。
+- [YOGEMOW/dsh-cyrene-philia093-0](https://github.com/YOGEMOW/dsh-cyrene-philia093-0) —— DSH 人设插件：sealed 角色设定、成长记忆、双模式能力、镜像与恢复，以及设置面板。

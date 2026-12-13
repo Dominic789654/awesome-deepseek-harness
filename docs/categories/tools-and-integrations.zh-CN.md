@@ -1289,3 +1289,14 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [youyang145/dsh-plugin-local-kb](https://github.com/youyang145/dsh-plugin-local-kb) —— 把本地经验库接入 DSH：提供模型工具、每轮索引注入、右下角挂件与 MCP。
 - [ytlog/mobile-dev-preview](https://github.com/ytlog/mobile-dev-preview) —— 为 DeepSeek Harness 提供移动设备预览、控制与 UI 标注。
 - [yuchen-wj/dsh-auto-answer](https://github.com/yuchen-wj/dsh-auto-answer) —— DSH 答题自动填充插件：通过 Windows UI 自动化读题（不注入）、系统 OCR 识别题干、按题号点选选项并逐题回读，只填充不提交。
+- [ddGuo/dsh-workbuddy-switcher](https://github.com/ddGuo/dsh-workbuddy-switcher) —— 在 DSH 插件页管理并切换已归档的 WorkBuddy 账号，无需重新打开 WorkBuddy 应用。
+- [ElioFanyu/dsh-recovery](https://github.com/ElioFanyu/dsh-recovery) —— 独立的 DSH 桌面恢复控制台：DSH 无法启动时进行快速恢复、插件管理、回滚、环境备份、Profile 与数据处理及诊断。
+- [FUA-Studio/dsh-fua-almighty-plugin](https://github.com/FUA-Studio/dsh-fua-almighty-plugin) —— DSH 插件：压缩长任务中的工具输出，保留跨会话的项目记忆，要求有证据才标记完成，并跟踪默认预算。
+- [herenfor/dsh-runtime-tuning](https://github.com/herenfor/dsh-runtime-tuning) —— DSH 主程序内部的调优插件：工具执行、文件工具、沙箱与凭据保护，以及聊天界面的修复与优化。
+- [HongBao114/dsh-github-api](https://github.com/HongBao114/dsh-github-api) —— DSH 插件：用本地保存的 GitHub token 读写仓库文件、浏览仓库/分支/提交、创建仓库并调用 GitHub REST API。
+- [modenicheng/dsh-annotate](https://github.com/modenicheng/dsh-annotate) —— 可视化标注桥：在 Firefox/Zen 中标记文本、元素或区域，连同裁剪截图交给 DeepSeek Harness。
+- [Solaris136/dsh-remote-go](https://github.com/Solaris136/dsh-remote-go) —— 在本地 DSH 窗口中通过 SSH 使用远端 DSH：主机切换条、连接日志、远端重启/停止、文件下载与只读主机列表；Node 与 npx 由插件自带，数据留在远端 ~/.dsh。
+- [szye2005/dsh-image-studio](https://github.com/szye2005/dsh-image-studio) —— DSH 生图插件：用 GPT-image 与 Gemini Nano Banana 出图与改图，提供可视化面板、中转站与模型热切换、历史记录和省钱参数。
+- [WilShi/dsh-argus](https://github.com/WilShi/dsh-argus) —— DSH 的 Argus Windows 任务管理器集成：DSH 内系统面板、通过官方 Argus MCP 做 Agent 诊断，以及需确认才执行的操作。
+- [xiaobbl/dsh-mworks-ai](https://github.com/xiaobbl/dsh-mworks-ai) —— 将 MWORKS AI 移植到 DSH 中。
+- [ZSj925/dsh-prompt-enhancer](https://github.com/ZSj925/dsh-prompt-enhancer) —— DSH 提示词增强插件：把输入框草稿就地改写为更强的提示词，经你确认后再发送。

@@ -1162,3 +1162,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [Neboy72/nexus-memory](https://github.com/Neboy72/nexus-memory) —— 面向 AI agent 的通用共享记忆：可在 Hermes、OpenClaw、Claude Code、DeepSeek Harness 与 Cursor 间共用，完全本地运行。
 - [SangonomiyaSomi/dsh-session-manager-enhanced](https://github.com/SangonomiyaSomi/dsh-session-manager-enhanced) —— DeepSeek Harness Web UI 的会话与消息管理器。
 - [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) —— 在 Harness Desktop 中引用侧聊消息、追溯会话分支并跟踪跨会话回信（MIT）。
+- [Alen-Leo/dsh-plugin-sidechat](https://github.com/Alen-Leo/dsh-plugin-sidechat) —— 在右侧栏开启侧边对话，继承当前会话的上下文。
+- [Juptu/relay-turn-compaction](https://github.com/Juptu/relay-turn-compaction) —— 喜鹊/MagPie 中转站的长任务历史压缩实验插件，默认关闭。
+- [Lixxcn/dsh-compaction-ratio](https://github.com/Lixxcn/dsh-compaction-ratio) —— 调整 DeepSeek Harness 自动压缩会话时的上下文占用百分比阈值。
+- [TeFuirnever/dsh-context-mode-pure](https://github.com/TeFuirnever/dsh-context-mode-pure) —— 按发布形态运行 context-mode：大型工具结果被存档并替换为一行指针，超长读取被拒绝，索引与为其他工具安装的 context-mode 相互独立。
