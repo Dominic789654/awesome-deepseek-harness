@@ -605,3 +605,4 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [Thao6020/dsh-fuck](https://github.com/Thao6020/dsh-fuck) — DSH plugin settings panel with two modes, armor-break and reverse engineering; the reverse mode mounts nine reverse-engineering skills (IDA, x64dbg, Ghidra).
 - [facadefish/dsh-skill-review](https://github.com/facadefish/dsh-skill-review) — Local drill-down statistics on DSH skill usage: overview to skill to session to instance.
 - [lucky95270/skill-hub](https://github.com/lucky95270/skill-hub) — Skill Hub: cross-platform AI skills that teach agents to operate real apps such as food delivery, check-in, alarms, trains and messaging, with multilingual documentation and one-click deploy.
+- [LumioGames/vibe-game-publishing](https://github.com/LumioGames/vibe-game-publishing) — MIT-licensed AI agent skill for game publishing across multiple platforms, usable with Claude Code, Codex, Cursor, OpenCode and DSH.

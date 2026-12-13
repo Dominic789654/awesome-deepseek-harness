@@ -331,3 +331,5 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [Tao-BlueChubbyFish/dsh-ntr-zh-patch](https://github.com/Tao-BlueChubbyFish/dsh-ntr-zh-patch) — Unofficial Chinese UI patch for dsh-ntr: translates the CodeBuddy ACP permission dialogs, permission modes and configuration panel.
 
 - [hluica/dsh-preset-workspace-hook](https://github.com/hluica/dsh-preset-workspace-hook) — DSH plugin that switches the Agent preset for new sessions according to workspace path.
+- [chelseachen007/ai-kit](https://github.com/chelseachen007/ai-kit) — Ready-to-use AI configuration with a single source for rules, memory and skills, shared by DeepSeek Harness and Codex on Windows and macOS.
+- [joezhou172/dsh-crate-web](https://github.com/joezhou172/dsh-crate-web) — DSH Crate Web plugin: export, inspect, import and verify DSH environments as .dshcrate archives.

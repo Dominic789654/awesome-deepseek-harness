@@ -591,3 +591,7 @@ _token 用量、成本看板与预算告警插件。_
 - [Mizar-Silexeth/dsh-cost-meter](https://github.com/Mizar-Silexeth/dsh-cost-meter) —— DSH 会话费用计量插件：按模型与通道统计 token 与请求数，直接在界面读数。
 - [Mizar-Silexeth/dsh-peak-gate](https://github.com/Mizar-Silexeth/dsh-peak-gate) —— DSH 请求闸门：高峰时段自动挂起模型请求省钱；断网或连接失败时挂起等待并自动重试，会话不中断；可按对话放行或限时免拦。
 - [Mizar-Silexeth/dsh-usage-guard](https://github.com/Mizar-Silexeth/dsh-usage-guard) —— DSH 用量守卫插件：通过实际调用模型 API 消耗额度来做探测与守护。
+- [Bright9025/dsh-session-stats-viewer](https://github.com/Bright9025/dsh-session-stats-viewer) —— 在 DSH Web 侧边栏增加「会话统计」页：汇总 Token 消耗、成本、缓存命中、会话排行、对话性能与运行时状态。
+- [dev2019zheng/dsh-usage-meter](https://github.com/dev2019zheng/dsh-usage-meter) —— 面向 DSH Web 的、与供应商无关的套餐用量计量插件。
+- [multielement/dsh-cultivation-chronicle](https://github.com/multielement/dsh-cultivation-chronicle) —— DSH 客户端插件「修仙历世」：把会话 token 用量折算成修仙境界进度，并按模型与日期统计用量。
+- [wangfeng288/magpie-balance](https://github.com/wangfeng288/magpie-balance) —— DSH 侧边栏的 Magpie 余额（额度）面板：显示各账户剩余额度、密钥余额与每日领取状态。

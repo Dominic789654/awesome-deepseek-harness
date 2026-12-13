@@ -111,3 +111,5 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [CrepuscularIRIS/poteto-wish-coding](https://github.com/CrepuscularIRIS/poteto-wish-coding) —— 面向原生 DSH PTC 的愿望驱动开发模板，含异步顾问、视觉打磨与基于证据的评审。
 - [YannByte/wombat](https://github.com/YannByte/wombat) —— 把一次任务中学到的东西用于改进 agent 下一次的表现：找出工作区 Agent Harness 的缺口，并在真实任务上验证改动。
 - [edsml-jz2321/dsh-evokit](https://github.com/edsml-jz2321/dsh-evokit) —— 可度量的自我改进：配对实验、噪声感知门限与留出集确认，以 DSH 插件形式提供。
+- [Aampidy/dsh-mcmp](https://github.com/Aampidy/dsh-mcmp) —— 数学建模竞赛论文全自动撰写流水线插件。
+- [Sinkear/pstack-for-dsh](https://github.com/Sinkear/pstack-for-dsh) —— pstack（面向严谨 Agent 工作流）的 DSH 非官方移植版，附可复用的提示词栏。

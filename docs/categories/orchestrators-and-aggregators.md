@@ -340,3 +340,4 @@ _Multi-step / multi-agent schedulers and output aggregators._
 
 - [Midnight-1991/dsh-project-supervisor](https://github.com/Midnight-1991/dsh-project-supervisor) — Project supervisor for DSH: a resident rules pack, parallel conversation panels (Agent Teams) and a web supervisor dashboard, with automatic work, read-only queue messages, team and task boards, model collaboration, environment checks, one-click acceptance and handoff notes (MIT).
 - [Mu-1221/dsh-agent-orchestrator](https://github.com/Mu-1221/dsh-agent-orchestrator) — DSH plugin for agent role division and downstream model dispatch through an injected llm service.
+- [qimin-1/DSH-bot](https://github.com/qimin-1/DSH-bot) — Room-style team collaboration plugin (dsh-teamkit) built on DeepSeek Harness native Agent Teams.

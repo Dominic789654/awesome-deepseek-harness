@@ -590,3 +590,7 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [Mizar-Silexeth/dsh-cost-meter](https://github.com/Mizar-Silexeth/dsh-cost-meter) — Session cost meter for DSH: counts tokens and requests by model and channel and shows the result in the interface.
 - [Mizar-Silexeth/dsh-peak-gate](https://github.com/Mizar-Silexeth/dsh-peak-gate) — Request gate for DSH: suspends model requests during peak hours to save cost, waits and retries after network or connection failures without ending the session, and allows per-conversation or timed bypass.
 - [Mizar-Silexeth/dsh-usage-guard](https://github.com/Mizar-Silexeth/dsh-usage-guard) — Usage guard for DSH: probes and guards quota through real model API calls.
+- [Bright9025/dsh-session-stats-viewer](https://github.com/Bright9025/dsh-session-stats-viewer) — Adds a session statistics page to the DSH Web sidebar: token usage, cost, cache hits, session ranking, conversation performance and runtime status.
+- [dev2019zheng/dsh-usage-meter](https://github.com/dev2019zheng/dsh-usage-meter) — Provider-agnostic plan usage meter for the DSH Web UI.
+- [multielement/dsh-cultivation-chronicle](https://github.com/multielement/dsh-cultivation-chronicle) — DSH client plugin that turns session token usage into cultivation-realm progress, with usage statistics by model and date.
+- [wangfeng288/magpie-balance](https://github.com/wangfeng288/magpie-balance) — Magpie balance (quota) panel in the DSH sidebar: remaining allowance per account, key balances and daily auto-claim status.

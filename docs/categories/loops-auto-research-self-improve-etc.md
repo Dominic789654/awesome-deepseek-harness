@@ -107,3 +107,5 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [CrepuscularIRIS/poteto-wish-coding](https://github.com/CrepuscularIRIS/poteto-wish-coding) — Wish-driven development template for native DSH PTC, with asynchronous advisors, visual polish and evidence-based review.
 - [YannByte/wombat](https://github.com/YannByte/wombat) — Use what you learn from one task to improve how the agent handles the next: find gaps in the workspace's agent harness and test changes on real tasks.
 - [edsml-jz2321/dsh-evokit](https://github.com/edsml-jz2321/dsh-evokit) — Measured self-improvement for AI systems in DSH: paired experiments, noise-aware gates and holdout confirmation.
+- [Aampidy/dsh-mcmp](https://github.com/Aampidy/dsh-mcmp) — Pipeline plugin for fully automatic mathematical modeling competition paper writing.
+- [Sinkear/pstack-for-dsh](https://github.com/Sinkear/pstack-for-dsh) — Unofficial pstack (rigorous agent workflows) port for DeepSeek Harness, with a reusable prompt bar.

@@ -357,3 +357,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 
 - [Midnight-1991/dsh-project-supervisor](https://github.com/Midnight-1991/dsh-project-supervisor) —— DSH 项目主管：常驻规则包、并行对话框（Agent Teams）与 Web 主管面板，含自动工作、只读队列消息、团队与任务看板、模型协作、环境体检、一键验收与交接单（MIT）。
 - [Mu-1221/dsh-agent-orchestrator](https://github.com/Mu-1221/dsh-agent-orchestrator) —— DSH 插件：做 agent 角色分工，并通过注入的 llm 服务向下游派发模型请求。
+- [qimin-1/DSH-bot](https://github.com/qimin-1/DSH-bot) —— 基于 DeepSeek Harness 原生 Agent Teams 的房间式团队协作插件（dsh-teamkit）。
