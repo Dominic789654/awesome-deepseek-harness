@@ -1171,3 +1171,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [ZilongYang/dsh-session-titler](https://github.com/ZilongYang/dsh-session-titler) —— 按需为整个 DSH 会话生成标题，应用前先确认。
 - [LuckyXYJ/dsh-session-delete](https://github.com/LuckyXYJ/dsh-session-delete) —— 永久删除 DeepSeek Harness 中已归档的会话。
 - [xinming-chenniang/dsh-closeout](https://github.com/xinming-chenniang/dsh-closeout) —— 关闭 AI 编程会话前给出一个结论——归档还是删除，依据是脏仓库、未推送提交、临时文件以及是否需要交接。
+- [mee-ware/mee-know](https://github.com/mee-ware/mee-know) —— 本地 Markdown 知识库：按需在模型回答前注入一小段相关内容而非整个库，关键词检索、一行命令安装，无需 API key 与网络请求（MIT）。
+- [mrbISNB/dsh-session-cleaner](https://github.com/mrbISNB/dsh-session-cleaner) —— DSH 会话管理插件：批量查看、搜索、导出与安全删除会话，兼容多个 DSH 版本。

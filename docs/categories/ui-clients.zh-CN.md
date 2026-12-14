@@ -2701,3 +2701,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [KhalilYamber/dsh-footer-manager](https://github.com/KhalilYamber/dsh-footer-manager) —— DSH 侧栏底部入口管理器：统一入口、逐条开关与布局修复。
 - [thundreclap/dsh-sidebar-group-tree](https://github.com/thundreclap/dsh-sidebar-group-tree) —— DSH Web GUI 插件：Workspace → 分组 → 会话三级侧栏树，以更低优先级覆盖 sidebar.workspaces，官方服务保持挂载。
 - [unielevotor/dsh-askanywhere](https://github.com/unielevotor/dsh-askanywhere) —— DSH 的置顶快速提问窗口：全局快捷键、按工作区隔离的快速会话与 Office/PDF 阅读。
+- [chelly4/dsh-plugin-cyrene-live2d](https://github.com/chelly4/dsh-plugin-cyrene-live2d) —— 粉白配色的昔涟（崩坏：星穹铁道）Live2D 桌宠插件：全页主题、人设与世界书注入、关系记忆，并带提醒与便签子插件；角色素材版权归 miHoYo。
+- [Geekhyt/dsh-genui-a2ui](https://github.com/Geekhyt/dsh-genui-a2ui) —— 基于 Google A2UI 标准的 DSH 生成式界面插件：在对话内原生流式渲染交互组件、动态图表与 Mermaid 图，高危操作走审批门禁。
+- [lxy-app/dsh-connect](https://github.com/lxy-app/dsh-connect) —— 在手机上接着用桌面 DSH 会话：通过自托管 Connector Server 查看进度、发送指令、处理审批与提问，Web 后台负责设备配对与访问策略。
+- [Mhmd7-7/dsh-in-chrome](https://github.com/Mhmd7-7/dsh-in-chrome) —— Chrome 侧边栏里的 DSH 对话面板：与当前标签页配对，提供页面上下文、截图、点击与可长期运行的后台任务。
+- [n666c74t98-sketch/dsh-chat](https://github.com/n666c74t98-sketch/dsh-chat) —— 挂在 macOS 菜单栏的小聊天窗：不开主窗口也能与 DSH agent 对话，可拖动、置顶，快捷键随时呼出（Swift）。
+- [RizenHNT/dsh-triad-console](https://github.com/RizenHNT/dsh-triad-console) —— 在 DSH Web 中提供 Codex、DSH 与 agy 会话的响应式控制台。

@@ -596,3 +596,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [wangfeng288/magpie-balance](https://github.com/wangfeng288/magpie-balance) — Magpie balance (quota) panel in the DSH sidebar: remaining allowance per account, key balances and daily auto-claim status.
 - [alexey-marochkin/dsh-chatgpt-codex](https://github.com/alexey-marochkin/dsh-chatgpt-codex) — ChatGPT subscription support for DSH: exposes the account's models, remaining limits and available resets as a Developer OS plugin.
 - [ACTlost/dsh-plugins](https://github.com/ACTlost/dsh-plugins) — Two DSH Web GUI plugins: a live token and CNY spend meter, and a plugin manager with uninstall support.
+- [spatxos/dsh-quota-statusbar](https://github.com/spatxos/dsh-quota-statusbar) — Quota and usage status bar for DSH.

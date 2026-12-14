@@ -1313,3 +1313,8 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [maxadrom/dsh-plugin-gigaam-stt](https://github.com/maxadrom/dsh-plugin-gigaam-stt) —— 基于 GigaAM v4 的 DSH 本地俄语/英语听写插件，Rust worker 实现，占用小于重型 GPU 方案、启动更快。
 - [Roozenlz/dsh-connect-workbuddy-gateway](https://github.com/Roozenlz/dsh-connect-workbuddy-gateway) —— 把 WorkBuddy 模型暴露为 DSH 可用的本地 API：同一 base URL 上提供 OpenAI Chat/Responses、Anthropic Messages 与 Gemini，并可给每个 API key 绑定路由策略。
 - [sleepy-zone/sleepy-character-lab](https://github.com/sleepy-zone/sleepy-character-lab) —— 本地优先的 DSH 角色设计工作台：角色卡、发型/服装/鞋/姿态素材库与角色渲染。
+- [alexey-marochkin/dsh-remote-cua-win](https://github.com/alexey-marochkin/dsh-remote-cua-win) —— DSH 插件与独立 MCP 服务器：通过 WinRM/PSRP 让 agent 远程操作 Windows 桌面，附一行命令安装脚本。
+- [GooDAnDReaDY/dsh-github-ops](https://github.com/GooDAnDReaDY/dsh-github-ops) —— DSH 的 GitHub 运维插件：release、tag、受控 API 透传、脱敏镜像发布、workflow 运行与仓库设置。
+- [MokoKing666/dsh-aftereffects](https://github.com/MokoKing666/dsh-aftereffects) —— 在 DSH 中驱动 Adobe After Effects：参数化 3D 网格、IBL 灯光、可变字体、遮罩与轨道蒙版、效果调用、插件检查、预览、aerender 与 FFmpeg 流水线，并带检查点门禁。
+- [morefreeze/dsh-plugin-rss-pal](https://github.com/morefreeze/dsh-plugin-rss-pal) —— 本地优先的 RSS/Atom 阅读器：全文检索、批量标记已读、按需 AI 摘要与阅读伴侣界面。
+- [QZLin/dsh-workspace](https://github.com/QZLin/dsh-workspace) —— 面向 DSH 工作区的本地 IPC 工具：Host 插件在运行中的 profile 内提供 workspaceRegistry 管理能力，Go CLI 通过 Unix socket 或 Windows 命名管道增查改序删，零额外运行时依赖，不改动 DSH 自身注册表。

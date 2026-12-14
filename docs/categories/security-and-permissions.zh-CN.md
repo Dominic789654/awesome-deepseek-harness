@@ -461,3 +461,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [MDX-Tom/dsh-scratch-workspace](https://github.com/MDX-Tom/dsh-scratch-workspace) —— DSH 会话级沙箱隔离与草稿常态洁净插件：把即兴产生的会话文件隔离在项目目录之外。
 - [elegant01/dsh-honey-guard](https://github.com/elegant01/dsh-honey-guard) —— DSH 蜜罐脱敏插件：扫描出站文本中的 API key、token 与私钥，替换为结构合法的假值，提供显式还原工具，并用金丝雀陷阱发现跨会话泄漏。
 - [JoblessJoe/dsh-vibe-guard](https://github.com/JoblessJoe/dsh-vibe-guard) —— DSH 的确定性工具调用闸门：LLM 审批复核只在调用被拦截时触发。
+- [jietouxiu5/dsh-linkage-guard](https://github.com/jietouxiu5/dsh-linkage-guard) —— 运行期强制的影响面清单插件：文件改动后，agent 必须逐项走完可配置清单并以证据结清，才能结束本轮。
