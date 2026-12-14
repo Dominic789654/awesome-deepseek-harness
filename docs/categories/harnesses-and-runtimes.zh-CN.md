@@ -1228,3 +1228,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [xiaobu573040026/dsh-perf-doctor](https://github.com/xiaobu573040026/dsh-perf-doctor) —— DSH 客户端性能诊断插件：静态体检各插件在浏览器端的体积与定时器/观察器数量，实时测量帧预算（LoAF 拆成脚本、样式与强制同步布局三段）并归因到具体插件，可一键暂停可疑插件做前后对比，导出带实测数据的 Markdown 报告。
 - [dshfast/dshfast](https://github.com/dshfast/dshfast) —— 基于 DSH 的开源脚手架，遵循「一切皆插件」：内置认证、数据库、文件存储、支付、多语言、邮件、订阅、运维看板与 SEO，便于构建并部署 AI 产品。
 - [AlexisVon/dsh-living](https://github.com/AlexisVon/dsh-living) —— 面向 DSH 的「有生命感」agent 运行时：时钟、记忆、人格与 WorldGem 模块。
+- [devsolux/harness](https://github.com/devsolux/harness) —— 以「优化模型周边系统而非模型本身」为理念的 agent harness。
+- [jonathan-s/dsh-neuralwatt](https://github.com/jonathan-s/dsh-neuralwatt) —— DeepSeek Harness 的 Neuralwatt 模型提供方插件。
+- [Kopchan/chadAI-plugins](https://github.com/Kopchan/chadAI-plugins) —— chad AI（OpenAI 兼容 API）跨客户端接入的 monorepo：包含 DSH（Cordis）插件、共用归一化层与安装 CLI。
+- [tntcannon5000/dsh-local-switcher](https://github.com/tntcannon5000/dsh-local-switcher) —— 把本地 OpenAI 兼容推理服务汇入同一个模型选择器的 DSH 插件。

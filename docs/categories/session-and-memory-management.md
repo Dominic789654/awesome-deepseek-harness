@@ -1173,3 +1173,5 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [ZilongYang/dsh-session-titler](https://github.com/ZilongYang/dsh-session-titler) — Generates a title for a whole DSH session on demand, then asks for confirmation before applying it.
 - [LuckyXYJ/dsh-session-delete](https://github.com/LuckyXYJ/dsh-session-delete) — Permanently delete archived sessions from DeepSeek Harness.
 - [xinming-chenniang/dsh-closeout](https://github.com/xinming-chenniang/dsh-closeout) — Before closing an AI coding session, gives one verdict on whether to archive or delete it, based on dirty repos, unpushed commits, scratch files and whether a handoff is needed.
+- [mee-ware/mee-know](https://github.com/mee-ware/mee-know) — Local Markdown knowledge base injected into the model context on demand: a short block only when needed, keyword search, one-command install, no API key or network calls (MIT).
+- [mrbISNB/dsh-session-cleaner](https://github.com/mrbISNB/dsh-session-cleaner) — DSH session management plugin: browse, search, export and safely delete sessions in bulk, across multiple DSH versions.

@@ -597,3 +597,4 @@ _token 用量、成本看板与预算告警插件。_
 - [wangfeng288/magpie-balance](https://github.com/wangfeng288/magpie-balance) —— DSH 侧边栏的 Magpie 余额（额度）面板：显示各账户剩余额度、密钥余额与每日领取状态。
 - [alexey-marochkin/dsh-chatgpt-codex](https://github.com/alexey-marochkin/dsh-chatgpt-codex) —— 为 DSH 接入 ChatGPT 订阅：以 Developer OS 插件形式展示账号可用模型、剩余额度与可用的重置。
 - [ACTlost/dsh-plugins](https://github.com/ACTlost/dsh-plugins) —— 两个 DSH Web GUI 插件：实时 token / 人民币花费计量，以及支持卸载的插件管理器。
+- [spatxos/dsh-quota-statusbar](https://github.com/spatxos/dsh-quota-statusbar) —— DSH 的额度与用量状态栏。

@@ -535,3 +535,5 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [cuteG41cute/dsh-file-history](https://github.com/cuteG41cute/dsh-file-history) —— 在 agent 写入或编辑覆盖文件前自动备份：按项目保存 `.dsh-backup` 快照，提供 file_history 恢复工具、顶栏状态面板与按项目开关。
 - [Sven-LI-sankyuu/QRS](https://github.com/Sven-LI-sankyuu/QRS) —— QRS：为编程 agent 构建的量化研究工作区（VN.py、因子研究，兼容 DeepSeek Harness、Claude Code、Codex）。
 - [xinming-chenniang/dsh-syntax-gate](https://github.com/xinming-chenniang/dsh-syntax-gate) —— AI 编辑的语法闸门：写入/编辑后运行真实解析器，把解析错误注入下一步；只观察、不阻断。
+- [benjis/Comprehension-Code](https://github.com/benjis/Comprehension-Code) —— 面向 AI 编码的代码理解编译器：把二选一的阅读偏好问题转成极简 AI 策略与确定性 Linter 配置（先支持 Ruby/RuboCop）。
+- [benjis/Comprehension-Workflow](https://github.com/benjis/Comprehension-Workflow) —— 以「可理解」为目标的 AI 协作工作流：人类可消化的切片、设计先行契约、分层测试、独立验证与自我进化策略。

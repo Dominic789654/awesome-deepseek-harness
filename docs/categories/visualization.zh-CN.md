@@ -365,3 +365,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [Sauomore/dsh-codemind](https://github.com/Sauomore/dsh-codemind) —— 把 vibe coding 出来的黑箱拆成五张可交互结构图：总览、交互层、代码逻辑、流程与数据流，以静态 AST 打底，对话中的 agent 可增删节点与连线。
 - [leafechoes/dsh-mindmap](https://github.com/leafechoes/dsh-mindmap) —— 把学习材料变成可编辑的思维导图：卡片式知识树、每张图一个真实会话 agent、内置学习模式与间隔重复。
 - [livebug/dsh-mermaid](https://github.com/livebug/dsh-mermaid) —— 在 DSH 聊天流中把 Mermaid 代码块渲染成图表，内置 Mermaid 运行时。
+- [LINGTIAN303/dsh-agents-visualization](https://github.com/LINGTIAN303/dsh-agents-visualization) —— DSH 的 agent 可视化插件。
