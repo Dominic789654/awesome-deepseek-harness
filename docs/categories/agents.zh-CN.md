@@ -541,3 +541,8 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) —— 独立的长篇小说写作插件：六阶段流程按阶段路由模型、大纲确认暂停、反 AI 腔调审校，以及可交互的 HTML 阅读存档。
 - [nobodyhere34/dsh-session-subagent-models](https://github.com/nobodyhere34/dsh-session-subagent-models) —— DSH 按会话可编辑的子代理模型白名单（实验性，已知设计缺陷，不再维护）。
 - [Qthinoyy/dsh-heixin-baogongtou](https://github.com/Qthinoyy/dsh-heixin-baogongtou) —— 跟踪每个 agent 的进度（阶段、当前工具、空闲时长、失败与 token），并能催一下卡住的 agent。
+- [buddha68/dsh-acp-squad](https://github.com/buddha68/dsh-acp-squad) —— 把任意 ACP agent 转为 DeepSeek Harness 原生子代理：实时会话镜像、多轮恢复、图片与文件输入、一键停止及重启后可重建。
+- [Sonder-frmc/dialogue-collaboration](https://github.com/Sonder-frmc/dialogue-collaboration) —— Dialogue Collaboration（工作组）：把工作区变为可选加入的群组，提供成员私信、会议与共享记录。
+- [vicfei/dsh-Vibe-Trading](https://github.com/vicfei/dsh-Vibe-Trading) —— DeepSeek Harness 上的交互式交易研究：编排 plan→data→compute→explain 循环，数值来自确定性层且结论引用对应计算，提供 SVG 图表卡片与可审计轨迹；灵感来自 HKUDS/Vibe-Trading（无隶属关系）。
+- [wxsimon2022/dsh-metaontic-video](https://github.com/wxsimon2022/dsh-metaontic-video) —— MetaOnticVideo：DeepSeek Harness 的 AI 视频创作插件，支持对话创作、文生视频/图生视频、分段续拍、断点续做与本地合并，提供低成本长视频工作流。
+- [ZekaiShi/dsh-evo-subagent](https://github.com/ZekaiShi/dsh-evo-subagent) —— 跨工作区独立人格、自适应风格与陪伴预设：为项目和对话分别维护人格与确认后的通用偏好，支持把子代理路由到任意 DSH 已注册模型（含通过其他插件接入的 Codex、Claude Code）。

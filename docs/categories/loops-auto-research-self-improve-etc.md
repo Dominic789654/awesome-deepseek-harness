@@ -112,3 +112,4 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [kuaizhongqiang/dsh-novel](https://github.com/kuaizhongqiang/dsh-novel) — Web-novel writing mode for DSH: an agent loop of discussion, outline, writing and review, with a reader design.
 - [NANA7MI0/dsh-loop-breaker](https://github.com/NANA7MI0/dsh-loop-breaker) — Thinking-loop interceptor for DSH: table-based plus periodic detection, reminding you to save state before compressing context when interruptions repeat.
 - [zaki-zeyi/dsh-follow](https://github.com/zaki-zeyi/dsh-follow) — Set a topic in one sentence and track it across the web daily, with automatic WeChat and Feishu push and a structured intelligence library.
+- [icyaaaww/dsh-soul](https://github.com/icyaaaww/dsh-soul) — DSH experience compilation and evolution across eight harness components, with paired validation, trial activation, rollback and budget auditing.

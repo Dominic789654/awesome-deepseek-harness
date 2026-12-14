@@ -33,3 +33,4 @@ _Generate presentations, decks, slide exports._
 - [hyx114514/req2deck](https://github.com/hyx114514/req2deck) — Requirement to HTML preview to standards-compliant PPTX deck from one shared display list; ships as a DSH bundle, CLI and Python library.
 - [lxwang98/research-ppt-preset](https://github.com/lxwang98/research-ppt-preset) — Research presentation preset for DSH agents: layouts, visual style and copy tuned for professional research reporting.
 - [cheso-ai-platform/dsh-cheso-design](https://github.com/cheso-ai-platform/dsh-cheso-design) — AI creative companion for presentations, posters and videos.
+- [AlbertZJ/dsh-ppt-master-plus](https://github.com/AlbertZJ/dsh-ppt-master-plus) — DeepSeek Harness plugin wrapping upstream ppt-master with Windows and POSIX runtime support, optional venv isolation and a Plugins-page configuration card.

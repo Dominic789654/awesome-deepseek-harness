@@ -2716,3 +2716,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) —— 鲸迹 · Whale Trail for DSH：可收集的成就徽章、海洋生物图鉴与像素水族箱，含季节限定印章与商店装饰。
 - [whenjun/dsh-multi-window-panel](https://github.com/whenjun/dsh-multi-window-panel) —— 把任意 DSH 会话开到独立原生窗口，并在一个侧栏面板里管理所有已开窗口。
 - [wphhyan/dsh-rich-ui-next](https://github.com/wphhyan/dsh-rich-ui-next) —— 兼容 DSH 0.3+ 的 Rich UI 插件（kyoukisu/dsh-rich-ui 的 fork）。
+- [240xu/dsh-camera](https://github.com/240xu/dsh-camera) —— DeepSeek Harness 对话输入框的拍照按钮。
+- [Ambulr/dsh-soda-download-radar](https://github.com/Ambulr/dsh-soda-download-radar) —— DSH 下载雷达：跟踪下载任务并报告进度（百分比、MB、速度），慢速时提醒并按域名建议换镜像；提供顶部进度条与会话提醒两种模式，阈值可在设置页修改并即时生效。
+- [cgc1965565186-lab/dsh-ascii-sharks](https://github.com/cgc1965565186-lab/dsh-ascii-sharks) —— DeepSeek Harness 桌面界面的 ASCII 鲨鱼、鱼群与点击水波装饰。
+- [Tinxyoo/dsh-file-mention](https://github.com/Tinxyoo/dsh-file-mention) —— 在 DeepSeek Harness 右侧目录树中为文件以及文件内选中内容提供一键引用到输入框的功能。
+- [xiaofang1998/dsh-streamer-mode](https://github.com/xiaofang1998/dsh-streamer-mode) —— DSH 主播模式：面向直播与演示的只读观众窗口，支持选择性遮罩、画面冻结与会话切换保护。
+- [YeqingTang/dsh-task-watcher](https://github.com/YeqingTang/dsh-task-watcher) —— 面向浏览器中运行的 DSH 对话任务：任务完成、子任务进展、需要批准或回答时发送 Windows 通知，托盘图标与监控窗口实时显示所有任务进度。
+- [YeqingTang/dsh-task-watcher-plugin](https://github.com/YeqingTang/dsh-task-watcher-plugin) —— DeepSeek Harness 的 Windows 托盘监控壳插件：部署并管理独立的 DshTaskWatcher 托盘应用，在 设置 > 插件 中提供启停开关。

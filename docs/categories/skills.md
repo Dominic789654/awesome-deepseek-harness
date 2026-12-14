@@ -614,3 +614,4 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [JioCNMoon/dsh-plugin-rea](https://github.com/JioCNMoon/dsh-plugin-rea) — REA (Reverse Engineer Anything) native shortcuts and bundled skill for the dsh-go Android app: capsules, a status bar and a panel for binary, APK, Flutter, JNI and firmware analysis workflows (MIT, with upstream attribution).
 - [libertywing/endless-math-physics](https://github.com/libertywing/endless-math-physics) — Self-organizing math, physics and Lean skill library for DeepSeek Harness, with an optional external skill-pack bridge.
 - [Artchen520/dsh-owned-skills](https://github.com/Artchen520/dsh-owned-skills) — Web settings page for the skills DSH itself owns: browse, disable (archive) and delete user-level and project-level skills.
+- [zjunlp/SkillNet-dsh](https://github.com/zjunlp/SkillNet-dsh) — Discover and use Agent Skills in DeepSeek Harness.
