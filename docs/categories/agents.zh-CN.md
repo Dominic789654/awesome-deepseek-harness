@@ -539,3 +539,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [mmingji/ai-coding-starter-kit](https://github.com/mmingji/ai-coding-starter-kit) —— 四层模块化 AI 辅助开发起手套件：精简全局规约（AGENTS.md）与首次配置引导、按需 Skills 索引、轻量化两拍开场白，以及拆分架构/界面/避坑知识库，兼容 Antigravity、DSH、Claude Code、Codex、Cursor。
 - [MegaPandas/dsh-advisor](https://github.com/MegaPandas/dsh-advisor) —— 为 DSH 提供第二意见的插件：主模型可在架构取舍、复杂排障、高风险变更复核或用户明确要求时调用 `advisor` 顾问。
 - [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) —— 独立的长篇小说写作插件：六阶段流程按阶段路由模型、大纲确认暂停、反 AI 腔调审校，以及可交互的 HTML 阅读存档。
+- [nobodyhere34/dsh-session-subagent-models](https://github.com/nobodyhere34/dsh-session-subagent-models) —— DSH 按会话可编辑的子代理模型白名单（实验性，已知设计缺陷，不再维护）。
+- [Qthinoyy/dsh-heixin-baogongtou](https://github.com/Qthinoyy/dsh-heixin-baogongtou) —— 跟踪每个 agent 的进度（阶段、当前工具、空闲时长、失败与 token），并能催一下卡住的 agent。

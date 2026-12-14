@@ -356,3 +356,4 @@ _Bridges DSH into chat platforms and messaging channels._
 - [phoenixyun/dsh-feishu-group](https://github.com/phoenixyun/dsh-feishu-group) — Feishu (Lark) channel plugin for DSH: talk to the agent on your computer from Feishu on your phone, with two-way file transfer.
 - [atomic-kernel/dsh-imi](https://github.com/atomic-kernel/dsh-imi) — Instant Messaging Interface for DeepSeek Harness: QQ, WeChat, Telegram, Feishu and a fake TUI.
 - [fackee/dsh-wecom-bot](https://github.com/fackee/dsh-wecom-bot) — WeCom AI bot bridge for DeepSeek Harness: WebSocket long connection, per-user durable sessions, multiple bots, group @ mentions and streaming replies.
+- [APETD/dsh-ymbot](https://github.com/APETD/dsh-ymbot) — Yuanmei BOT workbench plugin for DeepSeek Harness: connect WeCom group chats to DSH, with a confirmation step before sending.

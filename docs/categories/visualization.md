@@ -372,3 +372,5 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [leafechoes/dsh-mindmap](https://github.com/leafechoes/dsh-mindmap) — Turns study material into editable mind maps: a card-style knowledge tree, one real session agent per map, built-in study mode and spaced repetition.
 - [livebug/dsh-mermaid](https://github.com/livebug/dsh-mermaid) — Render Mermaid fences in the DSH chat flow as diagrams, with a bundled Mermaid runtime.
 - [LINGTIAN303/dsh-agents-visualization](https://github.com/LINGTIAN303/dsh-agents-visualization) — Agent visualization plugin for DSH.
+- [AngryKarl/rex-project-canvas](https://github.com/AngryKarl/rex-project-canvas) — Project canvas for DeepSeek Harness: turn a goal into native chat drafts and track which decisions need a second look.
+- [Yes-Maaan/dsh-deep-learning-studio](https://github.com/Yes-Maaan/dsh-deep-learning-studio) — Deep Learning Studio for DeepSeek Harness: model architecture diagrams, tensor-shape tracing and PyTorch forward-pass diagnostics.

@@ -537,3 +537,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [xinming-chenniang/dsh-syntax-gate](https://github.com/xinming-chenniang/dsh-syntax-gate) —— AI 编辑的语法闸门：写入/编辑后运行真实解析器，把解析错误注入下一步；只观察、不阻断。
 - [benjis/Comprehension-Code](https://github.com/benjis/Comprehension-Code) —— 面向 AI 编码的代码理解编译器：把二选一的阅读偏好问题转成极简 AI 策略与确定性 Linter 配置（先支持 Ruby/RuboCop）。
 - [benjis/Comprehension-Workflow](https://github.com/benjis/Comprehension-Workflow) —— 以「可理解」为目标的 AI 协作工作流：人类可消化的切片、设计先行契约、分层测试、独立验证与自我进化策略。
+- [PoiSuKi/dsh-review-gate](https://github.com/PoiSuKi/dsh-review-gate) —— DSH 交付前独立审查闸门：主 agent 交付代码前，用独立模型另派审查 agent 做 P0/P1/P2 分级审查与复审闭环。

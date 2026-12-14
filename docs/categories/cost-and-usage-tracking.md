@@ -597,3 +597,5 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [alexey-marochkin/dsh-chatgpt-codex](https://github.com/alexey-marochkin/dsh-chatgpt-codex) — ChatGPT subscription support for DSH: exposes the account's models, remaining limits and available resets as a Developer OS plugin.
 - [ACTlost/dsh-plugins](https://github.com/ACTlost/dsh-plugins) — Two DSH Web GUI plugins: a live token and CNY spend meter, and a plugin manager with uninstall support.
 - [spatxos/dsh-quota-statusbar](https://github.com/spatxos/dsh-quota-statusbar) — Quota and usage status bar for DSH.
+- [gongfpp/dsh-man-report](https://github.com/gongfpp/dsh-man-report) — Per-turn cost reminder for DSH: a Kobe-iced-tea-style mascot that changes mood by spending tier, with offline voice lines and whole-sentence amount announcements.
+- [HenryHwong/dsh-ui-billing](https://github.com/HenryHwong/dsh-ui-billing) — Billing widget for the DSH Web GUI: current-session cost and API balance at the foot of the sidebar (dsh-plugin).

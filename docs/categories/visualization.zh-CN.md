@@ -366,3 +366,5 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [leafechoes/dsh-mindmap](https://github.com/leafechoes/dsh-mindmap) —— 把学习材料变成可编辑的思维导图：卡片式知识树、每张图一个真实会话 agent、内置学习模式与间隔重复。
 - [livebug/dsh-mermaid](https://github.com/livebug/dsh-mermaid) —— 在 DSH 聊天流中把 Mermaid 代码块渲染成图表，内置 Mermaid 运行时。
 - [LINGTIAN303/dsh-agents-visualization](https://github.com/LINGTIAN303/dsh-agents-visualization) —— DSH 的 agent 可视化插件。
+- [AngryKarl/rex-project-canvas](https://github.com/AngryKarl/rex-project-canvas) —— DSH 项目画布：把一个目标拆成原生对话草稿，并标出哪些决定需要再确认。
+- [Yes-Maaan/dsh-deep-learning-studio](https://github.com/Yes-Maaan/dsh-deep-learning-studio) —— 深度学习工作室：模型结构图、张量形状追踪与 PyTorch 前向诊断。

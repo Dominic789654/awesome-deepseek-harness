@@ -598,3 +598,5 @@ _token 用量、成本看板与预算告警插件。_
 - [alexey-marochkin/dsh-chatgpt-codex](https://github.com/alexey-marochkin/dsh-chatgpt-codex) —— 为 DSH 接入 ChatGPT 订阅：以 Developer OS 插件形式展示账号可用模型、剩余额度与可用的重置。
 - [ACTlost/dsh-plugins](https://github.com/ACTlost/dsh-plugins) —— 两个 DSH Web GUI 插件：实时 token / 人民币花费计量，以及支持卸载的插件管理器。
 - [spatxos/dsh-quota-statusbar](https://github.com/spatxos/dsh-quota-statusbar) —— DSH 的额度与用量状态栏。
+- [gongfpp/dsh-man-report](https://github.com/gongfpp/dsh-man-report) —— 「Man！花了这么多钱！」—— DSH 每轮费用提醒：按消费分档切换情绪的科比冰红茶探头，配离线语音与整句金额播报。
+- [HenryHwong/dsh-ui-billing](https://github.com/HenryHwong/dsh-ui-billing) —— DSH Web GUI 账单挂件：在侧栏底部显示当前会话费用与 API 余额（dsh-plugin）。

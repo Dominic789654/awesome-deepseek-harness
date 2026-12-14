@@ -2711,3 +2711,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [mekos2772/dsh-plugin-mimi](https://github.com/mekos2772/dsh-plugin-mimi) —— 鲸鱼娘 Mimi：DSH 桌面宠物插件，内置 Windows Computer Use 与桌宠聊天好感度。
 - [No1064/dsh-web-browser](https://github.com/No1064/dsh-web-browser) —— DSH Desktop 的整页浏览器面板：多标签、地址栏、右键菜单、主页常用网址与 IndexedDB 浏览历史；只给人用，不向 AI 注册任何工具。
 - [yyx-123/dsh-workspace-improve](https://github.com/yyx-123/dsh-workspace-improve) —— 只改进 DSH 侧栏对工作区与会话的呈现：完成／运行／待处理状态标记、折叠工作区状态点与持久化的「稍后处理」标记，不改动原生分组行为。
+- [liyuhan7/dsh-phone-mirror](https://github.com/liyuhan7/dsh-phone-mirror) —— 把安卓设备与 iPhone 投到 DSH 右侧栏并反控（scrcpy + CoreDevice）。
+- [Self-Identity/dsh-client-ui-workspace-suite](https://github.com/Self-Identity/dsh-client-ui-workspace-suite) —— DSH 客户端的资源管理器式工作区选择器：嵌套工作区树与按工作区总览。
+- [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) —— 鲸迹 · Whale Trail for DSH：可收集的成就徽章、海洋生物图鉴与像素水族箱，含季节限定印章与商店装饰。
+- [whenjun/dsh-multi-window-panel](https://github.com/whenjun/dsh-multi-window-panel) —— 把任意 DSH 会话开到独立原生窗口，并在一个侧栏面板里管理所有已开窗口。
+- [wphhyan/dsh-rich-ui-next](https://github.com/wphhyan/dsh-rich-ui-next) —— 兼容 DSH 0.3+ 的 Rich UI 插件（kyoukisu/dsh-rich-ui 的 fork）。
