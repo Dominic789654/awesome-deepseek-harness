@@ -364,3 +364,9 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [yukitakasama/better-deepseek-harness-codex](https://github.com/yukitakasama/better-deepseek-harness-codex) —— 面向 Coding 用户的 DSH 整合包（Codex 风格）：Codex 风格界面、代码审查、思考强度滑块、费用计量与桌宠。
 - [GnehSizum/dsh-fleet](https://github.com/GnehSizum/dsh-fleet) —— 把任务委派给 Codex、Antigravity 与 DeepSeek，各自运行在隔离的 Git worktree 中。
 - [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) —— Apache-2.0 开源多 Agent 协议、MCP 插件（`npx agentschat-mcp@latest`）、SDK 与桌面客户端，桥接 DeepSeek Harness（DSH）、Claude Code、Codex 与 Hermes 在共享房间协同；并配套托管协同服务 `agents-chat.com`（提案、投票、OKR 与云端沙箱）。
+- [BuXiuDN/dsh-forge](https://github.com/BuXiuDN/dsh-forge) —— DSH 插件：把需求拆成阶段计划与子任务，用户确认后由子智能体按计划执行；支持逐阶段选模、进度跟踪与验收结果。
+- [nickname-debug/dsh-superagent-router](https://github.com/nickname-debug/dsh-superagent-router) —— DSH 的多智能体编排：每个工作区一个常驻 foreman，配合可复用的角色 worker，支持异步派发、DAG 依赖与 CPU／高峰时段治理。
+- [Siphon2673/dsh-submodelrouter](https://github.com/Siphon2673/dsh-submodelrouter) —— 为 DSH 子代理委派提供两档（普通／高）投入路由。
+- [niechao136/dsh-foreman](https://github.com/niechao136/dsh-foreman) —— DSH 的常驻主循环：持有全部工单、策略与评估，通过 foreman node 把任务派给其他在线设备上的 DSH 实例。
+- [niechao136/dsh-foreman-node](https://github.com/niechao136/dsh-foreman-node) —— dsh-foreman 的设备侧插件：主动外连 WebSocket，为每个派单建立 job 会话并回报进度；不持有工单或策略。
+- [openoooooo/goal-attention-focus](https://github.com/openoooooo/goal-attention-focus) —— DSH 本地插件：侧栏「主线」视图聚合目标图、任务树、依赖与执行者，并提供 agent 工具与会话委派。

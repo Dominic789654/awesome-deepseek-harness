@@ -116,3 +116,6 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [Illusion-Countdown/dsh-editable-files](https://github.com/Illusion-Countdown/dsh-editable-files) —— 在 DSH 右侧栏直接编辑工作区文本文件。
 - [DDNdles/dsh-share](https://github.com/DDNdles/dsh-share) —— 按轮次与自定义标题选择性导出会话日志，并提供 DSH 原生会话导入。
 - [xinming-chenniang/dsh-outcomes](https://github.com/xinming-chenniang/dsh-outcomes) —— DSH 交付物登记册：把报告、页面、文档、表格、图片与数据集汇成一个可搜索、可预览、可恢复的列表。
+- [dingchenhui0618-arch/dsh-layout-studio](https://github.com/dingchenhui0618-arch/dsh-layout-studio) —— DSH 的离线矢量排版工作台：毫米画板、真实字体排版、CMYK PDF 与 AI 格式导出、多画板文档，以及模型与人共享的同一份文档。
+- [fxz729/dsh-paper-workbench](https://github.com/fxz729/dsh-paper-workbench) —— DSH 文献工作台：PDF 阅读与免许可批注、按篇 AI 对话与会话隔离、Zotero 联动、多语言翻译，以及可回退的 Windows 独立窗口。
+- [qianxi-00/dsh-paper-workbench](https://github.com/qianxi-00/dsh-paper-workbench) —— DSH 论文工作台：PDF 文库、双语阅读、翻译与原生 agent 会话。

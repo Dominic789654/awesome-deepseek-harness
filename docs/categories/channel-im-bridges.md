@@ -354,3 +354,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [jixishi/dsh-adapter-qq](https://github.com/jixishi/dsh-adapter-qq) — QQ Official Bot adapter for DeepSeek Harness with C2C chat, interactive action boards, workspace session management and real-time Web UI sync.
 - [OMSociety/dsh-xiaoai-bridge](https://github.com/OMSociety/dsh-xiaoai-bridge) — Bridge the Xiaoai smart speaker into DeepSeek Harness: wake-word trigger, voice capture and speaker playback.
 - [phoenixyun/dsh-feishu-group](https://github.com/phoenixyun/dsh-feishu-group) — Feishu (Lark) channel plugin for DSH: talk to the agent on your computer from Feishu on your phone, with two-way file transfer.
+- [atomic-kernel/dsh-imi](https://github.com/atomic-kernel/dsh-imi) — Instant Messaging Interface for DeepSeek Harness: QQ, WeChat, Telegram, Feishu and a fake TUI.
+- [fackee/dsh-wecom-bot](https://github.com/fackee/dsh-wecom-bot) — WeCom AI bot bridge for DeepSeek Harness: WebSocket long connection, per-user durable sessions, multiple bots, group @ mentions and streaming replies.

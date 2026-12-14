@@ -1232,3 +1232,5 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [jonathan-s/dsh-neuralwatt](https://github.com/jonathan-s/dsh-neuralwatt) —— DeepSeek Harness 的 Neuralwatt 模型提供方插件。
 - [Kopchan/chadAI-plugins](https://github.com/Kopchan/chadAI-plugins) —— chad AI（OpenAI 兼容 API）跨客户端接入的 monorepo：包含 DSH（Cordis）插件、共用归一化层与安装 CLI。
 - [tntcannon5000/dsh-local-switcher](https://github.com/tntcannon5000/dsh-local-switcher) —— 把本地 OpenAI 兼容推理服务汇入同一个模型选择器的 DSH 插件。
+- [ChongYep/Deepseek-harness-mobile](https://github.com/ChongYep/Deepseek-harness-mobile) —— 通过 Termux 在 Android 手机上运行 DeepSeek Harness agent，完全在设备端、无需云端。
+- [FatBadger217/dsh-gemini-parameter](https://github.com/FatBadger217/dsh-gemini-parameter) —— 在原生 Google 路由上透传 Gemini 官方参数（安全阈值、X-Server-Timeout、serviceTier、generationConfig 等），插件详情页提供配置面板。

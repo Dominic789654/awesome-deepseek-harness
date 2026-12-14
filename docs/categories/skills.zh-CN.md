@@ -611,3 +611,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [mmingji/ai-coding-skills](https://github.com/mmingji/ai-coding-skills) —— 跨 AI 编程 agent（Antigravity / DSH / Claude Code / Codex / Cursor）的按需技能合集：安全删除守护脚本、本地 Git 备份、双轨只读交互巡检、全项目清理、上游接口对接调研与会话交接。
 - [pxf0797/dsh-orch](https://github.com/pxf0797/dsh-orch) —— DSH 的多 Agent 编排 Skill：DAG 任务图、波次并行调度、断点续跑与独立验收。
 - [RiverFlowsInUUU/emby-checkin](https://github.com/RiverFlowsInUUU/emby-checkin) —— Agent skill：自动化 Telegram Emby 公益服机器人的每日签到（菜单型与图片挑战型），以一个长驻浏览器任务无人值守执行，只回一条结果摘要。
+- [flew20001/oneforge](https://github.com/flew20001/oneforge) —— Codex 插件与可移植技能：从简短需求出发完成构建与验证，为编程 agent 生成本地验收报告。
+- [JioCNMoon/dsh-plugin-rea](https://github.com/JioCNMoon/dsh-plugin-rea) —— REA（Reverse Engineer Anything）在 dsh-go Android 应用中的原生快捷入口与随包技能：胶囊、状态条与面板，覆盖二进制、APK、Flutter、JNI 与固件分析流程（MIT，含上游署名）。
+- [libertywing/endless-math-physics](https://github.com/libertywing/endless-math-physics) —— 面向 DeepSeek Harness 的自组织数学、物理与 Lean 技能库，可选接入外部技能包桥接。

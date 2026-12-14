@@ -1173,3 +1173,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [xinming-chenniang/dsh-closeout](https://github.com/xinming-chenniang/dsh-closeout) —— 关闭 AI 编程会话前给出一个结论——归档还是删除，依据是脏仓库、未推送提交、临时文件以及是否需要交接。
 - [mee-ware/mee-know](https://github.com/mee-ware/mee-know) —— 本地 Markdown 知识库：按需在模型回答前注入一小段相关内容而非整个库，关键词检索、一行命令安装，无需 API key 与网络请求（MIT）。
 - [mrbISNB/dsh-session-cleaner](https://github.com/mrbISNB/dsh-session-cleaner) —— DSH 会话管理插件：批量查看、搜索、导出与安全删除会话，兼容多个 DSH 版本。
+- [cudamin/dsh-plugins](https://github.com/cudamin/dsh-plugins) —— 两个社区 DSH 插件：长任务中的模型回复自动压缩，以及可预览代码搜索命中的高效模式（Efficient）预设。
+- [HANPU5838/recallnest](https://github.com/HANPU5838/recallnest) —— DSH 的本地优先长期记忆插件：多路召回、显式关系图、带静态加密的审计链、基于真实回放的评估，数据不离开本机。
+- [libertywing/endless-memory](https://github.com/libertywing/endless-memory) —— DSH 的会话级长期记忆与可逆上下文裁剪。
+- [pengGgxp/dsh-radar](https://github.com/pengGgxp/dsh-radar) —— DSH 的本地会话雷达：手动关注跨项目会话、聚合协作成员，并一键跳转到待处理事项与新结果。
+- [sharrrkno/dsh-archive-manager](https://github.com/sharrrkno/dsh-archive-manager) —— DSH 会话管理插件：按工作区分组列出全部会话，支持多选归档、恢复与永久删除。
