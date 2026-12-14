@@ -363,3 +363,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [DDNdles/Better-DeepSeek-Harness](https://github.com/DDNdles/Better-DeepSeek-Harness) —— DSH 一体化插件合集：打包多个 `dsh-*` 插件，带按模块热切换、Cordis 故障隔离与原生界面。
 - [yukitakasama/better-deepseek-harness-codex](https://github.com/yukitakasama/better-deepseek-harness-codex) —— 面向 Coding 用户的 DSH 整合包（Codex 风格）：Codex 风格界面、代码审查、思考强度滑块、费用计量与桌宠。
 - [GnehSizum/dsh-fleet](https://github.com/GnehSizum/dsh-fleet) —— 把任务委派给 Codex、Antigravity 与 DeepSeek，各自运行在隔离的 Git worktree 中。
+- [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) —— Apache-2.0 开源多 Agent 协议、MCP 插件（`npx agentschat-mcp@latest`）、SDK 与桌面客户端，桥接 DeepSeek Harness（DSH）、Claude Code、Codex 与 Hermes 在共享房间协同；并配套托管协同服务 `agents-chat.com`（提案、投票、OKR 与云端沙箱）。
