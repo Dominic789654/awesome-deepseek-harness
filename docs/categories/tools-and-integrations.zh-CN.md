@@ -1326,3 +1326,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [xiaomanla2026/dsh-xiaoman-cover](https://github.com/xiaomanla2026/dsh-xiaoman-cover) —— 小满的歌：DSH 的唱歌与翻唱插件，基于 DDSP-SVC 等语音工具。
 - [xinstart-1/dsh-connect-huaweicloud](https://github.com/xinstart-1/dsh-connect-huaweicloud) —— 把华为云果办 OfficeAce 接进 DeepSeek Harness：有客户端时自动读取登录态，否则走浏览器登录；多账号进池、可勾选切换、失败自动换号。
 - [YeeZTech/dsh-dianshu-market](https://github.com/YeeZTech/dsh-dianshu-market) —— 典枢数据平台（dianshudata.com）的 DSH 原生插件包：浏览数据集市场、查订单与钱包、下载并本地解密密封数据、直调已购数据 API，并用内置 SQLite 做数据探查。
+- [FJCPC-EDU/dsh-magpie-connector](https://github.com/FJCPC-EDU/dsh-magpie-connector) —— DeepSeek Harness 的 Magpie 连接器插件。
+- [HiBer2007/dsh-vm-bridge](https://github.com/HiBer2007/dsh-vm-bridge) —— DSH 统一虚拟机管理组件：C++ 内核 + CLI + MCP + 插件，覆盖 Hyper-V / VMware / VirtualBox / QEMU+VNC / PVE / Windows Sandbox。
+- [Omnezis-labs/OMNIREASON-GitHub](https://github.com/Omnezis-labs/OMNIREASON-GitHub) —— DSH 本地推理工具包：故障诊断、证据核验与受限代码合成。
+- [roomfull/dsh-crypto-assistant](https://github.com/roomfull/dsh-crypto-assistant) —— 在 DSH 侧栏与对话中看盘、做量化研究与安全拟单：免登录直连现货／永续实时流、SMC 聪明钱结构、多维评分与本机 SQLite 历史回测，内置对话工具与「本人确认」交易护栏。
+- [songgan666/dsh-notify-on-complete](https://github.com/songgan666/dsh-notify-on-complete) —— DSH 桌面通知插件：任务完成、提问与审批时提醒；零依赖 Cordis 插件。
+- [XinwangTao/dsh-plugin-media-downloader](https://github.com/XinwangTao/dsh-plugin-media-downloader) —— 一站式解析并下载公开短视频链接（X / 抖音 / TikTok）：可插拔 provider 链、Range 断点续传与文件头校验（MIT）。
+- [yc-alphi/dsh-labscript](https://github.com/yc-alphi/dsh-labscript) —— 面向 labscript-suite 的 DSH 插件：runmanager 面板读写、engage 与等待、YAML 固定操作协议与后处理回写、面板快照／恢复、硬上限，以及逐次实验的 HDF5 分析。

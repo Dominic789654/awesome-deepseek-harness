@@ -1178,3 +1178,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [libertywing/endless-memory](https://github.com/libertywing/endless-memory) —— DSH 的会话级长期记忆与可逆上下文裁剪。
 - [pengGgxp/dsh-radar](https://github.com/pengGgxp/dsh-radar) —— DSH 的本地会话雷达：手动关注跨项目会话、聚合协作成员，并一键跳转到待处理事项与新结果。
 - [sharrrkno/dsh-archive-manager](https://github.com/sharrrkno/dsh-archive-manager) —— DSH 会话管理插件：按工作区分组列出全部会话，支持多选归档、恢复与永久删除。
+- [Herdeny/dsh-quickfind](https://github.com/Herdeny/dsh-quickfind) —— DSH 聊天历史记录搜索：会话内查找、全局标题／消息搜索、拼音与首字母、模糊匹配，以及不占用 API 额度的离线 BGE 语义搜索。
+- [smellingtiger/dsh-rerun-rewind](https://github.com/smellingtiger/dsh-rerun-rewind) —— 用另一个模型重跑 DSH 对话中的某条指令，或回退到该指令之前并在新分支继续。
+- [VladikDragon/dsh-session-cleanup](https://github.com/VladikDragon/dsh-session-cleanup) —— DSH Skill：从 ~/.dsh/sessions 物理删除已归档会话（可回收站还原），清理 workspace.json 与投影缓存，并报告父会话已消失的子代理会话。
+- [XinAnzzZ/dsh-session-manager](https://github.com/XinAnzzZ/dsh-session-manager) —— DSH 侧栏的嵌套会话文件夹：文件夹、拖拽排序、可点击的活动计数与会话标签。

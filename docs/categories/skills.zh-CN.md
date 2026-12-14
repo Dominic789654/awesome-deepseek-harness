@@ -614,3 +614,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [flew20001/oneforge](https://github.com/flew20001/oneforge) —— Codex 插件与可移植技能：从简短需求出发完成构建与验证，为编程 agent 生成本地验收报告。
 - [JioCNMoon/dsh-plugin-rea](https://github.com/JioCNMoon/dsh-plugin-rea) —— REA（Reverse Engineer Anything）在 dsh-go Android 应用中的原生快捷入口与随包技能：胶囊、状态条与面板，覆盖二进制、APK、Flutter、JNI 与固件分析流程（MIT，含上游署名）。
 - [libertywing/endless-math-physics](https://github.com/libertywing/endless-math-physics) —— 面向 DeepSeek Harness 的自组织数学、物理与 Lean 技能库，可选接入外部技能包桥接。
+- [Artchen520/dsh-owned-skills](https://github.com/Artchen520/dsh-owned-skills) —— DSH 自有 Skill 管理：在网页设置页浏览、停用（归档）与删除用户级和项目级 Skill。

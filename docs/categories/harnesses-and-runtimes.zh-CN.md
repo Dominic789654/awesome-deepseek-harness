@@ -1234,3 +1234,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [tntcannon5000/dsh-local-switcher](https://github.com/tntcannon5000/dsh-local-switcher) —— 把本地 OpenAI 兼容推理服务汇入同一个模型选择器的 DSH 插件。
 - [ChongYep/Deepseek-harness-mobile](https://github.com/ChongYep/Deepseek-harness-mobile) —— 通过 Termux 在 Android 手机上运行 DeepSeek Harness agent，完全在设备端、无需云端。
 - [FatBadger217/dsh-gemini-parameter](https://github.com/FatBadger217/dsh-gemini-parameter) —— 在原生 Google 路由上透传 Gemini 官方参数（安全阈值、X-Server-Timeout、serviceTier、generationConfig 等），插件详情页提供配置面板。
+- [lpf20200901/dsh-upgrade-steward](https://github.com/lpf20200901/dsh-upgrade-steward) —— DSH 升级管家：升级前摊开四态判定（每格带依据），通过宿主包管理器升级或回退插件（支持批量），工作台升级只认官方 feed 并校验 sha512。

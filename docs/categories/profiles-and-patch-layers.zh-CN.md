@@ -338,3 +338,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [MegaPandas/dsh-freehand](https://github.com/MegaPandas/dsh-freehand) —— 受 Microsoft FreeHand 启发的极简执行引导：每步运行说明，并在下一次请求附带单行资源反馈，两者可独立开关。
 - [proktophantasmist/dsh-become-human](https://github.com/proktophantasmist/dsh-become-human) —— 注入明确的思考方式与回复要求，并在输出前检查回复是否合格、不合格自动改写；规则表可逐条编辑，自行设定词句、句式与出现频率。
 - [xia-sc/dsh-language-policy](https://github.com/xia-sc/dsh-language-policy) —— DSH 仅宿主端 bundle：在系统提示末尾固定简体中文的推理与回复策略。
+- [HinataYoki/dsh-infocus](https://github.com/HinataYoki/dsh-infocus) —— InFocus：为 DSH 打造的 PTC 增强预设，精简工具上下文、减少无关干扰，让模型专注完成任务。
+- [YuanweiWu911/dsh-remote-model](https://github.com/YuanweiWu911/dsh-remote-model) —— 远程 vLLM（兼容 Anthropic）模型提供方，内置界面内服务器管理：SSH 密码隧道或直连 HTTP。

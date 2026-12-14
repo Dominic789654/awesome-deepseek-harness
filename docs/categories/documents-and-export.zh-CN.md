@@ -119,3 +119,6 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [dingchenhui0618-arch/dsh-layout-studio](https://github.com/dingchenhui0618-arch/dsh-layout-studio) —— DSH 的离线矢量排版工作台：毫米画板、真实字体排版、CMYK PDF 与 AI 格式导出、多画板文档，以及模型与人共享的同一份文档。
 - [fxz729/dsh-paper-workbench](https://github.com/fxz729/dsh-paper-workbench) —— DSH 文献工作台：PDF 阅读与免许可批注、按篇 AI 对话与会话隔离、Zotero 联动、多语言翻译，以及可回退的 Windows 独立窗口。
 - [qianxi-00/dsh-paper-workbench](https://github.com/qianxi-00/dsh-paper-workbench) —— DSH 论文工作台：PDF 文库、双语阅读、翻译与原生 agent 会话。
+- [timbrerere/dsh-jianpu-studio](https://github.com/timbrerere/dsh-jianpu-studio) —— 简谱工作室：把识别后的乐谱转成简谱，支持分声部排版、SVG 导出与 A4 打印。
+- [timbrerere/dsh-score-studio](https://github.com/timbrerere/dsh-score-studio) —— 通用乐谱工作室：导入乐谱 PDF／图片，识别、校对、导出 MusicXML／MIDI，并可分声部排练。
+- [zjh3828-boop/dsh-video-to-script](https://github.com/zjh3828-boop/dsh-video-to-script) —— 短剧视频转剧本：ffmpeg 抽音轨与场景切帧 + FunASR 逐句转写 + 画面识别对齐，产出分集文字稿、分集剧本、剧本合集 docx 与剧集索引 xlsx。
