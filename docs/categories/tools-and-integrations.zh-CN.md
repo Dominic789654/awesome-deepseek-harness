@@ -1333,3 +1333,9 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [songgan666/dsh-notify-on-complete](https://github.com/songgan666/dsh-notify-on-complete) —— DSH 桌面通知插件：任务完成、提问与审批时提醒；零依赖 Cordis 插件。
 - [XinwangTao/dsh-plugin-media-downloader](https://github.com/XinwangTao/dsh-plugin-media-downloader) —— 一站式解析并下载公开短视频链接（X / 抖音 / TikTok）：可插拔 provider 链、Range 断点续传与文件头校验（MIT）。
 - [yc-alphi/dsh-labscript](https://github.com/yc-alphi/dsh-labscript) —— 面向 labscript-suite 的 DSH 插件：runmanager 面板读写、engage 与等待、YAML 固定操作协议与后处理回写、面板快照／恢复、硬上限，以及逐次实验的 HDF5 分析。
+- [173787247/dsh-remote-ssh](https://github.com/173787247/dsh-remote-ssh) —— DeepSeek Harness 插件：SSH 远程访问。
+- [kiive357q/dsh-power-suite](https://github.com/kiive357q/dsh-power-suite) —— 面向 DeepSeek Harness 的离线优先开发者、DevOps、AI 与研究插件套件。
+- [oSnowballo/dsh-desktop-input](https://github.com/oSnowballo/dsh-desktop-input) —— DeepSeek Harness 的 Windows 键鼠输入插件（desktop_input / desktop_state）；跟随 DSH 权限设置，非完全权限下每次调用都请求确认。
+- [Proton1917/dsh-harness-plugin](https://github.com/Proton1917/dsh-harness-plugin) —— 独立的 DeepSeek Harness TypeScript 插件集：实时统计、Web UI 定制与医疗 Fable 模式。
+- [user-miao-jy/dsh-workspace-audit](https://github.com/user-miao-jy/dsh-workspace-audit) —— 只读 DSH 插件：审计工作区中从未被任何会话使用的文件（/unused 命令与两个工具）。
+- [zane-oc/dsh-go-github-token](https://github.com/zane-oc/dsh-go-github-token) —— 存一次 GitHub 令牌，即可为所有 DeepSeek Harness / dsh-go 模型提供 github_api 工具。

@@ -1235,3 +1235,28 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [ChongYep/Deepseek-harness-mobile](https://github.com/ChongYep/Deepseek-harness-mobile) —— 通过 Termux 在 Android 手机上运行 DeepSeek Harness agent，完全在设备端、无需云端。
 - [FatBadger217/dsh-gemini-parameter](https://github.com/FatBadger217/dsh-gemini-parameter) —— 在原生 Google 路由上透传 Gemini 官方参数（安全阈值、X-Server-Timeout、serviceTier、generationConfig 等），插件详情页提供配置面板。
 - [lpf20200901/dsh-upgrade-steward](https://github.com/lpf20200901/dsh-upgrade-steward) —— DSH 升级管家：升级前摊开四态判定（每格带依据），通过宿主包管理器升级或回退插件（支持批量），工作台升级只认官方 feed 并校验 sha512。
+- [173787247/dsh-wsl-hostsvc](https://github.com/173787247/dsh-wsl-hostsvc) —— 从 WSL 探测 Windows 宿主服务（如 Ollama）并建议 baseURL。
+- [173787247/dsh-wsl-picker](https://github.com/173787247/dsh-wsl-picker) —— 从 / 与 /mnt 盘浏览 WSL 目录以选择工作区。
+- [173787247/dsh-wsl-pkg](https://github.com/173787247/dsh-wsl-pkg) —— npm / pip / cargo 依赖树摘要。
+- [173787247/dsh-wsl-playwright](https://github.com/173787247/dsh-wsl-playwright) —— 在 WSL 中通过无头 Playwright 抓取网页（标题与正文）。
+- [173787247/dsh-wsl-power](https://github.com/173787247/dsh-wsl-power) —— 从 WSL 读取 Windows 电源状态：当前电源计划、电池状态与睡眠设置。
+- [173787247/dsh-wsl-rclone](https://github.com/173787247/dsh-wsl-rclone) —— 只读 rclone 操作：listremotes / lsf / about。
+- [173787247/dsh-wsl-registry](https://github.com/173787247/dsh-wsl-registry) —— 从 WSL 只读访问 Windows 注册表，限于白名单键前缀。
+- [173787247/dsh-wsl-search](https://github.com/173787247/dsh-wsl-search) —— 在 allowRoots 范围内沙箱化运行 ripgrep / fd / ast-grep。
+- [173787247/dsh-wsl-secret](https://github.com/173787247/dsh-wsl-secret) —— DeepSeek Harness WSL 插件：只读读取 pass/age 密钥。
+- [173787247/dsh-wsl-service](https://github.com/173787247/dsh-wsl-service) —— 从 WSL 读取 Windows 服务状态：列出服务并按名称查看单个服务。
+- [173787247/dsh-wsl-shot](https://github.com/173787247/dsh-wsl-shot) —— 把 Windows 剪贴板图片保存为 WSL 文件，供多模态对话使用。
+- [173787247/dsh-wsl-ssh-agent](https://github.com/173787247/dsh-wsl-ssh-agent) —— 提示如何把 Windows OpenSSH agent 转发到 WSL。
+- [173787247/dsh-wsl-struct](https://github.com/173787247/dsh-wsl-struct) —— 沙箱化 jq / yq 与只读 sqlite3。
+- [173787247/dsh-wsl-systemd](https://github.com/173787247/dsh-wsl-systemd) —— 只读 systemd --user：list / show / journal。
+- [173787247/dsh-wsl-terraform](https://github.com/173787247/dsh-wsl-terraform) —— Terraform/OpenTofu plan 摘要与 state 列表（不执行 apply）。
+- [173787247/dsh-wsl-tmux](https://github.com/173787247/dsh-wsl-tmux) —— 只读 tmux：list 与 capture-pane。
+- [173787247/dsh-wsl-uia](https://github.com/173787247/dsh-wsl-uia) —— 从 WSL 观察 Windows UI Automation：枚举顶层窗口并读取带每次观察句柄的有界元素树。
+- [173787247/dsh-wsl-vecmem](https://github.com/173787247/dsh-wsl-vecmem) —— 基于 Ollama 嵌入与 ~/.dsh/vecmem 的轻量本地向量记忆。
+- [173787247/dsh-wsl-vllm](https://github.com/173787247/dsh-wsl-vllm) —— OpenAI 兼容的 vLLM 客户端（默认 :8000）。
+- [173787247/dsh-wsl-winctl](https://github.com/173787247/dsh-wsl-winctl) —— 从 WSL 枚举与控制 Windows 顶层窗口：激活、最小化、还原、移动与调整大小。
+- [173787247/dsh-wsl-wininput](https://github.com/173787247/dsh-wsl-wininput) —— 从 WSL 定向输入 Windows：调用 UI Automation 元素，或向指定窗口发送按键与点击而不抢占焦点。
+- [173787247/dsh-wsl-winshot](https://github.com/173787247/dsh-wsl-winshot) —— 按进程 ID 或前台窗口把指定 Windows 窗口截图保存为 WSL 文件。
+- [173787247/dsh-wsl-workspace](https://github.com/173787247/dsh-wsl-workspace) —— 列出 WSL 发行版并校验 DSH 的 Linux 工作区路径。
+- [173787247/dsh-wsl-wslconfig](https://github.com/173787247/dsh-wsl-wslconfig) —— 对 .wslconfig 内存与镜像网络配置提供只读建议。
+- [ZFzzz/oh-my-deepseek-harness](https://github.com/ZFzzz/oh-my-deepseek-harness) —— Nous·Quest（念起）— Oh My DeepSeek Harness：基于 DeepSeek Harness 的本地优先 AI Agent 工作台，含混合知识库、持久记忆、离线代码审查、可组合模式、独立自动化与 IDE 插件。

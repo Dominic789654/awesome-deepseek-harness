@@ -600,3 +600,5 @@ _token 用量、成本看板与预算告警插件。_
 - [spatxos/dsh-quota-statusbar](https://github.com/spatxos/dsh-quota-statusbar) —— DSH 的额度与用量状态栏。
 - [gongfpp/dsh-man-report](https://github.com/gongfpp/dsh-man-report) —— 「Man！花了这么多钱！」—— DSH 每轮费用提醒：按消费分档切换情绪的科比冰红茶探头，配离线语音与整句金额播报。
 - [HenryHwong/dsh-ui-billing](https://github.com/HenryHwong/dsh-ui-billing) —— DSH Web GUI 账单挂件：在侧栏底部显示当前会话费用与 API 余额（dsh-plugin）。
+- [173787247/dsh-tool-budget](https://github.com/173787247/dsh-tool-budget) —— 按会话工具调用预算在达到上限后硬性停止 DeepSeek Harness 工具使用。
+- [dan-cube/dsh-balance-center](https://github.com/dan-cube/dsh-balance-center) —— DSH 多平台模型余额与订阅额度显示管理插件（覆盖 DeepSeek、Kimi、SiliconFlow、OpenRouter、StepFun、Novita、Xiaomi MiMo 等）。

@@ -1182,3 +1182,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [smellingtiger/dsh-rerun-rewind](https://github.com/smellingtiger/dsh-rerun-rewind) —— 用另一个模型重跑 DSH 对话中的某条指令，或回退到该指令之前并在新分支继续。
 - [VladikDragon/dsh-session-cleanup](https://github.com/VladikDragon/dsh-session-cleanup) —— DSH Skill：从 ~/.dsh/sessions 物理删除已归档会话（可回收站还原），清理 workspace.json 与投影缓存，并报告父会话已消失的子代理会话。
 - [XinAnzzZ/dsh-session-manager](https://github.com/XinAnzzZ/dsh-session-manager) —— DSH 侧栏的嵌套会话文件夹：文件夹、拖拽排序、可点击的活动计数与会话标签。
+- [Ambulr/dsh-soda-session-keeper](https://github.com/Ambulr/dsh-soda-session-keeper) —— DeepSeek Harness 会话守护：按会话空闲自动唤醒、记忆变更通知、启动自检与摘要提醒；合并自 dsh-soda-auto-wake 与 session-caretaker。
+- [meowOmeow101/dsh-session-delete-row](https://github.com/meowOmeow101/dsh-session-delete-row) —— DSH Web 插件：侧边栏会话行删除按钮，删除前预览子代理会话、日志与运行中的任务，随后永久移除。
+- [mizuki5101/dsh-refuse-compaction](https://github.com/mizuki5101/dsh-refuse-compaction) —— 拦截 DSH 自动触发的上下文压缩（四档策略、会话内占用仪表与 exa-distill 联动），手动 /compact 不受影响。
+- [oSnowballo/dsh-session-log-export](https://github.com/oSnowballo/dsh-session-log-export) —— DSH 会话思考日志导出插件：把当前会话的思考过程、工具调用与原始事件日志导出为 Markdown 或 JSON，便于验证效果与复盘自检。
+- [Sonder-frmc/dsh-session-trash](https://github.com/Sonder-frmc/dsh-session-trash) —— DSH Web 插件：会话回收站，支持归档可恢复、彻底删除以及连同磁盘工作区目录一起删除。

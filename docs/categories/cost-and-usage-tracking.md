@@ -599,3 +599,5 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [spatxos/dsh-quota-statusbar](https://github.com/spatxos/dsh-quota-statusbar) — Quota and usage status bar for DSH.
 - [gongfpp/dsh-man-report](https://github.com/gongfpp/dsh-man-report) — Per-turn cost reminder for DSH: a Kobe-iced-tea-style mascot that changes mood by spending tier, with offline voice lines and whole-sentence amount announcements.
 - [HenryHwong/dsh-ui-billing](https://github.com/HenryHwong/dsh-ui-billing) — Billing widget for the DSH Web GUI: current-session cost and API balance at the foot of the sidebar (dsh-plugin).
+- [173787247/dsh-tool-budget](https://github.com/173787247/dsh-tool-budget) — Hard-stop DeepSeek Harness tool use after a per-session call budget.
+- [dan-cube/dsh-balance-center](https://github.com/dan-cube/dsh-balance-center) — Multi-platform model balance and subscription quota display and management plugin for DSH (DeepSeek, Kimi, SiliconFlow, OpenRouter, StepFun, Novita, Xiaomi MiMo and others).

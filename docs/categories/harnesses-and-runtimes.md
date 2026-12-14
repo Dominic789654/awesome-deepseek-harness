@@ -1234,3 +1234,28 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [ChongYep/Deepseek-harness-mobile](https://github.com/ChongYep/Deepseek-harness-mobile) — Runs the DeepSeek Harness agent on an Android phone via Termux, on-device with no cloud dependency.
 - [FatBadger217/dsh-gemini-parameter](https://github.com/FatBadger217/dsh-gemini-parameter) — Passes official Gemini API parameters (safety thresholds, X-Server-Timeout, serviceTier, generationConfig) on the native Google route, with a config panel on the plugin detail page.
 - [lpf20200901/dsh-upgrade-steward](https://github.com/lpf20200901/dsh-upgrade-steward) — DSH upgrade steward: lays out a four-state pre-upgrade assessment with evidence per item, upgrades or rolls back plugins through the host package manager (batch supported), and only accepts the official feed with sha512 checks for workbench upgrades.
+- [173787247/dsh-wsl-hostsvc](https://github.com/173787247/dsh-wsl-hostsvc) — Probe Windows-host services (Ollama, etc.) from WSL and suggest baseURL.
+- [173787247/dsh-wsl-picker](https://github.com/173787247/dsh-wsl-picker) — Browse WSL directories from / and /mnt drives for workspace picking.
+- [173787247/dsh-wsl-pkg](https://github.com/173787247/dsh-wsl-pkg) — Dependency tree summaries for npm / pip / cargo.
+- [173787247/dsh-wsl-playwright](https://github.com/173787247/dsh-wsl-playwright) — Headless Playwright fetch (title and body text) in WSL.
+- [173787247/dsh-wsl-power](https://github.com/173787247/dsh-wsl-power) — Windows power state from WSL: active power plan, battery status and sleep settings.
+- [173787247/dsh-wsl-rclone](https://github.com/173787247/dsh-wsl-rclone) — Read-only rclone listremotes / lsf / about.
+- [173787247/dsh-wsl-registry](https://github.com/173787247/dsh-wsl-registry) — Read-only Windows registry access from WSL, restricted to an allowlist of key prefixes.
+- [173787247/dsh-wsl-search](https://github.com/173787247/dsh-wsl-search) — Sandboxed ripgrep / fd / ast-grep under allowRoots.
+- [173787247/dsh-wsl-secret](https://github.com/173787247/dsh-wsl-secret) — DeepSeek Harness WSL plugin: read-only pass/age secrets.
+- [173787247/dsh-wsl-service](https://github.com/173787247/dsh-wsl-service) — Read Windows service state from WSL: list services and inspect one by name.
+- [173787247/dsh-wsl-shot](https://github.com/173787247/dsh-wsl-shot) — Save a Windows clipboard image into a WSL file for multimodal chat.
+- [173787247/dsh-wsl-ssh-agent](https://github.com/173787247/dsh-wsl-ssh-agent) — Hint how to forward the Windows OpenSSH agent into WSL.
+- [173787247/dsh-wsl-struct](https://github.com/173787247/dsh-wsl-struct) — Sandboxed jq / yq and read-only sqlite3.
+- [173787247/dsh-wsl-systemd](https://github.com/173787247/dsh-wsl-systemd) — Read-only systemd --user list / show / journal.
+- [173787247/dsh-wsl-terraform](https://github.com/173787247/dsh-wsl-terraform) — Terraform/OpenTofu plan summary and state list (never applies).
+- [173787247/dsh-wsl-tmux](https://github.com/173787247/dsh-wsl-tmux) — Read-only tmux list and capture-pane.
+- [173787247/dsh-wsl-uia](https://github.com/173787247/dsh-wsl-uia) — Windows UI Automation observation from WSL: enumerate top-level windows and read a bounded element tree with per-observation handles.
+- [173787247/dsh-wsl-vecmem](https://github.com/173787247/dsh-wsl-vecmem) — Tiny local vector memory via Ollama embeddings and ~/.dsh/vecmem.
+- [173787247/dsh-wsl-vllm](https://github.com/173787247/dsh-wsl-vllm) — OpenAI-compatible vLLM client (default :8000).
+- [173787247/dsh-wsl-winctl](https://github.com/173787247/dsh-wsl-winctl) — Enumerate and control Windows top-level windows from WSL: activate, minimize, restore, move and resize.
+- [173787247/dsh-wsl-wininput](https://github.com/173787247/dsh-wsl-wininput) — Targeted Windows input from WSL: invoke a UI Automation element, or send keys and clicks to a chosen window without stealing focus.
+- [173787247/dsh-wsl-winshot](https://github.com/173787247/dsh-wsl-winshot) — Capture a specific Windows window to a WSL file, by process id or the foreground window.
+- [173787247/dsh-wsl-workspace](https://github.com/173787247/dsh-wsl-workspace) — List WSL distros and validate a Linux workspace path for DSH.
+- [173787247/dsh-wsl-wslconfig](https://github.com/173787247/dsh-wsl-wslconfig) — Read-only advice for .wslconfig memory and mirrored networking settings.
+- [ZFzzz/oh-my-deepseek-harness](https://github.com/ZFzzz/oh-my-deepseek-harness) — Nous·Quest (念起) — Oh My DeepSeek Harness: local-first AI agent workbench built on DeepSeek Harness with hybrid knowledge base, persistent memory, offline code review, composable modes, standalone automation and IDE plugins.

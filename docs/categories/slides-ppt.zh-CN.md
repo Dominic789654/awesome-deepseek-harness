@@ -36,3 +36,4 @@ _生成演示文稿、幻灯片、导出 PPT。_
 - [hyx114514/req2deck](https://github.com/hyx114514/req2deck) —— 从需求到 HTML 预览再到符合规范的 PPTX，共用一份展示清单；提供 DSH bundle、CLI 与 Python 库。
 - [lxwang98/research-ppt-preset](https://github.com/lxwang98/research-ppt-preset) —— 科研 PPT 制作：面向科研成果汇报的 DeepSeek Harness Agent 预设，布局、审美与文字达科研汇报专业级。
 - [cheso-ai-platform/dsh-cheso-design](https://github.com/cheso-ai-platform/dsh-cheso-design) —— 面向演示文稿、海报与视频的 AI 创意助手。
+- [AlbertZJ/dsh-ppt-master-plus](https://github.com/AlbertZJ/dsh-ppt-master-plus) —— DeepSeek Harness 插件：封装上游 ppt-master，支持 Windows 与 POSIX 运行环境、可选 venv 隔离以及插件页配置卡片。
