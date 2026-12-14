@@ -358,3 +358,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [jixishi/dsh-adapter-qq](https://github.com/jixishi/dsh-adapter-qq) —— DeepSeek Harness 的 QQ 官方机器人适配器：C2C 聊天、互动按钮面板、工作区会话管理与 Web UI 实时同步。
 - [OMSociety/dsh-xiaoai-bridge](https://github.com/OMSociety/dsh-xiaoai-bridge) —— 把小爱音箱接进 DeepSeek Harness：唤醒词触发、语音采集与音箱播报。
 - [phoenixyun/dsh-feishu-group](https://github.com/phoenixyun/dsh-feishu-group) —— 飞书（Lark）渠道插件：在手机飞书里与电脑上的 agent 对话，文件可双向传输。
+- [atomic-kernel/dsh-imi](https://github.com/atomic-kernel/dsh-imi) —— DeepSeek Harness 的即时通讯界面：支持 QQ、微信、Telegram、飞书以及 fake-tui。
+- [fackee/dsh-wecom-bot](https://github.com/fackee/dsh-wecom-bot) —— 企业微信智能机器人桥（DSH 插件）：WebSocket 长连接、按用户持久会话、多机器人、群聊 @ 与流式回复。

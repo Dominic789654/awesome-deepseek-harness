@@ -1318,3 +1318,11 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [MokoKing666/dsh-aftereffects](https://github.com/MokoKing666/dsh-aftereffects) —— 在 DSH 中驱动 Adobe After Effects：参数化 3D 网格、IBL 灯光、可变字体、遮罩与轨道蒙版、效果调用、插件检查、预览、aerender 与 FFmpeg 流水线，并带检查点门禁。
 - [morefreeze/dsh-plugin-rss-pal](https://github.com/morefreeze/dsh-plugin-rss-pal) —— 本地优先的 RSS/Atom 阅读器：全文检索、批量标记已读、按需 AI 摘要与阅读伴侣界面。
 - [QZLin/dsh-workspace](https://github.com/QZLin/dsh-workspace) —— 面向 DSH 工作区的本地 IPC 工具：Host 插件在运行中的 profile 内提供 workspaceRegistry 管理能力，Go CLI 通过 Unix socket 或 Windows 命名管道增查改序删，零额外运行时依赖，不改动 DSH 自身注册表。
+- [Administrator-Y/dsh-agent-arena](https://github.com/Administrator-Y/dsh-agent-arena) —— DSH 的中国象棋对局插件：同一棋盘支持人机、AI 对 AI 或双人对弈，每个 AI 席位都对应一个真实的 DSH 会话，可打开查看其推理。
+- [dsh-plugins-cn/dsh-remote-deck](https://github.com/dsh-plugins-cn/dsh-remote-deck) —— DSH 的 SSH 工作区：多主机连接、远程工作区、终端与端口转发。
+- [iceleaf916/dsh-tailscale-serve](https://github.com/iceleaf916/dsh-tailscale-serve) —— 把当前 DSH Web 界面发布到 tailnet HTTPS 的独立插件，仅依赖 tailscale 命令。
+- [MaCos217/dsh-timing](https://github.com/MaCos217/dsh-timing) —— DSH 的音游时序插件：检测 BPM、偏移、变速、细分/NPS/停止等 gimmick，并可离线生成交互式 HTML 工作台。
+- [xiaoge480/coopanion-worlds-desire-bhpro](https://github.com/xiaoge480/coopanion-worlds-desire-bhpro) —— 兼容 Coopanion 与同框架 DSH 的两个 Cortico world 扩展：欲求档案面板与可读写的数值工具，以及蓝牙外设控制 world（成人向，18+）。
+- [xiaomanla2026/dsh-xiaoman-cover](https://github.com/xiaomanla2026/dsh-xiaoman-cover) —— 小满的歌：DSH 的唱歌与翻唱插件，基于 DDSP-SVC 等语音工具。
+- [xinstart-1/dsh-connect-huaweicloud](https://github.com/xinstart-1/dsh-connect-huaweicloud) —— 把华为云果办 OfficeAce 接进 DeepSeek Harness：有客户端时自动读取登录态，否则走浏览器登录；多账号进池、可勾选切换、失败自动换号。
+- [YeeZTech/dsh-dianshu-market](https://github.com/YeeZTech/dsh-dianshu-market) —— 典枢数据平台（dianshudata.com）的 DSH 原生插件包：浏览数据集市场、查订单与钱包、下载并本地解密密封数据、直调已购数据 API，并用内置 SQLite 做数据探查。

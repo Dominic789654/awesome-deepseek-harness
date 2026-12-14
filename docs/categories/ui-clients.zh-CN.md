@@ -2707,3 +2707,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Mhmd7-7/dsh-in-chrome](https://github.com/Mhmd7-7/dsh-in-chrome) —— Chrome 侧边栏里的 DSH 对话面板：与当前标签页配对，提供页面上下文、截图、点击与可长期运行的后台任务。
 - [n666c74t98-sketch/dsh-chat](https://github.com/n666c74t98-sketch/dsh-chat) —— 挂在 macOS 菜单栏的小聊天窗：不开主窗口也能与 DSH agent 对话，可拖动、置顶，快捷键随时呼出（Swift）。
 - [RizenHNT/dsh-triad-console](https://github.com/RizenHNT/dsh-triad-console) —— 在 DSH Web 中提供 Codex、DSH 与 agy 会话的响应式控制台。
+- [HaloSunQAQ/dsh-pet-split](https://github.com/HaloSunQAQ/dsh-pet-split) —— dsh-pet 的扩展：小肥鱼撞墙反弹时分裂出幻影分身，静止后慢慢散去；桌面窗口与网页宠物都支持。
+- [mekos2772/dsh-plugin-mimi](https://github.com/mekos2772/dsh-plugin-mimi) —— 鲸鱼娘 Mimi：DSH 桌面宠物插件，内置 Windows Computer Use 与桌宠聊天好感度。
+- [No1064/dsh-web-browser](https://github.com/No1064/dsh-web-browser) —— DSH Desktop 的整页浏览器面板：多标签、地址栏、右键菜单、主页常用网址与 IndexedDB 浏览历史；只给人用，不向 AI 注册任何工具。
+- [yyx-123/dsh-workspace-improve](https://github.com/yyx-123/dsh-workspace-improve) —— 只改进 DSH 侧栏对工作区与会话的呈现：完成／运行／待处理状态标记、折叠工作区状态点与持久化的「稍后处理」标记，不改动原生分组行为。

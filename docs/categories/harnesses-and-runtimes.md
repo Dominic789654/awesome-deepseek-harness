@@ -1231,3 +1231,5 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [jonathan-s/dsh-neuralwatt](https://github.com/jonathan-s/dsh-neuralwatt) — Neuralwatt model-provider plugin for DeepSeek Harness.
 - [Kopchan/chadAI-plugins](https://github.com/Kopchan/chadAI-plugins) — Monorepo of integrations for the chad AI OpenAI-compatible API across agent clients, including a DSH (Cordis) plugin, a shared normalization layer and a setup CLI.
 - [tntcannon5000/dsh-local-switcher](https://github.com/tntcannon5000/dsh-local-switcher) — DSH plugin that brings local OpenAI-compatible inference servers into one model picker.
+- [ChongYep/Deepseek-harness-mobile](https://github.com/ChongYep/Deepseek-harness-mobile) — Runs the DeepSeek Harness agent on an Android phone via Termux, on-device with no cloud dependency.
+- [FatBadger217/dsh-gemini-parameter](https://github.com/FatBadger217/dsh-gemini-parameter) — Passes official Gemini API parameters (safety thresholds, X-Server-Timeout, serviceTier, generationConfig) on the native Google route, with a config panel on the plugin detail page.
