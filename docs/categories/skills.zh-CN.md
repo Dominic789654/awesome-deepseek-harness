@@ -616,3 +616,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [libertywing/endless-math-physics](https://github.com/libertywing/endless-math-physics) —— 面向 DeepSeek Harness 的自组织数学、物理与 Lean 技能库，可选接入外部技能包桥接。
 - [Artchen520/dsh-owned-skills](https://github.com/Artchen520/dsh-owned-skills) —— DSH 自有 Skill 管理：在网页设置页浏览、停用（归档）与删除用户级和项目级 Skill。
 - [zjunlp/SkillNet-dsh](https://github.com/zjunlp/SkillNet-dsh) —— 在 DeepSeek Harness 中发现并使用 Agent Skills。
+- [caffiene0079/dsh-renpy-l10n](https://github.com/caffiene0079/dsh-renpy-l10n) —— 面向 DeepSeek Harness 的 Ren'Py 游戏汉化套件：包含 skill、localmt 预设与插件，覆盖反编译、场景提取、批量翻译、术语、校对、回填与验收流程。

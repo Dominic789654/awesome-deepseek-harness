@@ -371,3 +371,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [niechao136/dsh-foreman-node](https://github.com/niechao136/dsh-foreman-node) —— dsh-foreman 的设备侧插件：主动外连 WebSocket，为每个派单建立 job 会话并回报进度；不持有工单或策略。
 - [openoooooo/goal-attention-focus](https://github.com/openoooooo/goal-attention-focus) —— DSH 本地插件：侧栏「主线」视图聚合目标图、任务树、依赖与执行者，并提供 agent 工具与会话委派。
 - [Chillizu/miopiik](https://github.com/Chillizu/miopiik) —— DSH Web 插件：后台任务、会话记忆与可复核结果，限定范围的工作在跑时仍可继续对话。
+- [yzzshanyin-rgb/dsh-background-task-engine](https://github.com/yzzshanyin-rgb/dsh-background-task-engine) —— DeepSeek Harness 的持久化后台任务引擎：可复用任务模板、有序线性步骤、单次运行账本、进度与历史查询、失败或中断后的人工恢复，以及可选的 DSH 原生调度集成。

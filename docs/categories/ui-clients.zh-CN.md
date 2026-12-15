@@ -2723,3 +2723,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [xiaofang1998/dsh-streamer-mode](https://github.com/xiaofang1998/dsh-streamer-mode) —— DSH 主播模式：面向直播与演示的只读观众窗口，支持选择性遮罩、画面冻结与会话切换保护。
 - [YeqingTang/dsh-task-watcher](https://github.com/YeqingTang/dsh-task-watcher) —— 面向浏览器中运行的 DSH 对话任务：任务完成、子任务进展、需要批准或回答时发送 Windows 通知，托盘图标与监控窗口实时显示所有任务进度。
 - [YeqingTang/dsh-task-watcher-plugin](https://github.com/YeqingTang/dsh-task-watcher-plugin) —— DeepSeek Harness 的 Windows 托盘监控壳插件：部署并管理独立的 DshTaskWatcher 托盘应用，在 设置 > 插件 中提供启停开关。
+- [ArstraOBY/dsh-easy-style](https://github.com/ArstraOBY/dsh-easy-style) —— 为 DeepSeek Harness Web UI 提供样式包、动态壁纸、缩放、可读性选项与 Windows 桌面便捷功能。
+- [CaiBai-Fish/dsh-desktop-restart](https://github.com/CaiBai-Fish/dsh-desktop-restart) —— 官方 DeepSeek Harness 桌面客户端的重启与开机自启控制。
+- [little-yuxi/xiaoyu-cockpit](https://github.com/little-yuxi/xiaoyu-cockpit) —— 小鱼驾驶舱：手机上的个人控制台（WebView 壳 + 零依赖 Node 后端），管理定时任务、记忆、插件与状态。
+- [PerryLink/dsh-famling](https://github.com/PerryLink/dsh-famling) —— Famling / 汀岚 DSH 侧栏底部桌宠，另有配套的独立 famling 应用（PolyForm NC + CC BY-NC-SA）。
+- [yzzshanyin-rgb/dsh-niuma-timer](https://github.com/yzzshanyin-rgb/dsh-niuma-timer) —— 牛马费用计时器：在 DSH 输入框上方显示基于计划工时的收入预估，并提供工作日日历、今日时间轴、下班提醒与加班计时。

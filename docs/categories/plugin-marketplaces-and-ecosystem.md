@@ -316,3 +316,4 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [PerryLink/dsh-plugin-tools](https://github.com/PerryLink/dsh-plugin-tools) — Lists, diagnoses and installs the DSH plugin developer tools.
 - [PerryLink/dsh-next-suite](https://github.com/PerryLink/dsh-next-suite) — Agent-ecosystem tool suite: capability diff, attestation, supply watch, Cordis HMR/migrate/testkit, XBRL checks and an upgrade atlas; community project, not affiliated with DeepSeek.
 - [Sonnet360/dsh-market-ru](https://github.com/Sonnet360/dsh-market-ru) — Russian localization of the DSH Plugin Market: descriptions, categories, installed plugins and interface language.
+- [PerryLink/dsh-certification](https://github.com/PerryLink/dsh-certification) — Community certification registry for DeepSeek Harness plugins: public spec, scoring model, registry data and badges.

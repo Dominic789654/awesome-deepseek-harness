@@ -1339,3 +1339,6 @@ _Plugins that give the agent tools for external services (container registries, 
 - [Proton1917/dsh-harness-plugin](https://github.com/Proton1917/dsh-harness-plugin) — Independent TypeScript plugins for DeepSeek Harness: live stats, Web UI customization and a medical Fable mode.
 - [user-miao-jy/dsh-workspace-audit](https://github.com/user-miao-jy/dsh-workspace-audit) — Read-only DSH plugin that audits workspace files never used by any session (/unused command plus two tools).
 - [zane-oc/dsh-go-github-token](https://github.com/zane-oc/dsh-go-github-token) — Stores a GitHub token once and provides every DeepSeek Harness / dsh-go model with a github_api tool.
+- [Chsw-CC/dsh-media-tools](https://github.com/Chsw-CC/dsh-media-tools) — Model-facing media reading for DeepSeek Harness: read_video (ffmpeg-sampled PNG frames) and read_audio (ffprobe metadata plus optional transcript).
+- [w7500890-world/lingvai](https://github.com/w7500890-world/lingvai) — DeepSeek Harness plugin for lingv.ai: sign in on the embedded official site, then use the native Sub2API dashboard and API key manager.
+- [WeiQiLuo-HIAS/chemsmith](https://github.com/WeiQiLuo-HIAS/chemsmith) — Conversational chemistry drawing engine (ChemDraw-editable .cdxml, high-resolution .png/.svg), available as a DSH plugin and MCP server; clean-room MIT implementation.

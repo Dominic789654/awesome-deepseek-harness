@@ -539,3 +539,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [benjis/Comprehension-Workflow](https://github.com/benjis/Comprehension-Workflow) —— 以「可理解」为目标的 AI 协作工作流：人类可消化的切片、设计先行契约、分层测试、独立验证与自我进化策略。
 - [PoiSuKi/dsh-review-gate](https://github.com/PoiSuKi/dsh-review-gate) —— DSH 交付前独立审查闸门：主 agent 交付代码前，用独立模型另派审查 agent 做 P0/P1/P2 分级审查与复审闭环。
 - [Tetrachlorosilane/dsh-vsshell](https://github.com/Tetrachlorosilane/dsh-vsshell) —— Windows 端 DeepSeek Harness 插件：可配置的 bash 执行器（WSL、Git for Windows、Cygwin 或自定义）替代 pwsh，带 Web 设置面板。
+- [sparkjokerben/dsh-codex](https://github.com/sparkjokerben/dsh-codex) —— DeepSeek Harness 的 Codex 风格编码预设，带 code-mode 工具编排与协作。

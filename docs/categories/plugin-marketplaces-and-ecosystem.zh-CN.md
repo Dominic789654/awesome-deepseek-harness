@@ -321,3 +321,4 @@ _插件市场、安装管理器、索引与生态工具。_
 - [PerryLink/dsh-plugin-tools](https://github.com/PerryLink/dsh-plugin-tools) —— 列出、诊断并安装 DSH 插件开发工具。
 - [PerryLink/dsh-next-suite](https://github.com/PerryLink/dsh-next-suite) —— Agent 生态工具套件：能力差异对比、证明、供应链监视、Cordis HMR / 迁移 / 测试工具、XBRL 检查与升级图谱；社区项目，与 DeepSeek 无关联。
 - [Sonnet360/dsh-market-ru](https://github.com/Sonnet360/dsh-market-ru) —— DSH Plugin Market 的俄语本地化：描述、分类、已安装插件与界面语言。
+- [PerryLink/dsh-certification](https://github.com/PerryLink/dsh-certification) —— DeepSeek Harness 插件社区认证登记：公开规范、评分模型、登记数据与徽章。

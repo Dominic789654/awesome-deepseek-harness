@@ -615,3 +615,4 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [libertywing/endless-math-physics](https://github.com/libertywing/endless-math-physics) — Self-organizing math, physics and Lean skill library for DeepSeek Harness, with an optional external skill-pack bridge.
 - [Artchen520/dsh-owned-skills](https://github.com/Artchen520/dsh-owned-skills) — Web settings page for the skills DSH itself owns: browse, disable (archive) and delete user-level and project-level skills.
 - [zjunlp/SkillNet-dsh](https://github.com/zjunlp/SkillNet-dsh) — Discover and use Agent Skills in DeepSeek Harness.
+- [caffiene0079/dsh-renpy-l10n](https://github.com/caffiene0079/dsh-renpy-l10n) — Ren'Py game localization kit for DeepSeek Harness: skills, a localmt preset and plugins covering decompilation, scene extraction, batch translation, terminology, proofreading, writing back and acceptance.
