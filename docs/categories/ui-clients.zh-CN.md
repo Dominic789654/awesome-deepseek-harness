@@ -2728,3 +2728,6 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [little-yuxi/xiaoyu-cockpit](https://github.com/little-yuxi/xiaoyu-cockpit) —— 小鱼驾驶舱：手机上的个人控制台（WebView 壳 + 零依赖 Node 后端），管理定时任务、记忆、插件与状态。
 - [PerryLink/dsh-famling](https://github.com/PerryLink/dsh-famling) —— Famling / 汀岚 DSH 侧栏底部桌宠，另有配套的独立 famling 应用（PolyForm NC + CC BY-NC-SA）。
 - [yzzshanyin-rgb/dsh-niuma-timer](https://github.com/yzzshanyin-rgb/dsh-niuma-timer) —— 牛马费用计时器：在 DSH 输入框上方显示基于计划工时的收入预估，并提供工作日日历、今日时间轴、下班提醒与加班计时。
+- [anne43983959/dsh-audio-cue](https://github.com/anne43983959/dsh-audio-cue) —— DSH 宿主插件：审批询问与一轮对话结束时播放声音提示。
+- [guhanfei-ai/dsh-workspace-cake](https://github.com/guhanfei-ai/dsh-workspace-cake) —— DSH 工作区列表增强包：右键快捷操作、工作区置顶、按最近活动排序、运行/未读状态标记与全部折叠按钮。
+- [lixinyue1218/dsh-theme-four-gentlemen](https://github.com/lixinyue1218/dsh-theme-four-gentlemen) —— 为 DeepSeek Harness Desktop 设计的中式主题：以梅兰竹菊四君子为题的四套皮肤，配色、纹样、字体与印色各自成套。

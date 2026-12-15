@@ -602,3 +602,5 @@ _token 用量、成本看板与预算告警插件。_
 - [HenryHwong/dsh-ui-billing](https://github.com/HenryHwong/dsh-ui-billing) —— DSH Web GUI 账单挂件：在侧栏底部显示当前会话费用与 API 余额（dsh-plugin）。
 - [173787247/dsh-tool-budget](https://github.com/173787247/dsh-tool-budget) —— 按会话工具调用预算在达到上限后硬性停止 DeepSeek Harness 工具使用。
 - [dan-cube/dsh-balance-center](https://github.com/dan-cube/dsh-balance-center) —— DSH 多平台模型余额与订阅额度显示管理插件（覆盖 DeepSeek、Kimi、SiliconFlow、OpenRouter、StepFun、Novita、Xiaomi MiMo 等）。
+- [HuDreamer/dsh-cost-meter](https://github.com/HuDreamer/dsh-cost-meter) —— DeepSeek Harness 会话费用面板：估算每个会话的 token 成本，从左侧栏按钮打开。
+- [lijinghui/dsh-tariff-gate](https://github.com/lijinghui/dsh-tariff-gate) —— DSH 峰谷电价闸门：峰期自动暂停、谷期自动恢复，附目标任务清单与进度面板；峰期开工时先让人选择是否继续。

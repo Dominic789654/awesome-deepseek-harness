@@ -601,3 +601,5 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [HenryHwong/dsh-ui-billing](https://github.com/HenryHwong/dsh-ui-billing) — Billing widget for the DSH Web GUI: current-session cost and API balance at the foot of the sidebar (dsh-plugin).
 - [173787247/dsh-tool-budget](https://github.com/173787247/dsh-tool-budget) — Hard-stop DeepSeek Harness tool use after a per-session call budget.
 - [dan-cube/dsh-balance-center](https://github.com/dan-cube/dsh-balance-center) — Multi-platform model balance and subscription quota display and management plugin for DSH (DeepSeek, Kimi, SiliconFlow, OpenRouter, StepFun, Novita, Xiaomi MiMo and others).
+- [HuDreamer/dsh-cost-meter](https://github.com/HuDreamer/dsh-cost-meter) — Conversation cost panel for DeepSeek Harness: estimated token cost per conversation, opened from a button in the left sidebar.
+- [lijinghui/dsh-tariff-gate](https://github.com/lijinghui/dsh-tariff-gate) — Peak/off-peak tariff gate for DSH: silently pauses work during peak hours and resumes it off-peak, with a target task list and progress panel; asks for a choice when work starts in peak hours.

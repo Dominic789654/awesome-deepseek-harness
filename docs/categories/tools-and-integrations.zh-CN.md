@@ -1343,3 +1343,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [w7500890-world/lingvai](https://github.com/w7500890-world/lingvai) —— DeepSeek Harness 的 lingv.ai 插件：在内嵌官网登录后使用原生 Sub2API 面板与 API 密钥管理。
 - [WeiQiLuo-HIAS/chemsmith](https://github.com/WeiQiLuo-HIAS/chemsmith) —— 对话式化学科研画图引擎（支持 ChemDraw 可编辑 .cdxml 与高清 .png/.svg），提供 DSH 插件与 MCP 形式；净室实现的 MIT 化学绘图引擎。
 - [SimpleAI2026/SimpleDSHPlugins#MyCreatorPlugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin) —— DeepSeek Harness 创作工作台，覆盖图片、视频、灵感、游戏和小说模式。MIT 许可。
+- [frosthe-N/dsh-trustats-patent](https://github.com/frosthe-N/dsh-trustats-patent) —— DSH 全量专利情报插件：经 trustats.cn 查询 A 股上市公司专利、公开申请、研发简报与受让/法律事件线索。
+- [lingworld-lingshu/dsh-plugin-lingshu](https://github.com/lingworld-lingshu/dsh-plugin-lingshu) —— 面向 DeepSeek Harness 的灵枢（Lingshu）模型提供方：一个 API key 使用灵枢托管的 DeepSeek、GLM、Kimi、Qwen 等模型。
+- [mymofo/dsh-ghd-freedownload](https://github.com/mymofo/dsh-ghd-freedownload) —— DSH 输入框上方的 Ghost Downloader 药丸：显示进度、速度与剩余时间，支持换源、取消与打开文件；支持深色模式。
+- [mymofo/dsh-github-desk](https://github.com/mymofo/dsh-github-desk) —— DSH 输入框上方的 GitHub 药丸：通过 api.github.com 把本地目录上传到仓库，无需本地 Git；支持深色模式。
+- [ousiqwq/dsh-file-bridge](https://github.com/ousiqwq/dsh-file-bridge) —— DSH 远程文件下载：在网页预览中把文件下载到当前设备，保留原生预览与界面样式。
+- [skillre/dsh-plugin-media-collection-board](https://github.com/skillre/dsh-plugin-media-collection-board) —— DSH 自媒体收藏看板：把社媒收藏变成可阅读、可检索、可归类的个人资料库，并可经工具交给 DSH 使用。
+- [wm-1688/dsh-workbench](https://github.com/wm-1688/dsh-workbench) —— DSH 公众号创作工作台：选题 → 写稿 → 审稿 → 排版 → 配图全流程桌面插件，数据存本地。
