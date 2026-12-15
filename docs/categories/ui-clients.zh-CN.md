@@ -2734,3 +2734,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [LLinsanity/dsh-chat-find](https://github.com/LLinsanity/dsh-chat-find) —— DSH 当前对话的 Ctrl+F 查找栏：按消息范围匹配、CSS Highlight 渲染、按需加载更早的历史。
 - [rongkou/dsh-pet-plus](https://github.com/rongkou/dsh-pet-plus) —— dsh-pet-plus：会说话的桌宠（DeepSeek Harness 插件）。
 - [savebees/dsh-hide-session-time](https://github.com/savebees/dsh-hide-session-time) —— 隐藏 DSH 侧栏会话行末尾的时间戳。
+- [EnderXiao/dsh-express-cards](https://github.com/EnderXiao/dsh-express-cards) —— DeepSeek Harness 结构化回复格式：通过提示约束与 expresscard 代码块渲染为样式化卡片。
+- [ffwmdz-lab/dsh-personal-ui](https://github.com/ffwmdz-lab/dsh-personal-ui) —— DeepSeek Harness 个人界面插件：开机自启动、下载进度浮层与多 Agent 状态外挂栏。
+- [pzr-Ryan/dsh-plugins](https://github.com/pzr-Ryan/dsh-plugins) —— 将 DSH 工作台窗口固定在桌面最顶层。
+- [xiong356/dsh-glass](https://github.com/xiong356/dsh-glass) —— DeepSeek Harness 毛玻璃主题插件：两种高亮模式、按模式设置面板与输入框透明度/模糊、三套程序化背景与自定义图片。
+- [xx-hub/dsh-sidebar-folders](https://github.com/xx-hub/dsh-sidebar-folders) —— DSH Web 右侧栏的只读文件夹标签页：浏览任意本地目录并在内置预览中打开文件。
+- [yuhhhong/dsh-sidechat](https://github.com/yuhhhong/dsh-sidechat) —— DeepSeek Harness 侧边聊天插件：在主会话右侧栏打开带当前背景快照的临时侧聊，用于调研问题、澄清细节或讨论支线，避免把临时讨论写入主会话上下文。
+- [yywlp/dsh-plugin-turn-chime](https://github.com/yywlp/dsh-plugin-turn-chime) —— DeepSeek Harness 插件：在 Windows 上主对话轮次正常结束时播放短提示音。

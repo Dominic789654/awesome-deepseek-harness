@@ -621,3 +621,4 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [zws20070309/dsh-nature](https://github.com/zws20070309/dsh-nature) — Paper-writing suite for DeepSeek Harness: Nature-series academic skills plus DSH agent presets and plugins, powered by nature-skills.
 - [Nicholas023/swarm-it](https://github.com/Nicholas023/swarm-it) — DeepSeek Harness skill for high-parallelism, conflict-safe multi-agent execution.
 - [suwuee/atlas](https://github.com/suwuee/atlas) — Atlas — software architecture documentation and synchronization: helps developers and AI agents document how a system works and keep that description accurate as code evolves (agent skill).
+- [phoenixlucky/dsh-skills-wj](https://github.com/phoenixlucky/dsh-skills-wj) — WJ skill arsenal: a versioned DeepSeek Harness skill collection (official directory and additional skills) packaged as a single DSH bundle installable via npm.

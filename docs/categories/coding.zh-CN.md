@@ -542,3 +542,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [sparkjokerben/dsh-codex](https://github.com/sparkjokerben/dsh-codex) —— DeepSeek Harness 的 Codex 风格编码预设，带 code-mode 工具编排与协作。
 - [IIIstorm/dsh-sql-pilot](https://github.com/IIIstorm/dsh-sql-pilot) —— SQL 开发助手 · DSH 插件与 Skill：Hive 分区优化、Text-to-SQL、EXPLAIN 对照与结果核验。
 - [ccr-wer/dsh-local-review-loop](https://github.com/ccr-wer/dsh-local-review-loop) —— DSH 插件：本地模型执行、当前会话模型验收的闭环（Ollama / llama.cpp）。
+- [WyankinzZ/dsh-plugin-abap-diff](https://github.com/WyankinzZ/dsh-plugin-abap-diff) —— 面向 abap-adt MCP 服务器的只读 ABAP 变更追踪与内嵌 Diff 工作台，提供 Git 风格差异视图。

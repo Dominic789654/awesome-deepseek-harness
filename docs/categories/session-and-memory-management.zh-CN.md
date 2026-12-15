@@ -1194,3 +1194,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [ousiqwq/dsh-soul-desk](https://github.com/ousiqwq/dsh-soul-desk) —— DeepSeek Harness 人格与记忆管理：多个人设、会话独立切换、跨会话记忆与预设导入。
 - [sxie19300-create/dsh-memory-harvester](https://github.com/sxie19300-create/dsh-memory-harvester) —— DSH 配套记忆采集器：离线会话扫描、确定性收割，以及带硬预算的可选远程提取。
 - [yuanxinbin520/dsh-session-cleaner](https://github.com/yuanxinbin520/dsh-session-cleaner) —— DSH 会话菜单插件：彻底删除会话（含 DSH 遗留的 projection-cache 记录）与真实跨工作区移动。
+- [fanshengzhihua/dsh-ctx-manager](https://github.com/fanshengzhihua/dsh-ctx-manager) —— DeepSeek Harness 上下文管理工具：查看上下文、改写某一段，或将一段过程压缩成一句话。
+- [imuyue/dsh-session-optimizer](https://github.com/imuyue/dsh-session-optimizer) —— DeepSeek Harness 的 SQLite 会话存储优化：翻页更快、占用更小、迁移可回退。
+- [NF000/dsh-delete-center](https://github.com/NF000/dsh-delete-center) —— 带确认地永久删除 DSH 会话与工作区。
+- [wulei0214/dsh-unified-cleaner](https://github.com/wulei0214/dsh-unified-cleaner) —— DeepSeek Harness 一体化清理插件：会话深度清理、磁盘缓存回收与工作区临时文件卫生，删除默认进入回收站。

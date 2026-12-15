@@ -545,3 +545,4 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [sparkjokerben/dsh-codex](https://github.com/sparkjokerben/dsh-codex) — Codex-style coding preset for DeepSeek Harness with code-mode tool orchestration and collaboration.
 - [IIIstorm/dsh-sql-pilot](https://github.com/IIIstorm/dsh-sql-pilot) — SQL development assistant plugin and skill for DSH: Hive partition optimization, Text-to-SQL, EXPLAIN comparison and result verification.
 - [ccr-wer/dsh-local-review-loop](https://github.com/ccr-wer/dsh-local-review-loop) — DSH plugin: a closed loop where a local model (Ollama / llama.cpp) executes and the current session model reviews and accepts the result.
+- [WyankinzZ/dsh-plugin-abap-diff](https://github.com/WyankinzZ/dsh-plugin-abap-diff) — Read-only ABAP change tracker and embedded Diff workbench for abap-adt MCP servers, with Git-style diffs.
