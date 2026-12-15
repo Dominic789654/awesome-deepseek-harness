@@ -2760,3 +2760,6 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [anne43983959/dsh-audio-cue](https://github.com/anne43983959/dsh-audio-cue) — DSH host plugin: plays sound cues when an approval question or a conversation turn ends.
 - [guhanfei-ai/dsh-workspace-cake](https://github.com/guhanfei-ai/dsh-workspace-cake) — Workspace list bundle for DSH: context-menu shortcuts, workspace pinning, recency ordering, running/unread status marks, and a collapse-all button.
 - [lixinyue1218/dsh-theme-four-gentlemen](https://github.com/lixinyue1218/dsh-theme-four-gentlemen) — Chinese-style theme pack for DeepSeek Harness Desktop: four skins themed on plum, orchid, bamboo and chrysanthemum, each with its own colors, patterns, fonts and seal colors.
+- [LLinsanity/dsh-chat-find](https://github.com/LLinsanity/dsh-chat-find) — Ctrl+F find bar for the current conversation in DeepSeek Harness: message-scoped matching, CSS Highlight rendering and on-demand earlier history.
+- [rongkou/dsh-pet-plus](https://github.com/rongkou/dsh-pet-plus) — dsh-pet-plus: a talking desktop pet plugin for DeepSeek Harness.
+- [savebees/dsh-hide-session-time](https://github.com/savebees/dsh-hide-session-time) — Hide timestamps at the end of DeepSeek Harness sidebar session rows.

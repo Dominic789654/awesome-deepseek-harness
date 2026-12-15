@@ -544,3 +544,4 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [Tetrachlorosilane/dsh-vsshell](https://github.com/Tetrachlorosilane/dsh-vsshell) — Windows DeepSeek Harness plugin: configurable bash executor (WSL, Git for Windows, Cygwin or custom) replacing pwsh, with a Web settings panel.
 - [sparkjokerben/dsh-codex](https://github.com/sparkjokerben/dsh-codex) — Codex-style coding preset for DeepSeek Harness with code-mode tool orchestration and collaboration.
 - [IIIstorm/dsh-sql-pilot](https://github.com/IIIstorm/dsh-sql-pilot) — SQL development assistant plugin and skill for DSH: Hive partition optimization, Text-to-SQL, EXPLAIN comparison and result verification.
+- [ccr-wer/dsh-local-review-loop](https://github.com/ccr-wer/dsh-local-review-loop) — DSH plugin: a closed loop where a local model (Ollama / llama.cpp) executes and the current session model reviews and accepts the result.

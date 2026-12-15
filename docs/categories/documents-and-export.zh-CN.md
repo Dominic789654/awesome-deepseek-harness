@@ -122,3 +122,6 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [timbrerere/dsh-jianpu-studio](https://github.com/timbrerere/dsh-jianpu-studio) —— 简谱工作室：把识别后的乐谱转成简谱，支持分声部排版、SVG 导出与 A4 打印。
 - [timbrerere/dsh-score-studio](https://github.com/timbrerere/dsh-score-studio) —— 通用乐谱工作室：导入乐谱 PDF／图片，识别、校对、导出 MusicXML／MIDI，并可分声部排练。
 - [zjh3828-boop/dsh-video-to-script](https://github.com/zjh3828-boop/dsh-video-to-script) —— 短剧视频转剧本：ffmpeg 抽音轨与场景切帧 + FunASR 逐句转写 + 画面识别对齐，产出分集文字稿、分集剧本、剧本合集 docx 与剧集索引 xlsx。
+- [Ethereal-Space-one/agent-progress-wiki](https://github.com/Ethereal-Space-one/agent-progress-wiki) —— 整理已有项目资料并规范 Agent 文档产出，支持 Codex、Claude Code 与 DeepSeek Harness。
+- [Sprinkler126/dsh-manuscript-desk](https://github.com/Sprinkler126/dsh-manuscript-desk) —— DSH 的稿件评审工作台：Markdown 库、看板、评审人、定时邮件整理与 agent 工具。
+- [wct-lab/dsh-docchain](https://github.com/wct-lab/dsh-docchain) —— DocChain 的 DSH 插件：知识库与文档转换，包含文件名 / 内容 / 元数据检索、主题列表、批量上传、文档转 Markdown、多子代理深度研究工作流与 Neo4j 知识图谱层。

@@ -372,3 +372,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [openoooooo/goal-attention-focus](https://github.com/openoooooo/goal-attention-focus) —— DSH 本地插件：侧栏「主线」视图聚合目标图、任务树、依赖与执行者，并提供 agent 工具与会话委派。
 - [Chillizu/miopiik](https://github.com/Chillizu/miopiik) —— DSH Web 插件：后台任务、会话记忆与可复核结果，限定范围的工作在跑时仍可继续对话。
 - [yzzshanyin-rgb/dsh-background-task-engine](https://github.com/yzzshanyin-rgb/dsh-background-task-engine) —— DeepSeek Harness 的持久化后台任务引擎：可复用任务模板、有序线性步骤、单次运行账本、进度与历史查询、失败或中断后的人工恢复，以及可选的 DSH 原生调度集成。
+- [SAMY0913/dsh-workmodes](https://github.com/SAMY0913/dsh-workmodes) —— 为 DSH 增加个人 / 团队 / 公司三种工作模式，固定角色推理档位并强制逐级委派与验收。
+- [zzalancelot/dsh-pstack](https://github.com/zzalancelot/dsh-pstack) —— 面向 DSH 的多 agent 编排插件，灵感来自 Lauren Tan 的 pstack：多模型路由、并行 agent 协作、多会话任务调度、独占资源协调与独立代码评审。

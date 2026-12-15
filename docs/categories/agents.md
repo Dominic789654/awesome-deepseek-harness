@@ -549,3 +549,4 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [DeerLuuu/dsh-deer-team](https://github.com/DeerLuuu/dsh-deer-team) — Deer-themed Agent Teams plugin for DeepSeek Harness: team dashboard, polls, roster and task star map.
 - [logb-1/course-agent](https://github.com/logb-1/course-agent) — Course assistant agent for DeepSeek Harness: turns courseware into an outline, lecture notes, quizzes with grading, and a review schedule.
 - [ousiqwq/dsh-team-desk](https://github.com/ousiqwq/dsh-team-desk) — Team Desk: native multi-session team collaboration for DeepSeek Harness.
+- [QuChen-D/saibo_kanban](https://github.com/QuChen-D/saibo_kanban) — Saibo Kanban: a live board shared by human and AI — each conversation turn is logged and turned into cards that flow across the board, with revision rollback and reminders when previously rejected ideas come up; runs on DSH and Devin.

@@ -324,3 +324,5 @@ _插件市场、安装管理器、索引与生态工具。_
 - [PerryLink/dsh-certification](https://github.com/PerryLink/dsh-certification) —— DeepSeek Harness 插件社区认证登记：公开规范、评分模型、登记数据与徽章。
 - [SimpleAI2026/SimpleDSHPlugins#Star500Plugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/Star500Plugin) —— 精选插件面板，列出 GitHub Stars 大于 500 的 DeepSeek Harness 插件。MIT 许可。
 - [chendaxian78/dsh-connection-manager](https://github.com/chendaxian78/dsh-connection-manager) —— DSH 连接管理台：左侧栏独立入口，按用户/系统两层管理插件、技能、MCP 与智能体，支持启停、更新、卸载、搜同款与连通测试。
+- [Arthur0724/dsh-store](https://github.com/Arthur0724/dsh-store) —— 灵感来自 App Store 的 DSH 插件商店：Today、Top、Library、Search、README 预览、详情页，以及带实时进度坞的后台安装；Git 源未就绪时自动回退到 npm。
+- [codeasier/dsh-plugins](https://github.com/codeasier/dsh-plugins) —— 面向 DeepSeek Harness 的社区插件集：每个插件独立发布为一个 npm 包。
