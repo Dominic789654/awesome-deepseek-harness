@@ -1263,3 +1263,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [FelixJiashengFu/muse-harness](https://github.com/FelixJiashengFu/muse-harness) —— Muse Harness：基于 DeepSeek Harness 的独立社区版，包含 Muse Ember 模型、跨会话预算、Muse Code 侧栏以及 Web、CLI 与桌面端。
 - [yutatsukahara36/dsh-abliterator](https://github.com/yutatsukahara36/dsh-abliterator) —— DeepSeek Harness 的 Abliterator.ai 提供方：提供 abliterated 版 Kimi 与 DeepSeek 模型，需自备 API 密钥。
 - [openfilebot/openfilebot](https://github.com/openfilebot/openfilebot) —— 基于 DeepSeek Harness 的 Web3 agent harness：XMTP 可达、钱包托管、资金策略、Synapse 存储固定与媒体获取，各项能力均以独立插件提供。
+- [anyagixx/MyGrace_DS4pro](https://github.com/anyagixx/MyGrace_DS4pro) —— 面向 AI 编码代理的 index-first 工程 harness：强制契约、按需加载的知识图谱、验证可追溯，提供 CLI、MCP 与 DSH skills。
+- [July-X/dsh-xlink](https://github.com/July-X/dsh-xlink) —— DSH 版本管理器与插件急救箱：多版本内核安装、切换与回滚，插件沙盒预检与故障二分，本地用量账本（Windows x64 / Intel macOS）。
+- [mixyoung/fundev](https://github.com/mixyoung/fundev) —— AI 开发驾驭工具（AI Coding Harness）：把软件工程方法、研发知识与质量验证融入 AI 编程工具，让 AI 沿明确流程推进，由人掌握关键决策并验收成果。
+- [weichuangxin420/dsh-orac](https://github.com/weichuangxin420/dsh-orac) —— 在原生 DSH 会话中运行 MiniMax Code、VPS Codex、Antigravity CLI、Claude Code CLI、Codex CLI 及自定义 ACP agent。

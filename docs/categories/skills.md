@@ -619,3 +619,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [Johnly1986/dsh-dev-skills](https://github.com/Johnly1986/dsh-dev-skills) — Chinese development skill set for DeepSeek Harness: moves vague requirements toward acceptance-ready changes.
 - [savormundane/miliastra-wonderland-plugin](https://github.com/savormundane/miliastra-wonderland-plugin) — AI-assisted development plugin for Genshin Impact's Miliastra Wonderland creators: skills for node graphs, Lua API lookup, GIL review and UI asset generation, usable in DSH and other agent-plugin clients.
 - [zws20070309/dsh-nature](https://github.com/zws20070309/dsh-nature) — Paper-writing suite for DeepSeek Harness: Nature-series academic skills plus DSH agent presets and plugins, powered by nature-skills.
+- [Nicholas023/swarm-it](https://github.com/Nicholas023/swarm-it) — DeepSeek Harness skill for high-parallelism, conflict-safe multi-agent execution.
+- [suwuee/atlas](https://github.com/suwuee/atlas) — Atlas — software architecture documentation and synchronization: helps developers and AI agents document how a system works and keep that description accurate as code evolves (agent skill).

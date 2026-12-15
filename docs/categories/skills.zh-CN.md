@@ -620,3 +620,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Johnly1986/dsh-dev-skills](https://github.com/Johnly1986/dsh-dev-skills) —— DeepSeek Harness 中文开发技能集：把模糊需求推进成可验收的改动。
 - [savormundane/miliastra-wonderland-plugin](https://github.com/savormundane/miliastra-wonderland-plugin) —— 面向原神「千星奇域」创作者的 AI 辅助开发插件：提供节点图、Lua API 查询、GIL 审阅与界面素材生成等 Skill，可用于 DSH 及其他 Agent Plugins 客户端。
 - [zws20070309/dsh-nature](https://github.com/zws20070309/dsh-nature) —— DeepSeek Harness 论文写作套件：Nature 系列学术技能，附 DSH agent preset 与插件（基于 nature-skills）。
+- [Nicholas023/swarm-it](https://github.com/Nicholas023/swarm-it) —— 面向 DeepSeek Harness 的 skill：高并行、无冲突的多 agent 执行。
+- [suwuee/atlas](https://github.com/suwuee/atlas) —— Atlas——软件架构文档与同步：帮助开发者与 AI agent 记录系统如何工作，并在代码演进时保持描述准确（agent skill）。

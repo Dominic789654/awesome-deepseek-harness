@@ -339,3 +339,4 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [xia-sc/dsh-language-policy](https://github.com/xia-sc/dsh-language-policy) — Host-only DSH bundle that pins a Simplified-Chinese reasoning and response policy at the end of the system prompt.
 - [HinataYoki/dsh-infocus](https://github.com/HinataYoki/dsh-infocus) — InFocus: an enhanced PTC preset for DeepSeek Harness that trims tool context, reduces distractions and keeps the model focused on the task.
 - [YuanweiWu911/dsh-remote-model](https://github.com/YuanweiWu911/dsh-remote-model) — Remote vLLM (Anthropic-compatible) model provider with an in-UI server manager: SSH password tunnels or direct HTTP.
+- [osman3n/dsh-safe](https://github.com/osman3n/dsh-safe) — Recover a broken DeepSeek Harness profile: test-boot a copy, disable selected plugins, snapshots and a local recovery UI.

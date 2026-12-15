@@ -340,3 +340,4 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [xia-sc/dsh-language-policy](https://github.com/xia-sc/dsh-language-policy) —— DSH 仅宿主端 bundle：在系统提示末尾固定简体中文的推理与回复策略。
 - [HinataYoki/dsh-infocus](https://github.com/HinataYoki/dsh-infocus) —— InFocus：为 DSH 打造的 PTC 增强预设，精简工具上下文、减少无关干扰，让模型专注完成任务。
 - [YuanweiWu911/dsh-remote-model](https://github.com/YuanweiWu911/dsh-remote-model) —— 远程 vLLM（兼容 Anthropic）模型提供方，内置界面内服务器管理：SSH 密码隧道或直连 HTTP。
+- [osman3n/dsh-safe](https://github.com/osman3n/dsh-safe) —— 恢复受损的 DeepSeek Harness profile：在副本上试启动、选择性禁用插件、快照与本地恢复界面。

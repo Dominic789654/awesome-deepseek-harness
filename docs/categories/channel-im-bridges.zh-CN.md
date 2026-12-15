@@ -363,3 +363,6 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [APETD/dsh-ymbot](https://github.com/APETD/dsh-ymbot) —— 猿媒 BOT 工作台 —— DSH 插件：把企业微信群接进 DSH，发消息前先确认。
 - [game25011/dsh-notify-lite](https://github.com/game25011/dsh-notify-lite) —— 轻量 DSH 通知：声音、Windows 原生 toast 与任务栏未读角标，可自定义，MIT 许可。
 - [wuqiuwangtian/dsh-notify-interactive](https://github.com/wuqiuwangtian/dsh-notify-interactive) —— DSH Web 交互式提醒：审批、提问、计划评审与回合完成时以声音、置顶 DSH 风格弹窗与 Windows 通知提醒。
+- [Poy-Coder/dsh-channel-feishu](https://github.com/Poy-Coder/dsh-channel-feishu) —— DSH 的飞书 channel：一个聊天绑定一个 DSH 会话，原样入站、流式卡片与附件。
+- [Poy-Coder/dsh-channel-wechat-ilink](https://github.com/Poy-Coder/dsh-channel-wechat-ilink) —— DSH 的微信（iLink / ClawBot）channel：纯文本分阶段回答、输入进度、双向媒体，每个 channel 独立工作区。
+- [xcisxc29/dsh-qq-plugin](https://github.com/xcisxc29/dsh-qq-plugin) —— 通过腾讯官方 QQ 机器人平台，在 QQ 里驱动本机的 DeepSeek Harness 智能体；扫码绑定，无需公网 IP 或反向代理。

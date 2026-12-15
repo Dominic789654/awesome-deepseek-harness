@@ -541,3 +541,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [Tetrachlorosilane/dsh-vsshell](https://github.com/Tetrachlorosilane/dsh-vsshell) —— Windows 端 DeepSeek Harness 插件：可配置的 bash 执行器（WSL、Git for Windows、Cygwin 或自定义）替代 pwsh，带 Web 设置面板。
 - [sparkjokerben/dsh-codex](https://github.com/sparkjokerben/dsh-codex) —— DeepSeek Harness 的 Codex 风格编码预设，带 code-mode 工具编排与协作。
 - [IIIstorm/dsh-sql-pilot](https://github.com/IIIstorm/dsh-sql-pilot) —— SQL 开发助手 · DSH 插件与 Skill：Hive 分区优化、Text-to-SQL、EXPLAIN 对照与结果核验。
+- [ccr-wer/dsh-local-review-loop](https://github.com/ccr-wer/dsh-local-review-loop) —— DSH 插件：本地模型执行、当前会话模型验收的闭环（Ollama / llama.cpp）。

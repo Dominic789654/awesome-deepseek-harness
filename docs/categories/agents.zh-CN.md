@@ -550,3 +550,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [DeerLuuu/dsh-deer-team](https://github.com/DeerLuuu/dsh-deer-team) —— 鹿主题的 DSH Agent Teams 插件：团队看板、投票、花名册与任务星图。
 - [logb-1/course-agent](https://github.com/logb-1/course-agent) —— 课程助手 agent（DSH）：课件 → 目录 · 讲义 · 出题判分 · 复习排期。
 - [ousiqwq/dsh-team-desk](https://github.com/ousiqwq/dsh-team-desk) —— Team Desk：DeepSeek Harness 原生多会话团队协作。
+- [QuChen-D/saibo_kanban](https://github.com/QuChen-D/saibo_kanban) —— 赛博看板：人与 AI 共用的活看板，每轮对话自动记成台账并整理成卡片，卡片自动流转、修订可回滚，撞上旧坑时挂提醒；可在 DSH 与 Devin 上运行。

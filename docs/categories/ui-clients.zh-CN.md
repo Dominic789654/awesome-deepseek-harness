@@ -2731,3 +2731,6 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [anne43983959/dsh-audio-cue](https://github.com/anne43983959/dsh-audio-cue) —— DSH 宿主插件：审批询问与一轮对话结束时播放声音提示。
 - [guhanfei-ai/dsh-workspace-cake](https://github.com/guhanfei-ai/dsh-workspace-cake) —— DSH 工作区列表增强包：右键快捷操作、工作区置顶、按最近活动排序、运行/未读状态标记与全部折叠按钮。
 - [lixinyue1218/dsh-theme-four-gentlemen](https://github.com/lixinyue1218/dsh-theme-four-gentlemen) —— 为 DeepSeek Harness Desktop 设计的中式主题：以梅兰竹菊四君子为题的四套皮肤，配色、纹样、字体与印色各自成套。
+- [LLinsanity/dsh-chat-find](https://github.com/LLinsanity/dsh-chat-find) —— DSH 当前对话的 Ctrl+F 查找栏：按消息范围匹配、CSS Highlight 渲染、按需加载更早的历史。
+- [rongkou/dsh-pet-plus](https://github.com/rongkou/dsh-pet-plus) —— dsh-pet-plus：会说话的桌宠（DeepSeek Harness 插件）。
+- [savebees/dsh-hide-session-time](https://github.com/savebees/dsh-hide-session-time) —— 隐藏 DSH 侧栏会话行末尾的时间戳。

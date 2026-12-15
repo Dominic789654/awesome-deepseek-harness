@@ -1350,3 +1350,17 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [ousiqwq/dsh-file-bridge](https://github.com/ousiqwq/dsh-file-bridge) —— DSH 远程文件下载：在网页预览中把文件下载到当前设备，保留原生预览与界面样式。
 - [skillre/dsh-plugin-media-collection-board](https://github.com/skillre/dsh-plugin-media-collection-board) —— DSH 自媒体收藏看板：把社媒收藏变成可阅读、可检索、可归类的个人资料库，并可经工具交给 DSH 使用。
 - [wm-1688/dsh-workbench](https://github.com/wm-1688/dsh-workbench) —— DSH 公众号创作工作台：选题 → 写稿 → 审稿 → 排版 → 配图全流程桌面插件，数据存本地。
+- [chendaxian78/dsh-model-arena](https://github.com/chendaxian78/dsh-model-arena) —— DSH 模型擂台：同题多模型并排评测、编号盲评、手动排名、评委席、客观测试、存档与总榜。
+- [cloudbywu/dsh-go-tokenworks](https://github.com/cloudbywu/dsh-go-tokenworks) —— dsh-go 的 TokenWorks（词元工坊）插件：学校模型、远程会话来源与原生远程对话界面。
+- [dthcle/dsh-proxy-config](https://github.com/dthcle/dsh-proxy-config) —— 可配置的 DSH 出站 HTTP 代理：在设置中指定代理端点，带实时可达性检查；代理不可用时自动直连，恢复后切回。
+- [gqjason/dsh-model-hub](https://github.com/gqjason/dsh-model-hub) —— 模型星枢（Stellar Model Hub）：在 DSH 输入框浮窗中切换模型与供应商，查看用量、费用与实时配额。
+- [ImpChiang/dsh-change-model](https://github.com/ImpChiang/dsh-change-model) —— 让 Agent 按任务场景自主切换模型预设与思考深度：排查疑难时升到高推理档位，改文案、跑测试时回到日常档位。
+- [j1n91/dsh-cue](https://github.com/j1n91/dsh-cue) —— DeepSeek Harness 原生 macOS 通知插件，无额外界面。
+- [liu203569820-cpu/dsh-netdraw-showcase](https://github.com/liu203569820-cpu/dsh-netdraw-showcase) —— DSH 网拓插件：网络拓扑绘制与 LLDP 冲突检测，同一端口出现两个对端时同时标红两条记录；含真实面板演示、整图复制与 Word 核图。
+- [liudengxing/dsh-deveco-connect](https://github.com/liudengxing/dsh-deveco-connect) —— DSH 插件：通过本地代理把 DevEco Code 模型接入 DSH，支持浏览器登录或手动导入 JWT。
+- [ocren0/dsh-llm-deveco](https://github.com/ocren0/dsh-llm-deveco) —— 在 DeepSeek Harness 中使用 DevEco Code（华为）免费模型：托管 DevEco OAuth 代理并注册 deveco-code provider。
+- [Samuel-Shao/dsh-network-proxy](https://github.com/Samuel-Shao/dsh-network-proxy) —— 在 Windows 上选择 DSH 的网络访问方式：直连、手动代理或 Windows 系统代理；在设置中修改，无需重启即可生效。
+- [SheepofSheep/dsh-doyourweb](https://github.com/SheepofSheep/dsh-doyourweb) —— 从 DSH 引用和控制已有的 Chrome、Edge 标签页（DSH 插件 + 配套扩展）。
+- [Suguyun/dsh-insight](https://github.com/Suguyun/dsh-insight) —— dsh 浏览器伴侣：网页划词即解读、侧栏多轮追问，并让 dsh 智能体读取页面、抓取流量、驱动浏览器（Chrome/Edge MV3 扩展 + 配套 host 插件）。
+- [X1aoM1ngTX/dsh-lan-remote](https://github.com/X1aoM1ngTX/dsh-lan-remote) —— 在局域网内共享 DSH，并在一个设置页中打开其他电脑上的 DSH。
+- [xiaobu573040026/dsh-toolbox](https://github.com/xiaobu573040026/dsh-toolbox) —— DSH 插件工具箱：记忆宫殿、上下文观测、中文思考、破甲与性能体检合为一体，提供 toolbox_* 工具、HTTP 路由、配置面板与零运行时依赖。
