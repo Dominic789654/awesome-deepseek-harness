@@ -1364,3 +1364,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Suguyun/dsh-insight](https://github.com/Suguyun/dsh-insight) —— dsh 浏览器伴侣：网页划词即解读、侧栏多轮追问，并让 dsh 智能体读取页面、抓取流量、驱动浏览器（Chrome/Edge MV3 扩展 + 配套 host 插件）。
 - [X1aoM1ngTX/dsh-lan-remote](https://github.com/X1aoM1ngTX/dsh-lan-remote) —— 在局域网内共享 DSH，并在一个设置页中打开其他电脑上的 DSH。
 - [xiaobu573040026/dsh-toolbox](https://github.com/xiaobu573040026/dsh-toolbox) —— DSH 插件工具箱：记忆宫殿、上下文观测、中文思考、破甲与性能体检合为一体，提供 toolbox_* 工具、HTTP 路由、配置面板与零运行时依赖。
+- [Aextoxicon/AutoGameAssistant](https://github.com/Aextoxicon/AutoGameAssistant) —— 基于截图 OCR 与确定性计划的 Windows 游戏自动化运行时，提供 DSH MCP 工具来执行计划与观察游戏窗口。
+- [beacon-ai-labs/dsh-apps](https://github.com/beacon-ai-labs/dsh-apps) —— DSH Explore：在 DeepSeek Harness 内浏览来自网络的 AI 项目，在对话中试用并查看原始作品。
+- [dongasai/dsh_editor](https://github.com/dongasai/dsh_editor) —— DSH Web 右侧栏的工作区文件编辑器：可编辑 Markdown、代码、图片、PDF 与 Office 预览，带确认删除，并通过内置文件树管理文件。
+- [MuYiYong/dsh-remote-codex-agent](https://github.com/MuYiYong/dsh-remote-codex-agent) —— DSH 插件：监控远程 Codex CLI 会话，提供实时状态与交互式 iTerm2 视图。
+- [qqtt8848/dsh-plugin-cowork](https://github.com/qqtt8848/dsh-plugin-cowork) —— DeepSeek Harness 协同工作插件：在同一会话里临时使用另一台已配对 Windows 设备上的文件、搜索与 PowerShell 环境。
+- [Wayen-QX/dsh-wsc](https://github.com/Wayen-QX/dsh-wsc) —— DSH Workspace Control：按需发现工具、按来源组织工具、工作区级配置与 Skill 可见性管理。
+- [weiwei286576/dsh-breeze-read-aloud](https://github.com/weiwei286576/dsh-breeze-read-aloud) —— 把 Breeze TTS 接入 DSH 的朗读插件：读取账号音色，调节语速、音量与情感，并手动或自动朗读助手回复。

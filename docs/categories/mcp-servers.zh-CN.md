@@ -352,3 +352,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [tedcriss/dsh-matlab](https://github.com/tedcriss/dsh-matlab) —— 面向 DSH 的 MATLAB Agentic Toolkit 技能与 MATLAB MCP server 工具。
 - [Fishquito7/dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) —— DSH 插件：Skill 与 MCP 管理面板。
 - [aidrivelab/ai-news-mcp](https://github.com/aidrivelab/ai-news-mcp) —— 托管 AI 行业新闻 MCP（Streamable HTTP、免密钥）：覆盖最新条目、搜索、热点事件、日报/周报/月报与图集。
+- [henryxiao709/REasy-mcp](https://github.com/henryxiao709/REasy-mcp) —— 以无头方式运行 REasy 并把其工具暴露给 DeepSeek Harness（DSH）Agent 的 MCP 服务器。
+- [li1378380/dsh-windows-mcp-guard](https://github.com/li1378380/dsh-windows-mcp-guard) —— DeepSeek Harness 的 Windows-MCP 守护：定时探测 Windows-MCP 的 HTTP 端口，掉线时按启动命令将其拉起。

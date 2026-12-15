@@ -463,3 +463,5 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [0xTaoZ/molt](https://github.com/0xTaoZ/molt) — MOLT (蜕甲): DeepSeek Harness prompt-liberation workbench with a slim core prompt, routed on-demand security skills and workflows, context planning and a workbench UI (fork of dsh-infinite-gen-n).
 - [chjy090/dsh-pairing-gate](https://github.com/chjy090/dsh-pairing-gate) — Security authentication plugin for DSH.
 - [sxie19300-create/dsh-model-quality-guard](https://github.com/sxie19300-create/dsh-model-quality-guard) — Passive model-quality guard for DeepSeek Harness: zero-extra-request observation, synthetic paired probes, and a DEGRADED-only high-risk tool gate.
+- [liuye0209/dsh-shell-bridge](https://github.com/liuye0209/dsh-shell-bridge) — Pre-execution PowerShell syntax guard for DeepSeek Harness on Windows, detecting POSIX/Bash conflicts with deny/ask/allow rules.
+- [PerryLink/dsh-audit-log](https://github.com/PerryLink/dsh-audit-log) — Local hash-chained audit log for DeepSeek Harness: append, verify, export and tail. Community plugin, not affiliated with DeepSeek.

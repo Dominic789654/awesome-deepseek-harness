@@ -605,3 +605,5 @@ _token 用量、成本看板与预算告警插件。_
 - [HuDreamer/dsh-cost-meter](https://github.com/HuDreamer/dsh-cost-meter) —— DeepSeek Harness 会话费用面板：估算每个会话的 token 成本，从左侧栏按钮打开。
 - [lijinghui/dsh-tariff-gate](https://github.com/lijinghui/dsh-tariff-gate) —— DSH 峰谷电价闸门：峰期自动暂停、谷期自动恢复，附目标任务清单与进度面板；峰期开工时先让人选择是否继续。
 - [YangHao1103/dsh-tariff-panel](https://github.com/YangHao1103/dsh-tariff-panel) —— DSH 页面内 DeepSeek API 峰谷时段与价格面板：实时峰 / 谷状态、切换倒计时、24 小时价格柱、成本估算、贴边吸附与自定义配色。
+- [LohriX/dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger) —— DSH 用量明细：按轮查看 token 消耗与人民币费用，提供设置页与 token_ledger 工具。
+- [qingcheng6/dsh-whale-widget-sta1n](https://github.com/qingcheng6/dsh-whale-widget-sta1n) —— DeepSeek Harness 小鲸鱼记账挂件：支持 DeepSeek 官方余额、多个 New API 中转站与曲奇记账，内置 DeepSeek、Gemini、Codex、Claude 主题；基于 MeteorNOX/dsh-whale-widget 适配。

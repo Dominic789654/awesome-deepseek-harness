@@ -622,3 +622,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [zws20070309/dsh-nature](https://github.com/zws20070309/dsh-nature) —— DeepSeek Harness 论文写作套件：Nature 系列学术技能，附 DSH agent preset 与插件（基于 nature-skills）。
 - [Nicholas023/swarm-it](https://github.com/Nicholas023/swarm-it) —— 面向 DeepSeek Harness 的 skill：高并行、无冲突的多 agent 执行。
 - [suwuee/atlas](https://github.com/suwuee/atlas) —— Atlas——软件架构文档与同步：帮助开发者与 AI agent 记录系统如何工作，并在代码演进时保持描述准确（agent skill）。
+- [phoenixlucky/dsh-skills-wj](https://github.com/phoenixlucky/dsh-skills-wj) —— WJ 武库：版本化的 DeepSeek Harness skill 集合（official 目录及其他 skill），整仓作为一个可通过 npm 安装的 DSH bundle。

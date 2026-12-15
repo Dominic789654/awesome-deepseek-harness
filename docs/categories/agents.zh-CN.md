@@ -551,3 +551,9 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [logb-1/course-agent](https://github.com/logb-1/course-agent) —— 课程助手 agent（DSH）：课件 → 目录 · 讲义 · 出题判分 · 复习排期。
 - [ousiqwq/dsh-team-desk](https://github.com/ousiqwq/dsh-team-desk) —— Team Desk：DeepSeek Harness 原生多会话团队协作。
 - [QuChen-D/saibo_kanban](https://github.com/QuChen-D/saibo_kanban) —— 赛博看板：人与 AI 共用的活看板，每轮对话自动记成台账并整理成卡片，卡片自动流转、修订可回滚，撞上旧坑时挂提醒；可在 DSH 与 Devin 上运行。
+- [ABccgh/dsh-ck3-mod-dev](https://github.com/ABccgh/dsh-ck3-mod-dev) —— 面向《十字军之王 III》Mod 开发的 Agent preset 与 `ck3mod_*` 工具：校验、构建、部署、无头冒烟测试、日志排查、原版数据查询与创意工坊预检。
+- [june84709-netizen/dsh-codex-work-trace](https://github.com/june84709-netizen/dsh-codex-work-trace) —— 让 DeepSeek Harness Agent 把工作过程以可见的用户可读进度更新讲出来的提示约束。
+- [luckyzhou666/dsh-narrator](https://github.com/luckyzhou666/dsh-narrator) —— DeepSeek Harness 的 Codex 风格过程叙述：强制可见进度更新、紧凑执行链展示与整洁的最终报告。
+- [lzhengxue/dsh-project-manager](https://github.com/lzhengxue/dsh-project-manager) —— DeepSeek Harness 的项目经理 Agent preset 与项目面板：立项、计划、派发、基于证据的验收与报告。
+- [Nick-Hogo/dsh-prompt-hub](https://github.com/Nick-Hogo/dsh-prompt-hub) —— DSH Prompt Hub：管理全局与按工作区的系统提示规则，支持订阅社区 Hub、实时预览与热重载。
+- [wuuu854-boop/dsh-bot](https://github.com/wuuu854-boop/dsh-bot) —— DeepSeek Harness 的 Windows 插件：支持多 Bot 分工协作、桌面操作与结果复查。

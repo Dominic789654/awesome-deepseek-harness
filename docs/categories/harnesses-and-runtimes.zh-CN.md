@@ -1267,3 +1267,5 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [July-X/dsh-xlink](https://github.com/July-X/dsh-xlink) —— DSH 版本管理器与插件急救箱：多版本内核安装、切换与回滚，插件沙盒预检与故障二分，本地用量账本（Windows x64 / Intel macOS）。
 - [mixyoung/fundev](https://github.com/mixyoung/fundev) —— AI 开发驾驭工具（AI Coding Harness）：把软件工程方法、研发知识与质量验证融入 AI 编程工具，让 AI 沿明确流程推进，由人掌握关键决策并验收成果。
 - [weichuangxin420/dsh-orac](https://github.com/weichuangxin420/dsh-orac) —— 在原生 DSH 会话中运行 MiniMax Code、VPS Codex、Antigravity CLI、Claude Code CLI、Codex CLI 及自定义 ACP agent。
+- [jiurongzhao/dsh-ago](https://github.com/jiurongzhao/dsh-ago) —— 非官方项目：把 DeepSeek Harness Agent 运行环境与本地 Qwen3-1.7B 小模型装进 Android 手机，内置 Web 控制台、Agent 插件、自愈运行时，以及支持多模式压缩、预算控制、精确/语义缓存、共享计划与监督者的 LLM 网关。
+- [zhourenke/dsh-agent-rate-limit](https://github.com/zhourenke/dsh-agent-rate-limit) —— DeepSeek Harness 模型请求限速插件：发送前检查最近一分钟的 token 用量（TPM）与请求数（RPM），减少 HTTP 429 错误；同一实例内所有会话与子 Agent 共用限额。

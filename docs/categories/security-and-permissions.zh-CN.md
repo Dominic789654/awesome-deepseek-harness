@@ -468,3 +468,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [0xTaoZ/molt](https://github.com/0xTaoZ/molt) —— MOLT（蜕甲）：DeepSeek Harness 提示词工作台，精简核心提示词、按需路由安全技能与工作流、上下文规划，并提供工作台界面（fork 自 dsh-infinite-gen-n）。
 - [chjy090/dsh-pairing-gate](https://github.com/chjy090/dsh-pairing-gate) —— DSH 安全认证插件。
 - [sxie19300-create/dsh-model-quality-guard](https://github.com/sxie19300-create/dsh-model-quality-guard) —— DSH 被动式模型质量守护：零额外请求的观察、合成配对探针，以及仅在模型降级时生效的高风险工具闸门。
+- [liuye0209/dsh-shell-bridge](https://github.com/liuye0209/dsh-shell-bridge) —— 面向 Windows 上 DeepSeek Harness 的 PowerShell 语法预执行守卫：检测 POSIX/Bash 冲突，采用 deny/ask/allow 规则。
+- [PerryLink/dsh-audit-log](https://github.com/PerryLink/dsh-audit-log) —— DeepSeek Harness 的本地哈希链审计日志：追加、验证、导出与跟踪。社区插件，与 DeepSeek 无隶属关系。

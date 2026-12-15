@@ -358,3 +358,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [tedcriss/dsh-matlab](https://github.com/tedcriss/dsh-matlab) — MATLAB Agentic Toolkit skills and MATLAB MCP server tools for DSH.
 - [Fishquito7/dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) — DSH plugin: a skill and MCP management panel.
 - [aidrivelab/ai-news-mcp](https://github.com/aidrivelab/ai-news-mcp) — Hosted AI-news MCP (Streamable HTTP, zero-auth): tools for latest items, search, hot topics, daily/weekly/monthly reports and pictures.
+- [henryxiao709/REasy-mcp](https://github.com/henryxiao709/REasy-mcp) — MCP server that runs REasy headless and exposes its tools to DeepSeek Harness (DSH) agents.
+- [li1378380/dsh-windows-mcp-guard](https://github.com/li1378380/dsh-windows-mcp-guard) — Windows-MCP watchdog for DeepSeek Harness: probes the Windows-MCP HTTP port on a schedule and restarts it with the configured command when it goes down.

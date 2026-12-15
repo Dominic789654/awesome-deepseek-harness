@@ -2763,3 +2763,10 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [LLinsanity/dsh-chat-find](https://github.com/LLinsanity/dsh-chat-find) — Ctrl+F find bar for the current conversation in DeepSeek Harness: message-scoped matching, CSS Highlight rendering and on-demand earlier history.
 - [rongkou/dsh-pet-plus](https://github.com/rongkou/dsh-pet-plus) — dsh-pet-plus: a talking desktop pet plugin for DeepSeek Harness.
 - [savebees/dsh-hide-session-time](https://github.com/savebees/dsh-hide-session-time) — Hide timestamps at the end of DeepSeek Harness sidebar session rows.
+- [EnderXiao/dsh-express-cards](https://github.com/EnderXiao/dsh-express-cards) — Structured reply formatting for DeepSeek Harness: prompt discipline plus expresscard fences rendered as styled cards.
+- [ffwmdz-lab/dsh-personal-ui](https://github.com/ffwmdz-lab/dsh-personal-ui) — Personal UI plugin for DeepSeek Harness: launch at startup, download progress overlay and a multi-agent status sidebar.
+- [pzr-Ryan/dsh-plugins](https://github.com/pzr-Ryan/dsh-plugins) — Pins the DSH workbench window to the top of the desktop.
+- [xiong356/dsh-glass](https://github.com/xiong356/dsh-glass) — Glassmorphism theme plugin for DeepSeek Harness: two highlight modes, per-mode panel and input opacity/blur, three procedural backdrops and custom images.
+- [xx-hub/dsh-sidebar-folders](https://github.com/xx-hub/dsh-sidebar-folders) — Read-only Folders tab for the DSH Web right sidebar: browse any local directory and open files in the built-in preview.
+- [yuhhhong/dsh-sidechat](https://github.com/yuhhhong/dsh-sidechat) — Sidechat plugin for DeepSeek Harness: opens a temporary side chat with a snapshot of the current background in the right sidebar for research, clarification or side discussions without polluting the main session context.
+- [yywlp/dsh-plugin-turn-chime](https://github.com/yywlp/dsh-plugin-turn-chime) — DeepSeek Harness plugin that plays a short chime on Windows when a main conversation turn finishes normally.
