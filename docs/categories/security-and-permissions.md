@@ -461,3 +461,5 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [keyblues/dsh-tool-exposure](https://github.com/keyblues/dsh-tool-exposure) — Role-scoped tool exposure for DSH agent presets: a settings matrix that raises or lowers which third-party plugin tools each role can see, enforced through ctx.tools.restrict when the agent is created.
 - [weichiAI/dsh-approval-always](https://github.com/weichiAI/dsh-approval-always) — Session-scoped Always allow for DeepSeek Harness tool approvals.
 - [0xTaoZ/molt](https://github.com/0xTaoZ/molt) — MOLT (蜕甲): DeepSeek Harness prompt-liberation workbench with a slim core prompt, routed on-demand security skills and workflows, context planning and a workbench UI (fork of dsh-infinite-gen-n).
+- [chjy090/dsh-pairing-gate](https://github.com/chjy090/dsh-pairing-gate) — Security authentication plugin for DSH.
+- [sxie19300-create/dsh-model-quality-guard](https://github.com/sxie19300-create/dsh-model-quality-guard) — Passive model-quality guard for DeepSeek Harness: zero-extra-request observation, synthetic paired probes, and a DEGRADED-only high-risk tool gate.

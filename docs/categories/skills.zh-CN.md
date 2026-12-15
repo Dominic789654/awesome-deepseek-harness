@@ -617,3 +617,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Artchen520/dsh-owned-skills](https://github.com/Artchen520/dsh-owned-skills) —— DSH 自有 Skill 管理：在网页设置页浏览、停用（归档）与删除用户级和项目级 Skill。
 - [zjunlp/SkillNet-dsh](https://github.com/zjunlp/SkillNet-dsh) —— 在 DeepSeek Harness 中发现并使用 Agent Skills。
 - [caffiene0079/dsh-renpy-l10n](https://github.com/caffiene0079/dsh-renpy-l10n) —— 面向 DeepSeek Harness 的 Ren'Py 游戏汉化套件：包含 skill、localmt 预设与插件，覆盖反编译、场景提取、批量翻译、术语、校对、回填与验收流程。
+- [Johnly1986/dsh-dev-skills](https://github.com/Johnly1986/dsh-dev-skills) —— DeepSeek Harness 中文开发技能集：把模糊需求推进成可验收的改动。
+- [savormundane/miliastra-wonderland-plugin](https://github.com/savormundane/miliastra-wonderland-plugin) —— 面向原神「千星奇域」创作者的 AI 辅助开发插件：提供节点图、Lua API 查询、GIL 审阅与界面素材生成等 Skill，可用于 DSH 及其他 Agent Plugins 客户端。
+- [zws20070309/dsh-nature](https://github.com/zws20070309/dsh-nature) —— DeepSeek Harness 论文写作套件：Nature 系列学术技能，附 DSH agent preset 与插件（基于 nature-skills）。

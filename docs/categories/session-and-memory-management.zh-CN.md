@@ -1187,3 +1187,10 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [mizuki5101/dsh-refuse-compaction](https://github.com/mizuki5101/dsh-refuse-compaction) —— 拦截 DSH 自动触发的上下文压缩（四档策略、会话内占用仪表与 exa-distill 联动），手动 /compact 不受影响。
 - [oSnowballo/dsh-session-log-export](https://github.com/oSnowballo/dsh-session-log-export) —— DSH 会话思考日志导出插件：把当前会话的思考过程、工具调用与原始事件日志导出为 Markdown 或 JSON，便于验证效果与复盘自检。
 - [Sonder-frmc/dsh-session-trash](https://github.com/Sonder-frmc/dsh-session-trash) —— DSH Web 插件：会话回收站，支持归档可恢复、彻底删除以及连同磁盘工作区目录一起删除。
+- [anne43983959/dsh-compaction-basic-alias](https://github.com/anne43983959/dsh-compaction-basic-alias) —— 同名本地别名：把 dsh-compaction-engine 加载到 @deepseek-ai/dsh-compaction-basic 插槽。
+- [anne43983959/dsh-compaction-engine](https://github.com/anne43983959/dsh-compaction-engine) —— 面向 DeepSeek Harness 的 PTC 压缩检查点扩展：仅历史的完整上下文检查点、Temporal Facts 审计、State Boundary 与外部评审。
+- [kings54188/recalldock](https://github.com/kings54188/recalldock) —— 面向 AI 编码代理的本地优先选择性记忆：SQLite 存储、故障即封闭的项目隔离，以及按需启用的 MCP 网关；支持 Linux 与原生 Windows x64。
+- [liuye0209/dsh-contextpilot](https://github.com/liuye0209/dsh-contextpilot) —— DSH 本地优先记忆、项目作用域检索与可逆上下文预算优化插件。
+- [ousiqwq/dsh-soul-desk](https://github.com/ousiqwq/dsh-soul-desk) —— DeepSeek Harness 人格与记忆管理：多个人设、会话独立切换、跨会话记忆与预设导入。
+- [sxie19300-create/dsh-memory-harvester](https://github.com/sxie19300-create/dsh-memory-harvester) —— DSH 配套记忆采集器：离线会话扫描、确定性收割，以及带硬预算的可选远程提取。
+- [yuanxinbin520/dsh-session-cleaner](https://github.com/yuanxinbin520/dsh-session-cleaner) —— DSH 会话菜单插件：彻底删除会话（含 DSH 遗留的 projection-cache 记录）与真实跨工作区移动。

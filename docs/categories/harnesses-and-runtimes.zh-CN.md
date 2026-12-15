@@ -1262,3 +1262,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [ZFzzz/oh-my-deepseek-harness](https://github.com/ZFzzz/oh-my-deepseek-harness) —— Nous·Quest（念起）— Oh My DeepSeek Harness：基于 DeepSeek Harness 的本地优先 AI Agent 工作台，含混合知识库、持久记忆、离线代码审查、可组合模式、独立自动化与 IDE 插件。
 - [FelixJiashengFu/muse-harness](https://github.com/FelixJiashengFu/muse-harness) —— Muse Harness：基于 DeepSeek Harness 的独立社区版，包含 Muse Ember 模型、跨会话预算、Muse Code 侧栏以及 Web、CLI 与桌面端。
 - [yutatsukahara36/dsh-abliterator](https://github.com/yutatsukahara36/dsh-abliterator) —— DeepSeek Harness 的 Abliterator.ai 提供方：提供 abliterated 版 Kimi 与 DeepSeek 模型，需自备 API 密钥。
+- [openfilebot/openfilebot](https://github.com/openfilebot/openfilebot) —— 基于 DeepSeek Harness 的 Web3 agent harness：XMTP 可达、钱包托管、资金策略、Synapse 存储固定与媒体获取，各项能力均以独立插件提供。
