@@ -546,7 +546,6 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [vicfei/dsh-Vibe-Trading](https://github.com/vicfei/dsh-Vibe-Trading) —— DeepSeek Harness 上的交互式交易研究：编排 plan→data→compute→explain 循环，数值来自确定性层且结论引用对应计算，提供 SVG 图表卡片与可审计轨迹；灵感来自 HKUDS/Vibe-Trading（无隶属关系）。
 - [wxsimon2022/dsh-metaontic-video](https://github.com/wxsimon2022/dsh-metaontic-video) —— MetaOnticVideo：DeepSeek Harness 的 AI 视频创作插件，支持对话创作、文生视频/图生视频、分段续拍、断点续做与本地合并，提供低成本长视频工作流。
 - [ZekaiShi/dsh-evo-subagent](https://github.com/ZekaiShi/dsh-evo-subagent) —— 跨工作区独立人格、自适应风格与陪伴预设：为项目和对话分别维护人格与确认后的通用偏好，支持把子代理路由到任意 DSH 已注册模型（含通过其他插件接入的 Codex、Claude Code）。
-- [Casper-Mars/dsh-agent-dev](https://github.com/Casper-Mars/dsh-agent-dev) —— DSH 开发领域原生单包：Dev Leader 人设、只读领域 Skill 与 leader/developer/tester 三个 agent preset，编码与验收分离；附带 DSH 版本兼容性闸门与 CI 校验。
 - [Casper-Mars/dsh-dev-company](https://github.com/Casper-Mars/dsh-dev-company) —— DSH 研发公司角色包：把 CTO / PM / Dev / UI-UX 角色合为一个插件，含 agent preset 与只读 Skill。
 - [DeerLuuu/dsh-deer-team](https://github.com/DeerLuuu/dsh-deer-team) —— 鹿主题的 DSH Agent Teams 插件：团队看板、投票、花名册与任务星图。
 - [logb-1/course-agent](https://github.com/logb-1/course-agent) —— 课程助手 agent（DSH）：课件 → 目录 · 讲义 · 出题判分 · 复习排期。
