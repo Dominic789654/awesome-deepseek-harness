@@ -1260,3 +1260,5 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [173787247/dsh-wsl-workspace](https://github.com/173787247/dsh-wsl-workspace) —— 列出 WSL 发行版并校验 DSH 的 Linux 工作区路径。
 - [173787247/dsh-wsl-wslconfig](https://github.com/173787247/dsh-wsl-wslconfig) —— 对 .wslconfig 内存与镜像网络配置提供只读建议。
 - [ZFzzz/oh-my-deepseek-harness](https://github.com/ZFzzz/oh-my-deepseek-harness) —— Nous·Quest（念起）— Oh My DeepSeek Harness：基于 DeepSeek Harness 的本地优先 AI Agent 工作台，含混合知识库、持久记忆、离线代码审查、可组合模式、独立自动化与 IDE 插件。
+- [FelixJiashengFu/muse-harness](https://github.com/FelixJiashengFu/muse-harness) —— Muse Harness：基于 DeepSeek Harness 的独立社区版，包含 Muse Ember 模型、跨会话预算、Muse Code 侧栏以及 Web、CLI 与桌面端。
+- [yutatsukahara36/dsh-abliterator](https://github.com/yutatsukahara36/dsh-abliterator) —— DeepSeek Harness 的 Abliterator.ai 提供方：提供 abliterated 版 Kimi 与 DeepSeek 模型，需自备 API 密钥。

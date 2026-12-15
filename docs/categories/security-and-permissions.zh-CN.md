@@ -465,3 +465,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [HiBer2007/dsh-exec-privilege](https://github.com/HiBer2007/dsh-exec-privilege) —— DSH Desktop 的执行权限选择器（普通用户、管理员、SYSTEM、TrustedInstaller）；模型只能发起请求，用户在专用确认框中批准后才提权。
 - [keyblues/dsh-tool-exposure](https://github.com/keyblues/dsh-tool-exposure) —— 按角色（agent preset）管理第三方插件工具暴露面的 DSH 插件：设置页矩阵决定各角色可见的工具，并在创建 agent 时通过 ctx.tools.restrict 强制执行。
 - [weichiAI/dsh-approval-always](https://github.com/weichiAI/dsh-approval-always) —— DSH 工具审批的会话级「本次对话内全部允许」。
+- [0xTaoZ/molt](https://github.com/0xTaoZ/molt) —— MOLT（蜕甲）：DeepSeek Harness 提示词工作台，精简核心提示词、按需路由安全技能与工作流、上下文规划，并提供工作台界面（fork 自 dsh-infinite-gen-n）。

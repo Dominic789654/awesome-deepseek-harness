@@ -1259,3 +1259,5 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [173787247/dsh-wsl-workspace](https://github.com/173787247/dsh-wsl-workspace) — List WSL distros and validate a Linux workspace path for DSH.
 - [173787247/dsh-wsl-wslconfig](https://github.com/173787247/dsh-wsl-wslconfig) — Read-only advice for .wslconfig memory and mirrored networking settings.
 - [ZFzzz/oh-my-deepseek-harness](https://github.com/ZFzzz/oh-my-deepseek-harness) — Nous·Quest (念起) — Oh My DeepSeek Harness: local-first AI agent workbench built on DeepSeek Harness with hybrid knowledge base, persistent memory, offline code review, composable modes, standalone automation and IDE plugins.
+- [FelixJiashengFu/muse-harness](https://github.com/FelixJiashengFu/muse-harness) — Muse Harness: an independent community edition based on DeepSeek Harness, with Muse Ember models, cross-session budgets, a Muse Code sidebar and Web, CLI and desktop clients.
+- [yutatsukahara36/dsh-abliterator](https://github.com/yutatsukahara36/dsh-abliterator) — Abliterator.ai provider for DeepSeek Harness: abliterated Kimi and DeepSeek models, bring your own API key.

@@ -1339,3 +1339,6 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Proton1917/dsh-harness-plugin](https://github.com/Proton1917/dsh-harness-plugin) —— 独立的 DeepSeek Harness TypeScript 插件集：实时统计、Web UI 定制与医疗 Fable 模式。
 - [user-miao-jy/dsh-workspace-audit](https://github.com/user-miao-jy/dsh-workspace-audit) —— 只读 DSH 插件：审计工作区中从未被任何会话使用的文件（/unused 命令与两个工具）。
 - [zane-oc/dsh-go-github-token](https://github.com/zane-oc/dsh-go-github-token) —— 存一次 GitHub 令牌，即可为所有 DeepSeek Harness / dsh-go 模型提供 github_api 工具。
+- [Chsw-CC/dsh-media-tools](https://github.com/Chsw-CC/dsh-media-tools) —— 面向模型的 DeepSeek Harness 媒体读取工具：read_video（ffmpeg 抽取 PNG 帧）与 read_audio（ffprobe 元数据及可选转写）。
+- [w7500890-world/lingvai](https://github.com/w7500890-world/lingvai) —— DeepSeek Harness 的 lingv.ai 插件：在内嵌官网登录后使用原生 Sub2API 面板与 API 密钥管理。
+- [WeiQiLuo-HIAS/chemsmith](https://github.com/WeiQiLuo-HIAS/chemsmith) —— 对话式化学科研画图引擎（支持 ChemDraw 可编辑 .cdxml 与高清 .png/.svg），提供 DSH 插件与 MCP 形式；净室实现的 MIT 化学绘图引擎。

@@ -542,3 +542,4 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [benjis/Comprehension-Workflow](https://github.com/benjis/Comprehension-Workflow) — Comprehension-first AI collaboration workflow: human-sized slices, design-first contracts, layered tests, independent verification and self-improving policies.
 - [PoiSuKi/dsh-review-gate](https://github.com/PoiSuKi/dsh-review-gate) — Independent review gate for DSH deliveries: before the main agent hands off code, a separate review agent on another model runs a P0/P1/P2 graded review with a re-review loop.
 - [Tetrachlorosilane/dsh-vsshell](https://github.com/Tetrachlorosilane/dsh-vsshell) — Windows DeepSeek Harness plugin: configurable bash executor (WSL, Git for Windows, Cygwin or custom) replacing pwsh, with a Web settings panel.
+- [sparkjokerben/dsh-codex](https://github.com/sparkjokerben/dsh-codex) — Codex-style coding preset for DeepSeek Harness with code-mode tool orchestration and collaboration.
