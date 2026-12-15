@@ -1342,3 +1342,4 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Chsw-CC/dsh-media-tools](https://github.com/Chsw-CC/dsh-media-tools) —— 面向模型的 DeepSeek Harness 媒体读取工具：read_video（ffmpeg 抽取 PNG 帧）与 read_audio（ffprobe 元数据及可选转写）。
 - [w7500890-world/lingvai](https://github.com/w7500890-world/lingvai) —— DeepSeek Harness 的 lingv.ai 插件：在内嵌官网登录后使用原生 Sub2API 面板与 API 密钥管理。
 - [WeiQiLuo-HIAS/chemsmith](https://github.com/WeiQiLuo-HIAS/chemsmith) —— 对话式化学科研画图引擎（支持 ChemDraw 可编辑 .cdxml 与高清 .png/.svg），提供 DSH 插件与 MCP 形式；净室实现的 MIT 化学绘图引擎。
+- [SimpleAI2026/SimpleDSHPlugins#MyCreatorPlugin](https://github.com/SimpleAI2026/SimpleDSHPlugins/tree/main/MyCreatorPlugin) —— DeepSeek Harness 创作工作台，覆盖图片、视频、灵感、游戏和小说模式。MIT 许可。
