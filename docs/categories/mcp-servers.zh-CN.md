@@ -1,6 +1,6 @@
 # MCP Server
 
-295 条 · [← 返回目录](../README.zh-CN.md) · [English](./mcp-servers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
+296 条 · [← 返回目录](../README.zh-CN.md) · [English](./mcp-servers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
 
 _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 
@@ -358,3 +358,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [jark006/RemoteOps](https://github.com/jark006/RemoteOps) —— 面向远程系统维护与嵌入式 Linux 开发的 MCP 工具，经授权让 DSH 操作远端设备。
 
 - [Riley221825/dsh-tuning](https://github.com/Riley221825/dsh-tuning) —— 面向 DeepSeek Harness 的昇腾 NPU 调优：提供 msprof / Ascend-doc MCP 服务器与随仓库附带的 msAgent skill 集合。
+- [ij8055563-wq/Autocat-mec](https://github.com/ij8055563-wq/Autocat-mec) —— 只读的 Solana 代币风险 MCP server：价格、市值、流动性、持有人、mint/freeze 权限、LP 锁定比例、RugCheck 风险评分与 50 条常见 Solana 报错解码，无需钱包与 API key。

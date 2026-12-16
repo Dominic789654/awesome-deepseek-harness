@@ -1,6 +1,6 @@
 # MCP Servers
 
-295 entries · [← Index](../README.md) · [简体中文](./mcp-servers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
+296 entries · [← Index](../README.md) · [简体中文](./mcp-servers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
 
 _Model Context Protocol servers that contribute tools / prompts / resources to DSH._
 
@@ -364,3 +364,4 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [jark006/RemoteOps](https://github.com/jark006/RemoteOps) — MCP tool for remote system maintenance and embedded Linux development, letting DSH operate remote devices under explicit authorization.
 
 - [Riley221825/dsh-tuning](https://github.com/Riley221825/dsh-tuning) — Ascend NPU tuning for DeepSeek Harness: msprof and Ascend-doc MCP servers plus a vendored msAgent skills collection.
+- [ij8055563-wq/Autocat-mec](https://github.com/ij8055563-wq/Autocat-mec) — Read-only Solana token risk server: price, market cap, liquidity, holders, mint and freeze authority, LP lock, RugCheck score and 50 decoded Solana errors, with no wallet or API key.
