@@ -1201,3 +1201,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 
 - [qq111987654321/dsh-emberwick](https://github.com/qq111987654321/dsh-emberwick) —— 把 DSH 会话中较早的工具结果压成一行摘要，保留近期输出与全部对话消息。
 - [XiaoleC05/dsh-assist-suite](https://github.com/XiaoleC05/dsh-assist-suite) —— DSH 对话助手插件：整合长期记忆、输入增强与多种表达风格。
+
+- [drscrewdriver/dsh-manage-session](https://github.com/drscrewdriver/dsh-manage-session) —— DSH Web 会话管理台（原名 dsh-session-steward）：浏览、筛选、收藏、批量归档/取消归档/清理活跃与归档会话，并提供会话体检。
+- [Lumivox-wiz/memory-lattice](https://github.com/Lumivox-wiz/memory-lattice) —— 忆枢 Memory Lattice：会遗忘的记忆插件——短期记忆 48h 过期、长期记忆按艾宾浩斯曲线复习、久不用进入沉睡区；本地优先，含向量语义召回、审核中心、3D 记忆星云与加密增量备份。
+- [WilShi/dsh-agentos-context](https://github.com/WilShi/dsh-agentos-context) —— DSH 记忆与本体工作区：@deepseek-ai/dsh-agentos-context 的社区分支，重构了图谱。

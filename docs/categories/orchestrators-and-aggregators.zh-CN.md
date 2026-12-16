@@ -377,3 +377,8 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [JfanLiu/dsh-orch-mode](https://github.com/JfanLiu/dsh-orch-mode) —— DeepSeek Harness 原生 Planner + Multi-Executor 编排模式（团队看板与直接对话），附带 Antigravity ACP 适配器。
 
 - [ruiflm/dsh-chain-launch](https://github.com/ruiflm/dsh-chain-launch) —— 跨项目、基于会话的任务派发与接力插件。
+
+- [hy-sde/dsh-graph](https://github.com/hy-sde/dsh-graph) —— DSH 的 Agent Graph：持久化监督器，包含控制面、算子执行器、流层、投影、唤醒、主机装配与监督工具（dsh-graph-* / dsh-tool-graph）。
+- [hy-sde/dsh-orchestration-policy](https://github.com/hy-sde/dsh-orchestration-policy) —— DSH 的默认并行编排策略：配置驱动的扇出规则、失败即关闭的任务隔离守卫与评审门禁姿态解析。
+- [maliang/dsh-auto-team](https://github.com/maliang/dsh-auto-team) —— 自动团队：把一个目标拆成带依赖的任务图，按角色自动组队并行派发，每个子 Agent 使用独立模型，完成必须过门禁。
+- [myth929/dsh-roles](https://github.com/myth929/dsh-roles) —— DSH 子智能体角色编排插件：提供按角色的上下文/工具隔离、Web UI 模型与 OAR 路由、步数预算与并行写入护栏。

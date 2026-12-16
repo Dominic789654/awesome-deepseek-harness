@@ -374,3 +374,5 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [LINGTIAN303/dsh-agents-visualization](https://github.com/LINGTIAN303/dsh-agents-visualization) — Agent visualization plugin for DSH.
 - [AngryKarl/rex-project-canvas](https://github.com/AngryKarl/rex-project-canvas) — Project canvas for DeepSeek Harness: turn a goal into native chat drafts and track which decisions need a second look.
 - [Yes-Maaan/dsh-deep-learning-studio](https://github.com/Yes-Maaan/dsh-deep-learning-studio) — Deep Learning Studio for DeepSeek Harness: model architecture diagrams, tensor-shape tracing and PyTorch forward-pass diagnostics.
+
+- [atlas-pad/dsh-plugin](https://github.com/atlas-pad/dsh-plugin) — AtlasPad plugin for DeepSeek Harness: a live local MCP App whiteboard in the right sidebar.

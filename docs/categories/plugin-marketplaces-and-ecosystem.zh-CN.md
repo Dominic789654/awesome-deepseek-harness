@@ -328,3 +328,5 @@ _插件市场、安装管理器、索引与生态工具。_
 - [codeasier/dsh-plugins](https://github.com/codeasier/dsh-plugins) —— 面向 DeepSeek Harness 的社区插件集：每个插件独立发布为一个 npm 包。
 
 - [LTao96/dsh-plugin-overview](https://github.com/LTao96/dsh-plugin-overview) —— 本地已装插件总览：收纳第三方插件设置，用 AI 整理备注与分组，并配合健康诊断与启停控制。
+
+- [hongmaple0820/dsh-plugin-pack](https://github.com/hongmaple0820/dsh-plugin-pack) —— 原生 DSH 插件合集：以 @hongmaple0820/dsh-* npm 包发布，内置中英文 i18n 与静态文档站。

@@ -1379,3 +1379,12 @@ _Plugins that give the agent tools for external services (container registries, 
 - [nexu-io/opentv](https://github.com/nexu-io/opentv) — Local-first AI video, short-drama and motion-comic studio with a desktop app and DSH plugin, plus agent and MCP integrations.
 - [wsmrock/dsh-midscene](https://github.com/wsmrock/dsh-midscene) — Wraps Midscene.js visual automation as ui_* tools for DeepSeek Harness: natural-language clicking, assertions and evidence capture.
 - [ZZUGeneral/siyuan-dsh-notes](https://github.com/ZZUGeneral/siyuan-dsh-notes) — SiYuan Notes plugin for DeepSeek Harness with siyuan_* tools, a settings page and a chat side drawer.
+
+- [1653880804-gif/dsh-prompt-enhancer](https://github.com/1653880804-gif/dsh-prompt-enhancer) — Prompt enhancement plugin for DeepSeek Harness that expands a one-line request into an executable task brief before submission, with local rules and BYOK cloud enhancement.
+- [adsorgcn/railcheckout](https://github.com/adsorgcn/railcheckout) — Native DeepSeek Harness plugin for a zero-dependency multi-rail checkout on Cloudflare Workers + D1 (Creem USD, Alipay CNY, self-custody USDT).
+- [Boredom-blue/dsh-cnki](https://github.com/Boredom-blue/dsh-cnki) — CNKI literature search and full-text download plugin for DeepSeek Harness, providing cnki-mcp search and bibliographic records plus cnki_download.
+- [CyrusAurora/dsh-subscriptions-lite](https://github.com/CyrusAurora/dsh-subscriptions-lite) — Adds Grok, Cursor and OpenCode subscriptions plus free API models as providers in DeepSeek Harness.
+- [houlemon0130/dsh-fleet-doctor](https://github.com/houlemon0130/dsh-fleet-doctor) — Native DeepSeek Harness plugin that audits local skills, plugins and rules with reversible snapshots and optional host-model deep checks.
+- [hy-sde/dsh-git](https://github.com/hy-sde/dsh-git) — Agentic git plumbing for DeepSeek Harness: host ctx.git service with diff capture and parsing, hunk staging, commit/push/log over the subprocess seam, plus the dsh-tool-git test-parity package.
+- [SivanCola/dsh-zentao-hub](https://github.com/SivanCola/dsh-zentao-hub) — ZenTao panel for DeepSeek Harness: reads assigned requirements, tasks and bugs, dispatches Agents by branch, and writes status transitions back to ZenTao.
+- [WilShi/dsh-syspulse](https://github.com/WilShi/dsh-syspulse) — Argus Windows task manager integration for DeepSeek Harness with an in-DSH system panel, agent diagnostics via the official Argus MCP and confirmation-gated operations.

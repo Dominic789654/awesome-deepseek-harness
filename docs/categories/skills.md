@@ -625,3 +625,7 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 
 - [kimbroughrickierk60-beep/dsh-imgvid-skill](https://github.com/kimbroughrickierk60-beep/dsh-imgvid-skill) — DSH skill that turns image folders or zips into paced vertical videos with camera motion, deduplication, text-page filtering and resumable batch rendering.
 - [MichailLis/dsh-rust-guidelines](https://github.com/MichailLis/dsh-rust-guidelines) — Plugin that turns the Microsoft Pragmatic Rust Guidelines into agent behavior, with a searchable reference panel.
+
+- [GYINT/infoseek](https://github.com/GYINT/infoseek) — End-to-end content collection and research workflow: multi-source sniffing, scoring gate, deep fetching, cross-source contradiction detection, structured report and long-term archive.
+- [hjxcloud-tech/vibe-codeing-software-testing](https://github.com/hjxcloud-tech/vibe-codeing-software-testing) — VIBE-CODEING software testing: an intent-acceptance testing skill for AI coding with intent baselines, an independent oracle, discriminating tests and evidence gates.
+- [onlyLT/wow-gongwen-writing](https://github.com/onlyLT/wow-gongwen-writing) — Agent Skill for Chinese official-document (gongwen) writing.

@@ -323,3 +323,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [codeasier/dsh-plugins](https://github.com/codeasier/dsh-plugins) — Community plugins for DeepSeek Harness: one independently released npm package per plugin.
 
 - [LTao96/dsh-plugin-overview](https://github.com/LTao96/dsh-plugin-overview) — Overview of locally installed DSH plugins: collects third-party plugin settings, groups them with AI-written notes, and pairs with health checks and enable/disable controls.
+
+- [hongmaple0820/dsh-plugin-pack](https://github.com/hongmaple0820/dsh-plugin-pack) — Bundle of native DeepSeek Harness plugins published as @hongmaple0820/dsh-* npm packages with English/Chinese i18n and a static docs site.
