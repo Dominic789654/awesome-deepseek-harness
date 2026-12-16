@@ -3,6 +3,7 @@
 296 条 · [← 返回目录](../README.zh-CN.md) · [English](./mcp-servers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
 
 _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
+- [Radarbg/radar-mcp-server](https://github.com/Radarbg/radar-mcp-server) —— 远程 MCP 服务器，提供 1,100+ 个 x402 按次付费 API 与 AI 工具（LLM、SERP、结构化抽取、KYB、加密数据）；Streamable HTTP，附 100 次免费试用 key。MIT。
 
 - [citydirector/ui-locate-mcp](https://github.com/citydirector/ui-locate-mcp) —— 屏幕定位 MCP 插件：给出屏幕文字与图标的像素级精确坐标，以 DSH MCP bundle 形式提供。
 - [wangxinyuan0017/dsh-mcp-web-search](https://github.com/wangxinyuan0017/dsh-mcp-web-search) —— 面向 DSH 的网页搜索 MCP 服务。
