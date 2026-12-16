@@ -2770,3 +2770,10 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [xx-hub/dsh-sidebar-folders](https://github.com/xx-hub/dsh-sidebar-folders) — Read-only Folders tab for the DSH Web right sidebar: browse any local directory and open files in the built-in preview.
 - [yuhhhong/dsh-sidechat](https://github.com/yuhhhong/dsh-sidechat) — Sidechat plugin for DeepSeek Harness: opens a temporary side chat with a snapshot of the current background in the right sidebar for research, clarification or side discussions without polluting the main session context.
 - [yywlp/dsh-plugin-turn-chime](https://github.com/yywlp/dsh-plugin-turn-chime) — DeepSeek Harness plugin that plays a short chime on Windows when a main conversation turn finishes normally.
+
+- [cccccccccccccy/dsh-session-reminder](https://github.com/cccccccccccccy/dsh-session-reminder) — Left-sidebar reminder for DeepSeek Harness showing counts of running sessions and finished-but-unread sessions.
+- [hugoacfs/dsh-vesta-theme](https://github.com/hugoacfs/dsh-vesta-theme) — Phone-first theme for DeepSeek Harness Web.
+- [Verisw/dsh-skydive](https://github.com/Verisw/dsh-skydive) — Real-time desktop HUD pilot for DeepSeek Harness with screen preview, voice input, annotation and hand-off controls.
+- [seeyaSisyphus/cyberslots](https://github.com/seeyaSisyphus/cyberslots) — Multi-engine desktop AI agent client supporting Codex, Claude Code, Kimi Code, opencode, Pi, DSH and Antigravity.
+- [xiaokuoluo1993/DSH-ideal-studio](https://github.com/xiaokuoluo1993/DSH-ideal-studio) — Local-first designer workbench for DeepSeek Harness with a Liquid Glass interface, adaptive context dock and local snapshots.
+- [Zephinel/dsh-power-suite](https://github.com/Zephinel/dsh-power-suite) — Web-shell extension adding a running/recent sessions panel, session artifacts browser, prompt history, draft attachments and UI annotation.

@@ -1198,3 +1198,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [imuyue/dsh-session-optimizer](https://github.com/imuyue/dsh-session-optimizer) —— DeepSeek Harness 的 SQLite 会话存储优化：翻页更快、占用更小、迁移可回退。
 - [NF000/dsh-delete-center](https://github.com/NF000/dsh-delete-center) —— 带确认地永久删除 DSH 会话与工作区。
 - [wulei0214/dsh-unified-cleaner](https://github.com/wulei0214/dsh-unified-cleaner) —— DeepSeek Harness 一体化清理插件：会话深度清理、磁盘缓存回收与工作区临时文件卫生，删除默认进入回收站。
+
+- [qq111987654321/dsh-emberwick](https://github.com/qq111987654321/dsh-emberwick) —— 把 DSH 会话中较早的工具结果压成一行摘要，保留近期输出与全部对话消息。
+- [XiaoleC05/dsh-assist-suite](https://github.com/XiaoleC05/dsh-assist-suite) —— DSH 对话助手插件：整合长期记忆、输入增强与多种表达风格。

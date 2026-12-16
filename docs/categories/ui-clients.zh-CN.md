@@ -2741,3 +2741,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [xx-hub/dsh-sidebar-folders](https://github.com/xx-hub/dsh-sidebar-folders) —— DSH Web 右侧栏的只读文件夹标签页：浏览任意本地目录并在内置预览中打开文件。
 - [yuhhhong/dsh-sidechat](https://github.com/yuhhhong/dsh-sidechat) —— DeepSeek Harness 侧边聊天插件：在主会话右侧栏打开带当前背景快照的临时侧聊，用于调研问题、澄清细节或讨论支线，避免把临时讨论写入主会话上下文。
 - [yywlp/dsh-plugin-turn-chime](https://github.com/yywlp/dsh-plugin-turn-chime) —— DeepSeek Harness 插件：在 Windows 上主对话轮次正常结束时播放短提示音。
+
+- [cccccccccccccy/dsh-session-reminder](https://github.com/cccccccccccccy/dsh-session-reminder) —— DSH 左侧栏提醒：显示运行中的会话数与已完成未读会话数。
+- [hugoacfs/dsh-vesta-theme](https://github.com/hugoacfs/dsh-vesta-theme) —— 面向手机优先的 DeepSeek Harness Web 主题。
+- [Verisw/dsh-skydive](https://github.com/Verisw/dsh-skydive) —— DSH 实时桌面领航 HUD：带屏幕预览、语音输入、标注与接管控制。
+- [seeyaSisyphus/cyberslots](https://github.com/seeyaSisyphus/cyberslots) —— 多引擎桌面 AI agent 客户端，支持 Codex、Claude Code、Kimi Code、opencode、Pi、DSH 与 Antigravity。
+- [xiaokuoluo1993/DSH-ideal-studio](https://github.com/xiaokuoluo1993/DSH-ideal-studio) —— 本地优先的设计工作台：Liquid Glass 界面、自适应上下文坞与本地快照。
+- [Zephinel/dsh-power-suite](https://github.com/Zephinel/dsh-power-suite) —— Web 端界面扩展：增加运行与近期会话面板、会话产物浏览、提示词历史、草稿附件与界面标注。

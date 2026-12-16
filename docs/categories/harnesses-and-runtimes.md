@@ -1268,3 +1268,6 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [weichuangxin420/dsh-orac](https://github.com/weichuangxin420/dsh-orac) — Run MiniMax Code, VPS Codex, Antigravity CLI, Claude Code CLI, Codex CLI and custom ACP agents inside native DeepSeek Harness sessions.
 - [jiurongzhao/dsh-ago](https://github.com/jiurongzhao/dsh-ago) — Unofficial project that packages a DeepSeek Harness agent runtime and a local Qwen3-1.7B model for Android, with a Web console, agent plugin, self-healing runtime, multi-mode compression, budget control, exact/semantic caching, shared plans and supervisor LLM gateway.
 - [zhourenke/dsh-agent-rate-limit](https://github.com/zhourenke/dsh-agent-rate-limit) — Model request rate limiter for DeepSeek Harness: checks recent per-minute token usage (TPM) and request count (RPM) before sending to reduce HTTP 429 errors, with limits shared across sessions and sub-agents.
+
+- [Archmonger/dsh-antigravity-agent](https://github.com/Archmonger/dsh-antigravity-agent) — Google Antigravity CLI (agy) model provider for DeepSeek Harness, with a generic OpenAI wire bridge for host middleware.
+- [ZZUGeneral/dsh-model-importer](https://github.com/ZZUGeneral/dsh-model-importer) — DSH plugin that imports Alibaba Bailian models through a graphical UI on the model settings page.

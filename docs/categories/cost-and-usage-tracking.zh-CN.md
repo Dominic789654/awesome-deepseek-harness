@@ -607,3 +607,6 @@ _token 用量、成本看板与预算告警插件。_
 - [YangHao1103/dsh-tariff-panel](https://github.com/YangHao1103/dsh-tariff-panel) —— DSH 页面内 DeepSeek API 峰谷时段与价格面板：实时峰 / 谷状态、切换倒计时、24 小时价格柱、成本估算、贴边吸附与自定义配色。
 - [LohriX/dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger) —— DSH 用量明细：按轮查看 token 消耗与人民币费用，提供设置页与 token_ledger 工具。
 - [qingcheng6/dsh-whale-widget-sta1n](https://github.com/qingcheng6/dsh-whale-widget-sta1n) —— DeepSeek Harness 小鲸鱼记账挂件：支持 DeepSeek 官方余额、多个 New API 中转站与曲奇记账，内置 DeepSeek、Gemini、Codex、Claude 主题；基于 MeteorNOX/dsh-whale-widget 适配。
+
+- [Mrio233/dsh-channel-balance](https://github.com/Mrio233/dsh-channel-balance) —— DSH 余额与额度插件：支持 OpenCode Go、DeepSeek 与自动识别的 Sub2API 渠道，并在模型选择器提示额度。
+- [nickils/ApiPLUS](https://github.com/nickils/ApiPLUS) —— 为 DSH 的同一提供方配置多个 API key，支持自动故障切换与额度窗口恢复。

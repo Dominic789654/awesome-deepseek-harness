@@ -623,3 +623,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Nicholas023/swarm-it](https://github.com/Nicholas023/swarm-it) —— 面向 DeepSeek Harness 的 skill：高并行、无冲突的多 agent 执行。
 - [suwuee/atlas](https://github.com/suwuee/atlas) —— Atlas——软件架构文档与同步：帮助开发者与 AI agent 记录系统如何工作，并在代码演进时保持描述准确（agent skill）。
 - [phoenixlucky/dsh-skills-wj](https://github.com/phoenixlucky/dsh-skills-wj) —— WJ 武库：版本化的 DeepSeek Harness skill 集合（official 目录及其他 skill），整仓作为一个可通过 npm 安装的 DSH bundle。
+
+- [kimbroughrickierk60-beep/dsh-imgvid-skill](https://github.com/kimbroughrickierk60-beep/dsh-imgvid-skill) —— DSH 技能：把图片文件夹或压缩包生成带景深与镜头运动的竖屏视频，支持去重、文字页过滤与断点续跑批量渲染。
+- [MichailLis/dsh-rust-guidelines](https://github.com/MichailLis/dsh-rust-guidelines) —— 把 Microsoft Pragmatic Rust Guidelines 转成 agent 行为准则，并提供可检索的参考面板。

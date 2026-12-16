@@ -1371,3 +1371,11 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [qqtt8848/dsh-plugin-cowork](https://github.com/qqtt8848/dsh-plugin-cowork) —— DeepSeek Harness 协同工作插件：在同一会话里临时使用另一台已配对 Windows 设备上的文件、搜索与 PowerShell 环境。
 - [Wayen-QX/dsh-wsc](https://github.com/Wayen-QX/dsh-wsc) —— DSH Workspace Control：按需发现工具、按来源组织工具、工作区级配置与 Skill 可见性管理。
 - [weiwei286576/dsh-breeze-read-aloud](https://github.com/weiwei286576/dsh-breeze-read-aloud) —— 把 Breeze TTS 接入 DSH 的朗读插件：读取账号音色，调节语速、音量与情感，并手动或自动朗读助手回复。
+
+- [AiranFS/dsh-design-reference](https://github.com/AiranFS/dsh-design-reference) —— DSH 离线设计参考库：按品牌、颜色或风格检索，复制 JSON 设计 token，按需读取 DESIGN.md 段落。
+- [ajajdgsjajwf-wq/dsh-android-root-shell](https://github.com/ajajdgsjajwf-wq/dsh-android-root-shell) —— Cordis 插件：为 AI 提供持久、带审核的 Android root 通道，支持自动部署，并对变砖与支付误操作设防。
+- [amethyst-cosmos/meeting-crew](https://github.com/amethyst-cosmos/meeting-crew) —— DeepSeek Harness 的 AI 会议助手：实时转写、回复建议与会议摘要。
+- [baixianger/dsh-codex-adapter](https://github.com/baixianger/dsh-codex-adapter) —— 基于 ChatGPT 的编码、图像生成与联网搜索能力接入 DSH。
+- [nexu-io/opentv](https://github.com/nexu-io/opentv) —— 本地优先的 AI 视频、短剧与动态漫工作室：桌面应用与 DSH 插件，附带多 agent 与 MCP 接入。
+- [wsmrock/dsh-midscene](https://github.com/wsmrock/dsh-midscene) —— 把 Midscene.js 视觉操作封装为 ui_* 工具：自然语言点击、断言与取证。
+- [ZZUGeneral/siyuan-dsh-notes](https://github.com/ZZUGeneral/siyuan-dsh-notes) —— DSH 思源笔记插件：提供 siyuan_* 工具、设置页与聊天侧边抽屉。

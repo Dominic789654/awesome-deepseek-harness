@@ -1371,3 +1371,11 @@ _Plugins that give the agent tools for external services (container registries, 
 - [qqtt8848/dsh-plugin-cowork](https://github.com/qqtt8848/dsh-plugin-cowork) — DSH collaboration plugin: temporarily use files, search and the PowerShell environment of another paired Windows device in the same session.
 - [Wayen-QX/dsh-wsc](https://github.com/Wayen-QX/dsh-wsc) — DSH Workspace Control: on-demand tool discovery, source-based tool organization, workspace-level configuration and skill visibility management.
 - [weiwei286576/dsh-breeze-read-aloud](https://github.com/weiwei286576/dsh-breeze-read-aloud) — Breeze TTS read-aloud plugin for DSH: reads account voices, adjusts speed, volume and emotion, and reads assistant replies manually or automatically.
+
+- [AiranFS/dsh-design-reference](https://github.com/AiranFS/dsh-design-reference) — Design reference gallery for DeepSeek Harness: search by brand, color or style, copy design tokens as JSON, and read DESIGN.md sections on demand.
+- [ajajdgsjajwf-wq/dsh-android-root-shell](https://github.com/ajajdgsjajwf-wq/dsh-android-root-shell) — Cordis plugin providing a persistent, review-gated Android root channel for AI, with auto-deploy and guards against bricking and payment mistakes.
+- [amethyst-cosmos/meeting-crew](https://github.com/amethyst-cosmos/meeting-crew) — AI meeting assistant for DeepSeek Harness with live transcription, reply suggestions and summaries.
+- [baixianger/dsh-codex-adapter](https://github.com/baixianger/dsh-codex-adapter) — ChatGPT-powered coding, image generation and web search for DeepSeek Harness.
+- [nexu-io/opentv](https://github.com/nexu-io/opentv) — Local-first AI video, short-drama and motion-comic studio with a desktop app and DSH plugin, plus agent and MCP integrations.
+- [wsmrock/dsh-midscene](https://github.com/wsmrock/dsh-midscene) — Wraps Midscene.js visual automation as ui_* tools for DeepSeek Harness: natural-language clicking, assertions and evidence capture.
+- [ZZUGeneral/siyuan-dsh-notes](https://github.com/ZZUGeneral/siyuan-dsh-notes) — SiYuan Notes plugin for DeepSeek Harness with siyuan_* tools, a settings page and a chat side drawer.
