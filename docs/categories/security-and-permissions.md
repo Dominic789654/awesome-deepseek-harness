@@ -468,3 +468,6 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 
 - [mattcarvercom/dsh-no-phone-home](https://github.com/mattcarvercom/dsh-no-phone-home) — Patch-only bundle that stops DeepSeek Harness from phoning home by disabling telemetry, diagnostics upload and feedback collection.
 - [xyzzing/windroos](https://github.com/xyzzing/windroos) — Repo agent and MCP semantic firewall: tiered local-to-DeepSeek execution, hunk patching, contrast exemplars and an independent digest-bound verifier.
+
+- [gifts1912/ShipShield](https://github.com/gifts1912/ShipShield) — Local pre-flight security toolkit: redacted secret scanning, AI slopsquatting supply-chain gate, CWE SAST and CycloneDX SBOM compliance; runs across DSH and other coding agents locally.
+- [gifts1912/undo-delete-file-snapshot-undovault](https://github.com/gifts1912/undo-delete-file-snapshot-undovault) — Snapshots files before an AI agent deletes, moves or overwrites them, with one-click rollback from a timeline; automatic in DeepSeek Harness and other coding agents, snapshots stay local.

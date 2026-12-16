@@ -382,3 +382,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [hy-sde/dsh-orchestration-policy](https://github.com/hy-sde/dsh-orchestration-policy) —— DSH 的默认并行编排策略：配置驱动的扇出规则、失败即关闭的任务隔离守卫与评审门禁姿态解析。
 - [maliang/dsh-auto-team](https://github.com/maliang/dsh-auto-team) —— 自动团队：把一个目标拆成带依赖的任务图，按角色自动组队并行派发，每个子 Agent 使用独立模型，完成必须过门禁。
 - [myth929/dsh-roles](https://github.com/myth929/dsh-roles) —— DSH 子智能体角色编排插件：提供按角色的上下文/工具隔离、Web UI 模型与 OAR 路由、步数预算与并行写入护栏。
+
+- [Weaxs/dsh-knot](https://github.com/Weaxs/dsh-knot) —— 把 DeepSeek Harness 与任意 ACP v1 Agent、Hermes、OpenClaw 及远程 dsh 通过 SSH、Tailscale 或本地传输连接起来，内置 Web UI 与只读 MCP 共享，无需云端中继。

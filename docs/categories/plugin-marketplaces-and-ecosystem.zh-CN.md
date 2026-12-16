@@ -330,3 +330,5 @@ _插件市场、安装管理器、索引与生态工具。_
 - [LTao96/dsh-plugin-overview](https://github.com/LTao96/dsh-plugin-overview) —— 本地已装插件总览：收纳第三方插件设置，用 AI 整理备注与分组，并配合健康诊断与启停控制。
 
 - [hongmaple0820/dsh-plugin-pack](https://github.com/hongmaple0820/dsh-plugin-pack) —— 原生 DSH 插件合集：以 @hongmaple0820/dsh-* npm 包发布，内置中英文 i18n 与静态文档站。
+
+- [LZM-P/dsh-plugin-rack](https://github.com/LZM-P/dsh-plugin-rack) —— DSH 插件管理台：所有已装插件一屏列出，带开关、自动/手动标记，更新后热替换无需重启。

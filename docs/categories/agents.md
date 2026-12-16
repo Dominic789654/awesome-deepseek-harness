@@ -561,3 +561,6 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [GADCA/dsh-speakdive](https://github.com/GADCA/dsh-speakdive) — Windows always-on voice computer-use assistant with local wake word, DeepSeek Harness CUA and Edge-TTS replies.
 - [LLYlab/LDCS](https://github.com/LLYlab/LDCS) — Voice-driven computer-use prototype on DeepSeek Harness using SenseVoice and CUA/PYSH (LLY DSH Core Skydive).
 - [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) — Host-only supervisor plugin: a separate configured model nudges the main model via `agent.steer()` notice when it only thinks and calls tools without user-visible text, with step/turn-stopping triggers, per-turn caps, cooldown, static fallback, and subagent isolation.
+
+- [ccsert/dsh-subagent-hub](https://github.com/ccsert/dsh-subagent-hub) — Named roles, model route guards and request-model visibility for official DeepSeek Harness subagents.
+- [heiqisangx-crypto/dsh-heipm](https://github.com/heiqisangx-crypto/dsh-heipm) — DSH project management panel that keeps constraints, skills, experience workflows and task lists in one place as a shared project context for people and agents.

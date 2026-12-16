@@ -376,3 +376,5 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [Yes-Maaan/dsh-deep-learning-studio](https://github.com/Yes-Maaan/dsh-deep-learning-studio) — Deep Learning Studio for DeepSeek Harness: model architecture diagrams, tensor-shape tracing and PyTorch forward-pass diagnostics.
 
 - [atlas-pad/dsh-plugin](https://github.com/atlas-pad/dsh-plugin) — AtlasPad plugin for DeepSeek Harness: a live local MCP App whiteboard in the right sidebar.
+
+- [Nicelife1450/dsh-modulo](https://github.com/Nicelife1450/dsh-modulo) — Draws project architecture inside DeepSeek Harness chats and lets you explore dependencies down to the source file.

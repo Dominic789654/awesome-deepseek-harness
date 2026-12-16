@@ -2784,3 +2784,12 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [chmzs/obsidian-deepseek-harbor](https://github.com/chmzs/obsidian-deepseek-harbor) — Native Obsidian sidebar for DeepSeek Harness: streaming chat, tool execution, wikilink and attachment bridging, plus automatic discovery and management of local DSH with custom HTTPS and private CA support.
 - [gustock/TinyMCE-for-Deepseek-Harness](https://github.com/gustock/TinyMCE-for-Deepseek-Harness) — Edit HTML files visually with TinyMCE in the DeepSeek Harness Better Sidebar.
 - [WilShi/dsh-plugin-inspiration-workbench](https://github.com/WilShi/dsh-plugin-inspiration-workbench) — Opens many DeepSeek Harness sessions side by side as draggable, stackable cards on a free canvas.
+
+- [DingLiPlus/dsh-t3-model-picker-enhanced](https://github.com/DingLiPlus/dsh-t3-model-picker-enhanced) — Enhanced unofficial fork of dsh-t3-model-picker for DeepSeek Harness: visible reasoning effort and a native Agent Team collaboration entry.
+- [Dogtiti/dsh-input-history](https://github.com/Dogtiti/dsh-input-history) — Shell-style prompt history for the DeepSeek Harness composer: ArrowUp walks back through sent messages, ArrowDown walks forward and restores the draft.
+- [Dogtiti/dsh-predict](https://github.com/Dogtiti/dsh-predict) — Next-instruction prediction for the DeepSeek Harness composer: a Tab-to-accept suggestion rendered as the input placeholder.
+- [donggongailv/dsh-find-in-conversation](https://github.com/donggongailv/dsh-find-in-conversation) — macOS-style find bar for the current DeepSeek Harness session: Cmd+F search, case sensitivity, highlight all, wrap notification and IME-friendly input.
+- [ftwbiz/enhance-dsh-plugin](https://github.com/ftwbiz/enhance-dsh-plugin) — Enhance captions: large, centered, word-highlighted captions with voice for every DeepSeek Harness reply.
+- [gengwg/dsh-android](https://github.com/gengwg/dsh-android) — Native Android client for DeepSeek Harness (DSH), built with Expo and React Native.
+- [Xingmakesense/dsh-gomoku](https://github.com/Xingmakesense/dsh-gomoku) — Gomoku (five-in-a-row) page in the DSH Better Sidebar where your configured models play.
+- [zhaoyanbo1/dsh-screenshot](https://github.com/zhaoyanbo1/dsh-screenshot) — Screenshot button for the DeepSeek Harness composer on macOS and Windows: drag-select a region to get an attachment.

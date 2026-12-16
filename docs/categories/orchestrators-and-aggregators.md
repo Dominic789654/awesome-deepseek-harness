@@ -365,3 +365,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [hy-sde/dsh-orchestration-policy](https://github.com/hy-sde/dsh-orchestration-policy) — Parallelize-by-default orchestration policy for DeepSeek Harness: config-driven fan-out rules, a fail-closed task-isolation guard and review-gate posture resolution.
 - [maliang/dsh-auto-team](https://github.com/maliang/dsh-auto-team) — Auto Team: splits a goal into a dependency task graph, forms role-based teams for parallel dispatch, allows an independent model per sub-agent, and requires gates for completion.
 - [myth929/dsh-roles](https://github.com/myth929/dsh-roles) — Role-layered subagent orchestration plugin for DeepSeek Harness: per-role context and tool isolation, Web UI model and OAR routing, step budgets and parallel write guardrails.
+
+- [Weaxs/dsh-knot](https://github.com/Weaxs/dsh-knot) — Connects DeepSeek Harness with any ACP v1 agent, Hermes, OpenClaw and remote dsh over SSH, Tailscale or local transports, with a built-in Web UI and read-only MCP sharing; no cloud relay.

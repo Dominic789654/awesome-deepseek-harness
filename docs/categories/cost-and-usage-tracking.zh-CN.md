@@ -610,3 +610,8 @@ _token 用量、成本看板与预算告警插件。_
 
 - [Mrio233/dsh-channel-balance](https://github.com/Mrio233/dsh-channel-balance) —— DSH 余额与额度插件：支持 OpenCode Go、DeepSeek 与自动识别的 Sub2API 渠道，并在模型选择器提示额度。
 - [nickils/ApiPLUS](https://github.com/nickils/ApiPLUS) —— 为 DSH 的同一提供方配置多个 API key，支持自动故障切换与额度窗口恢复。
+
+- [Dogtiti/dsh-quota-meter](https://github.com/Dogtiti/dsh-quota-meter) —— DeepSeek Harness 供应商用量面板：模型选择器旁的徽章显示各配额窗口的剩余比例，并可点开明细浮层。
+- [lidong19941207/dsh-opencode-go-quota](https://github.com/lidong19941207/dsh-opencode-go-quota) —— DSH 插件：在侧边栏监控 OpenCode Go 的 token 配额（5 小时、每周与每月窗口）。
+- [owenzhao/dsh-plugin-minimax-usage](https://github.com/owenzhao/dsh-plugin-minimax-usage) —— MiniMax 用量徽章：在 DSH 输入框模型名旁显示 5 小时与周限额，点开查看明细。
+- [waknow/dsh-provider-usage](https://github.com/waknow/dsh-provider-usage) —— DSH Web 插件：模型选择器左侧的用量圆环，显示 OpenCode Go / Ollama Cloud 的额度、重置倒计时、token 与每百万 token 成本。

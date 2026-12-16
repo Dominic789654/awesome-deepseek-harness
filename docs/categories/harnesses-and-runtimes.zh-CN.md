@@ -1272,3 +1272,6 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 
 - [Archmonger/dsh-antigravity-agent](https://github.com/Archmonger/dsh-antigravity-agent) —— 把 Google Antigravity CLI（agy）接成 DSH 模型提供方，并提供通用 OpenAI 协议桥接。
 - [ZZUGeneral/dsh-model-importer](https://github.com/ZZUGeneral/dsh-model-importer) —— DSH 插件：在设置→模型页图形化导入阿里百炼模型。
+
+- [98xxliu/dsh-content-Bohrium](https://github.com/98xxliu/dsh-content-Bohrium) —— 非官方的玻尔 Bohrium 模型网关 provider：多账号池、光子余额浮层、按轮光子成本、模型倍率、按模型设置与中文错误提示；与 Bohrium、SciX 或 DeepSeek 无隶属关系。
+- [hulibuld/dsh-get-it-for-free](https://github.com/hulibuld/dsh-get-it-for-free) —— 把华为云 CodeArts、腾讯 CodeBuddy / WorkBuddy、Qoder、TRAE、Raccoon、LobsterAI、MiniMax、ZCode、讯飞 Loomy 等免费或签到型账号渠道接入 DeepSeek Harness。纯本地运行，无遥测。

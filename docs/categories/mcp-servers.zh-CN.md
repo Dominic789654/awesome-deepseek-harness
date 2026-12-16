@@ -356,3 +356,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [li1378380/dsh-windows-mcp-guard](https://github.com/li1378380/dsh-windows-mcp-guard) —— DeepSeek Harness 的 Windows-MCP 守护：定时探测 Windows-MCP 的 HTTP 端口，掉线时按启动命令将其拉起。
 
 - [jark006/RemoteOps](https://github.com/jark006/RemoteOps) —— 面向远程系统维护与嵌入式 Linux 开发的 MCP 工具，经授权让 DSH 操作远端设备。
+
+- [Riley221825/dsh-tuning](https://github.com/Riley221825/dsh-tuning) —— 面向 DeepSeek Harness 的昇腾 NPU 调优：提供 msprof / Ascend-doc MCP 服务器与随仓库附带的 msAgent skill 集合。

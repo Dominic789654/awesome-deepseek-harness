@@ -126,3 +126,6 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [Sprinkler126/dsh-manuscript-desk](https://github.com/Sprinkler126/dsh-manuscript-desk) —— DSH 的稿件评审工作台：Markdown 库、看板、评审人、定时邮件整理与 agent 工具。
 - [wct-lab/dsh-docchain](https://github.com/wct-lab/dsh-docchain) —— DocChain 的 DSH 插件：知识库与文档转换，包含文件名 / 内容 / 元数据检索、主题列表、批量上传、文档转 Markdown、多子代理深度研究工作流与 Neo4j 知识图谱层。
 - [baymaxbill/research-report-workbench](https://github.com/baymaxbill/research-report-workbench) —— DSH 研报撰写工作台：研报拆解、PDF 圈选问答、五板块卡片、图表库与报告撰写。
+
+- [higreter/dsh-weekly-goal](https://github.com/higreter/dsh-weekly-goal) —— 记录工作与学习，整理对话和图片，按模板生成周报与月报，并复盘目标进展。
+- [NoneFire/drender](https://github.com/NoneFire/drender) —— 开源 md-report/1 格式渲染器：把 Markdown 与声明的 SQLite/CSV 数据集合成为离线交互式 HTML 报告或仪表盘；以 Skill 形式提供。

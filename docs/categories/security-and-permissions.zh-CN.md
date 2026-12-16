@@ -473,3 +473,6 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 
 - [mattcarvercom/dsh-no-phone-home](https://github.com/mattcarvercom/dsh-no-phone-home) —— 仅含补丁的包：关闭 DeepSeek Harness 的遥测、诊断上传与反馈收集，阻止其向外回传数据。
 - [xyzzing/windroos](https://github.com/xyzzing/windroos) —— 仓库 Agent 与 MCP 语义防火墙：分层的本地到 DeepSeek 执行、hunk 补丁、对比范例与独立摘要绑定校验器。
+
+- [gifts1912/ShipShield](https://github.com/gifts1912/ShipShield) —— 本地提交前安全检查工具：脱敏密钥扫描、AI slopsquatting 供应链门禁、CWE SAST 与 CycloneDX SBOM 合规；在 DSH 等编码 Agent 中本地运行。
+- [gifts1912/undo-delete-file-snapshot-undovault](https://github.com/gifts1912/undo-delete-file-snapshot-undovault) —— 在 AI Agent 删除、移动或覆盖文件前先做快照，可从时间线一键回滚；在 DeepSeek Harness 等编码 Agent 中自动生效，快照保留在本地。

@@ -126,3 +126,6 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [Sprinkler126/dsh-manuscript-desk](https://github.com/Sprinkler126/dsh-manuscript-desk) — Manuscript review workbench for DeepSeek Harness: Markdown vault, kanban board, reviewers, scheduled email organization and agent tools.
 - [wct-lab/dsh-docchain](https://github.com/wct-lab/dsh-docchain) — DSH plugin for DocChain: knowledge base and document conversion with filename/content/metadata search, topic listing, bulk upload, document-to-Markdown conversion, a multi-subagent deep-research workflow and a Neo4j knowledge-graph layer.
 - [baymaxbill/research-report-workbench](https://github.com/baymaxbill/research-report-workbench) — Research report writing workbench for DSH: report breakdown, PDF selection Q&A, five-section cards, a chart library and report drafting.
+
+- [higreter/dsh-weekly-goal](https://github.com/higreter/dsh-weekly-goal) — Records work and study, organizes conversations and images, and generates weekly and monthly reports from templates while reviewing goal progress.
+- [NoneFire/drender](https://github.com/NoneFire/drender) — Open-source renderer for the md-report/1 format: Markdown plus declared SQLite/CSV datasets becomes an offline, interactive HTML report or dashboard; shipped as a skill.
