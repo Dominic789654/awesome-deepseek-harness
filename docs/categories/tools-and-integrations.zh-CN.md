@@ -1404,3 +1404,9 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [xiaobao0818/dsh-game](https://github.com/xiaobao0818/dsh-game) —— DeepSeek Harness 游戏制作插件：一句话或一份资料生成可玩、可改、可验收的浏览器游戏，支持工作台预览、选区 AI 直接改与引导式工作流，覆盖 HTML5、WebGL 3D、Cocos 与 Godot 项目。
 - [yangdaxian-is-cool/dsh-plot-check](https://github.com/yangdaxian-is-cool/dsh-plot-check) —— DSH 小说剧情检查插件：对照前后章节核查人物状态、物件去向、收支与伏笔，点击疑点回看原文；支持本地检查与作者授权的 AI 审读。
 - [yellowsand1/oceanDive](https://github.com/yellowsand1/oceanDive) —— DeepSeek Harness 的 Freefall 屏幕 Agent 插件：提供屏幕观察与命令工具，以及用于离线安全检查与即时命令的运行时 Skill。
+
+- [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) —— DSH Explore：交互式 AI 项目画廊，可在浏览器中打开；也支持在对话里让 DSH 按需求推荐项目并跳转原项目。
+- [Easylife666666/dsh-x11-desktop-use](https://github.com/Easylife666666/dsh-x11-desktop-use) —— DSH 插件：X11 桌面自动化，使用 ffmpeg 截图与 xdotool 键鼠输入。
+- [fqscfqj/dsh-meshcentral-control](https://github.com/fqscfqj/dsh-meshcentral-control) —— DSH 插件：控制自建 MeshCentral 服务器，通过 MeshAgent 执行远程命令、文件传输与后台任务。
+- [Jackson-118/dsh-virtual-desktop](https://github.com/Jackson-118/dsh-virtual-desktop) —— 在 DSH 里开一块真正的 Windows 第二桌面：同一台电脑、同一套软件，画面与键鼠隔离在子会话中。
+- [ziz12138/dsh-lawcorpus](https://github.com/ziz12138/dsh-lawcorpus) —— DeepSeek Harness 法学语料插件：把中文 CLSCI 期刊论文以 JSONL 结构化存储（题名、作者、摘要、关键词、目录框架），提供 status、profile、frame、match、export 五个工具，用于选题、搭框架与投稿对标；纯本地离线。

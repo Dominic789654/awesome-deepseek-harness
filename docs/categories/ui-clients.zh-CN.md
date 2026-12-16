@@ -2764,3 +2764,14 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [gengwg/dsh-android](https://github.com/gengwg/dsh-android) —— 基于 Expo 与 React Native 的 DeepSeek Harness（DSH）原生 Android 客户端。
 - [Xingmakesense/dsh-gomoku](https://github.com/Xingmakesense/dsh-gomoku) —— DSH Better Sidebar 里的五子棋页面，由你已配置的模型对弈。
 - [zhaoyanbo1/dsh-screenshot](https://github.com/zhaoyanbo1/dsh-screenshot) —— DeepSeek Harness 输入框截图按钮（macOS 与 Windows）：拖选区域生成附件。
+
+- [CiviiShit/dsh-my-questions](https://github.com/CiviiShit/dsh-my-questions) —— DeepSeek Harness 侧栏页签：列出当前会话中提过的所有问题，支持点击跳转、阅读位置高亮、紧凑预览与回到底部按钮。
+- [Imzl-zl/dsh-toolbox-ui](https://github.com/Imzl-zl/dsh-toolbox-ui) —— DeepSeek Harness Web 端工具箱面板：MCP 管理器（工具与 JSON Schema、市场、导入、工作区复制）与技能管理器（作用域与遮蔽、启用停用、模型自动调用、skillhub.cn 市场）。
+- [JQadoreQi/dsh-boot-film](https://github.com/JQadoreQi/dsh-boot-film) —— DeepSeek Harness 开机动画插件：冷启动显示发光鲸鱼，点击播放完整动画，可自定义音效槽位，并带内嵌控制台用于预览与音量调节。
+- [kingcharleslzy-ai/deepfall](https://github.com/kingcharleslzy-ai/deepfall) —— macOS 原生 DSH 插件：用悬浮面板搭配 DeepSeek Flash 操控 Mac，输入任务、运行中改口或随时停止（⌥ 空格）。
+- [Kraionix/dsh-workspace-view-tools](https://github.com/Kraionix/dsh-workspace-view-tools) —— 为 DeepSeek Harness 的工作区侧栏提供只读增强。
+- [ruochen361/dsh-attention-hub](https://github.com/ruochen361/dsh-attention-hub) —— 把挂起的审批、等待回答的提问与已完成的会话变成看得见的注意力信号：未读点、桌面通知与待拍板收件箱，可选批量放行。
+- [Sycun/dsh-prompt-assist](https://github.com/Sycun/dsh-prompt-assist) —— DeepSeek Harness 输入框助手：当前会话感知、Tab 预测与续写、提示词改写预览。
+- [TheStreamCode/deepseek-harness-theme-abyssal-whale](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) —— 非官方 DeepSeek Harness 主题插件：静态、OLED 优先的纯黑像素风深色主题，配原创钴蓝鲸鱼画面、透明海底聊天背景、Free Search 调色板桥接与超宽布局。
+- [wawarou11/dsh-app](https://github.com/wawarou11/dsh-app) —— 把 DeepSeek Harness 打包成 Android App（不依赖 Termux）。
+- [zhufei1000/dsh-titlebar-tabs](https://github.com/zhufei1000/dsh-titlebar-tabs) —— DeepSeek Harness 顶部标题栏会话标签条：五种状态、外观设置，运行中的会话按最新优先排序。

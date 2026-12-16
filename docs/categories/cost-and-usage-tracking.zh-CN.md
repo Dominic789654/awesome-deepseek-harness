@@ -615,3 +615,5 @@ _token 用量、成本看板与预算告警插件。_
 - [lidong19941207/dsh-opencode-go-quota](https://github.com/lidong19941207/dsh-opencode-go-quota) —— DSH 插件：在侧边栏监控 OpenCode Go 的 token 配额（5 小时、每周与每月窗口）。
 - [owenzhao/dsh-plugin-minimax-usage](https://github.com/owenzhao/dsh-plugin-minimax-usage) —— MiniMax 用量徽章：在 DSH 输入框模型名旁显示 5 小时与周限额，点开查看明细。
 - [waknow/dsh-provider-usage](https://github.com/waknow/dsh-provider-usage) —— DSH Web 插件：模型选择器左侧的用量圆环，显示 OpenCode Go / Ollama Cloud 的额度、重置倒计时、token 与每百万 token 成本。
+
+- [yysf-Fiee/dsh-pilot](https://github.com/yysf-Fiee/dsh-pilot) —— DSH Pilot 智能成本管家：子智能体成本估算、并发调节、预算预警与按会话统计。

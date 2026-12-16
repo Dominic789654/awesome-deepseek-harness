@@ -2793,3 +2793,14 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [gengwg/dsh-android](https://github.com/gengwg/dsh-android) — Native Android client for DeepSeek Harness (DSH), built with Expo and React Native.
 - [Xingmakesense/dsh-gomoku](https://github.com/Xingmakesense/dsh-gomoku) — Gomoku (five-in-a-row) page in the DSH Better Sidebar where your configured models play.
 - [zhaoyanbo1/dsh-screenshot](https://github.com/zhaoyanbo1/dsh-screenshot) — Screenshot button for the DeepSeek Harness composer on macOS and Windows: drag-select a region to get an attachment.
+
+- [CiviiShit/dsh-my-questions](https://github.com/CiviiShit/dsh-my-questions) — A DeepSeek Harness sidebar tab that lists every question asked in the current conversation, with click-to-jump, reading-position highlight, compact previews and a jump-to-bottom button.
+- [Imzl-zl/dsh-toolbox-ui](https://github.com/Imzl-zl/dsh-toolbox-ui) — Toolbox panel for the DeepSeek Harness Web UI: an MCP manager (tools and JSON Schema, market, import, workspace copy) and a skills manager (scopes and shadowing, enable/disable, model auto-invocation, skillhub.cn market).
+- [JQadoreQi/dsh-boot-film](https://github.com/JQadoreQi/dsh-boot-film) — Boot animation plugin for DeepSeek Harness: a glowing whale on cold start, a playable animation sequence, customizable sound slots and an embedded console for preview and volume.
+- [kingcharleslzy-ai/deepfall](https://github.com/kingcharleslzy-ai/deepfall) — Native macOS plugin for DeepSeek Harness: control the Mac from a floating panel with DeepSeek Flash; type a task, change it mid-run or stop it (Option-Space).
+- [Kraionix/dsh-workspace-view-tools](https://github.com/Kraionix/dsh-workspace-view-tools) — Read-only workspace sidebar enhancements for DeepSeek Harness.
+- [ruochen361/dsh-attention-hub](https://github.com/ruochen361/dsh-attention-hub) — Turns pending approvals, questions waiting for an answer and finished sessions into visible attention signals: unread dots, desktop notifications and a decision inbox with optional batch approval.
+- [Sycun/dsh-prompt-assist](https://github.com/Sycun/dsh-prompt-assist) — Input-box assistant for DeepSeek Harness: current-session awareness, Tab prediction and continuation, and prompt rewrite previews.
+- [TheStreamCode/deepseek-harness-theme-abyssal-whale](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) — Unofficial DeepSeek Harness theme plugin: a static, OLED-first true-black pixel-art dark theme with original cobalt whale art, a transparent seabed chat backdrop, Free Search palette bridge and ultrawide layouts.
+- [wawarou11/dsh-app](https://github.com/wawarou11/dsh-app) — Packages DeepSeek Harness as an Android app without depending on Termux.
+- [zhufei1000/dsh-titlebar-tabs](https://github.com/zhufei1000/dsh-titlebar-tabs) — Session tabs in the DeepSeek Harness titlebar: five states, appearance settings and newest-first ordering for running sessions.

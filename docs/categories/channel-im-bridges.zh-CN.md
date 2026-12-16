@@ -368,3 +368,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [xcisxc29/dsh-qq-plugin](https://github.com/xcisxc29/dsh-qq-plugin) —— 通过腾讯官方 QQ 机器人平台，在 QQ 里驱动本机的 DeepSeek Harness 智能体；扫码绑定，无需公网 IP 或反向代理。
 
 - [Bnnforce/bnnqqbot](https://github.com/Bnnforce/bnnqqbot) —— 基于官方 dsh-qqbot 的模块化 QQ 机器人分支：增加模块系统、记忆/叙事、玩法、管理面板与检测体系。
+
+- [lanbohello163/dsh-feishu-link](https://github.com/lanbohello163/dsh-feishu-link) —— DeepSeek Harness 的双向飞书 WebSocket 桥接插件。

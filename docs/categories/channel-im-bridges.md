@@ -364,3 +364,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [xcisxc29/dsh-qq-plugin](https://github.com/xcisxc29/dsh-qq-plugin) — Drive the DeepSeek Harness agent on this computer from QQ via Tencent's official QQ bot platform; bind by scanning a QR code, with no public IP or reverse proxy.
 
 - [Bnnforce/bnnqqbot](https://github.com/Bnnforce/bnnqqbot) — Modular QQ bot fork of dsh-qqbot, adding a module system, memory/narrative, gameplay, admin panel and detection tooling.
+
+- [lanbohello163/dsh-feishu-link](https://github.com/lanbohello163/dsh-feishu-link) — Bidirectional Feishu WebSocket bridge plugin for DeepSeek Harness.

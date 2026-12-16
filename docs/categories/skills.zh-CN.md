@@ -630,3 +630,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [GYINT/infoseek](https://github.com/GYINT/infoseek) —— 端到端内容智能采集与调研工作流：多源嗅探、评分门控、深度抓取、跨源矛盾检测、结构化报告与长期归档。
 - [hjxcloud-tech/vibe-codeing-software-testing](https://github.com/hjxcloud-tech/vibe-codeing-software-testing) —— VIBE-CODEING 软件测试：面向 AI 编码的意图验收测试技能，包含意图基线、独立 oracle、区分性测试与证据门禁。
 - [onlyLT/wow-gongwen-writing](https://github.com/onlyLT/wow-gongwen-writing) —— 面向公文写作的 Agent Skill。
+
+- [clealove4396/gpt35-turbo-chat-skill](https://github.com/clealove4396/gpt35-turbo-chat-skill) —— 便携式 Agent Skill：模拟 GPT-3.5-turbo 对话风格、2021 年 9 月知识截止、4096 token 输出上限与安全拒答。
