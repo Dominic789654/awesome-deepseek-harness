@@ -1213,3 +1213,4 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 
 - [w21180239/dsh-self-compact](https://github.com/w21180239/dsh-self-compact) — Agent-initiated compaction for DeepSeek Harness: the model picks the milestone, writes the handoff, native compaction runs after the turn, and work resumes by itself.
 - [yvaine2007/dsh-context-manager](https://github.com/yvaine2007/dsh-context-manager) — Context manager for DeepSeek Harness: auto-compaction control plus SQLite tool-output offload with ctx_search and ctx_resume.
+- [raccoon0v0/dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) — Automatically files new DSH conversations into dsh-session-grove groups: reuses an existing fitting group first, creates a themed group only when needed, backfills ungrouped history on first activation, then reconciles ungrouped history every 15 new conversations while preserving manual assignments.
