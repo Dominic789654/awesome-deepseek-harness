@@ -366,3 +366,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [Poy-Coder/dsh-channel-feishu](https://github.com/Poy-Coder/dsh-channel-feishu) —— DSH 的飞书 channel：一个聊天绑定一个 DSH 会话，原样入站、流式卡片与附件。
 - [Poy-Coder/dsh-channel-wechat-ilink](https://github.com/Poy-Coder/dsh-channel-wechat-ilink) —— DSH 的微信（iLink / ClawBot）channel：纯文本分阶段回答、输入进度、双向媒体，每个 channel 独立工作区。
 - [xcisxc29/dsh-qq-plugin](https://github.com/xcisxc29/dsh-qq-plugin) —— 通过腾讯官方 QQ 机器人平台，在 QQ 里驱动本机的 DeepSeek Harness 智能体；扫码绑定，无需公网 IP 或反向代理。
+
+- [Bnnforce/bnnqqbot](https://github.com/Bnnforce/bnnqqbot) —— 基于官方 dsh-qqbot 的模块化 QQ 机器人分支：增加模块系统、记忆/叙事、玩法、管理面板与检测体系。

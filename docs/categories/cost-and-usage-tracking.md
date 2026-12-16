@@ -606,3 +606,6 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [YangHao1103/dsh-tariff-panel](https://github.com/YangHao1103/dsh-tariff-panel) — In-page DeepSeek API peak/off-peak and pricing panel for DSH: live peak/valley status, switch countdown, 24-hour price bars, cost estimates, edge snapping and custom colors.
 - [LohriX/dsh-token-ledger](https://github.com/LohriX/dsh-token-ledger) — Token usage ledger for DSH: per-turn token consumption and CNY cost view, with a settings page and a token_ledger tool.
 - [qingcheng6/dsh-whale-widget-sta1n](https://github.com/qingcheng6/dsh-whale-widget-sta1n) — Whale widget for DeepSeek Harness: tracks DeepSeek official balance, multiple New API relays and cookie accounting, with themes for DeepSeek, Gemini, Codex and Claude; adapted from MeteorNOX/dsh-whale-widget.
+
+- [Mrio233/dsh-channel-balance](https://github.com/Mrio233/dsh-channel-balance) — Balance and quota plugin for DeepSeek Harness covering OpenCode Go, DeepSeek and auto-detected Sub2API channels, with model-picker hints.
+- [nickils/ApiPLUS](https://github.com/nickils/ApiPLUS) — Multiple API keys per provider for DeepSeek Harness, with automatic failover and quota-window recovery.

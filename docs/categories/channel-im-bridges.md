@@ -362,3 +362,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [Poy-Coder/dsh-channel-feishu](https://github.com/Poy-Coder/dsh-channel-feishu) — Feishu channel for DeepSeek Harness: one chat bound to one DSH session, verbatim inbound messages, streaming cards and attachments.
 - [Poy-Coder/dsh-channel-wechat-ilink](https://github.com/Poy-Coder/dsh-channel-wechat-ilink) — WeChat (iLink / ClawBot) channel for DeepSeek Harness: plain-text staged answers, typing progress, media both ways and one workspace per channel.
 - [xcisxc29/dsh-qq-plugin](https://github.com/xcisxc29/dsh-qq-plugin) — Drive the DeepSeek Harness agent on this computer from QQ via Tencent's official QQ bot platform; bind by scanning a QR code, with no public IP or reverse proxy.
+
+- [Bnnforce/bnnqqbot](https://github.com/Bnnforce/bnnqqbot) — Modular QQ bot fork of dsh-qqbot, adding a module system, memory/narrative, gameplay, admin panel and detection tooling.

@@ -321,3 +321,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [chendaxian78/dsh-connection-manager](https://github.com/chendaxian78/dsh-connection-manager) — DSH connection manager: a standalone sidebar entry that manages plugins, skills, MCP servers and agents in user/system layers, with enable/disable, update, uninstall, similarity search and connectivity tests.
 - [Arthur0724/dsh-store](https://github.com/Arthur0724/dsh-store) — App Store-inspired plugin storefront for DeepSeek Harness: Today, Top, Library, Search, README previews, full details and background installs with a live progress dock, plus automatic npm fallback when a Git source cannot be prepared.
 - [codeasier/dsh-plugins](https://github.com/codeasier/dsh-plugins) — Community plugins for DeepSeek Harness: one independently released npm package per plugin.
+
+- [LTao96/dsh-plugin-overview](https://github.com/LTao96/dsh-plugin-overview) — Overview of locally installed DSH plugins: collects third-party plugin settings, groups them with AI-written notes, and pairs with health checks and enable/disable controls.

@@ -1269,3 +1269,6 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [weichuangxin420/dsh-orac](https://github.com/weichuangxin420/dsh-orac) —— 在原生 DSH 会话中运行 MiniMax Code、VPS Codex、Antigravity CLI、Claude Code CLI、Codex CLI 及自定义 ACP agent。
 - [jiurongzhao/dsh-ago](https://github.com/jiurongzhao/dsh-ago) —— 非官方项目：把 DeepSeek Harness Agent 运行环境与本地 Qwen3-1.7B 小模型装进 Android 手机，内置 Web 控制台、Agent 插件、自愈运行时，以及支持多模式压缩、预算控制、精确/语义缓存、共享计划与监督者的 LLM 网关。
 - [zhourenke/dsh-agent-rate-limit](https://github.com/zhourenke/dsh-agent-rate-limit) —— DeepSeek Harness 模型请求限速插件：发送前检查最近一分钟的 token 用量（TPM）与请求数（RPM），减少 HTTP 429 错误；同一实例内所有会话与子 Agent 共用限额。
+
+- [Archmonger/dsh-antigravity-agent](https://github.com/Archmonger/dsh-antigravity-agent) —— 把 Google Antigravity CLI（agy）接成 DSH 模型提供方，并提供通用 OpenAI 协议桥接。
+- [ZZUGeneral/dsh-model-importer](https://github.com/ZZUGeneral/dsh-model-importer) —— DSH 插件：在设置→模型页图形化导入阿里百炼模型。

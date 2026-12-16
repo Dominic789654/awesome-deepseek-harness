@@ -358,3 +358,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [SAMY0913/dsh-workmodes](https://github.com/SAMY0913/dsh-workmodes) — Adds personal / team / company work modes to DSH: fixes per-role reasoning levels and enforces tiered delegation and acceptance.
 - [zzalancelot/dsh-pstack](https://github.com/zzalancelot/dsh-pstack) — Multi-agent orchestration plugin for DeepSeek Harness inspired by Lauren Tan's pstack: multi-model routing, parallel agent collaboration, multi-session task scheduling, exclusive resource coordination and independent code review.
 - [JfanLiu/dsh-orch-mode](https://github.com/JfanLiu/dsh-orch-mode) — Native Planner + Multi-Executor orchestration mode for DeepSeek Harness (team board and direct chat), plus an Antigravity ACP adapter.
+
+- [ruiflm/dsh-chain-launch](https://github.com/ruiflm/dsh-chain-launch) — Cross-project, session-based task dispatch and relay for DeepSeek Harness.

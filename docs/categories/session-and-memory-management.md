@@ -1200,3 +1200,6 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [imuyue/dsh-session-optimizer](https://github.com/imuyue/dsh-session-optimizer) — SQLite session storage optimization for DeepSeek Harness: faster paging, smaller storage footprint and reversible migration.
 - [NF000/dsh-delete-center](https://github.com/NF000/dsh-delete-center) — Permanently delete DSH sessions and workspaces with confirmation.
 - [wulei0214/dsh-unified-cleaner](https://github.com/wulei0214/dsh-unified-cleaner) — All-in-one cleanup plugin for DeepSeek Harness: deep session cleanup, disk cache reclamation and workspace temporary-file hygiene, with deletions sent to the recycle bin by default.
+
+- [qq111987654321/dsh-emberwick](https://github.com/qq111987654321/dsh-emberwick) — Compresses older tool results in a DeepSeek Harness session into one-line summaries while keeping recent outputs and all conversation messages intact.
+- [XiaoleC05/dsh-assist-suite](https://github.com/XiaoleC05/dsh-assist-suite) — DSH conversation assistant plugin bundling long-term memory, input enhancement and multiple expression styles.

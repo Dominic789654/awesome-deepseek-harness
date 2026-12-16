@@ -622,3 +622,6 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [Nicholas023/swarm-it](https://github.com/Nicholas023/swarm-it) — DeepSeek Harness skill for high-parallelism, conflict-safe multi-agent execution.
 - [suwuee/atlas](https://github.com/suwuee/atlas) — Atlas — software architecture documentation and synchronization: helps developers and AI agents document how a system works and keep that description accurate as code evolves (agent skill).
 - [phoenixlucky/dsh-skills-wj](https://github.com/phoenixlucky/dsh-skills-wj) — WJ skill arsenal: a versioned DeepSeek Harness skill collection (official directory and additional skills) packaged as a single DSH bundle installable via npm.
+
+- [kimbroughrickierk60-beep/dsh-imgvid-skill](https://github.com/kimbroughrickierk60-beep/dsh-imgvid-skill) — DSH skill that turns image folders or zips into paced vertical videos with camera motion, deduplication, text-page filtering and resumable batch rendering.
+- [MichailLis/dsh-rust-guidelines](https://github.com/MichailLis/dsh-rust-guidelines) — Plugin that turns the Microsoft Pragmatic Rust Guidelines into agent behavior, with a searchable reference panel.
