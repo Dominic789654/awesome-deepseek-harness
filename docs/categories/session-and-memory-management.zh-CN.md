@@ -1212,3 +1212,4 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [w21180239/dsh-self-compact](https://github.com/w21180239/dsh-self-compact) —— DeepSeek Harness 的智能体自发压缩：由模型选里程碑并写交接，回合结束后执行原生压缩，之后自动恢复工作。
 - [yvaine2007/dsh-context-manager](https://github.com/yvaine2007/dsh-context-manager) —— DeepSeek Harness 上下文管理器：自动压缩控制，并把工具输出卸载到 SQLite，提供 ctx_search 与 ctx_resume。
 - [raccoon0v0/dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) —— 将新对话按主题自动归入 dsh-session-grove 自由分组：优先复用已有分组，确无适配主题才新建；首次启用回填未分组历史，之后每新增 15 个对话巡检一次，并保留手工调整。
+- [ClickHouse/loom](https://github.com/ClickHouse/loom) —— 自托管 MCP 服务器，团队的编程 Agent 共享记忆、代码索引和文档搜索；与代码关联的经验在代码变化时会被标记。Apache-2.0。
