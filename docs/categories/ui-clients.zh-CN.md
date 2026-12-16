@@ -2775,3 +2775,6 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [TheStreamCode/deepseek-harness-theme-abyssal-whale](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) —— 非官方 DeepSeek Harness 主题插件：静态、OLED 优先的纯黑像素风深色主题，配原创钴蓝鲸鱼画面、透明海底聊天背景、Free Search 调色板桥接与超宽布局。
 - [wawarou11/dsh-app](https://github.com/wawarou11/dsh-app) —— 把 DeepSeek Harness 打包成 Android App（不依赖 Termux）。
 - [zhufei1000/dsh-titlebar-tabs](https://github.com/zhufei1000/dsh-titlebar-tabs) —— DeepSeek Harness 顶部标题栏会话标签条：五种状态、外观设置，运行中的会话按最新优先排序。
+- [xiaonerner0821/dsh-hanmo](https://github.com/xiaonerner0821/dsh-hanmo) —— DSH Web 界面的外观插件：自带多种配色（含 DeepSeek Harness、One Dark Pro、Dracula）、渐变天空主题，以及跟随真实太阳的「天色」主题；另有侧边栏样式、字体与透明度调节，和带内置编辑器的文件预览标签页。
+
+- [xiaonerner0821/dsh-multi-session](https://github.com/xiaonerner0821/dsh-multi-session) —— DSH Web 与桌面端的会话标签栏：标签按彩色工作区分组且可折叠，带四态状态点、拖拽排序与最近关闭列表（npm 包名 dsh-multitab）。

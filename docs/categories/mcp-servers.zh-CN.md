@@ -359,3 +359,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 
 - [Riley221825/dsh-tuning](https://github.com/Riley221825/dsh-tuning) —— 面向 DeepSeek Harness 的昇腾 NPU 调优：提供 msprof / Ascend-doc MCP 服务器与随仓库附带的 msAgent skill 集合。
 - [ij8055563-wq/Autocat-mec](https://github.com/ij8055563-wq/Autocat-mec) —— 只读的 Solana 代币风险 MCP server：价格、市值、流动性、持有人、mint/freeze 权限、LP 锁定比例、RugCheck 风险评分与 50 条常见 Solana 报错解码，无需钱包与 API key。
+- [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) —— 多引擎联网搜索与网页抓取 MCP 服务，支持引擎自动降级、图片搜索与公众号文章搜索，另附配套 DSH 插件包。
