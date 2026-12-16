@@ -360,3 +360,8 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [JfanLiu/dsh-orch-mode](https://github.com/JfanLiu/dsh-orch-mode) — Native Planner + Multi-Executor orchestration mode for DeepSeek Harness (team board and direct chat), plus an Antigravity ACP adapter.
 
 - [ruiflm/dsh-chain-launch](https://github.com/ruiflm/dsh-chain-launch) — Cross-project, session-based task dispatch and relay for DeepSeek Harness.
+
+- [hy-sde/dsh-graph](https://github.com/hy-sde/dsh-graph) — Agent Graph for DeepSeek Harness: a durable supervisor with control plane, operator executor, stream layer, projection, wakes, host assembly and supervisor tools (dsh-graph-* / dsh-tool-graph packages).
+- [hy-sde/dsh-orchestration-policy](https://github.com/hy-sde/dsh-orchestration-policy) — Parallelize-by-default orchestration policy for DeepSeek Harness: config-driven fan-out rules, a fail-closed task-isolation guard and review-gate posture resolution.
+- [maliang/dsh-auto-team](https://github.com/maliang/dsh-auto-team) — Auto Team: splits a goal into a dependency task graph, forms role-based teams for parallel dispatch, allows an independent model per sub-agent, and requires gates for completion.
+- [myth929/dsh-roles](https://github.com/myth929/dsh-roles) — Role-layered subagent orchestration plugin for DeepSeek Harness: per-role context and tool isolation, Web UI model and OAR routing, step budgets and parallel write guardrails.

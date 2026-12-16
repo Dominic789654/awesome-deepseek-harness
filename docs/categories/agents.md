@@ -556,3 +556,7 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [lzhengxue/dsh-project-manager](https://github.com/lzhengxue/dsh-project-manager) — Project Manager agent preset and project panel for DeepSeek Harness: charter, plan, dispatch, evidence-based acceptance and reports.
 - [Nick-Hogo/dsh-prompt-hub](https://github.com/Nick-Hogo/dsh-prompt-hub) — Prompt Hub for DSH: manage global and per-workspace system prompt rules with subscription to a community hub, live preview and hot reload.
 - [wuuu854-boop/dsh-bot](https://github.com/wuuu854-boop/dsh-bot) — Windows workspace for DeepSeek Harness with multi-bot division of labor, desktop operation and result review (Computer Use for bot teams).
+
+- [467616aks/dafeiyu-android](https://github.com/467616aks/dafeiyu-android) — Android native deployment for the Dafeyu Douyin assistant (dsh-douyin-agent) under proot Ubuntu, with adapted code, a status dashboard/PWA, a WebView shell and docs.
+- [GADCA/dsh-speakdive](https://github.com/GADCA/dsh-speakdive) — Windows always-on voice computer-use assistant with local wake word, DeepSeek Harness CUA and Edge-TTS replies.
+- [LLYlab/LDCS](https://github.com/LLYlab/LDCS) — Voice-driven computer-use prototype on DeepSeek Harness using SenseVoice and CUA/PYSH (LLY DSH Core Skydive).

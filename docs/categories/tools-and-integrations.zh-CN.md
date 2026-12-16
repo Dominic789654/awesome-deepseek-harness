@@ -1379,3 +1379,12 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [nexu-io/opentv](https://github.com/nexu-io/opentv) —— 本地优先的 AI 视频、短剧与动态漫工作室：桌面应用与 DSH 插件，附带多 agent 与 MCP 接入。
 - [wsmrock/dsh-midscene](https://github.com/wsmrock/dsh-midscene) —— 把 Midscene.js 视觉操作封装为 ui_* 工具：自然语言点击、断言与取证。
 - [ZZUGeneral/siyuan-dsh-notes](https://github.com/ZZUGeneral/siyuan-dsh-notes) —— DSH 思源笔记插件：提供 siyuan_* 工具、设置页与聊天侧边抽屉。
+
+- [1653880804-gif/dsh-prompt-enhancer](https://github.com/1653880804-gif/dsh-prompt-enhancer) —— DSH 提示词增强插件：提交前把一句话扩成可执行任务书，支持本地规则与 BYOK 云端增强。
+- [adsorgcn/railcheckout](https://github.com/adsorgcn/railcheckout) —— 原生 DSH 插件：在 Cloudflare Workers + D1 上部署零依赖的多通道收款（Creem USD、支付宝 CNY、自托管 USDT）。
+- [Boredom-blue/dsh-cnki](https://github.com/Boredom-blue/dsh-cnki) —— DSH 的知网（CNKI）文献检索与全文下载插件：提供 cnki-mcp 检索与题录，以及 cnki_download 全文下载。
+- [CyrusAurora/dsh-subscriptions-lite](https://github.com/CyrusAurora/dsh-subscriptions-lite) —— 在 DeepSeek Harness 中把 Grok、Cursor、OpenCode 订阅与免费 API 模型接入为 provider。
+- [houlemon0130/dsh-fleet-doctor](https://github.com/houlemon0130/dsh-fleet-doctor) —— 原生 DSH 插件：审计本地技能、插件与规则，提供可回滚快照与可选的主机模型深度检查。
+- [hy-sde/dsh-git](https://github.com/hy-sde/dsh-git) —— DSH 的 agentic Git 基础能力：提供 ctx.git 服务（diff 捕获与解析、hunk 暂存、commit/push/log）以及 dsh-tool-git 工具包。
+- [SivanCola/dsh-zentao-hub](https://github.com/SivanCola/dsh-zentao-hub) —— DSH 的禅道面板：读取指派给我的需求、任务与 Bug，按分支派发 Agent，并把状态流转回写禅道。
+- [WilShi/dsh-syspulse](https://github.com/WilShi/dsh-syspulse) —— DeepSeek Harness 的 Argus Windows 任务管理器集成：内置系统面板、通过官方 Argus MCP 进行 Agent 诊断，并提供需确认的操作。

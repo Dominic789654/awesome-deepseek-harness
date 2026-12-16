@@ -1203,3 +1203,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 
 - [qq111987654321/dsh-emberwick](https://github.com/qq111987654321/dsh-emberwick) — Compresses older tool results in a DeepSeek Harness session into one-line summaries while keeping recent outputs and all conversation messages intact.
 - [XiaoleC05/dsh-assist-suite](https://github.com/XiaoleC05/dsh-assist-suite) — DSH conversation assistant plugin bundling long-term memory, input enhancement and multiple expression styles.
+
+- [drscrewdriver/dsh-manage-session](https://github.com/drscrewdriver/dsh-manage-session) — Web session management panel for DeepSeek Harness (formerly dsh-session-steward): browse, filter, favorite and batch archive, unarchive and clean active or archived sessions, plus session health checks.
+- [Lumivox-wiz/memory-lattice](https://github.com/Lumivox-wiz/memory-lattice) — Memory Lattice: a forgetting-by-design memory plugin for DSH Desktop with short-term expiry, Ebbinghaus spaced review, a dormant zone, vector semantic recall, an audit center, a 3D memory nebula and encrypted incremental backups.
+- [WilShi/dsh-agentos-context](https://github.com/WilShi/dsh-agentos-context) — DSH memory and ontology workspace: community fork of @deepseek-ai/dsh-agentos-context with a redesigned graph.

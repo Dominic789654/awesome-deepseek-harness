@@ -2748,3 +2748,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [seeyaSisyphus/cyberslots](https://github.com/seeyaSisyphus/cyberslots) —— 多引擎桌面 AI agent 客户端，支持 Codex、Claude Code、Kimi Code、opencode、Pi、DSH 与 Antigravity。
 - [xiaokuoluo1993/DSH-ideal-studio](https://github.com/xiaokuoluo1993/DSH-ideal-studio) —— 本地优先的设计工作台：Liquid Glass 界面、自适应上下文坞与本地快照。
 - [Zephinel/dsh-power-suite](https://github.com/Zephinel/dsh-power-suite) —— Web 端界面扩展：增加运行与近期会话面板、会话产物浏览、提示词历史、草稿附件与界面标注。
+
+- [AiNaer/dsh-aihong-skin](https://github.com/AiNaer/dsh-aihong-skin) —— DSH 国风皮肤合集：内置林翩翩、苏怜烟、满穗三套昼夜主题，支持桌面端与 WebUI，一次安装、自由切换。
+- [ashtina980-arch/dsh-ai-girl-office](https://github.com/ashtina980-arch/dsh-ai-girl-office) —— AI娘事务所：DSH 像素桌面主题插件，含多套像素主题、可选场景与模型联动双立绘。
+- [BOlantha/dsh-composer-beam](https://github.com/BOlantha/dsh-composer-beam) —— 为 DSH 消息输入框添加流动的边框流光与模型品牌小图标。
+- [chmzs/obsidian-deepseek-harbor](https://github.com/chmzs/obsidian-deepseek-harbor) —— DSH 原生 Obsidian 侧边栏：流式对话、工具执行、双链与附件桥接；自动发现与管理本地 DSH，支持自定义 HTTPS 与私有 CA。
+- [gustock/TinyMCE-for-Deepseek-Harness](https://github.com/gustock/TinyMCE-for-Deepseek-Harness) —— 在 DeepSeek Harness Better Sidebar 中用 TinyMCE 可视化编辑 HTML 文件。
+- [WilShi/dsh-plugin-inspiration-workbench](https://github.com/WilShi/dsh-plugin-inspiration-workbench) —— 在自由画布上以可拖拽、可堆叠的卡片并排打开多个 DSH 会话。

@@ -2777,3 +2777,10 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [seeyaSisyphus/cyberslots](https://github.com/seeyaSisyphus/cyberslots) — Multi-engine desktop AI agent client supporting Codex, Claude Code, Kimi Code, opencode, Pi, DSH and Antigravity.
 - [xiaokuoluo1993/DSH-ideal-studio](https://github.com/xiaokuoluo1993/DSH-ideal-studio) — Local-first designer workbench for DeepSeek Harness with a Liquid Glass interface, adaptive context dock and local snapshots.
 - [Zephinel/dsh-power-suite](https://github.com/Zephinel/dsh-power-suite) — Web-shell extension adding a running/recent sessions panel, session artifacts browser, prompt history, draft attachments and UI annotation.
+
+- [AiNaer/dsh-aihong-skin](https://github.com/AiNaer/dsh-aihong-skin) — Guofeng skin collection for DeepSeek Harness with day/night themes for desktop and WebUI, installable once and switchable.
+- [ashtina980-arch/dsh-ai-girl-office](https://github.com/ashtina980-arch/dsh-ai-girl-office) — AI Girl Office: pixel desktop theme plugin for DeepSeek Harness with multiple pixel themes, selectable scenes and model-linked dual character portraits.
+- [BOlantha/dsh-composer-beam](https://github.com/BOlantha/dsh-composer-beam) — Adds flowing animated borders and model brand icons to the DeepSeek Harness message composer.
+- [chmzs/obsidian-deepseek-harbor](https://github.com/chmzs/obsidian-deepseek-harbor) — Native Obsidian sidebar for DeepSeek Harness: streaming chat, tool execution, wikilink and attachment bridging, plus automatic discovery and management of local DSH with custom HTTPS and private CA support.
+- [gustock/TinyMCE-for-Deepseek-Harness](https://github.com/gustock/TinyMCE-for-Deepseek-Harness) — Edit HTML files visually with TinyMCE in the DeepSeek Harness Better Sidebar.
+- [WilShi/dsh-plugin-inspiration-workbench](https://github.com/WilShi/dsh-plugin-inspiration-workbench) — Opens many DeepSeek Harness sessions side by side as draggable, stackable cards on a free canvas.

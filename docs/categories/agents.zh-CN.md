@@ -557,3 +557,7 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [lzhengxue/dsh-project-manager](https://github.com/lzhengxue/dsh-project-manager) —— DeepSeek Harness 的项目经理 Agent preset 与项目面板：立项、计划、派发、基于证据的验收与报告。
 - [Nick-Hogo/dsh-prompt-hub](https://github.com/Nick-Hogo/dsh-prompt-hub) —— DSH Prompt Hub：管理全局与按工作区的系统提示规则，支持订阅社区 Hub、实时预览与热重载。
 - [wuuu854-boop/dsh-bot](https://github.com/wuuu854-boop/dsh-bot) —— DeepSeek Harness 的 Windows 插件：支持多 Bot 分工协作、桌面操作与结果复查。
+
+- [467616aks/dafeiyu-android](https://github.com/467616aks/dafeiyu-android) —— 大肥鱼抖音助手（dsh-douyin-agent）的 Android 手机原生部署方案：在 proot Ubuntu 中运行，含适配代码、状态看板/PWA、WebView 套壳与文档。
+- [GADCA/dsh-speakdive](https://github.com/GADCA/dsh-speakdive) —— Windows 常驻语音电脑操作助手：本地唤醒词、DeepSeek Harness CUA 与 Edge-TTS 语音回复。
+- [LLYlab/LDCS](https://github.com/LLYlab/LDCS) —— 基于 DeepSeek Harness 的语音驱动电脑操作原型（LLY DSH Core Skydive），使用 SenseVoice 与 CUA/PYSH。

@@ -465,3 +465,6 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [sxie19300-create/dsh-model-quality-guard](https://github.com/sxie19300-create/dsh-model-quality-guard) — Passive model-quality guard for DeepSeek Harness: zero-extra-request observation, synthetic paired probes, and a DEGRADED-only high-risk tool gate.
 - [liuye0209/dsh-shell-bridge](https://github.com/liuye0209/dsh-shell-bridge) — Pre-execution PowerShell syntax guard for DeepSeek Harness on Windows, detecting POSIX/Bash conflicts with deny/ask/allow rules.
 - [PerryLink/dsh-audit-log](https://github.com/PerryLink/dsh-audit-log) — Local hash-chained audit log for DeepSeek Harness: append, verify, export and tail. Community plugin, not affiliated with DeepSeek.
+
+- [mattcarvercom/dsh-no-phone-home](https://github.com/mattcarvercom/dsh-no-phone-home) — Patch-only bundle that stops DeepSeek Harness from phoning home by disabling telemetry, diagnostics upload and feedback collection.
+- [xyzzing/windroos](https://github.com/xyzzing/windroos) — Repo agent and MCP semantic firewall: tiered local-to-DeepSeek execution, hunk patching, contrast exemplars and an independent digest-bound verifier.

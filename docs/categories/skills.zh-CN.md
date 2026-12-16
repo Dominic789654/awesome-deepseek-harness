@@ -626,3 +626,7 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 
 - [kimbroughrickierk60-beep/dsh-imgvid-skill](https://github.com/kimbroughrickierk60-beep/dsh-imgvid-skill) —— DSH 技能：把图片文件夹或压缩包生成带景深与镜头运动的竖屏视频，支持去重、文字页过滤与断点续跑批量渲染。
 - [MichailLis/dsh-rust-guidelines](https://github.com/MichailLis/dsh-rust-guidelines) —— 把 Microsoft Pragmatic Rust Guidelines 转成 agent 行为准则，并提供可检索的参考面板。
+
+- [GYINT/infoseek](https://github.com/GYINT/infoseek) —— 端到端内容智能采集与调研工作流：多源嗅探、评分门控、深度抓取、跨源矛盾检测、结构化报告与长期归档。
+- [hjxcloud-tech/vibe-codeing-software-testing](https://github.com/hjxcloud-tech/vibe-codeing-software-testing) —— VIBE-CODEING 软件测试：面向 AI 编码的意图验收测试技能，包含意图基线、独立 oracle、区分性测试与证据门禁。
+- [onlyLT/wow-gongwen-writing](https://github.com/onlyLT/wow-gongwen-writing) —— 面向公文写作的 Agent Skill。

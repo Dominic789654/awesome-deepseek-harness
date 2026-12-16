@@ -368,3 +368,5 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [LINGTIAN303/dsh-agents-visualization](https://github.com/LINGTIAN303/dsh-agents-visualization) —— DSH 的 agent 可视化插件。
 - [AngryKarl/rex-project-canvas](https://github.com/AngryKarl/rex-project-canvas) —— DSH 项目画布：把一个目标拆成原生对话草稿，并标出哪些决定需要再确认。
 - [Yes-Maaan/dsh-deep-learning-studio](https://github.com/Yes-Maaan/dsh-deep-learning-studio) —— 深度学习工作室：模型结构图、张量形状追踪与 PyTorch 前向诊断。
+
+- [atlas-pad/dsh-plugin](https://github.com/atlas-pad/dsh-plugin) —— DSH 的 AtlasPad 插件：在右侧边栏提供本地实时 MCP App 白板。
