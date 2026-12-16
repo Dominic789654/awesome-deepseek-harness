@@ -1208,3 +1208,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 
 - [justZcc/dsh-project-deliverables](https://github.com/justZcc/dsh-project-deliverables) —— DeepSeek Harness 项目管理器：整理会话、交付物文件夹与项目分组。
 - [tommy0103/obelisk](https://github.com/tommy0103/obelisk) —— 开源上下文引擎：让历史 Agent 会话上下文可被 Agent 查询、被人类浏览，并提供 DeepSeek Harness 会话适配。
+
+- [w21180239/dsh-self-compact](https://github.com/w21180239/dsh-self-compact) —— DeepSeek Harness 的智能体自发压缩：由模型选里程碑并写交接，回合结束后执行原生压缩，之后自动恢复工作。
+- [yvaine2007/dsh-context-manager](https://github.com/yvaine2007/dsh-context-manager) —— DeepSeek Harness 上下文管理器：自动压缩控制，并把工具输出卸载到 SQLite，提供 ctx_search 与 ctx_resume。

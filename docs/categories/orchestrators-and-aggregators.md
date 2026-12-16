@@ -367,3 +367,6 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [myth929/dsh-roles](https://github.com/myth929/dsh-roles) — Role-layered subagent orchestration plugin for DeepSeek Harness: per-role context and tool isolation, Web UI model and OAR routing, step budgets and parallel write guardrails.
 
 - [Weaxs/dsh-knot](https://github.com/Weaxs/dsh-knot) — Connects DeepSeek Harness with any ACP v1 agent, Hermes, OpenClaw and remote dsh over SSH, Tailscale or local transports, with a built-in Web UI and read-only MCP sharing; no cloud relay.
+
+- [DDL095/dsh-moa-native](https://github.com/DDL095/dsh-moa-native) — Native Mixture-of-Agents for DeepSeek Harness: reference models produce pre-run drafts in parallel each turn, and one acting model executes with full tooling.
+- [lllle1yh/dsh-Uat](https://github.com/lllle1yh/dsh-Uat) — Unified Agent Terminal: brings Claude Code, Codex, OpenCode, Kimi Code, ZCode, Pi and other local CLI agents into DeepSeek Harness conversation tabs.

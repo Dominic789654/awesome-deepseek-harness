@@ -564,3 +564,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 
 - [ccsert/dsh-subagent-hub](https://github.com/ccsert/dsh-subagent-hub) — Named roles, model route guards and request-model visibility for official DeepSeek Harness subagents.
 - [heiqisangx-crypto/dsh-heipm](https://github.com/heiqisangx-crypto/dsh-heipm) — DSH project management panel that keeps constraints, skills, experience workflows and task lists in one place as a shared project context for people and agents.
+
+- [omnijk/dsh-learn-expert](https://github.com/omnijk/dsh-learn-expert) — One-on-one AI tutor plugin for DeepSeek Harness: lesson roadmaps, Socratic teaching, spaced-review scheduling, notes, end-of-course quiz and progress panels.

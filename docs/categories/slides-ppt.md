@@ -34,3 +34,5 @@ _Generate presentations, decks, slide exports._
 - [lxwang98/research-ppt-preset](https://github.com/lxwang98/research-ppt-preset) — Research presentation preset for DSH agents: layouts, visual style and copy tuned for professional research reporting.
 - [cheso-ai-platform/dsh-cheso-design](https://github.com/cheso-ai-platform/dsh-cheso-design) — AI creative companion for presentations, posters and videos.
 - [AlbertZJ/dsh-ppt-master-plus](https://github.com/AlbertZJ/dsh-ppt-master-plus) — DeepSeek Harness plugin wrapping upstream ppt-master with Windows and POSIX runtime support, optional venv isolation and a Plugins-page configuration card.
+
+- [twstt/scientific-paper-ppt](https://github.com/twstt/scientific-paper-ppt) — Editable PPTX skill for research group meetings and literature reports: seven-step workflow, grouping by conclusion, and layout with original figures.

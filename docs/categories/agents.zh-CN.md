@@ -565,3 +565,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 
 - [ccsert/dsh-subagent-hub](https://github.com/ccsert/dsh-subagent-hub) —— 为 DeepSeek Harness 官方子代理提供命名角色、模型路由校验与请求模型可见性。
 - [heiqisangx-crypto/dsh-heipm](https://github.com/heiqisangx-crypto/dsh-heipm) —— DSH 项目管理面板：把约束、技能、经验流程与任务清单收进一处，供人与 Agent 共用同一份项目上下文。
+
+- [omnijk/dsh-learn-expert](https://github.com/omnijk/dsh-learn-expert) —— DeepSeek Harness 的 1v1 AI 私教插件：章节学习路线图、苏格拉底式讲解、按遗忘曲线安排复习、笔记、结业测验与进度面板。

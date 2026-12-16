@@ -1274,3 +1274,7 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 
 - [98xxliu/dsh-content-Bohrium](https://github.com/98xxliu/dsh-content-Bohrium) — Unofficial Bohrium (Bohrium) model-gateway provider for DeepSeek Harness: multi-account pool, balance popover, per-turn photon cost, model multipliers, per-model settings and Chinese error messages. Not affiliated with Bohrium, SciX or DeepSeek.
 - [hulibuld/dsh-get-it-for-free](https://github.com/hulibuld/dsh-get-it-for-free) — Connects free and check-in based account channels such as Huawei Cloud CodeArts, Tencent CodeBuddy / WorkBuddy, Qoder, TRAE, Raccoon, LobsterAI, MiniMax, ZCode and iFlytek Loomy to DeepSeek Harness. Runs locally with no telemetry.
+
+- [AgentsHarness/capri-host](https://github.com/AgentsHarness/capri-host) — Device-side agent host for remote use of coding agents: runs multiple runtimes on one machine (Pi, Grok Build, plus opt-in experimental DeepSeek Harness and Codex adapters), and restores sessions under their original runtime.
+- [gechengli/dsh-retry-guide](https://github.com/gechengli/dsh-retry-guide) — Shows manual retry guidance for HTTP 429 and 503 responses inside DeepSeek Harness; it only displays advice and does not retry automatically.
+- [LGCMcn/dsh-deveco](https://github.com/LGCMcn/dsh-deveco) — Huawei DevEco Code integration for DeepSeek Harness: a native deveco provider plus an OpenAI-compatible /v1 API gateway.

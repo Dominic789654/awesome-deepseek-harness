@@ -1275,3 +1275,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 
 - [98xxliu/dsh-content-Bohrium](https://github.com/98xxliu/dsh-content-Bohrium) —— 非官方的玻尔 Bohrium 模型网关 provider：多账号池、光子余额浮层、按轮光子成本、模型倍率、按模型设置与中文错误提示；与 Bohrium、SciX 或 DeepSeek 无隶属关系。
 - [hulibuld/dsh-get-it-for-free](https://github.com/hulibuld/dsh-get-it-for-free) —— 把华为云 CodeArts、腾讯 CodeBuddy / WorkBuddy、Qoder、TRAE、Raccoon、LobsterAI、MiniMax、ZCode、讯飞 Loomy 等免费或签到型账号渠道接入 DeepSeek Harness。纯本地运行，无遥测。
+
+- [AgentsHarness/capri-host](https://github.com/AgentsHarness/capri-host) —— 设备端 Agent 宿主：把本机编程 Agent 远程接出来用，同一台设备可同时跑多种运行时（Pi、Grok Build，另有需显式启用的 DeepSeek Harness 与 Codex 实验适配），历史会话按原运行时恢复。
+- [gechengli/dsh-retry-guide](https://github.com/gechengli/dsh-retry-guide) —— 在 DeepSeek Harness 中为 HTTP 429 与 503 响应给出手动重试提示；只显示建议，不自动重试。
+- [LGCMcn/dsh-deveco](https://github.com/LGCMcn/dsh-deveco) —— DeepSeek Harness 接入华为 DevEco Code：原生 deveco 提供方，并提供 OpenAI 兼容的 /v1 API 网关。

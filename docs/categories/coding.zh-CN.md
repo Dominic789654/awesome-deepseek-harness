@@ -543,3 +543,5 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [IIIstorm/dsh-sql-pilot](https://github.com/IIIstorm/dsh-sql-pilot) —— SQL 开发助手 · DSH 插件与 Skill：Hive 分区优化、Text-to-SQL、EXPLAIN 对照与结果核验。
 - [ccr-wer/dsh-local-review-loop](https://github.com/ccr-wer/dsh-local-review-loop) —— DSH 插件：本地模型执行、当前会话模型验收的闭环（Ollama / llama.cpp）。
 - [WyankinzZ/dsh-plugin-abap-diff](https://github.com/WyankinzZ/dsh-plugin-abap-diff) —— 面向 abap-adt MCP 服务器的只读 ABAP 变更追踪与内嵌 Diff 工作台，提供 Git 风格差异视图。
+
+- [xkk6663/kharon-ide](https://github.com/xkk6663/kharon-ide) —— Kharon：面向 Zephyr 嵌入式开发的 DSH 插件，提供工作区树、工具链状态与编译、烧录、串口、调试步骤并留存证据；浏览器驾驶舱给人看，命令行给 Agent 用。

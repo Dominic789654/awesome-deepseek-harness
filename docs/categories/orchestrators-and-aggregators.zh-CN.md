@@ -384,3 +384,6 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [myth929/dsh-roles](https://github.com/myth929/dsh-roles) —— DSH 子智能体角色编排插件：提供按角色的上下文/工具隔离、Web UI 模型与 OAR 路由、步数预算与并行写入护栏。
 
 - [Weaxs/dsh-knot](https://github.com/Weaxs/dsh-knot) —— 把 DeepSeek Harness 与任意 ACP v1 Agent、Hermes、OpenClaw 及远程 dsh 通过 SSH、Tailscale 或本地传输连接起来，内置 Web UI 与只读 MCP 共享，无需云端中继。
+
+- [DDL095/dsh-moa-native](https://github.com/DDL095/dsh-moa-native) —— DeepSeek Harness 原生 Mixture-of-Agents：每轮由多个参考模型并行产出预草稿，单个执行模型带完整工具执行。
+- [lllle1yh/dsh-Uat](https://github.com/lllle1yh/dsh-Uat) —— 统一 Agent 终端：把 Claude Code、Codex、OpenCode、Kimi Code、ZCode、Pi 等本地 CLI Agent 接入 DeepSeek Harness 的会话页签。

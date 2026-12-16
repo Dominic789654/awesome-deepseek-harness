@@ -327,3 +327,6 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [hongmaple0820/dsh-plugin-pack](https://github.com/hongmaple0820/dsh-plugin-pack) — Bundle of native DeepSeek Harness plugins published as @hongmaple0820/dsh-* npm packages with English/Chinese i18n and a static docs site.
 
 - [LZM-P/dsh-plugin-rack](https://github.com/LZM-P/dsh-plugin-rack) — Plugin dashboard for DSH: every installed plugin in one list with a power switch, auto/manual flag and hot-swapped updates without restart.
+
+- [loglixiaobu/dsh-launchlight](https://github.com/loglixiaobu/dsh-launchlight) — LaunchLight: local launch studio for DSH plugins and skills, with launch-readiness checks that cite file evidence and drafts of bilingual README hero, marketplace entry and channel copy.
+- [xiaobu573040026/dsh-skill-mcp-manager](https://github.com/xiaobu573040026/dsh-skill-mcp-manager) — Skill, MCP and rule manager bundle for DSH: rules are read-only; skills and MCP can be discovered, categorized, searched, installed and removed, with built-in and third-party sections and icon-tiled cards.

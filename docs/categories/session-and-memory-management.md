@@ -1210,3 +1210,6 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 
 - [justZcc/dsh-project-deliverables](https://github.com/justZcc/dsh-project-deliverables) — Project organizer for DeepSeek Harness: organizes sessions, deliverable folders and project groups.
 - [tommy0103/obelisk](https://github.com/tommy0103/obelisk) — Open-source context engine: makes past agent session context queryable by agents and browsable by humans, with a DeepSeek Harness session adapter.
+
+- [w21180239/dsh-self-compact](https://github.com/w21180239/dsh-self-compact) — Agent-initiated compaction for DeepSeek Harness: the model picks the milestone, writes the handoff, native compaction runs after the turn, and work resumes by itself.
+- [yvaine2007/dsh-context-manager](https://github.com/yvaine2007/dsh-context-manager) — Context manager for DeepSeek Harness: auto-compaction control plus SQLite tool-output offload with ctx_search and ctx_resume.

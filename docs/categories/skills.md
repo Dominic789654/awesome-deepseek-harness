@@ -629,3 +629,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [GYINT/infoseek](https://github.com/GYINT/infoseek) — End-to-end content collection and research workflow: multi-source sniffing, scoring gate, deep fetching, cross-source contradiction detection, structured report and long-term archive.
 - [hjxcloud-tech/vibe-codeing-software-testing](https://github.com/hjxcloud-tech/vibe-codeing-software-testing) — VIBE-CODEING software testing: an intent-acceptance testing skill for AI coding with intent baselines, an independent oracle, discriminating tests and evidence gates.
 - [onlyLT/wow-gongwen-writing](https://github.com/onlyLT/wow-gongwen-writing) — Agent Skill for Chinese official-document (gongwen) writing.
+
+- [clealove4396/gpt35-turbo-chat-skill](https://github.com/clealove4396/gpt35-turbo-chat-skill) — Portable agent skill emulating GPT-3.5-turbo chat: its style, September 2021 knowledge cutoff, 4096-token output ceiling and safety refusals.
