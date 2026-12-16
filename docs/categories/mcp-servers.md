@@ -362,3 +362,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [li1378380/dsh-windows-mcp-guard](https://github.com/li1378380/dsh-windows-mcp-guard) — Windows-MCP watchdog for DeepSeek Harness: probes the Windows-MCP HTTP port on a schedule and restarts it with the configured command when it goes down.
 
 - [jark006/RemoteOps](https://github.com/jark006/RemoteOps) — MCP tool for remote system maintenance and embedded Linux development, letting DSH operate remote devices under explicit authorization.
+
+- [Riley221825/dsh-tuning](https://github.com/Riley221825/dsh-tuning) — Ascend NPU tuning for DeepSeek Harness: msprof and Ascend-doc MCP servers plus a vendored msAgent skills collection.

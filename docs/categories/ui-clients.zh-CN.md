@@ -2755,3 +2755,12 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [chmzs/obsidian-deepseek-harbor](https://github.com/chmzs/obsidian-deepseek-harbor) —— DSH 原生 Obsidian 侧边栏：流式对话、工具执行、双链与附件桥接；自动发现与管理本地 DSH，支持自定义 HTTPS 与私有 CA。
 - [gustock/TinyMCE-for-Deepseek-Harness](https://github.com/gustock/TinyMCE-for-Deepseek-Harness) —— 在 DeepSeek Harness Better Sidebar 中用 TinyMCE 可视化编辑 HTML 文件。
 - [WilShi/dsh-plugin-inspiration-workbench](https://github.com/WilShi/dsh-plugin-inspiration-workbench) —— 在自由画布上以可拖拽、可堆叠的卡片并排打开多个 DSH 会话。
+
+- [DingLiPlus/dsh-t3-model-picker-enhanced](https://github.com/DingLiPlus/dsh-t3-model-picker-enhanced) —— dsh-t3-model-picker 的增强非官方分支：可见的推理强度，以及原生 Agent Team 协作入口。
+- [Dogtiti/dsh-input-history](https://github.com/Dogtiti/dsh-input-history) —— DeepSeek Harness 输入框的 Shell 风格提示历史：↑ 回看已发送消息，↓ 前进并恢复草稿。
+- [Dogtiti/dsh-predict](https://github.com/Dogtiti/dsh-predict) —— DeepSeek Harness 输入框的下一句指令预测：以输入占位符呈现建议，按 Tab 接受。
+- [donggongailv/dsh-find-in-conversation](https://github.com/donggongailv/dsh-find-in-conversation) —— 为 DeepSeek Harness 当前会话提供 macOS 风格查找条：支持 ⌘F 搜索、区分大小写、高亮全部、循环提示与输入法友好输入。
+- [ftwbiz/enhance-dsh-plugin](https://github.com/ftwbiz/enhance-dsh-plugin) —— Enhance 字幕：为每条 DeepSeek Harness 回复显示大号居中、逐词高亮的字幕并配语音。
+- [gengwg/dsh-android](https://github.com/gengwg/dsh-android) —— 基于 Expo 与 React Native 的 DeepSeek Harness（DSH）原生 Android 客户端。
+- [Xingmakesense/dsh-gomoku](https://github.com/Xingmakesense/dsh-gomoku) —— DSH Better Sidebar 里的五子棋页面，由你已配置的模型对弈。
+- [zhaoyanbo1/dsh-screenshot](https://github.com/zhaoyanbo1/dsh-screenshot) —— DeepSeek Harness 输入框截图按钮（macOS 与 Windows）：拖选区域生成附件。

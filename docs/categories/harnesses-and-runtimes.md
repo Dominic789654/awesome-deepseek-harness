@@ -1271,3 +1271,6 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 
 - [Archmonger/dsh-antigravity-agent](https://github.com/Archmonger/dsh-antigravity-agent) — Google Antigravity CLI (agy) model provider for DeepSeek Harness, with a generic OpenAI wire bridge for host middleware.
 - [ZZUGeneral/dsh-model-importer](https://github.com/ZZUGeneral/dsh-model-importer) — DSH plugin that imports Alibaba Bailian models through a graphical UI on the model settings page.
+
+- [98xxliu/dsh-content-Bohrium](https://github.com/98xxliu/dsh-content-Bohrium) — Unofficial Bohrium (Bohrium) model-gateway provider for DeepSeek Harness: multi-account pool, balance popover, per-turn photon cost, model multipliers, per-model settings and Chinese error messages. Not affiliated with Bohrium, SciX or DeepSeek.
+- [hulibuld/dsh-get-it-for-free](https://github.com/hulibuld/dsh-get-it-for-free) — Connects free and check-in based account channels such as Huawei Cloud CodeArts, Tencent CodeBuddy / WorkBuddy, Qoder, TRAE, Raccoon, LobsterAI, MiniMax, ZCode and iFlytek Loomy to DeepSeek Harness. Runs locally with no telemetry.

@@ -117,3 +117,5 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [NANA7MI0/dsh-loop-breaker](https://github.com/NANA7MI0/dsh-loop-breaker) —— DSH 思考复读拦截：查表与周期性两套判定，连续多轮被打断时提醒先落盘再压缩上下文。
 - [zaki-zeyi/dsh-follow](https://github.com/zaki-zeyi/dsh-follow) —— 一句话设定主题，每日追踪全网动态；自动推送微信/飞书，并沉淀结构化情报库。
 - [icyaaaww/dsh-soul](https://github.com/icyaaaww/dsh-soul) —— DSH 经验沉淀与演化：覆盖八个 harness 组件，支持成对验证、试用激活、回滚与预算审计。
+
+- [kabuda2004/dsh-wake-loop](https://github.com/kabuda2004/dsh-wake-loop) —— 让单个 DSH 会话持续推进长任务：按计划以指定角色与动作唤醒，直到其报告完成。

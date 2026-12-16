@@ -1205,3 +1205,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [drscrewdriver/dsh-manage-session](https://github.com/drscrewdriver/dsh-manage-session) —— DSH Web 会话管理台（原名 dsh-session-steward）：浏览、筛选、收藏、批量归档/取消归档/清理活跃与归档会话，并提供会话体检。
 - [Lumivox-wiz/memory-lattice](https://github.com/Lumivox-wiz/memory-lattice) —— 忆枢 Memory Lattice：会遗忘的记忆插件——短期记忆 48h 过期、长期记忆按艾宾浩斯曲线复习、久不用进入沉睡区；本地优先，含向量语义召回、审核中心、3D 记忆星云与加密增量备份。
 - [WilShi/dsh-agentos-context](https://github.com/WilShi/dsh-agentos-context) —— DSH 记忆与本体工作区：@deepseek-ai/dsh-agentos-context 的社区分支，重构了图谱。
+
+- [justZcc/dsh-project-deliverables](https://github.com/justZcc/dsh-project-deliverables) —— DeepSeek Harness 项目管理器：整理会话、交付物文件夹与项目分组。
+- [tommy0103/obelisk](https://github.com/tommy0103/obelisk) —— 开源上下文引擎：让历史 Agent 会话上下文可被 Agent 查询、被人类浏览，并提供 DeepSeek Harness 会话适配。

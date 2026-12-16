@@ -1207,3 +1207,6 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [drscrewdriver/dsh-manage-session](https://github.com/drscrewdriver/dsh-manage-session) — Web session management panel for DeepSeek Harness (formerly dsh-session-steward): browse, filter, favorite and batch archive, unarchive and clean active or archived sessions, plus session health checks.
 - [Lumivox-wiz/memory-lattice](https://github.com/Lumivox-wiz/memory-lattice) — Memory Lattice: a forgetting-by-design memory plugin for DSH Desktop with short-term expiry, Ebbinghaus spaced review, a dormant zone, vector semantic recall, an audit center, a 3D memory nebula and encrypted incremental backups.
 - [WilShi/dsh-agentos-context](https://github.com/WilShi/dsh-agentos-context) — DSH memory and ontology workspace: community fork of @deepseek-ai/dsh-agentos-context with a redesigned graph.
+
+- [justZcc/dsh-project-deliverables](https://github.com/justZcc/dsh-project-deliverables) — Project organizer for DeepSeek Harness: organizes sessions, deliverable folders and project groups.
+- [tommy0103/obelisk](https://github.com/tommy0103/obelisk) — Open-source context engine: makes past agent session context queryable by agents and browsable by humans, with a DeepSeek Harness session adapter.

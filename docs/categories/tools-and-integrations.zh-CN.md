@@ -1388,3 +1388,19 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [hy-sde/dsh-git](https://github.com/hy-sde/dsh-git) —— DSH 的 agentic Git 基础能力：提供 ctx.git 服务（diff 捕获与解析、hunk 暂存、commit/push/log）以及 dsh-tool-git 工具包。
 - [SivanCola/dsh-zentao-hub](https://github.com/SivanCola/dsh-zentao-hub) —— DSH 的禅道面板：读取指派给我的需求、任务与 Bug，按分支派发 Agent，并把状态流转回写禅道。
 - [WilShi/dsh-syspulse](https://github.com/WilShi/dsh-syspulse) —— DeepSeek Harness 的 Argus Windows 任务管理器集成：内置系统面板、通过官方 Argus MCP 进行 Agent 诊断，并提供需确认的操作。
+
+- [gifts1912/PactPulse](https://github.com/gifts1912/PactPulse) —— 本地优先的 API 客户端与三方 OpenAPI 契约漂移检测器（后端 ↔ OpenAPI ↔ 前端），带 .http/SSE 运行器、密钥脱敏与确定性本地 mock 服务器；可用于 DSH 等编码 Agent。
+- [gifts1912/ProofStage](https://github.com/gifts1912/ProofStage) —— 本地视觉回归与 E2E 测试工具：对比两张 PNG 并框出变化区域，把用户旅程编译为 Playwright 测试，修复失效选择器，并在 PR 报告中把 4xx/5xx 错误对应到步骤。
+- [gifts1912/SchemaDock](https://github.com/gifts1912/SchemaDock) —— 本地 ER 图与 SQL 迁移风险工具：从 SQL、Prisma 或 Drizzle schema 生成 ER 图，按丢列、锁表与缺失外键索引为迁移打分，并提供 SQL 沙箱试跑与种子数据。
+- [gifts1912/SheetForge](https://github.com/gifts1912/SheetForge) —— 面向 CSV、TSV、JSONL、Markdown 与 Excel 的本地数据整理工具：统计剖析、N:M 连接不变量审计、.xlsx 公式引擎与 SVG BI 工作室；可在 DSH 等编辑器中使用。
+- [huanyu-a/dsh-ssh-hub](https://github.com/huanyu-a/dsh-ssh-hub) —— DeepSeek Harness 的服务器机群运维中心：SSH 传输（继承自 @linxin666/dsh-ssh），外加巡检、指标与告警、部署编排、跨主机日志搜索、凭据加固与审计记录。
+- [howtomakeaname/dsh-skydive](https://github.com/howtomakeaname/dsh-skydive) —— 让 DeepSeek Harness 的计算机操作更快：在授权窗口内流式发送命令并批量执行动作。
+- [namlessqqq/dsh-doubao-cli](https://github.com/namlessqqq/dsh-doubao-cli) —— DeepSeek Harness 插件：在 Windows 上通过 GUI 自动化操作本地豆包桌面客户端。
+- [nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv) —— 开源、本地优先的 AI 视频 / 短剧 / 动态漫工作室桌面应用，提供 DSH 插件、编码 Agent BYOK 接入、FFmpeg 管线与 headless MCP。
+- [PlutoNebula/dsh-cot-codeguard](https://github.com/PlutoNebula/dsh-cot-codeguard) —— DSH CoT 翻译补丁：翻译正文叙述，同时原样保留代码、命令、路径与日志。
+- [umeabc/dsh-remote-plugin](https://github.com/umeabc/dsh-remote-plugin) —— DSH Remote 的桌面端：DeepSeek Harness 插件，通过局域网或加密中继与手机配对，并注入手机布局。
+- [umeabc/dsh-remote-relay](https://github.com/umeabc/dsh-remote-relay) —— DSH Remote 的零知识 TCP 会合中继：AES-128-GCM 帧加密与房间配对。
+- [xieqin74123/dsh-plugins](https://github.com/xieqin74123/dsh-plugins) —— DeepSeek Harness Web 插件集：SSH 目标、Python/Conda 环境、CPU 分配、GPU 沙箱访问与会话通知；代码由 AI 生成，未经人工审核。
+- [xiaobao0818/dsh-game](https://github.com/xiaobao0818/dsh-game) —— DeepSeek Harness 游戏制作插件：一句话或一份资料生成可玩、可改、可验收的浏览器游戏，支持工作台预览、选区 AI 直接改与引导式工作流，覆盖 HTML5、WebGL 3D、Cocos 与 Godot 项目。
+- [yangdaxian-is-cool/dsh-plot-check](https://github.com/yangdaxian-is-cool/dsh-plot-check) —— DSH 小说剧情检查插件：对照前后章节核查人物状态、物件去向、收支与伏笔，点击疑点回看原文；支持本地检查与作者授权的 AI 审读。
+- [yellowsand1/oceanDive](https://github.com/yellowsand1/oceanDive) —— DeepSeek Harness 的 Freefall 屏幕 Agent 插件：提供屏幕观察与命令工具，以及用于离线安全检查与即时命令的运行时 Skill。

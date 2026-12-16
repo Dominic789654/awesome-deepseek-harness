@@ -609,3 +609,8 @@ _Token usage, cost dashboards, and budget-alert plugins._
 
 - [Mrio233/dsh-channel-balance](https://github.com/Mrio233/dsh-channel-balance) — Balance and quota plugin for DeepSeek Harness covering OpenCode Go, DeepSeek and auto-detected Sub2API channels, with model-picker hints.
 - [nickils/ApiPLUS](https://github.com/nickils/ApiPLUS) — Multiple API keys per provider for DeepSeek Harness, with automatic failover and quota-window recovery.
+
+- [Dogtiti/dsh-quota-meter](https://github.com/Dogtiti/dsh-quota-meter) — Provider usage panel for DeepSeek Harness: a chip beside the model selector shows the remaining share of each quota window, with a detail popover.
+- [lidong19941207/dsh-opencode-go-quota](https://github.com/lidong19941207/dsh-opencode-go-quota) — DSH plugin that monitors OpenCode Go token quota (5-hour, weekly and monthly windows) in the sidebar.
+- [owenzhao/dsh-plugin-minimax-usage](https://github.com/owenzhao/dsh-plugin-minimax-usage) — MiniMax usage badge for DSH: shows the 5-hour and weekly limits next to the model name in the composer, with a detail popover.
+- [waknow/dsh-provider-usage](https://github.com/waknow/dsh-provider-usage) — DSH Web plugin: a usage ring to the left of the model selector showing OpenCode Go and Ollama Cloud quota, reset countdown, tokens and cost per million tokens.

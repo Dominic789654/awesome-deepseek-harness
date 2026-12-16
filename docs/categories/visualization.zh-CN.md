@@ -370,3 +370,5 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [Yes-Maaan/dsh-deep-learning-studio](https://github.com/Yes-Maaan/dsh-deep-learning-studio) —— 深度学习工作室：模型结构图、张量形状追踪与 PyTorch 前向诊断。
 
 - [atlas-pad/dsh-plugin](https://github.com/atlas-pad/dsh-plugin) —— DSH 的 AtlasPad 插件：在右侧边栏提供本地实时 MCP App 白板。
+
+- [Nicelife1450/dsh-modulo](https://github.com/Nicelife1450/dsh-modulo) —— 在 DeepSeek Harness 对话中绘制项目架构，并可沿依赖下钻到源文件。
