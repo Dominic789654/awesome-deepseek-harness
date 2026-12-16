@@ -561,3 +561,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [467616aks/dafeiyu-android](https://github.com/467616aks/dafeiyu-android) —— 大肥鱼抖音助手（dsh-douyin-agent）的 Android 手机原生部署方案：在 proot Ubuntu 中运行，含适配代码、状态看板/PWA、WebView 套壳与文档。
 - [GADCA/dsh-speakdive](https://github.com/GADCA/dsh-speakdive) —— Windows 常驻语音电脑操作助手：本地唤醒词、DeepSeek Harness CUA 与 Edge-TTS 语音回复。
 - [LLYlab/LDCS](https://github.com/LLYlab/LDCS) —— 基于 DeepSeek Harness 的语音驱动电脑操作原型（LLY DSH Core Skydive），使用 SenseVoice 与 CUA/PYSH。
+- [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) —— Host-only 监工插件：当主模型只思考、调工具却无用户可见文字时，由独立监督模型通过 `agent.steer()` 注入 notice 催促开口汇报，支持步级与收尾拦截、每轮上限、冷却、静态回退并自动跳过子代理。
