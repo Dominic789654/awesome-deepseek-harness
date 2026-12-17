@@ -3,8 +3,8 @@
 296 entries · [← Index](../README.md) · [简体中文](./mcp-servers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
 
 _Model Context Protocol servers that contribute tools / prompts / resources to DSH._
-- [Radarbg/radar-mcp-server](https://github.com/Radarbg/radar-mcp-server) — Remote MCP server exposing 1,100+ x402 pay-per-call APIs and AI tools (LLM, SERP, structured extract, KYB, crypto); Streamable HTTP with a free 100-call trial key. MIT.
 
+- [Radarbg/radar-mcp-server](https://github.com/Radarbg/radar-mcp-server) — Remote MCP server exposing pay-per-call x402 APIs and AI tools (LLM, SERP, structured extract, KYB, crypto) over Streamable HTTP. MIT.
 - [citydirector/ui-locate-mcp](https://github.com/citydirector/ui-locate-mcp) — Screen locator MCP plugin: pixel-exact coordinates for on-screen text and icons, served as a DeepSeek Harness MCP bundle.
 - [wangxinyuan0017/dsh-mcp-web-search](https://github.com/wangxinyuan0017/dsh-mcp-web-search) — A web search MCP server for DSH.
 
