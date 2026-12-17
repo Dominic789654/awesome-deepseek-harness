@@ -633,3 +633,6 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [clealove4396/gpt35-turbo-chat-skill](https://github.com/clealove4396/gpt35-turbo-chat-skill) — Portable agent skill emulating GPT-3.5-turbo chat: its style, September 2021 knowledge cutoff, 4096-token output ceiling and safety refusals.
 
 - [lishibin/dsh-skill-delta](https://github.com/lishibin/dsh-skill-delta) — Compare individual SKILL.md sections in DeepSeek Harness with paired model runs, local checks, and an offline Web report.
+
+- [qingweimahuadong/dsh-phone-vision](https://github.com/qingweimahuadong/dsh-phone-vision) — DSH skill: mirrors a Windows screen through scrcpy and operates an authorized Android phone via screenshots and mouse/keyboard UI actions; not an anti-detection or account-ban avoidance tool.
+- [Sunset-Shimmer-Devil/dsh-skill-ios-adblock](https://github.com/Sunset-Shimmer-Devil/dsh-skill-ios-adblock) — Skill for blocking iOS splash ads via DNS filtering: self-hosted AdGuard Home with a DoH tunnel, or public ad-blocking DNS.

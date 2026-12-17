@@ -620,3 +620,8 @@ _token 用量、成本看板与预算告警插件。_
 
 - [cxxdd-dd/dsh-plugin-hourglass](https://github.com/cxxdd-dd/dsh-plugin-hourglass) —— Hourglass：在 DeepSeek 高峰时段暂停模型调用，并在低谷时段自动恢复。
 - [masic123/dsh-sidebar-balance](https://github.com/masic123/dsh-sidebar-balance) —— DeepSeek Harness UI 插件：在左侧栏账号行的右端显示 DeepSeek 账户余额。
+
+- [710leo/tokendot](https://github.com/710leo/tokendot) —— 读取本地会话文件的桌面应用：为编码 Agent 展示 token 用量、成本、速度、错误与套餐限额。
+- [ae-Karina-aespa/dsh-tool-optimizer](https://github.com/ae-Karina-aespa/dsh-tool-optimizer) —— DeepSeek Harness 工具调用 Token 优化器，附令牌审计分析报告。
+- [mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin](https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin) —— DeepSeek Harness 插件：在输入框下方显示 DeepSeek 账户余额，定时或点击刷新，使用 Harness 账户数据。
+- [xuezhi123go/dsh-peakvalley](https://github.com/xuezhi123go/dsh-peakvalley) —— DeepSeek Harness 的 DeepSeek 峰谷调度插件：高峰时段暂存新的 DeepSeek 轮次，低谷时自动恢复，并按会话持久化开关。

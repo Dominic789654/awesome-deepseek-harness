@@ -474,3 +474,6 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [ztxtech/layer-guard](https://github.com/ztxtech/layer-guard) — MCP server and pre-write hook that check a new file's path against category rules, suggest the right folder, and issue or verify short-lived write receipts; includes a DSH runnerCommand sandbox adapter (MIT).
 
 - [AlmostDeclaes/dsh-permission-guard](https://github.com/AlmostDeclaes/dsh-permission-guard) — DSH permission guard: restores the native permission UI with model-requested once / count / time / permanent grants, editable approval forms, and temporary full-access markers.
+
+- [sqeqceqacv/dsh-workspace-scope](https://github.com/sqeqceqacv/dsh-workspace-scope) — Per-workspace control over what the AI can see, use and remember in DSH: tool groups, MCP servers, SOUL and local memory stores; unmanaged projects are untouched.
+- [wiikener/dsh-sensguard](https://github.com/wiikener/dsh-sensguard) — Local sensitive-data masking for DeepSeek Harness: shape-preserving placeholders and local restore, with no model, provider or network in the loop.

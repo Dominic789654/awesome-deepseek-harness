@@ -374,3 +374,6 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [Nicelife1450/dsh-modulo](https://github.com/Nicelife1450/dsh-modulo) —— 在 DeepSeek Harness 对话中绘制项目架构，并可沿依赖下钻到源文件。
 
 - [toolsetlink/dsh-hive](https://github.com/toolsetlink/dsh-hive) —— Hive Link：在 3D 蜜蜂花园中观看 DeepSeek Harness agent 工作，并回放已录制的会话；可从 npm 安装 dsh-hive-link。
+
+- [yekz/orca-agent-tree](https://github.com/yekz/orca-agent-tree) —— Orca 的 Agent Tree：跨 Codex、OpenCode 与 DeepSeek Harness 监控 AI 编码会话、子代理、任务进度、推理强度与上下文用量；支持多语言。
+- [ZhengXianTai/dsh-mindmap](https://github.com/ZhengXianTai/dsh-mindmap) —— 以地图为先的 DeepSeek Harness 插件：会话树即主思维导图，配磨砂悬浮聊天、输入即分叉子主题、重命名、轮次回退、归档与可调整窗口。

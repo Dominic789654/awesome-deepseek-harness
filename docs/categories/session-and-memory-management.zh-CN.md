@@ -1216,3 +1216,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [chunnim1/dsh-ai-growth](https://github.com/chunnim1/dsh-ai-growth) —— 面向 DeepSeek Harness Desktop 的本地记忆插件：每轮对话结束后将待办、规则、记忆与经验整理为可读可改的 Markdown 档案，并可在确认后把协作偏好注入后续会话。
 - [lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation](https://github.com/lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation) —— DeepSeek Harness 的永久删除对话记录插件。
 - [yearring/yearring](https://github.com/yearring/yearring) —— 年轮 Yearring：面向 DeepSeek Harness 的本地优先长期记忆插件，抽取并索引对话，在需要时把旧事递回。
+
+- [KongQ-i/dsh-memory](https://github.com/KongQ-i/dsh-memory) —— DeepSeek Harness 本地优先的长期记忆插件：确定性召回、事务写入、自动沉淀与跨会话记忆。
+- [shihua0721/dsh-mneme](https://github.com/shihua0721/dsh-mneme) —— DeepSeek Harness 长期记忆插件：笔记带来源归属，可按条修正与撤销，默认安全。
+- [thawline/dsh-memewiki](https://github.com/thawline/dsh-memewiki) —— 梗百科插件：自动查梗并注入上下文，避免模型硬猜；支持一键下载社区词库与提交新梗。

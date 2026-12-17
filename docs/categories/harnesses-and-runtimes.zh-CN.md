@@ -1282,3 +1282,5 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 
 - [smileByLmy/dsh-auto-router](https://github.com/smileByLmy/dsh-auto-router) —— DeepSeek Harness 插件：把多个渠道的同名模型合并成「Auto」分组，按用户排定的优先级自动挑选渠道，在限额/鉴权失败或重试仍不通时切换到下一个。
 - [wanghaidong161925-cmd/dsh-gemini-web-edge-provider](https://github.com/wanghaidong161925-cmd/dsh-gemini-web-edge-provider) —— 面向 DeepSeek Harness 的 Google Gemini Web LLM 提供方（Hydrogen、Auto、Neon 与 Carbon/Ultra）：基于无浏览器 BG3 WebChannel 流式传输，支持客户端工具调用、隔离 Cookie 续期与回合后清理。
+
+- [sai841/dsh-manifest](https://github.com/sai841/dsh-manifest) —— 开源路线图项目：让 DeepSeek Harness 成为 Windows PC 的默认意图与编排层——原生沉浸、安全桌面捕获与容器。

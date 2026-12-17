@@ -387,3 +387,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 
 - [DDL095/dsh-moa-native](https://github.com/DDL095/dsh-moa-native) —— DeepSeek Harness 原生 Mixture-of-Agents：每轮由多个参考模型并行产出预草稿，单个执行模型带完整工具执行。
 - [lllle1yh/dsh-Uat](https://github.com/lllle1yh/dsh-Uat) —— 统一 Agent 终端：把 Claude Code、Codex、OpenCode、Kimi Code、ZCode、Pi 等本地 CLI Agent 接入 DeepSeek Harness 的会话页签。
+
+- [fngeeeeeeeee/agent-group](https://github.com/fngeeeeeeeee/agent-group) —— 多 Agent 协作工作台：把本机已安装的 AI 命令行工具（Claude Code / Codex CLI / Antigravity / DeepSeek Harness）编排成群聊；Leader 派活、成员接单，共享工作区与任务板。

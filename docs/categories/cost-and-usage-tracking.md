@@ -619,3 +619,8 @@ _Token usage, cost dashboards, and budget-alert plugins._
 
 - [cxxdd-dd/dsh-plugin-hourglass](https://github.com/cxxdd-dd/dsh-plugin-hourglass) — Hourglass: pauses model calls during DeepSeek peak hours and resumes automatically off-peak.
 - [masic123/dsh-sidebar-balance](https://github.com/masic123/dsh-sidebar-balance) — DeepSeek Harness UI plugin that shows your DeepSeek account balance at the right end of the account row in the left sidebar.
+
+- [710leo/tokendot](https://github.com/710leo/tokendot) — Desktop app that reads local session files to report token usage, cost, speed, errors and plan limits for coding agents.
+- [ae-Karina-aespa/dsh-tool-optimizer](https://github.com/ae-Karina-aespa/dsh-tool-optimizer) — DeepSeek Harness tool-call token optimizer with a token audit report.
+- [mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin](https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin) — DeepSeek Harness plugin that shows the DeepSeek account balance beneath the composer, refreshed periodically or on click using Harness account data.
+- [xuezhi123go/dsh-peakvalley](https://github.com/xuezhi123go/dsh-peakvalley) — DeepSeek peak/off-peak scheduler for DeepSeek Harness: parks new DeepSeek turns during peak hours and resumes them automatically off-peak, with a persisted per-session switch.

@@ -129,3 +129,5 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 
 - [higreter/dsh-weekly-goal](https://github.com/higreter/dsh-weekly-goal) — Records work and study, organizes conversations and images, and generates weekly and monthly reports from templates while reviewing goal progress.
 - [NoneFire/drender](https://github.com/NoneFire/drender) — Open-source renderer for the md-report/1 format: Markdown plus declared SQLite/CSV datasets becomes an offline, interactive HTML report or dashboard; shipped as a skill.
+
+- [Kascox/dsh-toolkit-session-export](https://github.com/Kascox/dsh-toolkit-session-export) — Adds 'copy session as Markdown' and 'download session log' to the sidebar session context menu, reusing DSH's built-in export with progress and error dialogs.

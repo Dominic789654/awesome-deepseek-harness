@@ -479,3 +479,6 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [ztxtech/layer-guard](https://github.com/ztxtech/layer-guard) —— 通过 MCP 工具与写前 Hook 按类别规则检查新建文件路径、建议正确目录，并签发或校验短期写入回执；包含 DSH runnerCommand 沙箱适配器（MIT）。
 
 - [AlmostDeclaes/dsh-permission-guard](https://github.com/AlmostDeclaes/dsh-permission-guard) —— DSH 权限守卫插件：恢复原生权限 UI，支持模型申请单次/计次/限时/永久授权、可编辑审批表单与临时全权限标记。
+
+- [sqeqceqacv/dsh-workspace-scope](https://github.com/sqeqceqacv/dsh-workspace-scope) —— 按工作区控制 DSH 里 AI 能看到什么、能用什么、能记住什么：工具组、MCP、SOUL 与本地记忆库均可控制，未托管的项目完全不介入。
+- [wiikener/dsh-sensguard](https://github.com/wiikener/dsh-sensguard) —— DeepSeek Harness 本地敏感数据脱敏：保持格式的占位符替换与本地还原，全程不经过模型、服务商或网络。

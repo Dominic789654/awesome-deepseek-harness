@@ -380,3 +380,6 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [Nicelife1450/dsh-modulo](https://github.com/Nicelife1450/dsh-modulo) — Draws project architecture inside DeepSeek Harness chats and lets you explore dependencies down to the source file.
 
 - [toolsetlink/dsh-hive](https://github.com/toolsetlink/dsh-hive) — Hive Link: watch DeepSeek Harness agents work in a 3D bee garden and replay recorded sessions; install dsh-hive-link from npm.
+
+- [yekz/orca-agent-tree](https://github.com/yekz/orca-agent-tree) — Agent Tree for Orca: monitors AI coding sessions, subagents, task progress, reasoning effort and context usage across Codex, OpenCode and DeepSeek Harness; multilingual.
+- [ZhengXianTai/dsh-mindmap](https://github.com/ZhengXianTai/dsh-mindmap) — Map-first DeepSeek Harness plugin: the session tree is the main mind map, with frosted floating chat, type-to-fork subtopics, rename, turn rewind, archive and resizable windows.
