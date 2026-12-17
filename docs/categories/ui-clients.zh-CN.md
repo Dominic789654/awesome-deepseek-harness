@@ -2778,3 +2778,12 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [xiaonerner0821/dsh-hanmo](https://github.com/xiaonerner0821/dsh-hanmo) —— DSH Web 界面的外观插件：自带多种配色（含 DeepSeek Harness、One Dark Pro、Dracula）、渐变天空主题，以及跟随真实太阳的「天色」主题；另有侧边栏样式、字体与透明度调节，和带内置编辑器的文件预览标签页。
 
 - [xiaonerner0821/dsh-multi-session](https://github.com/xiaonerner0821/dsh-multi-session) —— DSH Web 与桌面端的会话标签栏：标签按彩色工作区分组且可折叠，带四态状态点、拖拽排序与最近关闭列表（npm 包名 dsh-multitab）。
+
+- [CheeseAgent/dsh-whale-office](https://github.com/CheeseAgent/dsh-whale-office) —— 面向 Windows 的 DeepSeek Harness 无边框像素鲸鱼办公室桌宠：工位实时显示会话状态、旋转椅、跟随会话头部的帽子、子代理小鲸鱼、动态显示器、滑动玻璃门与自动节日主题。
+- [fyx123fyx/dsh-restart-button](https://github.com/fyx123fyx/dsh-restart-button) —— 面向 Windows 上 DSH Desktop 的一键重启按钮：先备份当前会话，再退出并重新启动整个客户端回到默认页面。
+- [Lh1314-China/dsh-shore](https://github.com/Lh1314-China/dsh-shore) —— dsh-shore · 随身岸 2.0：DeepSeek Harness 的手机 H5 控制台，支持会话、流式输出、审批、文件、E2EE、Web Push 与 PWA。
+- [liasece/oh-my-dsh](https://github.com/liasece/oh-my-dsh) —— OhMyDSH：把峰谷动态、提示词候选与输入历史三合一做成一个 DSH 插件，含三个设置页且每项可独立开关。
+- [Luo16-MIKU/dsh-startup-screen-miku](https://github.com/Luo16-MIKU/dsh-startup-screen-miku) —— Miku Edition：独立的 DeepSeek Harness 启动动画插件，含全息唱片收尾、Miku RVC 语音与实时预览工作台。
+- [ryanmovie/dsh-mobile-selection-quote](https://github.com/ryanmovie/dsh-mobile-selection-quote) —— 面向移动端的 DeepSeek Harness 划词引用停靠栏：在输入框上方显示所选聊天文本，并将其作为官方引用插入。
+- [strange2000/dsh-tight-sidebar](https://github.com/strange2000/dsh-tight-sidebar) —— 为「工作区」腾出侧边栏纵向空间的 DSH 皮肤：把多个面板压成紧凑图标条（悬停显示文字），并把页脚图标并入账号行右侧。
+- [ZavionWang/dsh-seatmate](https://github.com/ZavionWang/dsh-seatmate) —— Seatmate：把任意 DSH 会话固定在右侧栏。

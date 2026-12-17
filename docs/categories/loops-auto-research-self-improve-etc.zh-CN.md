@@ -119,3 +119,5 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [icyaaaww/dsh-soul](https://github.com/icyaaaww/dsh-soul) —— DSH 经验沉淀与演化：覆盖八个 harness 组件，支持成对验证、试用激活、回滚与预算审计。
 
 - [kabuda2004/dsh-wake-loop](https://github.com/kabuda2004/dsh-wake-loop) —— 让单个 DSH 会话持续推进长任务：按计划以指定角色与动作唤醒，直到其报告完成。
+
+- [kw-96/dsh-mission-tower](https://github.com/kw-96/dsh-mission-tower) —— 任务塔：面向 DeepSeek Harness 的 7×24 自驱产品交付插件设计（设计阶段，尚无实现代码），覆盖发现、规划、实现、独立验证、合并、发布与迭代。

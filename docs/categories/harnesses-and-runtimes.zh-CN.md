@@ -1279,3 +1279,6 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [AgentsHarness/capri-host](https://github.com/AgentsHarness/capri-host) —— 设备端 Agent 宿主：把本机编程 Agent 远程接出来用，同一台设备可同时跑多种运行时（Pi、Grok Build，另有需显式启用的 DeepSeek Harness 与 Codex 实验适配），历史会话按原运行时恢复。
 - [gechengli/dsh-retry-guide](https://github.com/gechengli/dsh-retry-guide) —— 在 DeepSeek Harness 中为 HTTP 429 与 503 响应给出手动重试提示；只显示建议，不自动重试。
 - [LGCMcn/dsh-deveco](https://github.com/LGCMcn/dsh-deveco) —— DeepSeek Harness 接入华为 DevEco Code：原生 deveco 提供方，并提供 OpenAI 兼容的 /v1 API 网关。
+
+- [smileByLmy/dsh-auto-router](https://github.com/smileByLmy/dsh-auto-router) —— DeepSeek Harness 插件：把多个渠道的同名模型合并成「Auto」分组，按用户排定的优先级自动挑选渠道，在限额/鉴权失败或重试仍不通时切换到下一个。
+- [wanghaidong161925-cmd/dsh-gemini-web-edge-provider](https://github.com/wanghaidong161925-cmd/dsh-gemini-web-edge-provider) —— 面向 DeepSeek Harness 的 Google Gemini Web LLM 提供方（Hydrogen、Auto、Neon 与 Carbon/Ultra）：基于无浏览器 BG3 WebChannel 流式传输，支持客户端工具调用、隔离 Cookie 续期与回合后清理。

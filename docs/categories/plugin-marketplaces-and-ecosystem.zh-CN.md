@@ -335,3 +335,5 @@ _插件市场、安装管理器、索引与生态工具。_
 
 - [loglixiaobu/dsh-launchlight](https://github.com/loglixiaobu/dsh-launchlight) —— LaunchLight：面向 DSH 插件与技能的本地发布工作室，按文件证据做发布就绪检查，并生成双语 README 首屏、市场条目与渠道文案草稿。
 - [xiaobu573040026/dsh-skill-mcp-manager](https://github.com/xiaobu573040026/dsh-skill-mcp-manager) —— DSH 的技能、MCP 与规则统一管理组合包：规则只读；技能与 MCP 可发现、分类、搜索、安装与卸载，内置与第三方分区，图标平铺卡片。
+
+- [fengjiehzi/deepseek-plugins](https://github.com/fengjiehzi/deepseek-plugins) —— DeepSeek Harness 插件仓库：包含技能档案库（用 3D 书架浏览已安装技能）与回收站（会话与工作区可恢复删除），并提供可供 DSH「发现」读取的插件索引。

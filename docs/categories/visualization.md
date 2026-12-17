@@ -378,3 +378,5 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [atlas-pad/dsh-plugin](https://github.com/atlas-pad/dsh-plugin) — AtlasPad plugin for DeepSeek Harness: a live local MCP App whiteboard in the right sidebar.
 
 - [Nicelife1450/dsh-modulo](https://github.com/Nicelife1450/dsh-modulo) — Draws project architecture inside DeepSeek Harness chats and lets you explore dependencies down to the source file.
+
+- [toolsetlink/dsh-hive](https://github.com/toolsetlink/dsh-hive) — Hive Link: watch DeepSeek Harness agents work in a 3D bee garden and replay recorded sessions; install dsh-hive-link from npm.

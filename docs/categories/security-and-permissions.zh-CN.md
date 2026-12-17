@@ -477,3 +477,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [gifts1912/ShipShield](https://github.com/gifts1912/ShipShield) —— 本地提交前安全检查工具：脱敏密钥扫描、AI slopsquatting 供应链门禁、CWE SAST 与 CycloneDX SBOM 合规；在 DSH 等编码 Agent 中本地运行。
 - [gifts1912/undo-delete-file-snapshot-undovault](https://github.com/gifts1912/undo-delete-file-snapshot-undovault) —— 在 AI Agent 删除、移动或覆盖文件前先做快照，可从时间线一键回滚；在 DeepSeek Harness 等编码 Agent 中自动生效，快照保留在本地。
 - [ztxtech/layer-guard](https://github.com/ztxtech/layer-guard) —— 通过 MCP 工具与写前 Hook 按类别规则检查新建文件路径、建议正确目录，并签发或校验短期写入回执；包含 DSH runnerCommand 沙箱适配器（MIT）。
+
+- [AlmostDeclaes/dsh-permission-guard](https://github.com/AlmostDeclaes/dsh-permission-guard) —— DSH 权限守卫插件：恢复原生权限 UI，支持模型申请单次/计次/限时/永久授权、可编辑审批表单与临时全权限标记。

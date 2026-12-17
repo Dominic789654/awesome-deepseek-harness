@@ -548,3 +548,5 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [WyankinzZ/dsh-plugin-abap-diff](https://github.com/WyankinzZ/dsh-plugin-abap-diff) — Read-only ABAP change tracker and embedded Diff workbench for abap-adt MCP servers, with Git-style diffs.
 
 - [xkk6663/kharon-ide](https://github.com/xkk6663/kharon-ide) — Kharon: a DSH plugin for embedded Zephyr development with a workspace tree, toolchain status and build, flash, serial and debug steps that record evidence; browser cockpit for people and CLI for agents.
+
+- [zhangmuchangqing/dsh-pstack-mode](https://github.com/zhangmuchangqing/dsh-pstack-mode) — pstack coding mode for DeepSeek Harness: engineering playbooks, independent verification, and on-demand UI design.

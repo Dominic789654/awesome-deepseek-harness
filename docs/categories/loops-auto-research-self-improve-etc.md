@@ -115,3 +115,5 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [icyaaaww/dsh-soul](https://github.com/icyaaaww/dsh-soul) — DSH experience compilation and evolution across eight harness components, with paired validation, trial activation, rollback and budget auditing.
 
 - [kabuda2004/dsh-wake-loop](https://github.com/kabuda2004/dsh-wake-loop) — Keeps one DSH session working on a long task: wakes it on a schedule with a role and an action until it reports done.
+
+- [kw-96/dsh-mission-tower](https://github.com/kw-96/dsh-mission-tower) — Mission Tower: a design-stage plugin for 7x24 autonomous product delivery in DeepSeek Harness, covering discovery, planning, implementation, independent verification, merge, release and iteration.
