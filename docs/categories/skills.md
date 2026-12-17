@@ -631,3 +631,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [onlyLT/wow-gongwen-writing](https://github.com/onlyLT/wow-gongwen-writing) — Agent Skill for Chinese official-document (gongwen) writing.
 
 - [clealove4396/gpt35-turbo-chat-skill](https://github.com/clealove4396/gpt35-turbo-chat-skill) — Portable agent skill emulating GPT-3.5-turbo chat: its style, September 2021 knowledge cutoff, 4096-token output ceiling and safety refusals.
+
+- [lishibin/dsh-skill-delta](https://github.com/lishibin/dsh-skill-delta) — Compare individual SKILL.md sections in DeepSeek Harness with paired model runs, local checks, and an offline Web report.

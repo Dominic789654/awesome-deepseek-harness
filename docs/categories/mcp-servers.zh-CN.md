@@ -4,6 +4,7 @@
 
 _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 
+- [Radarbg/radar-mcp-server](https://github.com/Radarbg/radar-mcp-server) —— 远程 MCP 服务器，通过 Streamable HTTP 提供按次付费的 x402 API 与 AI 工具（LLM、SERP、结构化抽取、KYB、加密数据）。MIT。
 - [citydirector/ui-locate-mcp](https://github.com/citydirector/ui-locate-mcp) —— 屏幕定位 MCP 插件：给出屏幕文字与图标的像素级精确坐标，以 DSH MCP bundle 形式提供。
 - [wangxinyuan0017/dsh-mcp-web-search](https://github.com/wangxinyuan0017/dsh-mcp-web-search) —— 面向 DSH 的网页搜索 MCP 服务。
 
@@ -360,3 +361,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [Riley221825/dsh-tuning](https://github.com/Riley221825/dsh-tuning) —— 面向 DeepSeek Harness 的昇腾 NPU 调优：提供 msprof / Ascend-doc MCP 服务器与随仓库附带的 msAgent skill 集合。
 - [ij8055563-wq/Autocat-mec](https://github.com/ij8055563-wq/Autocat-mec) —— 只读的 Solana 代币风险 MCP server：价格、市值、流动性、持有人、mint/freeze 权限、LP 锁定比例、RugCheck 风险评分与 50 条常见 Solana 报错解码，无需钱包与 API key。
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) —— 多引擎联网搜索与网页抓取 MCP 服务，支持引擎自动降级、图片搜索与公众号文章搜索，另附配套 DSH 插件包。
+
+- [GUNNN8/agy-dsh-bridge](https://github.com/GUNNN8/agy-dsh-bridge) —— 面向 DeepSeek Harness 的零依赖 MCP 桥接与 Antigravity 侧栏插件：原生异步后台运行、无 AGY token 的流式对话与模块化设置。

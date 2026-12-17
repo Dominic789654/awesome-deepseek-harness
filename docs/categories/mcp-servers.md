@@ -4,6 +4,7 @@
 
 _Model Context Protocol servers that contribute tools / prompts / resources to DSH._
 
+- [Radarbg/radar-mcp-server](https://github.com/Radarbg/radar-mcp-server) — Remote MCP server exposing pay-per-call x402 APIs and AI tools (LLM, SERP, structured extract, KYB, crypto) over Streamable HTTP. MIT.
 - [citydirector/ui-locate-mcp](https://github.com/citydirector/ui-locate-mcp) — Screen locator MCP plugin: pixel-exact coordinates for on-screen text and icons, served as a DeepSeek Harness MCP bundle.
 - [wangxinyuan0017/dsh-mcp-web-search](https://github.com/wangxinyuan0017/dsh-mcp-web-search) — A web search MCP server for DSH.
 
@@ -366,3 +367,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [Riley221825/dsh-tuning](https://github.com/Riley221825/dsh-tuning) — Ascend NPU tuning for DeepSeek Harness: msprof and Ascend-doc MCP servers plus a vendored msAgent skills collection.
 - [ij8055563-wq/Autocat-mec](https://github.com/ij8055563-wq/Autocat-mec) — Read-only Solana token risk server: price, market cap, liquidity, holders, mint and freeze authority, LP lock, RugCheck score and 50 decoded Solana errors, with no wallet or API key.
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) — Multi-engine web search and page-fetching MCP server with automatic engine fallback, image search and WeChat Official Account article search, plus a companion DSH plugin bundle.
+
+- [GUNNN8/agy-dsh-bridge](https://github.com/GUNNN8/agy-dsh-bridge) — Zero-dependency MCP bridge and Antigravity sidebar plugin for DeepSeek Harness: native async background runs, token-free streaming chat, and modular settings.
