@@ -616,3 +616,6 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [waknow/dsh-provider-usage](https://github.com/waknow/dsh-provider-usage) — DSH Web plugin: a usage ring to the left of the model selector showing OpenCode Go and Ollama Cloud quota, reset countdown, tokens and cost per million tokens.
 
 - [yysf-Fiee/dsh-pilot](https://github.com/yysf-Fiee/dsh-pilot) — DSH Pilot cost manager for DeepSeek Harness: sub-agent cost estimates, concurrency tuning, budget alerts and per-session statistics.
+
+- [cxxdd-dd/dsh-plugin-hourglass](https://github.com/cxxdd-dd/dsh-plugin-hourglass) — Hourglass: pauses model calls during DeepSeek peak hours and resumes automatically off-peak.
+- [masic123/dsh-sidebar-balance](https://github.com/masic123/dsh-sidebar-balance) — DeepSeek Harness UI plugin that shows your DeepSeek account balance at the right end of the account row in the left sidebar.

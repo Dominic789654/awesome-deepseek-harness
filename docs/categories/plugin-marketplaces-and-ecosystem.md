@@ -330,3 +330,4 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 
 - [loglixiaobu/dsh-launchlight](https://github.com/loglixiaobu/dsh-launchlight) — LaunchLight: local launch studio for DSH plugins and skills, with launch-readiness checks that cite file evidence and drafts of bilingual README hero, marketplace entry and channel copy.
 - [xiaobu573040026/dsh-skill-mcp-manager](https://github.com/xiaobu573040026/dsh-skill-mcp-manager) — Skill, MCP and rule manager bundle for DSH: rules are read-only; skills and MCP can be discovered, categorized, searched, installed and removed, with built-in and third-party sections and icon-tiled cards.
+

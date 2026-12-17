@@ -366,3 +366,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [Bnnforce/bnnqqbot](https://github.com/Bnnforce/bnnqqbot) — Modular QQ bot fork of dsh-qqbot, adding a module system, memory/narrative, gameplay, admin panel and detection tooling.
 
 - [lanbohello163/dsh-feishu-link](https://github.com/lanbohello163/dsh-feishu-link) — Bidirectional Feishu WebSocket bridge plugin for DeepSeek Harness.
+
+- [weisha1991/dsh-im-weixin](https://github.com/weisha1991/dsh-im-weixin) — WeChat (Weixin iLink) IM platform plugin for DeepSeek Harness.

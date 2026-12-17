@@ -632,3 +632,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [onlyLT/wow-gongwen-writing](https://github.com/onlyLT/wow-gongwen-writing) —— 面向公文写作的 Agent Skill。
 
 - [clealove4396/gpt35-turbo-chat-skill](https://github.com/clealove4396/gpt35-turbo-chat-skill) —— 便携式 Agent Skill：模拟 GPT-3.5-turbo 对话风格、2021 年 9 月知识截止、4096 token 输出上限与安全拒答。
+
+- [lishibin/dsh-skill-delta](https://github.com/lishibin/dsh-skill-delta) —— 在 DeepSeek Harness 中对比单个 SKILL.md 章节：支持配对模型运行、本地检查与离线 Web 报告。

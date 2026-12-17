@@ -340,3 +340,5 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [HinataYoki/dsh-infocus](https://github.com/HinataYoki/dsh-infocus) — InFocus: an enhanced PTC preset for DeepSeek Harness that trims tool context, reduces distractions and keeps the model focused on the task.
 - [YuanweiWu911/dsh-remote-model](https://github.com/YuanweiWu911/dsh-remote-model) — Remote vLLM (Anthropic-compatible) model provider with an in-UI server manager: SSH password tunnels or direct HTTP.
 - [osman3n/dsh-safe](https://github.com/osman3n/dsh-safe) — Recover a broken DeepSeek Harness profile: test-boot a copy, disable selected plugins, snapshots and a local recovery UI.
+
+- [Derrick-PENG/dsh-plugin-expert-mode](https://github.com/Derrick-PENG/dsh-plugin-expert-mode) — Expert mode for DSH: restate the request and wait for confirmation before acting, report progress by stage, stop to handle interruptions, and cite evidence.

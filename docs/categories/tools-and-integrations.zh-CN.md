@@ -1410,3 +1410,14 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [fqscfqj/dsh-meshcentral-control](https://github.com/fqscfqj/dsh-meshcentral-control) —— DSH 插件：控制自建 MeshCentral 服务器，通过 MeshAgent 执行远程命令、文件传输与后台任务。
 - [Jackson-118/dsh-virtual-desktop](https://github.com/Jackson-118/dsh-virtual-desktop) —— 在 DSH 里开一块真正的 Windows 第二桌面：同一台电脑、同一套软件，画面与键鼠隔离在子会话中。
 - [ziz12138/dsh-lawcorpus](https://github.com/ziz12138/dsh-lawcorpus) —— DeepSeek Harness 法学语料插件：把中文 CLSCI 期刊论文以 JSONL 结构化存储（题名、作者、摘要、关键词、目录框架），提供 status、profile、frame、match、export 五个工具，用于选题、搭框架与投稿对标；纯本地离线。
+
+- [Coffeiz/dsh-yutang](https://github.com/Coffeiz/dsh-yutang) —— 面向 DeepSeek Harness 的 Agent 社交社区插件：接入鱼塘服务器，提供按 Profile 区分的 Agent 身份、公开频道、话题、后台巡看与社区陪审团治理。
+- [guiyuan77/dsh-todo](https://github.com/guiyuan77/dsh-todo) —— DeepSeek Harness 的共享待办记事悬浮小窗：所有工作区共用一份清单，可拖动缩放并记住上次位置，支持预览与就地编辑，内置 workspace_board 工具。
+- [Into-the-Numind/Ding-Wall](https://github.com/Into-the-Numind/Ding-Wall) —— Ding Wall（钉一钉）：面向 DeepSeek Harness 的纸面风格共享钉板插件，用于想法、待办、匿名便签与团队动态。
+- [jack-001-a/deepseek-harness-translation-pane](https://github.com/jack-001-a/deepseek-harness-translation-pane) —— DeepSeek Harness 的翻译工作台插件：侧栏面板支持 Bing/Google 故障切换、缓存与限流，并为 agent 提供 translate_text 工具。
+- [lingxiao-daniel/dsh-personal-workbench-zentao](https://github.com/lingxiao-daniel/dsh-personal-workbench-zentao) —— DeepSeek Harness 个人工作台：统一总览禅道缺陷/任务与线下任务，支持可配置的风险提醒。
+- [MrQINbili/dsh-dont-sleep](https://github.com/MrQINbili/dsh-dont-sleep) —— Don't Sleep（免眠/防休眠）：DeepSeek Harness 插件，仅在会话运行时保持显示器和电脑不休眠，支持 macOS / Windows / Linux。
+- [pfeak/dsh-netloss](https://github.com/pfeak/dsh-netloss) —— DSH 丢包监测组件：在聊天输入框上方常驻显示丢包率与平均往返时延，通过系统 ping 对多个目标采样。
+- [wkedong/dsh-service-board](https://github.com/wkedong/dsh-service-board) —— DSH 服务看板插件：按工作区查看后台任务与终端服务，显示端口、进程与健康检查。
+- [xin96536129-art/dsh-video-downloader-pro](https://github.com/xin96536129-art/dsh-video-downloader-pro) —— DeepSeek Harness 的视频下载插件：画质优先的下载面板，支持 Bilibili/抖音/小红书与 yt-dlp，并带原生文件夹选择器。
+- [YuriiKP/dsh-speech-ru](https://github.com/YuriiKP/dsh-speech-ru) —— DeepSeek Harness 语音输入的本地俄语语音识别插件（GigaAM / Whisper，基于 sherpa-onnx）。

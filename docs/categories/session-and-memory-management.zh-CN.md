@@ -1212,3 +1212,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [w21180239/dsh-self-compact](https://github.com/w21180239/dsh-self-compact) —— DeepSeek Harness 的智能体自发压缩：由模型选里程碑并写交接，回合结束后执行原生压缩，之后自动恢复工作。
 - [yvaine2007/dsh-context-manager](https://github.com/yvaine2007/dsh-context-manager) —— DeepSeek Harness 上下文管理器：自动压缩控制，并把工具输出卸载到 SQLite，提供 ctx_search 与 ctx_resume。
 - [raccoon0v0/dsh-auto-session-grouper](https://github.com/raccoon0v0/dsh-auto-session-grouper) —— 将新对话按主题自动归入 dsh-session-grove 自由分组：优先复用已有分组，确无适配主题才新建；首次启用回填未分组历史，之后每新增 15 个对话巡检一次，并保留手工调整。
+
+- [chunnim1/dsh-ai-growth](https://github.com/chunnim1/dsh-ai-growth) —— 面向 DeepSeek Harness Desktop 的本地记忆插件：每轮对话结束后将待办、规则、记忆与经验整理为可读可改的 Markdown 档案，并可在确认后把协作偏好注入后续会话。
+- [lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation](https://github.com/lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation) —— DeepSeek Harness 的永久删除对话记录插件。
+- [yearring/yearring](https://github.com/yearring/yearring) —— 年轮 Yearring：面向 DeepSeek Harness 的本地优先长期记忆插件，抽取并索引对话，在需要时把旧事递回。

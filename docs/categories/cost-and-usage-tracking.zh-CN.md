@@ -617,3 +617,6 @@ _token 用量、成本看板与预算告警插件。_
 - [waknow/dsh-provider-usage](https://github.com/waknow/dsh-provider-usage) —— DSH Web 插件：模型选择器左侧的用量圆环，显示 OpenCode Go / Ollama Cloud 的额度、重置倒计时、token 与每百万 token 成本。
 
 - [yysf-Fiee/dsh-pilot](https://github.com/yysf-Fiee/dsh-pilot) —— DSH Pilot 智能成本管家：子智能体成本估算、并发调节、预算预警与按会话统计。
+
+- [cxxdd-dd/dsh-plugin-hourglass](https://github.com/cxxdd-dd/dsh-plugin-hourglass) —— Hourglass：在 DeepSeek 高峰时段暂停模型调用，并在低谷时段自动恢复。
+- [masic123/dsh-sidebar-balance](https://github.com/masic123/dsh-sidebar-balance) —— DeepSeek Harness UI 插件：在左侧栏账号行的右端显示 DeepSeek 账户余额。
