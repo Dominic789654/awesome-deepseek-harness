@@ -1218,3 +1218,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [chunnim1/dsh-ai-growth](https://github.com/chunnim1/dsh-ai-growth) — Local-first memory plugin for DeepSeek Harness Desktop: after each turn, writes readable, editable Markdown archives (todos, rules, memory and lessons) and can inject confirmed collaboration preferences into future sessions.
 - [lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation](https://github.com/lengkuxiaomao/mawenzhi-dsh-plugin-delete-conversation) — Plugin for permanently deleting conversation records in DeepSeek Harness.
 - [yearring/yearring](https://github.com/yearring/yearring) — Yearring: a local-first long-term memory plugin for DeepSeek Harness that stores conversations, builds indexes, and brings past context back when needed.
+
+- [KongQ-i/dsh-memory](https://github.com/KongQ-i/dsh-memory) — Local-first long-term memory plugin for DeepSeek Harness: deterministic recall, transactional writes, automatic consolidation and cross-session memory.
+- [shihua0721/dsh-mneme](https://github.com/shihua0721/dsh-mneme) — Long-term memory plugin for DeepSeek Harness: source-attributed notes, per-entry correction and revocation, safe by default.
+- [thawline/dsh-memewiki](https://github.com/thawline/dsh-memewiki) — Meme and slang encyclopedia plugin: looks up memes and injects context so the model does not guess, with one-click community lexicon download and submissions.

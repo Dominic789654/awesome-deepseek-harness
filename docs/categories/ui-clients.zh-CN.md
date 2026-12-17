@@ -2787,3 +2787,15 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [ryanmovie/dsh-mobile-selection-quote](https://github.com/ryanmovie/dsh-mobile-selection-quote) —— 面向移动端的 DeepSeek Harness 划词引用停靠栏：在输入框上方显示所选聊天文本，并将其作为官方引用插入。
 - [strange2000/dsh-tight-sidebar](https://github.com/strange2000/dsh-tight-sidebar) —— 为「工作区」腾出侧边栏纵向空间的 DSH 皮肤：把多个面板压成紧凑图标条（悬停显示文字），并把页脚图标并入账号行右侧。
 - [ZavionWang/dsh-seatmate](https://github.com/ZavionWang/dsh-seatmate) —— Seatmate：把任意 DSH 会话固定在右侧栏。
+
+- [fengyang86/dsh-byplay](https://github.com/fengyang86/dsh-byplay) —— Byplay（侧聊）：DeepSeek Harness 的右侧栏侧聊与 Agent 会话编排工具。
+- [Hy-ou/dsh-theme-levitate](https://github.com/Hy-ou/dsh-theme-levitate) —— LEVITATE：DeepSeek Harness 的深空呼吸玻璃主题插件，带漂浮半调粒子、磨砂玻璃界面与实时调节面板。
+- [Kascox/dsh-toolkit-model-defaults](https://github.com/Kascox/dsh-toolkit-model-defaults) —— 型号支持时默认预选 medium 推理等级，用户仍可更改；停用插件即恢复原生默认值。
+- [Kascox/dsh-toolkit-sidebar-manager](https://github.com/Kascox/dsh-toolkit-sidebar-manager) —— 在侧栏「更多」中显示、隐藏或上下移动面板入口；本机所有工作区共用布局，可一键恢复默认顺序。
+- [KongQ-i/atomic-kit](https://github.com/KongQ-i/atomic-kit) —— 面向 DSH 的 Atomic 组件库：提供自包含的 UI 交互组件，Agent 可通过 atomic_kit 工具先查后改（MIT）。
+- [kyf778/dsh-codex-reasoning-slider](https://github.com/kyf778/dsh-codex-reasoning-slider) —— 用于 DeepSeek Harness 模型选择器的 Codex 风格推理强度滑块。
+- [mono-kit/dsh-sidechat-enhancements](https://github.com/mono-kit/dsh-sidechat-enhancements) —— 官方实验性 DSH 侧聊插件的增强层：在右侧栏起始页增加 Side chat 卡片。
+- [QIFANAI/dsh-startup-zero](https://github.com/QIFANAI/dsh-startup-zero) —— DeepSeek Harness 开源启动动画与界面皮肤插件，含启动音轨、两页设置界面与自检（Windows/macOS，MIT）。
+- [RSLN-creator/dsh-focus-island](https://github.com/RSLN-creator/dsh-focus-island) —— 惜时岛：DeepSeek Harness 右上角灵动岛计时与资源面板，含被动停留计时、自定义任务与 CPU/GPU/内存/温度读数。
+- [Ycet/dsh-awesome-hud](https://github.com/Ycet/dsh-awesome-hud) —— DSH 侧边 HUD 面板：包含可自定义显示的信息模块，集成压缩上下文、查看 git graph 等功能。
+- [yishang1234/dsh-frostfall](https://github.com/yishang1234/dsh-frostfall) —— 雪落霜生（Frostfall）：给 DSH 输入框加一场会呼吸的雪——积雪随上下文变厚，霜花随草稿融化，敲字扬起雪粉。

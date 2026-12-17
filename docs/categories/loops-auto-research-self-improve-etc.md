@@ -117,3 +117,5 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [kabuda2004/dsh-wake-loop](https://github.com/kabuda2004/dsh-wake-loop) — Keeps one DSH session working on a long task: wakes it on a schedule with a role and an action until it reports done.
 
 - [kw-96/dsh-mission-tower](https://github.com/kw-96/dsh-mission-tower) — Mission Tower: a design-stage plugin for 7x24 autonomous product delivery in DeepSeek Harness, covering discovery, planning, implementation, independent verification, merge, release and iteration.
+
+- [Kascox/dsh-toolkit-plan-goal](https://github.com/Kascox/dsh-toolkit-plan-goal) — Adds an 'execute in goal mode' option to the plan review card: turns the pending plan into a persistent goal and approves it, then continues automatically after each turn until the goal is complete or needs human input.

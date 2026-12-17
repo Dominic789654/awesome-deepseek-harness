@@ -1421,3 +1421,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [wkedong/dsh-service-board](https://github.com/wkedong/dsh-service-board) —— DSH 服务看板插件：按工作区查看后台任务与终端服务，显示端口、进程与健康检查。
 - [xin96536129-art/dsh-video-downloader-pro](https://github.com/xin96536129-art/dsh-video-downloader-pro) —— DeepSeek Harness 的视频下载插件：画质优先的下载面板，支持 Bilibili/抖音/小红书与 yt-dlp，并带原生文件夹选择器。
 - [YuriiKP/dsh-speech-ru](https://github.com/YuriiKP/dsh-speech-ru) —— DeepSeek Harness 语音输入的本地俄语语音识别插件（GigaAM / Whisper，基于 sherpa-onnx）。
+
+- [BlkSword/dsh-flowus](https://github.com/BlkSword/dsh-flowus) —— DeepSeek Harness 的 FlowUs 集成插件：通过 OAuth 2.1 浏览器授权接入 FlowUs 官方 MCP 服务器，把 FlowUs 工具注册为 Agent 原生工具，并提供 /flowus 命令与设置面板页面。
+- [CXk253-chenxing/dsh-chunk-download](https://github.com/CXk253-chenxing/dsh-chunk-download) —— 供 AI Agent 使用的 HTTP Range 分片下载器（DeepSeek Harness 插件）：多连接并发、断点续传、暂停/恢复、限速与队列，跨平台可用。
+- [FrozMN/dsh-isthat-TRUE](https://github.com/FrozMN/dsh-isthat-TRUE) —— DeepSeek Harness 的快速事实核查输入插件：粘贴文本、网页链接或图片，发送封装好的核查提示词。
+- [Kascox/dsh-toolkit-contract-dashboard](https://github.com/Kascox/dsh-toolkit-contract-dashboard) —— 在左侧栏打开只读的币安 U 本位永续合约公共行情面板：覆盖主流币、TradFi 美股合约与自选合约的最新价、24h 涨跌幅、成交额、资金费率与持仓量；无需 API Key，不接入账户或持仓。
+- [ki11a-Conton/dsh-remote-control](https://github.com/ki11a-Conton/dsh-remote-control) —— 面向 DSH Desktop 的自托管手机远控：Rust HTTP/WS 反向代理、二维码或一次性链接配对，可选 SSH 隧道守护。
+- [northernmountai8n/dsh-live-voice-input](https://github.com/northernmountai8n/dsh-live-voice-input) —— DeepSeek Harness 实时语音听写：说话时由本地 SenseVoice 持续更新，并提供按成本分块的 DeepSeek API 转写。
+- [Packce/dsh-tasklist](https://github.com/Packce/dsh-tasklist) —— DeepSeek Harness 插件：把学习资料或工作任务拆成可执行、可排期的任务清单，确认后写入飞书云文档与多维表格；侧边栏面板提供四象限、日历、完成进度与复盘。
+- [wd-Su/paper-reader-dsh](https://github.com/wd-Su/paper-reader-dsh) —— DeepSeek Harness 的论文阅读与划词翻译插件：支持 PDF、Markdown、手写批注、语境翻译、本地词库、AI 问答与原文跳转，也可用于一般 PDF 阅读。
+- [zhangmuchangqing/api-detect](https://github.com/zhangmuchangqing/api-detect) —— DeepSeek Harness 的 API 检测插件：贴入 API 地址与 Key，判断可用性、速度与稳定性，通过后可一键登记模型。

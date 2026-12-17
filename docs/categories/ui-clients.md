@@ -2816,3 +2816,15 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [ryanmovie/dsh-mobile-selection-quote](https://github.com/ryanmovie/dsh-mobile-selection-quote) — Mobile-only selection quote dock for DeepSeek Harness: shows selected chat text above the composer and inserts it as an official quote.
 - [strange2000/dsh-tight-sidebar](https://github.com/strange2000/dsh-tight-sidebar) — A DeepSeek Harness skin that frees vertical sidebar space for workspaces: compresses panels into a compact icon bar with hover labels and moves footer icons into the account row.
 - [ZavionWang/dsh-seatmate](https://github.com/ZavionWang/dsh-seatmate) — Seatmate: pin any DSH session in the right sidebar.
+
+- [fengyang86/dsh-byplay](https://github.com/fengyang86/dsh-byplay) — Byplay (side chat): right-sidebar side conversations and agent session orchestration tools for DeepSeek Harness.
+- [Hy-ou/dsh-theme-levitate](https://github.com/Hy-ou/dsh-theme-levitate) — LEVITATE: deep-space breathing glass theme plugin for DeepSeek Harness, with drifting halftone particles, frosted-glass chrome and a live tuner panel.
+- [Kascox/dsh-toolkit-model-defaults](https://github.com/Kascox/dsh-toolkit-model-defaults) — Preselects the medium reasoning level by default when a model supports it, while leaving the choice editable; disabling the plugin restores the native default.
+- [Kascox/dsh-toolkit-sidebar-manager](https://github.com/Kascox/dsh-toolkit-sidebar-manager) — Shows, hides and reorders sidebar panel entries under 'More'; the layout is shared across workspaces on the machine and can be reset to default.
+- [KongQ-i/atomic-kit](https://github.com/KongQ-i/atomic-kit) — Atomic component library for DSH: self-contained UI interaction components that the agent can query and modify through the atomic_kit tool (MIT).
+- [kyf778/dsh-codex-reasoning-slider](https://github.com/kyf778/dsh-codex-reasoning-slider) — Codex-style reasoning-effort slider for the DeepSeek Harness model picker.
+- [mono-kit/dsh-sidechat-enhancements](https://github.com/mono-kit/dsh-sidechat-enhancements) — Enhancement layer for the official experimental DSH side-conversation plugin: adds a Side chat card to the right-sidebar Start page.
+- [QIFANAI/dsh-startup-zero](https://github.com/QIFANAI/dsh-startup-zero) — Open-source startup animation and interface skin plugin for DeepSeek Harness, with a startup audio track, a two-page settings UI and self-check (Windows/macOS, MIT).
+- [RSLN-creator/dsh-focus-island](https://github.com/RSLN-creator/dsh-focus-island) — Focus island: a top-right dynamic-island timer and resource panel for DeepSeek Harness, with passive dwell timing, custom tasks and CPU/GPU/memory/temperature readouts.
+- [Ycet/dsh-awesome-hud](https://github.com/Ycet/dsh-awesome-hud) — Side HUD panel for DSH with configurable information modules, including context compression and a git graph view.
+- [yishang1234/dsh-frostfall](https://github.com/yishang1234/dsh-frostfall) — Frostfall: a snow effect for the DSH composer — snow accumulates with context, frost melts with the draft, and typing raises snow powder.

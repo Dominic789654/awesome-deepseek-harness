@@ -370,3 +370,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 
 - [DDL095/dsh-moa-native](https://github.com/DDL095/dsh-moa-native) — Native Mixture-of-Agents for DeepSeek Harness: reference models produce pre-run drafts in parallel each turn, and one acting model executes with full tooling.
 - [lllle1yh/dsh-Uat](https://github.com/lllle1yh/dsh-Uat) — Unified Agent Terminal: brings Claude Code, Codex, OpenCode, Kimi Code, ZCode, Pi and other local CLI agents into DeepSeek Harness conversation tabs.
+
+- [fngeeeeeeeee/agent-group](https://github.com/fngeeeeeeeee/agent-group) — Multi-agent collaboration workbench: orchestrates locally installed AI CLIs (Claude Code, Codex CLI, Antigravity, DeepSeek Harness) as a group chat, with a leader dispatching work, members accepting tasks, and a shared workspace and task board.

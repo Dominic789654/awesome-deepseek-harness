@@ -550,3 +550,5 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [xkk6663/kharon-ide](https://github.com/xkk6663/kharon-ide) — Kharon: a DSH plugin for embedded Zephyr development with a workspace tree, toolchain status and build, flash, serial and debug steps that record evidence; browser cockpit for people and CLI for agents.
 
 - [zhangmuchangqing/dsh-pstack-mode](https://github.com/zhangmuchangqing/dsh-pstack-mode) — pstack coding mode for DeepSeek Harness: engineering playbooks, independent verification, and on-demand UI design.
+
+- [Wyh-4/dsh-project-blueprint](https://github.com/Wyh-4/dsh-project-blueprint) — Generates a project structure and execution-logic blueprint before DeepSeek Harness creates any program.

@@ -547,3 +547,5 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [xkk6663/kharon-ide](https://github.com/xkk6663/kharon-ide) —— Kharon：面向 Zephyr 嵌入式开发的 DSH 插件，提供工作区树、工具链状态与编译、烧录、串口、调试步骤并留存证据；浏览器驾驶舱给人看，命令行给 Agent 用。
 
 - [zhangmuchangqing/dsh-pstack-mode](https://github.com/zhangmuchangqing/dsh-pstack-mode) —— 面向 DeepSeek Harness 的 pstack 编码模式：提供工程手册、独立验证与按需 UI 设计。
+
+- [Wyh-4/dsh-project-blueprint](https://github.com/Wyh-4/dsh-project-blueprint) —— 在 DeepSeek Harness 创建任何程序前，先生成项目结构与执行逻辑蓝图。
