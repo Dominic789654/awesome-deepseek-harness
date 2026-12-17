@@ -1281,5 +1281,3 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 
 - [smileByLmy/dsh-auto-router](https://github.com/smileByLmy/dsh-auto-router) — DeepSeek Harness plugin that merges same-named models from multiple channels into an Auto group and picks a channel by your priority order, switching to the next on quota/auth failure or repeated retries.
 - [wanghaidong161925-cmd/dsh-gemini-web-edge-provider](https://github.com/wanghaidong161925-cmd/dsh-gemini-web-edge-provider) — Google Gemini Web LLM provider for DeepSeek Harness (Hydrogen, Auto, Neon and Carbon/Ultra): browserless BG3 WebChannel streaming with client tool calling, isolated cookie renewal and post-turn cleanup.
-
-- [sai841/dsh-manifest](https://github.com/sai841/dsh-manifest) — Open roadmap project to make DeepSeek Harness the default intent and orchestration layer of a Windows PC: native immersion, safe desktop capture and containers.
