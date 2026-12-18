@@ -1225,3 +1225,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [carloskey/dsh-session-archive-manager](https://github.com/carloskey/dsh-session-archive-manager) —— 会话归档控制台：通过 Agent 工具归档具名会话，按归档状态与工作区管理会话，查看只读统计，并可在页面中取消归档或永久删除已归档会话。
 - [erlingmijiang/dsh-llm-wiki-plus](https://github.com/erlingmijiang/dsh-llm-wiki-plus) —— LLM Wiki Plus：可配置 Profile 的本地知识库引擎，以断言为真相、以本体为闸门，图谱从断言中生长。
 - [kabuda2004/dsh-twin-memory](https://github.com/kabuda2004/dsh-twin-memory) —— 本地优先的分层长期记忆插件：保存原始记录、时序事实与版本化画像，支持可重建的全文检索、夜间蒸馏与自我复核工具，并用独立账本记录。
+- [maxlu0519/dsh-cross-session-search](https://github.com/maxlu0519/dsh-cross-session-search) —— DeepSeek Harness 跨会话内容搜索插件，支持按时间、工作区与结果数量过滤。
+- [wb1837975922-sys/dsh-handoff-card](https://github.com/wb1837975922-sys/dsh-handoff-card) —— 面向 DeepSeek Harness Agent 的工作区本地、带证据记录的任务交接卡片。
+- [wxp203/dsh-mimo-memory](https://github.com/wxp203/dsh-mimo-memory) —— 面向 DeepSeek Harness 的独立长期记忆插件：Markdown 分层记忆、SQLite FTS5/BM25 跨会话检索、11 节会话检查点、上下文带回、Dream 记忆整合与 Distill 工作流提炼。
+- [Real-WangLe/dsh-WikiBrain](https://github.com/Real-WangLe/dsh-WikiBrain) —— DeepSeek Harness 插件：把资料编译成互链、可审计的 Markdown 知识库（LLM Wiki / OKF），提供 3D 知识星图、多套配色、带引用的 AI 问答、人工复核与冲突标记。

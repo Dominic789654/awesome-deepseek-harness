@@ -1287,3 +1287,6 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [snnh/dsh-role-config](https://github.com/snnh/dsh-role-config) —— DSH 角色预设与模型池：把任务委派给角色，按运维规则选择模型，失败时沿角色的回退链尝试。
 - [lcyHCLWR/qwen4-console](https://github.com/lcyHCLWR/qwen4-console) —— Qwen4 调试台：在 AMD RDNA3 显卡上通过 WSL2 与 Radiance 引擎本地运行 Qwen4 模型的 DeepSeek Harness 插件，管理本地模型，并提供 WSL/ROCm/引擎/模型/DSH 接入的一键安装器。
 - [nk6tnyvw2z-pixel/dsh-raccoon-connect](https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect) —— 让 DeepSeek Harness 使用商汤小浣熊（xiaohuanxiong.com）账号的 Token 积分作为模型供应商。
+- [paranoidPhantom/cloud-dsh](https://github.com/paranoidPhantom/cloud-dsh) —— 开箱即用的云端 DeepSeek Harness 部署方案，使用 Telegram OAuth 登录。
+- [SparklingAstronaut/dsh-env-kit](https://github.com/SparklingAstronaut/dsh-env-kit) —— 面向官方 DeepSeek Harness（Windows x64）的离线安装包：下载解压后双击 Install.cmd，一次装好一组固定插件，自动备份、可撤销，无需 Node、pnpm 或 GitHub 账号。
+- [xuanyuanchumo/dsh-env-general](https://github.com/xuanyuanchumo/dsh-env-general) —— DeepSeek Harness 的统一环境与运行时管理器。

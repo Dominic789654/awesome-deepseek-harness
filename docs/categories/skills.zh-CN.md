@@ -639,3 +639,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Sunset-Shimmer-Devil/dsh-skill-ios-adblock](https://github.com/Sunset-Shimmer-Devil/dsh-skill-ios-adblock) —— 给 iPhone 去开屏广告的 DNS 过滤技能：自建 AdGuard Home + DoH 隧道，或使用公共去广告 DNS。
 - [szy383300/dsh-bim-modeling-playbook](https://github.com/szy383300/dsh-bim-modeling-playbook) —— DeepSeek Harness 插件：把 Revit 建筑与结构建模实战经验封装成可按需加载的技能，含工作包门禁、L0/L1/L2 复核、建模套路、BIMToolkit MCP Bridge 说明与模板。
 - [glimmer-hey/skill-center](https://github.com/glimmer-hey/skill-center) —— 技能中心：提供可视化界面管理本地 open-pstack 技能的 DeepSeek Harness 插件。
+- [BingGuanqi/speak-human](https://github.com/BingGuanqi/speak-human) —— 把 AI 和开发者的技术回复讲成人话的 Agent Skill 与插件，区分事实、推测和下一步；支持 Codex、Claude Code、DSH 与 Open Mirror。
+- [mozunking/peipao-planning](https://github.com/mozunking/peipao-planning) —— 学习规划 Agent Skill：从截止日期倒推、按小时计量、ABC 任务分级与 If-Then 备用方案，并以 DSH bundle 形式提供，含参考文档与加载检查器。

@@ -1448,3 +1448,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [shalockcurry-sketch/dsh-study-workbench](https://github.com/shalockcurry-sketch/dsh-study-workbench) —— 把学习流程做成 DSH 插件：右侧栏面板、功能开关、学习技能与可移植工作台模板。
 - [tingfeng007/deepseek-creator-studio](https://github.com/tingfeng007/deepseek-creator-studio) —— 文枢工坊（QuillAxis）：面向自媒体与小说创作的 DeepSeek Harness 全链路 AI 创作工作台插件，含灵感雷达、公众号排版与主题推送、小红书本地高清信息图、长短篇小说封面工坊与只读 AI 顾问、双模型路由与安全确认门禁。
 - [MegaPandas/dsh-stock-research](https://github.com/MegaPandas/dsh-stock-research) —— 多智能体研究插件：基于固定数据快照分析单只 A 股与美股，并保存证据与报告以供复核。
+- [123cxk312/dsh-map](https://github.com/123cxk312/dsh-map) —— 面向 DeepSeek Harness 的 2D 地图数据库与导航工具：BASE + VAR + DYN 图层、只追加 LOG、map/nav 工具与 mapforge CLI。
+- [kfxhjz/dsh-device-mesh](https://github.com/kfxhjz/dsh-device-mesh) —— 配对多台 DeepSeek Harness 设备，并通过局域网/Tailscale 或自建中继远程控制，采用 Noise NK 端到端加密。
+- [lee88688/dsh-vibe-trading](https://github.com/lee88688/dsh-vibe-trading) —— 把 Vibe-Trading 的金融研究工具、技能与纪律带入 DeepSeek Harness 会话。
+- [Luys521/dsh-plugin-everything](https://github.com/Luys521/dsh-plugin-everything) —— 通过 Everything 全盘索引为 DeepSeek Harness 提供文件搜索，在 Windows 上毫秒级定位文件名与内容。
+- [Rndlab/live-subscriber](https://github.com/Rndlab/live-subscriber) —— 关注 B 站 UP 主、同步投稿、使用 B 站字幕，并用当前 DSH 模型把直播回放总结为日报。
+- [wangxule/dsh-blender-anything](https://github.com/wangxule/dsh-blender-anything) —— 面向 DeepSeek Harness 的参考驱动 Blender 建模：将视频、照片与高清静帧转为经审核的场景方案、Blender 模型与对比渲染图。
+- [wxp203/dsh-terminal-utf8](https://github.com/wxp203/dsh-terminal-utf8) —— 让 DeepSeek Harness 的所有终端默认使用 UTF-8，避免 Python 等命令行工具输出 GBK 字节。

@@ -2810,3 +2810,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [owenzhao/dsh-plugin-model-quick-select](https://github.com/owenzhao/dsh-plugin-model-quick-select) —— DeepSeek Harness 输入框模型菜单：顶部提供置顶与常用分区，切换模型时保留上次选择的推理强度。
 - [Urbaniron618/dsh-inspiration-wall](https://github.com/Urbaniron618/dsh-inspiration-wall) —— 本地便利贴墙插件：随手记录灵感，并可一键把便签转成完整提示词。
 - [ZHUBAI0528/dsh-client-ui-aqua-community-fix](https://github.com/ZHUBAI0528/dsh-client-ui-aqua-community-fix) —— Aqua 玻璃质感主题：可调模糊与磨砂、流体或壁纸背景、统一圆角；可一键切回原生界面，无需改动源码。
+- [Awenforever/dsh-multiview](https://github.com/Awenforever/dsh-multiview) —— DeepSeek Harness 多视图插件：并排显示 2-4 个实时会话，每个分栏都是真实的聊天界面。
+- [DawnFz/dsh-antigravity-theme](https://github.com/DawnFz/dsh-antigravity-theme) —— 受 Google Antigravity 启发的 DeepSeek Harness 明暗界面主题插件。
+- [Leesin596/dsh-thread-rail](https://github.com/Leesin596/dsh-thread-rail) —— 面向 DeepSeek Harness 会话的紧凑、可搜索回合导航栏。
+- [lidaiyue/dsh-ai-news](https://github.com/lidaiyue/dsh-ai-news) —— 在 DeepSeek Harness 会话标题栏展示 Today for AI 的 AI 动态。
+- [lidaiyue/dsh-market-indices](https://github.com/lidaiyue/dsh-market-indices) —— 在 DeepSeek Harness 会话标题栏显示市场行情卡片。
+- [zongmanqiu/dsh-plugins](https://github.com/zongmanqiu/dsh-plugins) —— DSH 社区插件合集；目前包含 dsh-chat-auto-width，让聊天消息列自动使用最大可用宽度。

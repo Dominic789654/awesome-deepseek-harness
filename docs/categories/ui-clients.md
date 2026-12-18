@@ -2839,3 +2839,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [owenzhao/dsh-plugin-model-quick-select](https://github.com/owenzhao/dsh-plugin-model-quick-select) — Composer model menu for DeepSeek Harness with pinned and frequently-used sections on top, and model switches that keep the last chosen reasoning effort.
 - [Urbaniron618/dsh-inspiration-wall](https://github.com/Urbaniron618/dsh-inspiration-wall) — A local sticky-note wall plugin for DeepSeek Harness: capture ideas and turn them into complete prompts with one click.
 - [ZHUBAI0528/dsh-client-ui-aqua-community-fix](https://github.com/ZHUBAI0528/dsh-client-ui-aqua-community-fix) — Aqua glassmorphism theme for DeepSeek Harness: adjustable blur and frost, fluid or wallpaper backdrop, unified corners, and a toggle back to the stock UI without source changes.
+- [Awenforever/dsh-multiview](https://github.com/Awenforever/dsh-multiview) — Multi-view plugin for DeepSeek Harness: shows 2-4 live conversations side by side, each pane rendering the real chat.
+- [DawnFz/dsh-antigravity-theme](https://github.com/DawnFz/dsh-antigravity-theme) — Google Antigravity inspired light/dark UI theme plugin for DeepSeek Harness.
+- [Leesin596/dsh-thread-rail](https://github.com/Leesin596/dsh-thread-rail) — Compact, searchable turn rail for DeepSeek Harness conversations.
+- [lidaiyue/dsh-ai-news](https://github.com/lidaiyue/dsh-ai-news) — Shows Today for AI news headlines in the DeepSeek Harness session title bar.
+- [lidaiyue/dsh-market-indices](https://github.com/lidaiyue/dsh-market-indices) — Displays market indices cards in the DeepSeek Harness session title bar.
+- [zongmanqiu/dsh-plugins](https://github.com/zongmanqiu/dsh-plugins) — Community DSH plugin collection; currently includes dsh-chat-auto-width, which lets the chat message column use the full available width.
