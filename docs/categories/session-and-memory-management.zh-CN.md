@@ -1229,3 +1229,9 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [wb1837975922-sys/dsh-handoff-card](https://github.com/wb1837975922-sys/dsh-handoff-card) —— 面向 DeepSeek Harness Agent 的工作区本地、带证据记录的任务交接卡片。
 - [wxp203/dsh-mimo-memory](https://github.com/wxp203/dsh-mimo-memory) —— 面向 DeepSeek Harness 的独立长期记忆插件：Markdown 分层记忆、SQLite FTS5/BM25 跨会话检索、11 节会话检查点、上下文带回、Dream 记忆整合与 Distill 工作流提炼。
 - [Real-WangLe/dsh-WikiBrain](https://github.com/Real-WangLe/dsh-WikiBrain) —— DeepSeek Harness 插件：把资料编译成互链、可审计的 Markdown 知识库（LLM Wiki / OKF），提供 3D 知识星图、多套配色、带引用的 AI 问答、人工复核与冲突标记。
+- [ailawu0409/dsh-session-archive](https://github.com/ailawu0409/dsh-session-archive) —— DeepSeek Harness 会话归档管理插件。
+- [cnhemiya/dsh-note](https://github.com/cnhemiya/dsh-note) —— DSH 便笺插件。
+- [FatFishNet/dsh-fatfishdream-memory](https://github.com/FatFishNet/dsh-fatfishdream-memory) —— DSH 客户端长期记忆插件：跨会话记住项目上下文，支持自动注入、全局/项目规则、用户画像与图形界面管理。
+- [lg320531124/dsh-session-files](https://github.com/lg320531124/dsh-session-files) —— 在 DSH 会话面板环境区新增文件行，展示通过 present 交付的文件并直接在侧栏预览。
+- [lhphub/dsh-session-deleter](https://github.com/lhphub/dsh-session-deleter) —— 从会话行菜单删除对话，并清理会话日志、投影缓存与工作区记账。
+- [xiaobaga281/dsh-archive-sessions](https://github.com/xiaobaga281/dsh-archive-sessions) —— 设置页插件：搜索已归档会话、查看占用体积、多选恢复或永久删除，并清理残留与重试延迟删除。

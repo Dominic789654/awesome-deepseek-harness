@@ -628,3 +628,7 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [xen-re/dsh-opencode-go-pulse](https://github.com/xen-re/dsh-opencode-go-pulse) — OpenCode Go usage tracker for the DeepSeek Harness Web GUI: quota pill, reset countdowns, and local usage trend.
 - [Fuqiuchangxian/dsh-stepgo-quota](https://github.com/Fuqiuchangxian/dsh-stepgo-quota) — Display real-time StepGo CLI API quota under the composer and in the sidebar footer of DeepSeek Harness.
 - [spdw666/dsh-credit-hub](https://github.com/spdw666/dsh-credit-hub) — DSH-native plugin for multi-platform accounts, model routing, off-peak check-ins, event notifications and quota forecasting.
+- [Aixineiar/dsh-usage-quota](https://github.com/Aixineiar/dsh-usage-quota) — Token usage per model and session with price schedules, cost estimates, activity heatmaps and archived-usage recovery.
+- [schicker108/dsh-plugin-vultr](https://github.com/schicker108/dsh-plugin-vultr) — Vultr Serverless Inference model provider for DSH, with a sidebar box showing remaining credit and Serverless usage.
+- [SilverIodide42/dsh-usage-panel-plus](https://github.com/SilverIodide42/dsh-usage-panel-plus) — Standalone usage statistics plugin: per-session breakdown, per-row cache hit rate, all-time range and CSV export.
+- [wojiaobulu/cacheburn](https://github.com/wojiaobulu/cacheburn) — Watches prompt cache and quota live across coding agents, including DeepSeek Harness, with a sidebar panel and CLI.

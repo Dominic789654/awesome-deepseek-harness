@@ -346,3 +346,4 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [Meta-Virgo/dsh-profile-gist-sync](https://github.com/Meta-Virgo/dsh-profile-gist-sync) — Back up a DeepSeek Harness profile's configuration to an unlisted secret GitHub Gist and sync it back, via a settings page and a config_backup agent tool.
 - [jianghaowenjhw/dsh-writing-preset](https://github.com/jianghaowenjhw/dsh-writing-preset) — A clean-context writing agent preset for DeepSeek Harness.
 - [miorin-chan/dsh-atlas-dev](https://github.com/miorin-chan/dsh-atlas-dev) — Switch installed bundles and aggregate sub-plugins between npm and local workspace checkouts.
+- [Tau-hj/dsh-reforge](https://github.com/Tau-hj/dsh-reforge) — DSH plugin with modular prompt routing, refusal retry, history cleanup, host patches and local backups.

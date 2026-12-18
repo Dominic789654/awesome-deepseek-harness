@@ -641,3 +641,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [glimmer-hey/skill-center](https://github.com/glimmer-hey/skill-center) —— 技能中心：提供可视化界面管理本地 open-pstack 技能的 DeepSeek Harness 插件。
 - [BingGuanqi/speak-human](https://github.com/BingGuanqi/speak-human) —— 把 AI 和开发者的技术回复讲成人话的 Agent Skill 与插件，区分事实、推测和下一步；支持 Codex、Claude Code、DSH 与 Open Mirror。
 - [mozunking/peipao-planning](https://github.com/mozunking/peipao-planning) —— 学习规划 Agent Skill：从截止日期倒推、按小时计量、ABC 任务分级与 If-Then 备用方案，并以 DSH bundle 形式提供，含参考文档与加载检查器。
+- [0disoft/dsh-natural-korean](https://github.com/0disoft/dsh-natural-korean) —— 为 DSH 项目提供韩语语气与写作风格指导，保留代码与专业术语。
+- [Tian2en/dsh-plugin-modern-web-guidance](https://github.com/Tian2en/dsh-plugin-modern-web-guidance) —— 将 GoogleChrome modern-web-guidance 语料打包为离线 skill，提供 grep 优先的目录与 Web 项目提示。

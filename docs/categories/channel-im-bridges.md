@@ -370,3 +370,4 @@ _Bridges DSH into chat platforms and messaging channels._
 - [weisha1991/dsh-im-weixin](https://github.com/weisha1991/dsh-im-weixin) — WeChat (Weixin iLink) IM platform plugin for DeepSeek Harness.
 - [civen-cn/dsh-skydive](https://github.com/civen-cn/dsh-skydive) — DSH voice phone plugin for Windows: an interruptible main agent plus background worker subagents.
 - [leo-lab-2026/dsh-lark-bridge](https://github.com/leo-lab-2026/dsh-lark-bridge) — Feishu/Lark bridge for DeepSeek Harness: real-time group notifications, continuing sessions from a group, answering questions and approvals, and archiving documents to Feishu Drive.
+- [mashago/dsh-im-cron](https://github.com/mashago/dsh-im-cron) — Adds scheduled notify, script and agent tasks to dsh-im chats.

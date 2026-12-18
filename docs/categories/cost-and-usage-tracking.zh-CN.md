@@ -629,3 +629,7 @@ _token 用量、成本看板与预算告警插件。_
 - [xen-re/dsh-opencode-go-pulse](https://github.com/xen-re/dsh-opencode-go-pulse) —— 面向 DeepSeek Harness Web GUI 的 OpenCode Go 用量追踪：额度胶囊、重置倒计时与本地用量趋势。
 - [Fuqiuchangxian/dsh-stepgo-quota](https://github.com/Fuqiuchangxian/dsh-stepgo-quota) —— 在 DeepSeek Harness 输入框下方与侧栏底部实时显示 StepGo CLI API 额度。
 - [spdw666/dsh-credit-hub](https://github.com/spdw666/dsh-credit-hub) —— DSH 原生插件：多平台账号管理、模型路由、错峰签到、事件通知与额度预测。
+- [Aixineiar/dsh-usage-quota](https://github.com/Aixineiar/dsh-usage-quota) —— 按模型与会话统计 token 用量，支持价格表、成本估算、活跃热力图与归档用量恢复。
+- [schicker108/dsh-plugin-vultr](https://github.com/schicker108/dsh-plugin-vultr) —— Vultr Serverless Inference 模型提供方，侧栏显示剩余额度与 Serverless 用量。
+- [SilverIodide42/dsh-usage-panel-plus](https://github.com/SilverIodide42/dsh-usage-panel-plus) —— 独立用量统计插件：按会话明细、逐行缓存命中率、全时段范围与 CSV 导出。
+- [wojiaobulu/cacheburn](https://github.com/wojiaobulu/cacheburn) —— 实时查看编码 Agent 的提示缓存与额度，支持包含 DeepSeek Harness 在内的多种客户端，提供侧栏面板与 CLI。

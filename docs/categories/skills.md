@@ -640,3 +640,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [glimmer-hey/skill-center](https://github.com/glimmer-hey/skill-center) — Skill Center: a DeepSeek Harness plugin with a visual interface for managing local open-pstack skills.
 - [BingGuanqi/speak-human](https://github.com/BingGuanqi/speak-human) — Agent skill and plugins that rewrite technical replies in plain language, distinguishing facts, guesses and next steps; supports Codex, Claude Code, DSH and Open Mirror.
 - [mozunking/peipao-planning](https://github.com/mozunking/peipao-planning) — Study-planning agent skill with back-planning from deadlines, measured hours, ABC task tiers and If-Then fallbacks, packaged as a DSH bundle with references and a load checker.
+- [0disoft/dsh-natural-korean](https://github.com/0disoft/dsh-natural-korean) — Korean tone and writing-style guidance for DSH projects, preserving code and terminology.
+- [Tian2en/dsh-plugin-modern-web-guidance](https://github.com/Tian2en/dsh-plugin-modern-web-guidance) — Offline skill bundle of the GoogleChrome modern-web-guidance corpus with a grep-first catalog and a web-project hint.
