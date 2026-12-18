@@ -365,3 +365,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 
 - [GUNNN8/agy-dsh-bridge](https://github.com/GUNNN8/agy-dsh-bridge) —— 面向 DeepSeek Harness 的零依赖 MCP 桥接与 Antigravity 侧栏插件：原生异步后台运行、无 AGY token 的流式对话与模块化设置。
 - [try-works/dsh-paper-design](https://github.com/try-works/dsh-paper-design) —— 把 DSH 接到 Paper Desktop MCP 服务器的 MCP 桥接插件：注册 paper_* 工具、注入设计指导并附带 Paper 技能。
+- [SeedTopic MCP](https://seedtopic.com/api-docs) —— 零依赖 MIT Python stdio MCP 服务器（`v0.2.0 --demo`）与 OpenAPI 3.1 客户端，支持 0 积分 Reddit 版规预检与社区发布工作流（源码：`Pocketaigc/seedtopic-mcp`）。
