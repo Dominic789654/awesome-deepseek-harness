@@ -373,3 +373,4 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 
 - [weisha1991/dsh-im-weixin](https://github.com/weisha1991/dsh-im-weixin) —— 面向 DeepSeek Harness 的微信（Weixin iLink）IM 平台插件。
 - [civen-cn/dsh-skydive](https://github.com/civen-cn/dsh-skydive) —— 面向 Windows 的 DSH 语音电话插件：可打断的主 Agent 加后台 worker 子 Agent。
+- [leo-lab-2026/dsh-lark-bridge](https://github.com/leo-lab-2026/dsh-lark-bridge) —— DeepSeek Harness 的飞书/Lark 桥接：群内实时通知、从群继续会话、回答问题与审批，并把文档归档到飞书云盘。

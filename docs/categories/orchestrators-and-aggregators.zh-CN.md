@@ -389,3 +389,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [lllle1yh/dsh-Uat](https://github.com/lllle1yh/dsh-Uat) —— 统一 Agent 终端：把 Claude Code、Codex、OpenCode、Kimi Code、ZCode、Pi 等本地 CLI Agent 接入 DeepSeek Harness 的会话页签。
 
 - [fngeeeeeeeee/agent-group](https://github.com/fngeeeeeeeee/agent-group) —— 多 Agent 协作工作台：把本机已安装的 AI 命令行工具（Claude Code / Codex CLI / Antigravity / DeepSeek Harness）编排成群聊；Leader 派活、成员接单，共享工作区与任务板。
+- [orphiczhou/dsh-flow-engine](https://github.com/orphiczhou/dsh-flow-engine) —— DSH 动态流程引擎：声明式 DAG 流程编排，每个节点都是真实的 DSH 子会话；内置确定性内核 flow-core（JSONL 账本与哈希链、resume、预算守卫、双通道人工门禁）。
+- [ZzimaR/dsh-cete](https://github.com/ZzimaR/dsh-cete) —— DeepSeek Harness 的原生多智能体工作台与团队房间。

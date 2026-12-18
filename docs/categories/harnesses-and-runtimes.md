@@ -1284,3 +1284,5 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [HarveyDKN/dsh-dkn](https://github.com/HarveyDKN/dsh-dkn) — Launcher, installer and updater for DeepSeek Harness on Linux.
 - [hongkongkiwi-ai-lab/commandcode-fleet](https://github.com/hongkongkiwi-ai-lab/commandcode-fleet) — Sticky multi-account provider and native proxy for OpenCode, DSH, Command Code CLI, and Anthropic/OpenAI/Gemini/Ollama clients.
 - [snnh/dsh-role-config](https://github.com/snnh/dsh-role-config) — Role presets and a model pool for dsh: delegates to a role, picks the model by operator rules, and walks the role's fallback chain on failure.
+- [lcyHCLWR/qwen4-console](https://github.com/lcyHCLWR/qwen4-console) — Qwen4 console: a DeepSeek Harness plugin for running Qwen4 models locally on AMD RDNA3 GPUs via WSL2 and the Radiance engine, with model management and a one-click installer for WSL, ROCm, engine, model and DSH wiring.
+- [nk6tnyvw2z-pixel/dsh-raccoon-connect](https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect) — Lets DeepSeek Harness use a SenseTime Xiaohuanxiong (xiaohuanxiong.com) account's token credits as a model provider.

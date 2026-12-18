@@ -1285,3 +1285,5 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [HarveyDKN/dsh-dkn](https://github.com/HarveyDKN/dsh-dkn) —— 面向 Linux 的 DeepSeek Harness 启动器、安装器与更新器。
 - [hongkongkiwi-ai-lab/commandcode-fleet](https://github.com/hongkongkiwi-ai-lab/commandcode-fleet) —— 面向 OpenCode、DSH、Command Code CLI 及 Anthropic/OpenAI/Gemini/Ollama 客户端的粘性多账号 provider 与原生代理。
 - [snnh/dsh-role-config](https://github.com/snnh/dsh-role-config) —— DSH 角色预设与模型池：把任务委派给角色，按运维规则选择模型，失败时沿角色的回退链尝试。
+- [lcyHCLWR/qwen4-console](https://github.com/lcyHCLWR/qwen4-console) —— Qwen4 调试台：在 AMD RDNA3 显卡上通过 WSL2 与 Radiance 引擎本地运行 Qwen4 模型的 DeepSeek Harness 插件，管理本地模型，并提供 WSL/ROCm/引擎/模型/DSH 接入的一键安装器。
+- [nk6tnyvw2z-pixel/dsh-raccoon-connect](https://github.com/nk6tnyvw2z-pixel/dsh-raccoon-connect) —— 让 DeepSeek Harness 使用商汤小浣熊（xiaohuanxiong.com）账号的 Token 积分作为模型供应商。

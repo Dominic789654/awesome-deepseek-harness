@@ -131,3 +131,4 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [NoneFire/drender](https://github.com/NoneFire/drender) — Open-source renderer for the md-report/1 format: Markdown plus declared SQLite/CSV datasets becomes an offline, interactive HTML report or dashboard; shipped as a skill.
 
 - [Kascox/dsh-toolkit-session-export](https://github.com/Kascox/dsh-toolkit-session-export) — Adds 'copy session as Markdown' and 'download session log' to the sidebar session context menu, reusing DSH's built-in export with progress and error dialogs.
+- [simon-sua/dsh-reader](https://github.com/simon-sua/dsh-reader) — Reader — offline EPUB and document reading plugin for DeepSeek Harness, with a native desktop app for Windows, macOS and Linux (Rust, egui).

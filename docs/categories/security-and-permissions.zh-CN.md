@@ -482,3 +482,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 
 - [sqeqceqacv/dsh-workspace-scope](https://github.com/sqeqceqacv/dsh-workspace-scope) —— 按工作区控制 DSH 里 AI 能看到什么、能用什么、能记住什么：工具组、MCP、SOUL 与本地记忆库均可控制，未托管的项目完全不介入。
 - [wiikener/dsh-sensguard](https://github.com/wiikener/dsh-sensguard) —— DeepSeek Harness 本地敏感数据脱敏：保持格式的占位符替换与本地还原，全程不经过模型、服务商或网络。
+- [rigelmansid/dsh-flick](https://github.com/rigelmansid/dsh-flick) —— 通过轻量 macOS 菜单栏伴侣从任意窗口审批 DeepSeek Harness 的权限请求，含最近会话与快捷键。

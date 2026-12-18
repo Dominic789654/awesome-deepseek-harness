@@ -372,3 +372,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [lllle1yh/dsh-Uat](https://github.com/lllle1yh/dsh-Uat) — Unified Agent Terminal: brings Claude Code, Codex, OpenCode, Kimi Code, ZCode, Pi and other local CLI agents into DeepSeek Harness conversation tabs.
 
 - [fngeeeeeeeee/agent-group](https://github.com/fngeeeeeeeee/agent-group) — Multi-agent collaboration workbench: orchestrates locally installed AI CLIs (Claude Code, Codex CLI, Antigravity, DeepSeek Harness) as a group chat, with a leader dispatching work, members accepting tasks, and a shared workspace and task board.
+- [orphiczhou/dsh-flow-engine](https://github.com/orphiczhou/dsh-flow-engine) — Dynamic flow engine for DSH: declarative DAG orchestration where each node is a real DSH sub-session, with a vendored deterministic flow-core (JSONL ledger with hash chain, resume, budget guard, dual-channel human gates).
+- [ZzimaR/dsh-cete](https://github.com/ZzimaR/dsh-cete) — A native multi-agent workbench and team rooms for DeepSeek Harness.

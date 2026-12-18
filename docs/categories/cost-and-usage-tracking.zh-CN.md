@@ -627,3 +627,5 @@ _token 用量、成本看板与预算告警插件。_
 - [xuezhi123go/dsh-peakvalley](https://github.com/xuezhi123go/dsh-peakvalley) —— DeepSeek Harness 的 DeepSeek 峰谷调度插件：高峰时段暂存新的 DeepSeek 轮次，低谷时自动恢复，并按会话持久化开关。
 - [gbm777/dsh-bigmodel-quota](https://github.com/gbm777/dsh-bigmodel-quota) —— DSH 插件：在输入框显示 BigModel / 智谱 GLM Coding Plan 额度胶囊。
 - [xen-re/dsh-opencode-go-pulse](https://github.com/xen-re/dsh-opencode-go-pulse) —— 面向 DeepSeek Harness Web GUI 的 OpenCode Go 用量追踪：额度胶囊、重置倒计时与本地用量趋势。
+- [Fuqiuchangxian/dsh-stepgo-quota](https://github.com/Fuqiuchangxian/dsh-stepgo-quota) —— 在 DeepSeek Harness 输入框下方与侧栏底部实时显示 StepGo CLI API 额度。
+- [spdw666/dsh-credit-hub](https://github.com/spdw666/dsh-credit-hub) —— DSH 原生插件：多平台账号管理、模型路由、错峰签到、事件通知与额度预测。

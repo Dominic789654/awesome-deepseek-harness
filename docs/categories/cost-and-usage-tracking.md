@@ -626,3 +626,5 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [xuezhi123go/dsh-peakvalley](https://github.com/xuezhi123go/dsh-peakvalley) — DeepSeek peak/off-peak scheduler for DeepSeek Harness: parks new DeepSeek turns during peak hours and resumes them automatically off-peak, with a persisted per-session switch.
 - [gbm777/dsh-bigmodel-quota](https://github.com/gbm777/dsh-bigmodel-quota) — DSH plugin: BigModel / Zhipu GLM Coding Plan quota pill in the composer.
 - [xen-re/dsh-opencode-go-pulse](https://github.com/xen-re/dsh-opencode-go-pulse) — OpenCode Go usage tracker for the DeepSeek Harness Web GUI: quota pill, reset countdowns, and local usage trend.
+- [Fuqiuchangxian/dsh-stepgo-quota](https://github.com/Fuqiuchangxian/dsh-stepgo-quota) — Display real-time StepGo CLI API quota under the composer and in the sidebar footer of DeepSeek Harness.
+- [spdw666/dsh-credit-hub](https://github.com/spdw666/dsh-credit-hub) — DSH-native plugin for multi-platform accounts, model routing, off-peak check-ins, event notifications and quota forecasting.

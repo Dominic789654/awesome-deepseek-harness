@@ -1441,3 +1441,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [newz-max/dsh-prompt-polish-newz-max](https://github.com/newz-max/dsh-prompt-polish-newz-max) —— DSH 输入框提示词优化插件：一键用默认模型改写草稿，模板可编辑。
 - [passing11/dsh-screenshot-classify](https://github.com/passing11/dsh-screenshot-classify) —— 面向 DeepSeek Harness 的截图捕获与自动内容分类。
 - [yuhangwu97/dsh-app-sdk](https://github.com/yuhangwu97/dsh-app-sdk) —— 基于 DeepSeek Harness 的企业 AI Agent 应用开源框架：将 TypeScript、Go、Python、Java 接到业务 API、Dify、RAGFlow、Agent Skills、MCP 与 DSH 插件。
+- [hyizhou/dsh-overhaul](https://github.com/hyizhou/dsh-overhaul) —— 小鲸鱼大修：DeepSeek Harness 增强工具箱，含技能管理器、浮窗资源监控、隐藏登录入口与全局指令个性化设置。
+- [MagicMOl/dsh-memo-bridge](https://github.com/MagicMOl/dsh-memo-bridge) —— DeepSeek Harness 插件：向本地 Sanseji 桌面备忘录追加笔记并支持搜索。
+- [MrQINbili/dsh-color-picker](https://github.com/MrQINbili/dsh-color-picker) —— 截图取色器：输入框上方弹出取色面板，并提供供 Agent 调用、读取真实像素色值的 pick_color 工具；支持 macOS、Windows 与 Linux。
+- [OutManDuan/dsh-dafeiyu-voice](https://github.com/OutManDuan/dsh-dafeiyu-voice) —— DeepSeek Harness Desktop 大肥鱼语音助手：离线唤醒、连续对话、完整显示回答，并只朗读简短摘要。
+- [shalockcurry-sketch/dsh-study-workbench](https://github.com/shalockcurry-sketch/dsh-study-workbench) —— 把学习流程做成 DSH 插件：右侧栏面板、功能开关、学习技能与可移植工作台模板。
+- [tingfeng007/deepseek-creator-studio](https://github.com/tingfeng007/deepseek-creator-studio) —— 文枢工坊（QuillAxis）：面向自媒体与小说创作的 DeepSeek Harness 全链路 AI 创作工作台插件，含灵感雷达、公众号排版与主题推送、小红书本地高清信息图、长短篇小说封面工坊与只读 AI 顾问、双模型路由与安全确认门禁。
+- [MegaPandas/dsh-stock-research](https://github.com/MegaPandas/dsh-stock-research) —— 多智能体研究插件：基于固定数据快照分析单只 A 股与美股，并保存证据与报告以供复核。
