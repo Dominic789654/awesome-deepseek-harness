@@ -1455,3 +1455,14 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Rndlab/live-subscriber](https://github.com/Rndlab/live-subscriber) —— 关注 B 站 UP 主、同步投稿、使用 B 站字幕，并用当前 DSH 模型把直播回放总结为日报。
 - [wangxule/dsh-blender-anything](https://github.com/wangxule/dsh-blender-anything) —— 面向 DeepSeek Harness 的参考驱动 Blender 建模：将视频、照片与高清静帧转为经审核的场景方案、Blender 模型与对比渲染图。
 - [wxp203/dsh-terminal-utf8](https://github.com/wxp203/dsh-terminal-utf8) —— 让 DeepSeek Harness 的所有终端默认使用 UTF-8，避免 Python 等命令行工具输出 GBK 字节。
+- [Aixineiar/math-lecture-panel](https://github.com/Aixineiar/math-lecture-panel) —— 微积分讲义插件与构建流水线：提供自包含讲义阅读器、跨讲义检索、例题、错题本、书签与学习进度。
+- [alba-felix/dsh-clip-temp](https://github.com/alba-felix/dsh-clip-temp) —— 把长粘贴转成临时文本胶囊，可打开、更换路径或删除。
+- [aleksandr-ermakov/dsh-yandex-wiki](https://github.com/aleksandr-ermakov/dsh-yandex-wiki) —— Yandex Wiki 连接器：搜索、读取、编辑与删除页面，支持评论、附件与 OAuth 授权向导。
+- [changogng/dsh-block-workshop](https://github.com/changogng/dsh-block-workshop) —— 面向 DeepSeek Harness 的 Minecraft 资源工坊：支持 Modrinth/CurseForge 检索、AI 搜索、安装、更新与地图。
+- [HanEightTurtle/dsh-web-run](https://github.com/HanEightTurtle/dsh-web-run) —— 省 token 的 web_run 工具：静态 HTTP 文档操作（大纲/查找/区间读取）与实时浏览器会话交互。
+- [jjjdfy/dsh-voice-realtime](https://github.com/jjjdfy/dsh-voice-realtime) —— 实时语音输入插件：边说边出字，静音断句后复核并自动发送。
+- [junliu3/dsh-giants](https://github.com/junliu3/dsh-giants) —— 动手前先查先例的插件：检索 GitHub、Hacker News、Reddit、Bilibili、Product Hunt 等来源，并以独立 skill 形式提供同一套方法。
+- [lowlandtech/git-install](https://github.com/lowlandtech/git-install) —— DSH 工具与 skill：按仓库自带的映射从 GitHub 分支安装文件，支持受管追加且不引入 Git 元数据。
+- [mymofo/dsh-dl-steward](https://github.com/mymofo/dsh-dl-steward) —— 下载管家：接管下载、自动加速、断点续传、完整性校验与任务中心。
+- [onblog/dsh-exchange-mail](https://github.com/onblog/dsh-exchange-mail) —— Exchange (EWS) 与 IMAP/SMTP 邮箱插件：内置服务商预设、多账号、侧栏客户端与 Agent CLI。
+- [shuxidemosheng/dsh-almanac](https://github.com/shuxidemosheng/dsh-almanac) —— 中式黄历工具包：黄历宜忌、八字排盘、择吉日与观音灵签。

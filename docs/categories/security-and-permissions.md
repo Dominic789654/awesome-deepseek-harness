@@ -480,3 +480,4 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [rigelmansid/dsh-flick](https://github.com/rigelmansid/dsh-flick) — Approve DeepSeek Harness permission requests from any window via a lightweight macOS menu bar companion with recent sessions and a hotkey.
 - [cheklov-spec/hybrid-vault](https://github.com/cheklov-spec/hybrid-vault) — Keeps API keys out of AI conversations and chat history when pasting MCP configurations, built for DeepSeek Harness users.
 - [wxp203/dsh-permission-auto-default](https://github.com/wxp203/dsh-permission-auto-default) — Adds an Auto review option to the new-session default permission mode in DeepSeek Harness.
+- [harm-m422/dsh-safety-center](https://github.com/harm-m422/dsh-safety-center) — Local safety center for DSH: scans plugins, profiles and workspace state, offers startup rescue and repair plans, snapshots and updates, in a standalone Electron window.

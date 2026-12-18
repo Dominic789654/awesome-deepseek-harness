@@ -2845,3 +2845,11 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [lidaiyue/dsh-ai-news](https://github.com/lidaiyue/dsh-ai-news) — Shows Today for AI news headlines in the DeepSeek Harness session title bar.
 - [lidaiyue/dsh-market-indices](https://github.com/lidaiyue/dsh-market-indices) — Displays market indices cards in the DeepSeek Harness session title bar.
 - [zongmanqiu/dsh-plugins](https://github.com/zongmanqiu/dsh-plugins) — Community DSH plugin collection; currently includes dsh-chat-auto-width, which lets the chat message column use the full available width.
+- [1234ab484/dsh-question](https://github.com/1234ab484/dsh-question) — Plugin that lets DeepSeek Harness ask the user questions.
+- [7tkt9zvyv7-cyber/lime-signal-theme](https://github.com/7tkt9zvyv7-cyber/lime-signal-theme) — LIME SIGNAL industrial-neon theme for DeepSeek Harness with cobalt accents, optional boot intro and reasoning slider, accessibility preferences and a runtime version adapter.
+- [ds-hu/dsh-collaborative-clarity](https://github.com/ds-hu/dsh-collaborative-clarity) — Artifact rounds for DeepSeek Harness: the agent shows a decision in the right sidebar, the user annotates and chooses, and the tool waits for the answer.
+- [kohl7614/dsh-mobile-companion](https://github.com/kohl7614/dsh-mobile-companion) — iPhone companion plugin for DeepSeek Harness: fixed HTTPS phone access, QR/pairing login, Web Push and keep-awake.
+- [LeeGuanWei-a/dsh-mini-games-lee](https://github.com/LeeGuanWei-a/dsh-mini-games-lee) — Mini-games for the DSH Web GUI: Tetris, Snake, 2048 and Minesweeper in a draggable frosted-glass window with light/dark themes and per-game leaderboards.
+- [Litinex/dsh-ui-motion](https://github.com/Litinex/dsh-ui-motion) — Dependency-free motion system and Pixel Dial for DeepSeek Harness.
+- [mwell3671/dsh-brand-holo](https://github.com/mwell3671/dsh-brand-holo) — Holo (Spice and Wolf) sidebar brand and icon plugin for DeepSeek Harness.
+- [Six6stRINgs/dsh-settings-sidebar-organizer](https://github.com/Six6stRINgs/dsh-settings-sidebar-organizer) — Group and arrange the DSH settings sidebar by drag and drop.

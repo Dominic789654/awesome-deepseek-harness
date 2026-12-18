@@ -2816,3 +2816,11 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [lidaiyue/dsh-ai-news](https://github.com/lidaiyue/dsh-ai-news) —— 在 DeepSeek Harness 会话标题栏展示 Today for AI 的 AI 动态。
 - [lidaiyue/dsh-market-indices](https://github.com/lidaiyue/dsh-market-indices) —— 在 DeepSeek Harness 会话标题栏显示市场行情卡片。
 - [zongmanqiu/dsh-plugins](https://github.com/zongmanqiu/dsh-plugins) —— DSH 社区插件合集；目前包含 dsh-chat-auto-width，让聊天消息列自动使用最大可用宽度。
+- [1234ab484/dsh-question](https://github.com/1234ab484/dsh-question) —— 让 DeepSeek Harness 向用户提问的插件。
+- [7tkt9zvyv7-cyber/lime-signal-theme](https://github.com/7tkt9zvyv7-cyber/lime-signal-theme) —— LIME SIGNAL 荧光信号工业霓虹主题，钴蓝点缀，可选出厂动画与推理滑杆，支持无障碍偏好与运行时版本适配。
+- [ds-hu/dsh-collaborative-clarity](https://github.com/ds-hu/dsh-collaborative-clarity) —— 右侧栏决策审阅：Agent 在侧栏展示待定决策，用户批注并选择后工具继续执行。
+- [kohl7614/dsh-mobile-companion](https://github.com/kohl7614/dsh-mobile-companion) —— iPhone 伴侣插件：固定 HTTPS 手机访问、扫码/配对登录、Web Push 推送与保持唤醒。
+- [LeeGuanWei-a/dsh-mini-games-lee](https://github.com/LeeGuanWei-a/dsh-mini-games-lee) —— DSH Web 端小游戏合集：俄罗斯方块、贪吃蛇、2048 与扫雷，毛玻璃悬浮窗、深浅色主题与各游戏独立排行榜。
+- [Litinex/dsh-ui-motion](https://github.com/Litinex/dsh-ui-motion) —— 零依赖动效系统与 Pixel Dial 控件。
+- [mwell3671/dsh-brand-holo](https://github.com/mwell3671/dsh-brand-holo) —— 赫萝主题品牌插件：替换侧边栏、桌面图标与小图标。
+- [Six6stRINgs/dsh-settings-sidebar-organizer](https://github.com/Six6stRINgs/dsh-settings-sidebar-organizer) —— 通过拖拽对 DSH 设置侧栏分组与排序。
