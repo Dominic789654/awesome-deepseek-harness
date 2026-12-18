@@ -131,3 +131,4 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [NoneFire/drender](https://github.com/NoneFire/drender) —— 开源 md-report/1 格式渲染器：把 Markdown 与声明的 SQLite/CSV 数据集合成为离线交互式 HTML 报告或仪表盘；以 Skill 形式提供。
 
 - [Kascox/dsh-toolkit-session-export](https://github.com/Kascox/dsh-toolkit-session-export) —— 在左侧会话右键菜单中加入「复制会话为 Markdown」与「下载 Session 日志」，复用 DSH 内置导出并带进度与错误提示。
+- [simon-sua/dsh-reader](https://github.com/simon-sua/dsh-reader) —— Reader：DeepSeek Harness 的离线 EPUB/文档阅读插件，并提供 Windows、macOS、Linux 原生桌面应用（Rust、egui）。

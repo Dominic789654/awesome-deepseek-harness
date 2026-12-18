@@ -553,3 +553,4 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 
 - [Wyh-4/dsh-project-blueprint](https://github.com/Wyh-4/dsh-project-blueprint) — Generates a project structure and execution-logic blueprint before DeepSeek Harness creates any program.
 - [misakadengdeng/DSH-Parallax](https://github.com/misakadengdeng/DSH-Parallax) — Wish-driven coding plugin for DeepSeek Harness: uses information entropy and risk priority to turn a rough wish into an executable development goal step by step.
+- [wyk4447/dsh-diff-review](https://github.com/wyk4447/dsh-diff-review) — Diff review plugin for DSH.

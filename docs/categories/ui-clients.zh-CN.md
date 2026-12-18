@@ -2803,3 +2803,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [newz-max/dsh-global-composer-history](https://github.com/newz-max/dsh-global-composer-history) —— DSH 输入框全局历史：用上下方向键召回自己发过的消息，并合并最近其他会话的历史。
 - [Sai-suki/dsh-helm](https://github.com/Sai-suki/dsh-helm) —— DeepSeek Harness 的开源远程控制插件与自托管接入层。
 - [Vitaly3DS/dsh-pult](https://github.com/Vitaly3DS/dsh-pult) —— Pult：Android 应用、DSH 宿主插件与自托管服务器，提供端到端加密的 DeepSeek Harness 远程控制。
+- [buxu777/dsh-theme-buxu](https://github.com/buxu777/dsh-theme-buxu) —— 不虚 · 质肤 / Buxu Skin：DSH 主题与界面个性化插件，提供多套配色与自定义配色、纸纹质感、透视玻璃效果，以及配色自适应的头像与会话工具。
+- [chinleez/astra-skin](https://github.com/chinleez/astra-skin) —— Astra Terminal：DeepSeek Harness 的科幻皮肤插件，含动态全息导航、Web Audio 音效、故障/涟漪/火花特效与静置降耗模式。
+- [japr26/dsh-context-detail](https://github.com/japr26/dsh-context-detail) —— 为 DeepSeek Harness 提供上下文条与右侧栏上下文面板：Token 分项统计、工具与 MCP 归因、技能、压缩记录与缓存用量。
+- [milkly909-code/dsh-plugin-starlight-protocol](https://github.com/milkly909-code/dsh-plugin-starlight-protocol) —— DeepSeek Harness 外观套件：深空动态天体背景、赛博朋克 2077 HUD 主题、开机认证序列，以及无边框窗口下的侧栏折叠按钮。
+- [owenzhao/dsh-plugin-model-quick-select](https://github.com/owenzhao/dsh-plugin-model-quick-select) —— DeepSeek Harness 输入框模型菜单：顶部提供置顶与常用分区，切换模型时保留上次选择的推理强度。
+- [Urbaniron618/dsh-inspiration-wall](https://github.com/Urbaniron618/dsh-inspiration-wall) —— 本地便利贴墙插件：随手记录灵感，并可一键把便签转成完整提示词。
+- [ZHUBAI0528/dsh-client-ui-aqua-community-fix](https://github.com/ZHUBAI0528/dsh-client-ui-aqua-community-fix) —— Aqua 玻璃质感主题：可调模糊与磨砂、流体或壁纸背景、统一圆角；可一键切回原生界面，无需改动源码。

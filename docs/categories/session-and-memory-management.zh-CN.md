@@ -1221,3 +1221,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [shihua0721/dsh-mneme](https://github.com/shihua0721/dsh-mneme) —— DeepSeek Harness 长期记忆插件：笔记带来源归属，可按条修正与撤销，默认安全。
 - [thawline/dsh-memewiki](https://github.com/thawline/dsh-memewiki) —— 梗百科插件：自动查梗并注入上下文，避免模型硬猜；支持一键下载社区词库与提交新梗。
 - [Yunado/dsh-local-qol](https://github.com/Yunado/dsh-local-qol) —— 面向本地 Qwen 模型线的 DSH QoL 插件：逐请求 thinking 预算、压缩后端与设置页。
+- [185183/dsh-neural-mind](https://github.com/185183/dsh-neural-mind) —— DeepSeek Harness 的离线神经元组装记忆与模拟情感/驱动插件；本地运行，不联网、无需 API Key。
+- [carloskey/dsh-session-archive-manager](https://github.com/carloskey/dsh-session-archive-manager) —— 会话归档控制台：通过 Agent 工具归档具名会话，按归档状态与工作区管理会话，查看只读统计，并可在页面中取消归档或永久删除已归档会话。
+- [erlingmijiang/dsh-llm-wiki-plus](https://github.com/erlingmijiang/dsh-llm-wiki-plus) —— LLM Wiki Plus：可配置 Profile 的本地知识库引擎，以断言为真相、以本体为闸门，图谱从断言中生长。
+- [kabuda2004/dsh-twin-memory](https://github.com/kabuda2004/dsh-twin-memory) —— 本地优先的分层长期记忆插件：保存原始记录、时序事实与版本化画像，支持可重建的全文检索、夜间蒸馏与自我复核工具，并用独立账本记录。
