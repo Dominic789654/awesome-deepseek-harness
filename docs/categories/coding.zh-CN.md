@@ -549,3 +549,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [zhangmuchangqing/dsh-pstack-mode](https://github.com/zhangmuchangqing/dsh-pstack-mode) —— 面向 DeepSeek Harness 的 pstack 编码模式：提供工程手册、独立验证与按需 UI 设计。
 
 - [Wyh-4/dsh-project-blueprint](https://github.com/Wyh-4/dsh-project-blueprint) —— 在 DeepSeek Harness 创建任何程序前，先生成项目结构与执行逻辑蓝图。
+- [misakadengdeng/DSH-Parallax](https://github.com/misakadengdeng/DSH-Parallax) —— 面向 DeepSeek Harness 的许愿式编程插件：基于信息熵与风险优先级，把一句愿望逐步明确为可执行的开发目标。

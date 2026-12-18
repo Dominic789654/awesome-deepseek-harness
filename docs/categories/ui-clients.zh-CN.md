@@ -2799,3 +2799,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [RSLN-creator/dsh-focus-island](https://github.com/RSLN-creator/dsh-focus-island) —— 惜时岛：DeepSeek Harness 右上角灵动岛计时与资源面板，含被动停留计时、自定义任务与 CPU/GPU/内存/温度读数。
 - [Ycet/dsh-awesome-hud](https://github.com/Ycet/dsh-awesome-hud) —— DSH 侧边 HUD 面板：包含可自定义显示的信息模块，集成压缩上下文、查看 git graph 等功能。
 - [yishang1234/dsh-frostfall](https://github.com/yishang1234/dsh-frostfall) —— 雪落霜生（Frostfall）：给 DSH 输入框加一场会呼吸的雪——积雪随上下文变厚，霜花随草稿融化，敲字扬起雪粉。
+- [jkzero87/dsh-desktop-linux](https://github.com/jkzero87/dsh-desktop-linux) —— DeepSeek Harness 桌面应用的 Linux x86_64 非官方构建：未签名 AppImage、按用户安装器与按 tag 的 CI 发布。
+- [newz-max/dsh-global-composer-history](https://github.com/newz-max/dsh-global-composer-history) —— DSH 输入框全局历史：用上下方向键召回自己发过的消息，并合并最近其他会话的历史。
+- [Sai-suki/dsh-helm](https://github.com/Sai-suki/dsh-helm) —— DeepSeek Harness 的开源远程控制插件与自托管接入层。
+- [Vitaly3DS/dsh-pult](https://github.com/Vitaly3DS/dsh-pult) —— Pult：Android 应用、DSH 宿主插件与自托管服务器，提供端到端加密的 DeepSeek Harness 远程控制。

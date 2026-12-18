@@ -1431,3 +1431,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Packce/dsh-tasklist](https://github.com/Packce/dsh-tasklist) —— DeepSeek Harness 插件：把学习资料或工作任务拆成可执行、可排期的任务清单，确认后写入飞书云文档与多维表格；侧边栏面板提供四象限、日历、完成进度与复盘。
 - [wd-Su/paper-reader-dsh](https://github.com/wd-Su/paper-reader-dsh) —— DeepSeek Harness 的论文阅读与划词翻译插件：支持 PDF、Markdown、手写批注、语境翻译、本地词库、AI 问答与原文跳转，也可用于一般 PDF 阅读。
 - [zhangmuchangqing/api-detect](https://github.com/zhangmuchangqing/api-detect) —— DeepSeek Harness 的 API 检测插件：贴入 API 地址与 Key，判断可用性、速度与稳定性，通过后可一键登记模型。
+- [58ossbar/dsh-edu-three-podium](https://github.com/58ossbar/dsh-edu-three-podium) —— 面向教师的 DSH 备课工作台：课程骨架、教材正文、节点资料、课程文档、作业库、资料库与备份迁移，数据以本地 JSON 存储。
+- [anthony1x6000/dsh-cu](https://github.com/anthony1x6000/dsh-cu) —— 面向 Plasma 6 的 DeepSeek Harness computer use 技能。
+- [diegosouzacdv/dsh-enhance-prompt](https://github.com/diegosouzacdv/dsh-enhance-prompt) —— DeepSeek Harness 的 Enhance Prompt 插件：带上下文依据的 AI 提示词增强。
+- [KonnectSuite/dsh-arya-computer-use](https://github.com/KonnectSuite/dsh-arya-computer-use) —— 面向 DSH/AryaCode 的 computer use 插件，基于 Vercel 的 agent-desktop 与 agent-browser MCP 服务器，带接管界面（边框窗口、幽灵光标、全局 Esc 停止）。
+- [lizhengyi3003/linlang-vision-backend](https://github.com/lizhengyi3003/linlang-vision-backend) —— 视觉分析后端（FastAPI、GPU 推理、服务端界面），提供 DSH 集成。
+- [Mengzeovo/dsh-cua-plus](https://github.com/Mengzeovo/dsh-cua-plus) —— 为 DeepSeek Harness 调整过的 Windows Computer Use 后端插件，fork 自官方 cua-windows。
+- [MIU-MA/resume-grill-agent](https://github.com/MIU-MA/resume-grill-agent) —— 本地求职工作流插件与 MCP 服务器：基于事实的简历版本、投递准备与执行记录（实验性）。
+- [newz-max/dsh-prompt-polish-newz-max](https://github.com/newz-max/dsh-prompt-polish-newz-max) —— DSH 输入框提示词优化插件：一键用默认模型改写草稿，模板可编辑。
+- [passing11/dsh-screenshot-classify](https://github.com/passing11/dsh-screenshot-classify) —— 面向 DeepSeek Harness 的截图捕获与自动内容分类。
+- [yuhangwu97/dsh-app-sdk](https://github.com/yuhangwu97/dsh-app-sdk) —— 基于 DeepSeek Harness 的企业 AI Agent 应用开源框架：将 TypeScript、Go、Python、Java 接到业务 API、Dify、RAGFlow、Agent Skills、MCP 与 DSH 插件。

@@ -372,3 +372,4 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [lanbohello163/dsh-feishu-link](https://github.com/lanbohello163/dsh-feishu-link) —— DeepSeek Harness 的双向飞书 WebSocket 桥接插件。
 
 - [weisha1991/dsh-im-weixin](https://github.com/weisha1991/dsh-im-weixin) —— 面向 DeepSeek Harness 的微信（Weixin iLink）IM 平台插件。
+- [civen-cn/dsh-skydive](https://github.com/civen-cn/dsh-skydive) —— 面向 Windows 的 DSH 语音电话插件：可打断的主 Agent 加后台 worker 子 Agent。

@@ -571,3 +571,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [FoldingSpaceIntelligence/dsh-agent-company](https://github.com/FoldingSpaceIntelligence/dsh-agent-company) —— DeepSeek Harness 的 Agent Company 插件：提供持久化团队会话、共享公司账本，以及插件内版本检查与更新按钮。
 - [qiyuxi24/dsh-lanes](https://github.com/qiyuxi24/dsh-lanes) —— DeepSeek Harness 的全局任务台账：提供 todo 工具、带截止时间提醒的常驻提示词段落，以及含日历、精简时间表与艾森豪威尔矩阵视图的侧栏面板。
 - [UltimateJob/dsh-xixi-bot](https://github.com/UltimateJob/dsh-xixi-bot) —— 汐汐：面向 DeepSeek Harness 的个人助理，提供子代理、记忆、定时任务与 SSH 云桌面。
+- [yyyc24/dsh-team-discussion](https://github.com/yyyc24/dsh-team-discussion) —— 在 DSH Agent Teams 之上增加团队讨论模式与 Team 标签页。

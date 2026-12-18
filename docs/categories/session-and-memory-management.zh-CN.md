@@ -1220,3 +1220,4 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [KongQ-i/dsh-memory](https://github.com/KongQ-i/dsh-memory) —— DeepSeek Harness 本地优先的长期记忆插件：确定性召回、事务写入、自动沉淀与跨会话记忆。
 - [shihua0721/dsh-mneme](https://github.com/shihua0721/dsh-mneme) —— DeepSeek Harness 长期记忆插件：笔记带来源归属，可按条修正与撤销，默认安全。
 - [thawline/dsh-memewiki](https://github.com/thawline/dsh-memewiki) —— 梗百科插件：自动查梗并注入上下文，避免模型硬猜；支持一键下载社区词库与提交新梗。
+- [Yunado/dsh-local-qol](https://github.com/Yunado/dsh-local-qol) —— 面向本地 Qwen 模型线的 DSH QoL 插件：逐请求 thinking 预算、压缩后端与设置页。

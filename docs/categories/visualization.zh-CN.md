@@ -377,3 +377,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 
 - [yekz/orca-agent-tree](https://github.com/yekz/orca-agent-tree) —— Orca 的 Agent Tree：跨 Codex、OpenCode 与 DeepSeek Harness 监控 AI 编码会话、子代理、任务进度、推理强度与上下文用量；支持多语言。
 - [ZhengXianTai/dsh-mindmap](https://github.com/ZhengXianTai/dsh-mindmap) —— 以地图为先的 DeepSeek Harness 插件：会话树即主思维导图，配磨砂悬浮聊天、输入即分叉子主题、重命名、轮次回退、归档与可调整窗口。
+- [berserkross/dsh-html-artifact](https://github.com/berserkross/dsh-html-artifact) —— 把 DSH Web 对话中的 html 代码块渲染为沙箱化的交互式 HTML 制品。

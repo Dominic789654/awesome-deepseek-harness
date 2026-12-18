@@ -1281,3 +1281,6 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 
 - [smileByLmy/dsh-auto-router](https://github.com/smileByLmy/dsh-auto-router) — DeepSeek Harness plugin that merges same-named models from multiple channels into an Auto group and picks a channel by your priority order, switching to the next on quota/auth failure or repeated retries.
 - [wanghaidong161925-cmd/dsh-gemini-web-edge-provider](https://github.com/wanghaidong161925-cmd/dsh-gemini-web-edge-provider) — Google Gemini Web LLM provider for DeepSeek Harness (Hydrogen, Auto, Neon and Carbon/Ultra): browserless BG3 WebChannel streaming with client tool calling, isolated cookie renewal and post-turn cleanup.
+- [HarveyDKN/dsh-dkn](https://github.com/HarveyDKN/dsh-dkn) — Launcher, installer and updater for DeepSeek Harness on Linux.
+- [hongkongkiwi-ai-lab/commandcode-fleet](https://github.com/hongkongkiwi-ai-lab/commandcode-fleet) — Sticky multi-account provider and native proxy for OpenCode, DSH, Command Code CLI, and Anthropic/OpenAI/Gemini/Ollama clients.
+- [snnh/dsh-role-config](https://github.com/snnh/dsh-role-config) — Role presets and a model pool for dsh: delegates to a role, picks the model by operator rules, and walks the role's fallback chain on failure.

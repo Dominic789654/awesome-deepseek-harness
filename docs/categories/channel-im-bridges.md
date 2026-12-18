@@ -368,3 +368,4 @@ _Bridges DSH into chat platforms and messaging channels._
 - [lanbohello163/dsh-feishu-link](https://github.com/lanbohello163/dsh-feishu-link) — Bidirectional Feishu WebSocket bridge plugin for DeepSeek Harness.
 
 - [weisha1991/dsh-im-weixin](https://github.com/weisha1991/dsh-im-weixin) — WeChat (Weixin iLink) IM platform plugin for DeepSeek Harness.
+- [civen-cn/dsh-skydive](https://github.com/civen-cn/dsh-skydive) — DSH voice phone plugin for Windows: an interruptible main agent plus background worker subagents.
