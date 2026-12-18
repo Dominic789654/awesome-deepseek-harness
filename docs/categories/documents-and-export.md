@@ -132,3 +132,4 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 
 - [Kascox/dsh-toolkit-session-export](https://github.com/Kascox/dsh-toolkit-session-export) — Adds 'copy session as Markdown' and 'download session log' to the sidebar session context menu, reusing DSH's built-in export with progress and error dialogs.
 - [simon-sua/dsh-reader](https://github.com/simon-sua/dsh-reader) — Reader — offline EPUB and document reading plugin for DeepSeek Harness, with a native desktop app for Windows, macOS and Linux (Rust, egui).
+- [unknown3310v0/dsh-share-html](https://github.com/unknown3310v0/dsh-share-html) — Exports a DeepSeek Harness session as a single self-contained offline HTML file, with detail presets, per-block switches, per-turn selection, redaction, image thumbnails and click-to-preview diffs; no scripts or external requests.

@@ -572,3 +572,6 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [qiyuxi24/dsh-lanes](https://github.com/qiyuxi24/dsh-lanes) —— DeepSeek Harness 的全局任务台账：提供 todo 工具、带截止时间提醒的常驻提示词段落，以及含日历、精简时间表与艾森豪威尔矩阵视图的侧栏面板。
 - [UltimateJob/dsh-xixi-bot](https://github.com/UltimateJob/dsh-xixi-bot) —— 汐汐：面向 DeepSeek Harness 的个人助理，提供子代理、记忆、定时任务与 SSH 云桌面。
 - [yyyc24/dsh-team-discussion](https://github.com/yyyc24/dsh-team-discussion) —— 在 DSH Agent Teams 之上增加团队讨论模式与 Team 标签页。
+- [davinwang/cross-review-plugin](https://github.com/davinwang/cross-review-plugin) —— DeepSeek Harness 的 Cross-Review Agent 模式：由独立的只读评审子代理审查主 Agent 的最终回答，直到问题全部解决。
+- [v587d/kidpilot](https://github.com/v587d/kidpilot) —— 面向孩子、家长与教师的 AI 学习助手，提供 DeepSeek Harness 插件与独立 MCP 服务器两种形态。
+- [ziyingzhishang/dsh-super-mode](https://github.com/ziyingzhishang/dsh-super-mode) —— DeepSeek Harness 的 Super Agent Mode：提供 Agent 预设、治理工具、交互式工作项面板与本地账本文件，面向长周期单人任务。

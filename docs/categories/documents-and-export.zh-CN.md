@@ -132,3 +132,4 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 
 - [Kascox/dsh-toolkit-session-export](https://github.com/Kascox/dsh-toolkit-session-export) —— 在左侧会话右键菜单中加入「复制会话为 Markdown」与「下载 Session 日志」，复用 DSH 内置导出并带进度与错误提示。
 - [simon-sua/dsh-reader](https://github.com/simon-sua/dsh-reader) —— Reader：DeepSeek Harness 的离线 EPUB/文档阅读插件，并提供 Windows、macOS、Linux 原生桌面应用（Rust、egui）。
+- [unknown3310v0/dsh-share-html](https://github.com/unknown3310v0/dsh-share-html) —— 把 DeepSeek Harness 会话导出为单个自包含离线 HTML 文件：支持详略预设、逐块开关、逐回合选择、脱敏、图片缩略图与点击预览 diff；不含脚本、不发起外部请求。

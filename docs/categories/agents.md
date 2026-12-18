@@ -571,3 +571,6 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [qiyuxi24/dsh-lanes](https://github.com/qiyuxi24/dsh-lanes) — Global task ledger for DeepSeek Harness: todo tools, an always-on prompt section with deadline alarm, and a sidebar panel with calendar, distilled timetable and Eisenhower matrix views.
 - [UltimateJob/dsh-xixi-bot](https://github.com/UltimateJob/dsh-xixi-bot) — Xixi: a personal assistant for DeepSeek Harness with subagents, memory, scheduled tasks and an SSH cloud desktop.
 - [yyyc24/dsh-team-discussion](https://github.com/yyyc24/dsh-team-discussion) — Adds a team discussion mode and a Team tab on top of DSH Agent Teams.
+- [davinwang/cross-review-plugin](https://github.com/davinwang/cross-review-plugin) — Cross-Review agent mode for DeepSeek Harness: independent read-only reviewer subagents examine the main agent's final answer until findings are resolved.
+- [v587d/kidpilot](https://github.com/v587d/kidpilot) — AI copilot for kids, parents and teachers, packaged as a DeepSeek Harness plugin and standalone MCP server.
+- [ziyingzhishang/dsh-super-mode](https://github.com/ziyingzhishang/dsh-super-mode) — Super Agent Mode for DeepSeek Harness: agent presets, governance tools, an interactive work-item dock and local ledger files for long single-user tasks.
