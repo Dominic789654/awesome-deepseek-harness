@@ -2828,3 +2828,7 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [RSLN-creator/dsh-focus-island](https://github.com/RSLN-creator/dsh-focus-island) — Focus island: a top-right dynamic-island timer and resource panel for DeepSeek Harness, with passive dwell timing, custom tasks and CPU/GPU/memory/temperature readouts.
 - [Ycet/dsh-awesome-hud](https://github.com/Ycet/dsh-awesome-hud) — Side HUD panel for DSH with configurable information modules, including context compression and a git graph view.
 - [yishang1234/dsh-frostfall](https://github.com/yishang1234/dsh-frostfall) — Frostfall: a snow effect for the DSH composer — snow accumulates with context, frost melts with the draft, and typing raises snow powder.
+- [jkzero87/dsh-desktop-linux](https://github.com/jkzero87/dsh-desktop-linux) — Unofficial Linux x86_64 build of the DeepSeek Harness desktop app: unsigned AppImage, per-user installer, and CI release on tags.
+- [newz-max/dsh-global-composer-history](https://github.com/newz-max/dsh-global-composer-history) — Global composer history for DSH: recall your own sent messages with Up/Down and merge recent history from other sessions.
+- [Sai-suki/dsh-helm](https://github.com/Sai-suki/dsh-helm) — Open-source remote control plugin and self-hosted access layer for DeepSeek Harness.
+- [Vitaly3DS/dsh-pult](https://github.com/Vitaly3DS/dsh-pult) — Pult: Android app, DSH host plugin and self-hosted server for remote control of DeepSeek Harness with end-to-end encryption.

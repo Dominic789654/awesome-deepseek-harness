@@ -570,3 +570,4 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [FoldingSpaceIntelligence/dsh-agent-company](https://github.com/FoldingSpaceIntelligence/dsh-agent-company) — Agent Company plugin for DeepSeek Harness: persistent team sessions, a shared company ledger, and an in-plugin version check/update button.
 - [qiyuxi24/dsh-lanes](https://github.com/qiyuxi24/dsh-lanes) — Global task ledger for DeepSeek Harness: todo tools, an always-on prompt section with deadline alarm, and a sidebar panel with calendar, distilled timetable and Eisenhower matrix views.
 - [UltimateJob/dsh-xixi-bot](https://github.com/UltimateJob/dsh-xixi-bot) — Xixi: a personal assistant for DeepSeek Harness with subagents, memory, scheduled tasks and an SSH cloud desktop.
+- [yyyc24/dsh-team-discussion](https://github.com/yyyc24/dsh-team-discussion) — Adds a team discussion mode and a Team tab on top of DSH Agent Teams.

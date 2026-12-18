@@ -624,3 +624,5 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [ae-Karina-aespa/dsh-tool-optimizer](https://github.com/ae-Karina-aespa/dsh-tool-optimizer) — DeepSeek Harness tool-call token optimizer with a token audit report.
 - [mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin](https://github.com/mumu20030802/MUMU-DeepSeek-Balance-Inquiry-Plugin) — DeepSeek Harness plugin that shows the DeepSeek account balance beneath the composer, refreshed periodically or on click using Harness account data.
 - [xuezhi123go/dsh-peakvalley](https://github.com/xuezhi123go/dsh-peakvalley) — DeepSeek peak/off-peak scheduler for DeepSeek Harness: parks new DeepSeek turns during peak hours and resumes them automatically off-peak, with a persisted per-session switch.
+- [gbm777/dsh-bigmodel-quota](https://github.com/gbm777/dsh-bigmodel-quota) — DSH plugin: BigModel / Zhipu GLM Coding Plan quota pill in the composer.
+- [xen-re/dsh-opencode-go-pulse](https://github.com/xen-re/dsh-opencode-go-pulse) — OpenCode Go usage tracker for the DeepSeek Harness Web GUI: quota pill, reset countdowns, and local usage trend.

@@ -343,3 +343,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [osman3n/dsh-safe](https://github.com/osman3n/dsh-safe) —— 恢复受损的 DeepSeek Harness profile：在副本上试启动、选择性禁用插件、快照与本地恢复界面。
 
 - [Derrick-PENG/dsh-plugin-expert-mode](https://github.com/Derrick-PENG/dsh-plugin-expert-mode) —— DSH 专家模式插件：行动前先复述需求并等待确认，按阶段汇报进度，遇到打断先停下处理，并以证据说话。
+- [cassiofiorin/dsh-portage](https://github.com/cassiofiorin/dsh-portage) —— 通过普通 ZIP 把 DeepSeek Harness home 搬到另一台电脑或操作系统，并做跨机自动同步（关闭时导出，启动时幂等导入）。
+- [Meta-Virgo/dsh-profile-gist-sync](https://github.com/Meta-Virgo/dsh-profile-gist-sync) —— 把 DeepSeek Harness profile 配置备份到私密 GitHub Gist 并同步回来，提供设置页与 config_backup Agent 工具。

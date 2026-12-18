@@ -1282,3 +1282,6 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 
 - [smileByLmy/dsh-auto-router](https://github.com/smileByLmy/dsh-auto-router) —— DeepSeek Harness 插件：把多个渠道的同名模型合并成「Auto」分组，按用户排定的优先级自动挑选渠道，在限额/鉴权失败或重试仍不通时切换到下一个。
 - [wanghaidong161925-cmd/dsh-gemini-web-edge-provider](https://github.com/wanghaidong161925-cmd/dsh-gemini-web-edge-provider) —— 面向 DeepSeek Harness 的 Google Gemini Web LLM 提供方（Hydrogen、Auto、Neon 与 Carbon/Ultra）：基于无浏览器 BG3 WebChannel 流式传输，支持客户端工具调用、隔离 Cookie 续期与回合后清理。
+- [HarveyDKN/dsh-dkn](https://github.com/HarveyDKN/dsh-dkn) —— 面向 Linux 的 DeepSeek Harness 启动器、安装器与更新器。
+- [hongkongkiwi-ai-lab/commandcode-fleet](https://github.com/hongkongkiwi-ai-lab/commandcode-fleet) —— 面向 OpenCode、DSH、Command Code CLI 及 Anthropic/OpenAI/Gemini/Ollama 客户端的粘性多账号 provider 与原生代理。
+- [snnh/dsh-role-config](https://github.com/snnh/dsh-role-config) —— DSH 角色预设与模型池：把任务委派给角色，按运维规则选择模型，失败时沿角色的回退链尝试。

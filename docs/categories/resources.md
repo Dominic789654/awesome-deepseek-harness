@@ -57,3 +57,4 @@
 - [YuanCao1996/dsh-agent-course](https://github.com/YuanCao1996/dsh-agent-course) — From-zero Agent development and DSH plugin tutorial aimed at beginners, students and game players.
 - [alchaincyf/deepseek-harness-orange-book](https://github.com/alchaincyf/deepseek-harness-orange-book) — DeepSeek Harness orange book: the full system prompt, a startup checklist and original session logs, with free PDF/EPUB/HTML downloads.
 - [PerryLink/dsh-research-bench](https://github.com/PerryLink/dsh-research-bench) — Deterministic evaluation data for the PerryLink research plugins: citations, statistics and claims.
+- [ktk-chaos/local_llm_chaos](https://github.com/ktk-chaos/local_llm_chaos) — Research log and experiments on running local AI agents on consumer hardware: benchmarks, failure notes, plugins, and infrastructure.

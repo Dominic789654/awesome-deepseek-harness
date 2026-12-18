@@ -1222,3 +1222,4 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [KongQ-i/dsh-memory](https://github.com/KongQ-i/dsh-memory) — Local-first long-term memory plugin for DeepSeek Harness: deterministic recall, transactional writes, automatic consolidation and cross-session memory.
 - [shihua0721/dsh-mneme](https://github.com/shihua0721/dsh-mneme) — Long-term memory plugin for DeepSeek Harness: source-attributed notes, per-entry correction and revocation, safe by default.
 - [thawline/dsh-memewiki](https://github.com/thawline/dsh-memewiki) — Meme and slang encyclopedia plugin: looks up memes and injects context so the model does not guess, with one-click community lexicon download and submissions.
+- [Yunado/dsh-local-qol](https://github.com/Yunado/dsh-local-qol) — DSH QoL plugin for local Qwen model lines: per-request thinking budgets, a compaction backend, and a settings tab.

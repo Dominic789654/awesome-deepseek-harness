@@ -364,3 +364,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) —— 多引擎联网搜索与网页抓取 MCP 服务，支持引擎自动降级、图片搜索与公众号文章搜索，另附配套 DSH 插件包。
 
 - [GUNNN8/agy-dsh-bridge](https://github.com/GUNNN8/agy-dsh-bridge) —— 面向 DeepSeek Harness 的零依赖 MCP 桥接与 Antigravity 侧栏插件：原生异步后台运行、无 AGY token 的流式对话与模块化设置。
+- [try-works/dsh-paper-design](https://github.com/try-works/dsh-paper-design) —— 把 DSH 接到 Paper Desktop MCP 服务器的 MCP 桥接插件：注册 paper_* 工具、注入设计指导并附带 Paper 技能。

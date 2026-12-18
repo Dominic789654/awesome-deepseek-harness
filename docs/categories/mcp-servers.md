@@ -370,3 +370,4 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [xiaonerner0821/prismsearch](https://github.com/xiaonerner0821/prismsearch) — Multi-engine web search and page-fetching MCP server with automatic engine fallback, image search and WeChat Official Account article search, plus a companion DSH plugin bundle.
 
 - [GUNNN8/agy-dsh-bridge](https://github.com/GUNNN8/agy-dsh-bridge) — Zero-dependency MCP bridge and Antigravity sidebar plugin for DeepSeek Harness: native async background runs, token-free streaming chat, and modular settings.
+- [try-works/dsh-paper-design](https://github.com/try-works/dsh-paper-design) — MCP bridge that connects DSH to the Paper Desktop MCP server: registers paper_* tools, injects design guidance, and bundles Paper skills.
