@@ -371,3 +371,4 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 
 - [GUNNN8/agy-dsh-bridge](https://github.com/GUNNN8/agy-dsh-bridge) — Zero-dependency MCP bridge and Antigravity sidebar plugin for DeepSeek Harness: native async background runs, token-free streaming chat, and modular settings.
 - [try-works/dsh-paper-design](https://github.com/try-works/dsh-paper-design) — MCP bridge that connects DSH to the Paper Desktop MCP server: registers paper_* tools, injects design guidance, and bundles Paper skills.
+- [SeedTopic MCP](https://seedtopic.com/api-docs) — Zero-dependency MIT Python stdio MCP server (`v0.2.0 --demo`) and OpenAPI 3.1 client for subreddit rule pre-check (0-credit) and Reddit community campaign workflows (repo: `Pocketaigc/seedtopic-mcp`).
