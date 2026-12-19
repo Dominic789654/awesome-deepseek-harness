@@ -395,3 +395,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [Bai-yuanZzz/dsh-concerto](https://github.com/Bai-yuanZzz/dsh-concerto) —— 多 Agent / 多仓库编排层：每个仓库一个项目主管（Agent 或 Bot），提供台账、worktree 副本、机器门与独立审校、合并闸、主管记忆锚点、现场看板与跨会话投递。
 - [sqlchan/llf-superagent](https://github.com/sqlchan/llf-superagent) —— DeepSeek Harness 原生 Superagent 插件：经授权的 GitHub / 飞书请求转为 Ticket，并在受管理的 DSH 会话中执行。
 - [vecyang1/dsh-main-coordinator](https://github.com/vecyang1/dsh-main-coordinator) —— DeepSeek Harness 的主协调器：一个固定的主导 agent 线程，用于发现、读取、分派并汇总各工作区线程的工作。
+- [AION-Battlecruiser/dsh-worker-orchestrator](https://github.com/AION-Battlecruiser/dsh-worker-orchestrator) —— 面向 DSH 桌面应用的省 token 编排器：主会话只负责拆分任务，由各自对话的 worker 执行；调用上限、延迟校验与窗口轮换均由代码强制执行。
+- [shashanihumanth/nived-factory](https://github.com/shashanihumanth/nived-factory) —— 把 dsh 变成软件工厂的 DeepSeek Harness 插件。

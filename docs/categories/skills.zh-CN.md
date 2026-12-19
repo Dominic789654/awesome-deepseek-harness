@@ -647,3 +647,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [JagYayu/necrodancer-modding-skill](https://github.com/JagYayu/necrodancer-modding-skill) —— 面向《Crypt of the NecroDancer》及 Synchrony 模组框架的离线、有源码依据的 Agent Skill。
 - [lw24-1936/dsh-agent-prompts](https://github.com/lw24-1936/dsh-agent-prompts) —— 面向真实交付的 DeepSeek Harness 技能包：按场景自动加载，覆盖全栈单体/微服务开发与排障、阿里 Java/F2E 规约、Spring Boot、Vue 3、微信小程序与移动端、前端视觉设计与资源选型及软件工程流程选择；采用渐进披露，含 P0 红线、设计反模式检查与测试/真机/审核清单；技术版本跟随项目 POM/BOM/package.json。
 - [UPLUSX/ai-bgm](https://github.com/UPLUSX/ai-bgm) —— 面向 AI agent 的离线无头 BGM 渲染：基于 Pianobook/Decent Sampler 与 SoundFont/FluidSynth，提供一键安装脚本与 Agent Skill。
+- [Iwen-source/mock-reality-check](https://github.com/Iwen-source/mock-reality-check) —— 面向 Python 与 TypeScript 的 agent skill：审计 mock 契约漂移与沙箱微变异测试，可用于 DSH、Claude Code、Codex 与 Antigravity。
+- [KratosLee-6/dsh-ponytail](https://github.com/KratosLee-6/dsh-ponytail) —— 为 DSH 改编的 Ponytail 懒资深开发者模式：最小改动提示词规则、/ponytail 档位与内置审查 skill。Fork 自 DietrichGebert/ponytail（MIT）。

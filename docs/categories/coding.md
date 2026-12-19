@@ -563,3 +563,4 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [liuhange789/dsh-grill](https://github.com/liuhange789/dsh-grill) — Pre-coding readiness check: asks hard questions about a plan or idea and produces a readiness score, a hardening sheet and kill criteria. No config or API key.
 - [liuhange789/dsh-regex-explain](https://github.com/liuhange789/dsh-regex-explain) — Explains a regex token by token, tests it in a timeout-guarded child process, and builds one from examples. Fully offline, no config or API key.
 - [liuhange789/dsh-test-gap](https://github.com/liuhange789/dsh-test-gap) — Finds changed functions without tests, generates skeleton tests into tests/generated/ and runs only those. Offline, no config or API key.
+- [dinhdev666/dsh-game-studio](https://github.com/dinhdev666/dsh-game-studio) — AI-assisted game development studio for DeepSeek Harness with studio workflows and native DSH guardrails.

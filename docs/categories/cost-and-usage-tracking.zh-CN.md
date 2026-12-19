@@ -636,3 +636,4 @@ _token 用量、成本看板与预算告警插件。_
 - [Kerwin75631591/dsh-auto-continue-quota](https://github.com/Kerwin75631591/dsh-auto-continue-quota) —— 在 OpenCode Go 配额窗口重置后自动继续任务，仅在上一回合因配额或限流结束时触发。
 - [pdkst/dsh-connect-agentrouter](https://github.com/pdkst/dsh-connect-agentrouter) —— 把 AgentRouter（agentrouter.org）接进 DeepSeek Harness：登录领取每日额度、自动获取模型 Key，并注册为 LLM 供应商（请求失败自动重试）。
 - [thejae/dsh-neuralwatt](https://github.com/thejae/dsh-neuralwatt) —— DeepSeek Harness 的 Neuralwatt 模型供应商插件，附能耗感知用量统计与设置界面。
+- [qijin-3/dsh-opencode-go-insight](https://github.com/qijin-3/dsh-opencode-go-insight) —— 在 DeepSeek Harness 中查看 OpenCode Go 额度、搜索模型、AA 排名与成本洞察。

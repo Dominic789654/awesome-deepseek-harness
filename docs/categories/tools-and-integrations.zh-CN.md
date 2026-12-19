@@ -1485,3 +1485,8 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [newstonnate-png/dsh-socratic-prompt-enhance](https://github.com/newstonnate-png/dsh-socratic-prompt-enhance) —— DeepSeek Harness 的苏格拉底式提示词增强：先提出澄清问题，再把草稿改写成可执行的提示词。
 - [wozoulesky/dsh-obsidian](https://github.com/wozoulesky/dsh-obsidian) —— 把 DeepSeek Harness 嵌入 Obsidian 的 AI 协作者插件：聊天侧边栏、内联编辑、@提及与计划模式（连接本地 http://127.0.0.1:3080）。
 - [ywxknxd/dsh-windowguard](https://github.com/ywxknxd/dsh-windowguard) —— DeepSeek Harness 全局上下文窗口插件：在模型菜单加一行「上下文窗口」，所有会话、所有模型统一分母并一键切换；内置自适应压缩守卫。
+- [DaVinci-2nd/dsh-context-saver](https://github.com/DaVinci-2nd/dsh-context-saver) —— 从模型请求中裁剪思考内容、重复读取、终端输入与中间轮次，同时保持本地会话日志完整。
+- [harrary/dsh-msg](https://github.com/harrary/dsh-msg) —— 单文件 CLI 桥接：经局域网移动 API（协议 v2，端到端加密）读写 DSH 桌面会话，支持 send / wait / list / delete，以及回复即唤醒监督器。
+- [liuwenjie74/dsh-codebuddy-cli](https://github.com/liuwenjie74/dsh-codebuddy-cli) —— DSH 的 CodeBuddy CLI 双区统一插件：一个入口接入官方国内版（codebuddy-cli-cn）与国际版（codebuddy-cli-intl），支持双区隔离、多账号与额度轮换、Token 用量看板与本地诊断日志。
+- [Skylin1129/dsh-local-access](https://github.com/Skylin1129/dsh-local-access) —— DSH 的局域网访问插件：让同一局域网的 iPad 通过固定名字和 HTTPS 访问本机 DSH，支持 Web 与 Desktop 两个目标。
+- [Timqt/dsh-rapidocr](https://github.com/Timqt/dsh-rapidocr) —— DSH 的本地离线 OCR 插件：提供 ocr_image 工具，基于纯 Node.js 的 RapidOCR（PP-OCRv3）引擎，无需 GPU、联网或视觉模型。

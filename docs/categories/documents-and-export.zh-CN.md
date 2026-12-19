@@ -134,3 +134,5 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [simon-sua/dsh-reader](https://github.com/simon-sua/dsh-reader) —— Reader：DeepSeek Harness 的离线 EPUB/文档阅读插件，并提供 Windows、macOS、Linux 原生桌面应用（Rust、egui）。
 - [unknown3310v0/dsh-share-html](https://github.com/unknown3310v0/dsh-share-html) —— 把 DeepSeek Harness 会话导出为单个自包含离线 HTML 文件：支持详略预设、逐块开关、逐回合选择、脱敏、图片缩略图与点击预览 diff；不含脚本、不发起外部请求。
 - [PerryLink/dsh-decision-record](https://github.com/PerryLink/dsh-decision-record) —— 把 DeepSeek Harness 会话整理成架构决策记录（ADR）。
+- [Dongze502/dsh-session-to-doc](https://github.com/Dongze502/dsh-session-to-doc) —— 把 DSH 会话整理成带大纲与目录的结构化 Markdown 文档，提供模型工具、输入框按钮与回环端点。
+- [XIEBINtech/dsh-doc-annotate](https://github.com/XIEBINtech/dsh-doc-annotate) —— 在 DeepSeek Harness 侧边栏为 Markdown 与 Word 文档添加批注并就地修订。
