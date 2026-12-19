@@ -379,3 +379,6 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [ZhengXianTai/dsh-mindmap](https://github.com/ZhengXianTai/dsh-mindmap) —— 以地图为先的 DeepSeek Harness 插件：会话树即主思维导图，配磨砂悬浮聊天、输入即分叉子主题、重命名、轮次回退、归档与可调整窗口。
 - [berserkross/dsh-html-artifact](https://github.com/berserkross/dsh-html-artifact) —— 把 DSH Web 对话中的 html 代码块渲染为沙箱化的交互式 HTML 制品。
 - [wxsimon2022/dsh-metaontic-image](https://github.com/wxsimon2022/dsh-metaontic-image) —— 图片生成与编辑插件：对话内生成/编辑图片，含服务商设置、图库与无限画布，支持本地 ComfyUI 工作流。
+- [abdecd/dsh-rich-content](https://github.com/abdecd/dsh-rich-content) —— DSH Web 插件：把聊天中的 Mermaid、SVG、图表等代码块渲染为可交互图文，支持流式渲染、数据表与源图下载。
+- [IFFIlove-h/cinetic-studio-dsh](https://github.com/IFFIlove-h/cinetic-studio-dsh) —— Cinetic Studio：用于代码驱动发布短片、动态设计与动效的 DSH bundle。
+- [wuyuanjiang1/dsh-widget](https://github.com/wuyuanjiang1/dsh-widget) —— 在 DeepSeek Harness 对话里直接绘制可交互图形：函数曲线、思维导图、电路示意与三维模型，支持滑块、按钮与视角操作。

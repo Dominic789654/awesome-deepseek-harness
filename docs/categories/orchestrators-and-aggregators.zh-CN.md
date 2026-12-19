@@ -392,3 +392,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [orphiczhou/dsh-flow-engine](https://github.com/orphiczhou/dsh-flow-engine) —— DSH 动态流程引擎：声明式 DAG 流程编排，每个节点都是真实的 DSH 子会话；内置确定性内核 flow-core（JSONL 账本与哈希链、resume、预算守卫、双通道人工门禁）。
 - [ZzimaR/dsh-cete](https://github.com/ZzimaR/dsh-cete) —— DeepSeek Harness 的原生多智能体工作台与团队房间。
 - [LoveStudyXin/DSH-Swarm](https://github.com/LoveStudyXin/DSH-Swarm) —— 面向 DeepSeek Harness 的多智能体协作插件：多个本机 Agent 加入同一群聊，可分别作答、互相复核或拆解任务，侧栏提供蜂巢成员、任务看板与事件时间轴。
+- [Bai-yuanZzz/dsh-concerto](https://github.com/Bai-yuanZzz/dsh-concerto) —— 多 Agent / 多仓库编排层：每个仓库一个项目主管（Agent 或 Bot），提供台账、worktree 副本、机器门与独立审校、合并闸、主管记忆锚点、现场看板与跨会话投递。

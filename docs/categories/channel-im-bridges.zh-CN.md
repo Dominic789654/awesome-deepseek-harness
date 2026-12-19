@@ -375,3 +375,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [civen-cn/dsh-skydive](https://github.com/civen-cn/dsh-skydive) —— 面向 Windows 的 DSH 语音电话插件：可打断的主 Agent 加后台 worker 子 Agent。
 - [leo-lab-2026/dsh-lark-bridge](https://github.com/leo-lab-2026/dsh-lark-bridge) —— DeepSeek Harness 的飞书/Lark 桥接：群内实时通知、从群继续会话、回答问题与审批，并把文档归档到飞书云盘。
 - [mashago/dsh-im-cron](https://github.com/mashago/dsh-im-cron) —— 为 dsh-im 会话增加定时通知、脚本与 Agent 任务。
+- [LeoGoat2004/dsh-memorax-feishu-bridge](https://github.com/LeoGoat2004/dsh-memorax-feishu-bridge) —— MemoraX 飞书群桥接：将 DSH IM 连接器提供的飞书/Lark 群聊通过项目级 API key 绑定到 MemoraX 项目。
+- [wjtfalsa58-eng/dsh-wechat](https://github.com/wjtfalsa58-eng/dsh-wechat) —— DeepSeek Harness（DSH）的微信桥接：pan17/dsh-wechat 的独立分支，已适配 DSH 0.3.0。

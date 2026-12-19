@@ -385,3 +385,6 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [ZhengXianTai/dsh-mindmap](https://github.com/ZhengXianTai/dsh-mindmap) — Map-first DeepSeek Harness plugin: the session tree is the main mind map, with frosted floating chat, type-to-fork subtopics, rename, turn rewind, archive and resizable windows.
 - [berserkross/dsh-html-artifact](https://github.com/berserkross/dsh-html-artifact) — Renders html code fences in DSH Web chat as sandboxed, interactive HTML artifacts.
 - [wxsimon2022/dsh-metaontic-image](https://github.com/wxsimon2022/dsh-metaontic-image) — Image generation and editing plugin for DeepSeek Harness: chat tools, provider settings, gallery and infinite canvas, with local ComfyUI workflow support.
+- [abdecd/dsh-rich-content](https://github.com/abdecd/dsh-rich-content) — DSH Web plugin that renders Mermaid, SVG and chart code blocks in chat as interactive rich content, with streaming render, data tables and source download.
+- [IFFIlove-h/cinetic-studio-dsh](https://github.com/IFFIlove-h/cinetic-studio-dsh) — Cinetic Studio: a DSH bundle for code-directed launch films, motion design and motion graphics.
+- [wuyuanjiang1/dsh-widget](https://github.com/wuyuanjiang1/dsh-widget) — Draw interactive diagrams directly in DSH chat: function curves, mind maps, circuit diagrams and 3D models, with sliders, buttons and orbit controls.

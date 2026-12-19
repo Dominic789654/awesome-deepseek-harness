@@ -1235,3 +1235,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [lg320531124/dsh-session-files](https://github.com/lg320531124/dsh-session-files) —— 在 DSH 会话面板环境区新增文件行，展示通过 present 交付的文件并直接在侧栏预览。
 - [lhphub/dsh-session-deleter](https://github.com/lhphub/dsh-session-deleter) —— 从会话行菜单删除对话，并清理会话日志、投影缓存与工作区记账。
 - [xiaobaga281/dsh-archive-sessions](https://github.com/xiaobaga281/dsh-archive-sessions) —— 设置页插件：搜索已归档会话、查看占用体积、多选恢复或永久删除，并清理残留与重试延迟删除。
+- [cariousWhite/dsh-ctx-lod](https://github.com/cariousWhite/dsh-ctx-lod) —— DSH 无损 LOD 上下文管理插件：分层归档、ctx_recall 与缓存友好的预热。
+- [fubai-fenzhi/dsh-session-admin](https://github.com/fubai-fenzhi/dsh-session-admin) —— 会话管理：向 agent 提供 session_rename / session_archive / session_team_enable 三个工具，走 Host 会话服务，支持审计与回滚。
+- [pu-han/recallnest](https://github.com/pu-han/recallnest) —— 拾忆 · RecallNest：面向 DeepSeek Harness 的本地长期记忆，支持多路召回、审计链与静态加密，数据不出本机。
+- [xjx2003/dsh-conversation-workbench](https://github.com/xjx2003/dsh-conversation-workbench) —— 在 DeepSeek Harness 中安全地在工作区或未分组之间移动会话，并永久删除已归档会话。

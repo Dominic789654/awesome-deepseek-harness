@@ -574,3 +574,6 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [davinwang/cross-review-plugin](https://github.com/davinwang/cross-review-plugin) — Cross-Review agent mode for DeepSeek Harness: independent read-only reviewer subagents examine the main agent's final answer until findings are resolved.
 - [v587d/kidpilot](https://github.com/v587d/kidpilot) — AI copilot for kids, parents and teachers, packaged as a DeepSeek Harness plugin and standalone MCP server.
 - [ziyingzhishang/dsh-super-mode](https://github.com/ziyingzhishang/dsh-super-mode) — Super Agent Mode for DeepSeek Harness: agent presets, governance tools, an interactive work-item dock and local ledger files for long single-user tasks.
+- [HAN102300/dsh-bot](https://github.com/HAN102300/dsh-bot) — Plugin that delegates repetitive guardian work to a DSH AI teammate with memory, budget and rollback from a natural-language request.
+- [mizhu7777/dsh-whale](https://github.com/mizhu7777/dsh-whale) — Whale: personal task steward plugin for DeepSeek Harness.
+- [XiaoZheBrother/dsh-game-agent](https://github.com/XiaoZheBrother/dsh-game-agent) — Lets an agent autonomously play games through tools, accept audience commands and review experience; currently adapted to a modified Red Alert 2 web interface.

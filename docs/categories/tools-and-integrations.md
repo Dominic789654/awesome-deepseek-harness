@@ -1466,3 +1466,11 @@ _Plugins that give the agent tools for external services (container registries, 
 - [mymofo/dsh-dl-steward](https://github.com/mymofo/dsh-dl-steward) — Download steward for DeepSeek Harness: download takeover, auto speed-up, resumable transfers, integrity verification and a task center.
 - [onblog/dsh-exchange-mail](https://github.com/onblog/dsh-exchange-mail) — Exchange (EWS) and IMAP/SMTP mailbox plugin for DeepSeek Harness with provider presets, multiple accounts, a sidebar client and agent CLI.
 - [shuxidemosheng/dsh-almanac](https://github.com/shuxidemosheng/dsh-almanac) — Chinese almanac toolkit for DeepSeek Harness: daily almanac dos and don'ts, BaZi charting, date selection and fortune lots.
+- [aizhuyu/deep-dive](https://github.com/aizhuyu/deep-dive) — Deep Dive: voice-first Computer Use plugin for DeepSeek Harness.
+- [buff-up/dsh-prompt-optimizer](https://github.com/buff-up/dsh-prompt-optimizer) — DSH plugin that optimizes a file and prompt into a structured task prompt using DeepSeek Flash, the current DSH model or local templates, keeping attachments and the original text for review.
+- [dalishuishou1528/dsh-continuous-dictation](https://github.com/dalishuishou1528/dsh-continuous-dictation) — DSH plugin for local voiceprint-gated continuous Chinese dictation with streaming preview and auto-send.
+- [fubai-fenzhi/dsh-capability-index](https://github.com/fubai-fenzhi/dsh-capability-index) — Capability index for DSH: a tool plus an on-demand skill that list installed plugin tools and skills by suite, helping agents pick plugin and skill combinations.
+- [gittuyn/dsh-xshell-bridge](https://github.com/gittuyn/dsh-xshell-bridge) — Windows Xshell 8 SSH and bastion bridge for DSH with native tools, AI safety review, Windows/DingTalk approvals and a standalone MCP server.
+- [Lonelylongly/dsh-pet-lcd](https://github.com/Lonelylongly/dsh-pet-lcd) — Mirror dsh-pet work-state animations onto a Lian Li HydroShift 480x480 LCD over HID on Windows.
+- [NoelJudeNoel/dshost-plugin](https://github.com/NoelJudeNoel/dshost-plugin) — Remote cloud relay plugin for DSHost (dshost.me): access the dsh Web UI from anywhere.
+- [theHoleCityIsRain/okplayer-workshop](https://github.com/theHoleCityIsRain/okplayer-workshop) — Okplayer workshop: create, verify and upload OkpPlugin site plugins from the DSH sidebar; supports Okplayer Pro and TvBox.

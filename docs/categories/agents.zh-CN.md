@@ -575,3 +575,6 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [davinwang/cross-review-plugin](https://github.com/davinwang/cross-review-plugin) —— DeepSeek Harness 的 Cross-Review Agent 模式：由独立的只读评审子代理审查主 Agent 的最终回答，直到问题全部解决。
 - [v587d/kidpilot](https://github.com/v587d/kidpilot) —— 面向孩子、家长与教师的 AI 学习助手，提供 DeepSeek Harness 插件与独立 MCP 服务器两种形态。
 - [ziyingzhishang/dsh-super-mode](https://github.com/ziyingzhishang/dsh-super-mode) —— DeepSeek Harness 的 Super Agent Mode：提供 Agent 预设、治理工具、交互式工作项面板与本地账本文件，面向长周期单人任务。
+- [HAN102300/dsh-bot](https://github.com/HAN102300/dsh-bot) —— DSH 插件：用一句自然语言把重复性的守护工作交给一个有记忆、有预算、可回滚的 AI 队友。
+- [mizhu7777/dsh-whale](https://github.com/mizhu7777/dsh-whale) —— Whale：面向 DeepSeek Harness 的个人任务管家插件。
+- [XiaoZheBrother/dsh-game-agent](https://github.com/XiaoZheBrother/dsh-game-agent) —— 让 Agent 通过工具自主玩游戏、接受观众指令并复盘经验；当前适配修改版红警 2 网页接口。

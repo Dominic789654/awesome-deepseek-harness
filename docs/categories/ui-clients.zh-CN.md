@@ -2825,3 +2825,11 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [mwell3671/dsh-brand-holo](https://github.com/mwell3671/dsh-brand-holo) —— 赫萝主题品牌插件：替换侧边栏、桌面图标与小图标。
 - [Six6stRINgs/dsh-settings-sidebar-organizer](https://github.com/Six6stRINgs/dsh-settings-sidebar-organizer) —— 通过拖拽对 DSH 设置侧栏分组与排序。
 - [intelfabs/dsh-image-text-select](https://github.com/intelfabs/dsh-image-text-select) —— 本地离线 OCR 文本选择：在 DSH 右侧栏图片预览中选取并复制文字。
+- [babycannotsay/dsh-json-tree-preview](https://github.com/babycannotsay/dsh-json-tree-preview) —— DSH 右侧栏文件预览的可折叠彩色 JSON 树：支持搜索、复制路径/值、虚拟滚动。
+- [JunKoProject/dsh-model-alias](https://github.com/JunKoProject/dsh-model-alias) —— 趣味插件：为 DSH 中的 DeepSeek 官方与官方 API 模型设置自定义显示名，不做其他改动。
+- [npaper2333/dsh-file-history](https://github.com/npaper2333/dsh-file-history) —— DSH 插件：在会话面板增加「文件历史」分区，读取当前会话日志并汇总上传的图片/文件附件与 @ 引用文件，支持图片放大预览、上传文件下载与右侧预览。
+- [npaper2333/dsh-scroll-memory](https://github.com/npaper2333/dsh-scroll-memory) —— DSH 插件：为每个会话记住并恢复上次阅读位置，切换会话、刷新或重启页面后回到原处；基于语义锚点与像素兜底，纯客户端本地存储。
+- [npaper2333/dsh-side-ask](https://github.com/npaper2333/dsh-side-ask) —— DSH 插件：在会话面板下方添加共享主会话上下文的副对话（sub-chat），使用独立输入框，支持 Markdown、LaTeX 公式、代码高亮、图片与文件附件、历史对话切换及面板宽度拖拽调整。
+- [nvkwo3314200/dsh-plugin-pomodoro-dock](https://github.com/nvkwo3314200/dsh-plugin-pomodoro-dock) —— DSH Client 插件：输入框上方 dock 的番茄钟专注/休息倒计时。
+- [Poy-Coder/Trellis](https://github.com/Poy-Coder/Trellis) —— Windows 与 macOS 本地优先的多 Agent 工作台：统一跟进会话任务、记忆、长期维护、产物与交接。
+- [WeiXinTech/XinZhi_Desk](https://github.com/WeiXinTech/XinZhi_Desk) —— XinZhi Desktop：基于 DeepSeek Harness 构建的日常办公桌面客户端。

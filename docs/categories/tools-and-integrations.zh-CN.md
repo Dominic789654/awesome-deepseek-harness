@@ -1466,3 +1466,11 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [mymofo/dsh-dl-steward](https://github.com/mymofo/dsh-dl-steward) —— 下载管家：接管下载、自动加速、断点续传、完整性校验与任务中心。
 - [onblog/dsh-exchange-mail](https://github.com/onblog/dsh-exchange-mail) —— Exchange (EWS) 与 IMAP/SMTP 邮箱插件：内置服务商预设、多账号、侧栏客户端与 Agent CLI。
 - [shuxidemosheng/dsh-almanac](https://github.com/shuxidemosheng/dsh-almanac) —— 中式黄历工具包：黄历宜忌、八字排盘、择吉日与观音灵签。
+- [aizhuyu/deep-dive](https://github.com/aizhuyu/deep-dive) —— Deep Dive：面向 DeepSeek Harness 的语音优先 Computer Use 插件。
+- [buff-up/dsh-prompt-optimizer](https://github.com/buff-up/dsh-prompt-optimizer) —— DSH 插件：发送文件和 prompt 后将其优化为结构化任务 prompt，支持 DeepSeek Flash、dsh 当前模型或本地模板，保留附件并可核对原文。
+- [dalishuishou1528/dsh-continuous-dictation](https://github.com/dalishuishou1528/dsh-continuous-dictation) —— DeepSeek Harness 插件：本地声纹门控的连续中文听写，支持流式预览与自动发送。
+- [fubai-fenzhi/dsh-capability-index](https://github.com/fubai-fenzhi/dsh-capability-index) —— DSH 能力索引：一个工具加一个按需加载的 skill，按套件列出已安装的插件工具与 skill，帮助 agent 选择合适的插件与 skill 组合。
+- [gittuyn/dsh-xshell-bridge](https://github.com/gittuyn/dsh-xshell-bridge) —— 面向 DSH 的 Windows Xshell 8 SSH 与堡垒机桥接：原生工具、AI 安全审查、Windows/钉钉审批及独立 MCP server。
+- [Lonelylongly/dsh-pet-lcd](https://github.com/Lonelylongly/dsh-pet-lcd) —— 在 Windows 上通过 HID 将 dsh-pet 的工作状态动画镜像到 Lian Li HydroShift 480x480 LCD。
+- [NoelJudeNoel/dshost-plugin](https://github.com/NoelJudeNoel/dshost-plugin) —— DSHost (dshost.me) 远程云端中继插件：可在任意网络访问 dsh Web UI。
+- [theHoleCityIsRain/okplayer-workshop](https://github.com/theHoleCityIsRain/okplayer-workshop) —— Okplayer 工坊：在 DeepSeek Harness 侧边栏中制作、验证并上传 OkpPlugin 站点插件，支持 Okplayer Pro 与 TvBox。
