@@ -2824,3 +2824,4 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Litinex/dsh-ui-motion](https://github.com/Litinex/dsh-ui-motion) —— 零依赖动效系统与 Pixel Dial 控件。
 - [mwell3671/dsh-brand-holo](https://github.com/mwell3671/dsh-brand-holo) —— 赫萝主题品牌插件：替换侧边栏、桌面图标与小图标。
 - [Six6stRINgs/dsh-settings-sidebar-organizer](https://github.com/Six6stRINgs/dsh-settings-sidebar-organizer) —— 通过拖拽对 DSH 设置侧栏分组与排序。
+- [intelfabs/dsh-image-text-select](https://github.com/intelfabs/dsh-image-text-select) —— 本地离线 OCR 文本选择：在 DSH 右侧栏图片预览中选取并复制文字。
