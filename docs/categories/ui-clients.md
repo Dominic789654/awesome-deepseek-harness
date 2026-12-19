@@ -2853,3 +2853,4 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Litinex/dsh-ui-motion](https://github.com/Litinex/dsh-ui-motion) — Dependency-free motion system and Pixel Dial for DeepSeek Harness.
 - [mwell3671/dsh-brand-holo](https://github.com/mwell3671/dsh-brand-holo) — Holo (Spice and Wolf) sidebar brand and icon plugin for DeepSeek Harness.
 - [Six6stRINgs/dsh-settings-sidebar-organizer](https://github.com/Six6stRINgs/dsh-settings-sidebar-organizer) — Group and arrange the DSH settings sidebar by drag and drop.
+- [intelfabs/dsh-image-text-select](https://github.com/intelfabs/dsh-image-text-select) — Local offline OCR text selection for DeepSeek Harness right-sidebar image previews.

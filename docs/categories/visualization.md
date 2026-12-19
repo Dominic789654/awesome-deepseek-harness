@@ -384,3 +384,4 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [yekz/orca-agent-tree](https://github.com/yekz/orca-agent-tree) — Agent Tree for Orca: monitors AI coding sessions, subagents, task progress, reasoning effort and context usage across Codex, OpenCode and DeepSeek Harness; multilingual.
 - [ZhengXianTai/dsh-mindmap](https://github.com/ZhengXianTai/dsh-mindmap) — Map-first DeepSeek Harness plugin: the session tree is the main mind map, with frosted floating chat, type-to-fork subtopics, rename, turn rewind, archive and resizable windows.
 - [berserkross/dsh-html-artifact](https://github.com/berserkross/dsh-html-artifact) — Renders html code fences in DSH Web chat as sandboxed, interactive HTML artifacts.
+- [wxsimon2022/dsh-metaontic-image](https://github.com/wxsimon2022/dsh-metaontic-image) — Image generation and editing plugin for DeepSeek Harness: chat tools, provider settings, gallery and infinite canvas, with local ComfyUI workflow support.
