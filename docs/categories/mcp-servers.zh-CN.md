@@ -370,3 +370,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [svchord/dsh-siyuan-connector](https://github.com/svchord/dsh-siyuan-connector) —— 把思源笔记内置的 MCP 服务器接入 DeepSeek Harness，提供原生连接器设置页、可选 API Token 存储与按需工具加载。
 - [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) —— 紫微斗数三层叠宫排盘（本命×大限×流年、正月初一换年、夏令时预警）与阳宅 64 卦查询的 STDIO MCP 服务器与 Agent Skill。
 - [WeiXiangde1145/pi-agent-skills-packet](https://github.com/WeiXiangde1145/pi-agent-skills-packet) —— 把 DeepSeek Harness 的 purge patch manager 与 razor preset 通过 MCP 桥接给 Pi（earendil-works/pi），并提供 dsh-free-search、dsh-bili-subagent 两个 MCP 服务器的一键接线。
+- [swarajt2/st2-mcp-server](https://github.com/swarajt2/st2-mcp-server) —— 零依赖 MCP 服务器，提供网页转 Markdown、邮箱 MX/DMARC、SEO schema 与印度 GSTIN/IFSC 工具。
