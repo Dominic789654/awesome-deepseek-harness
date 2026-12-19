@@ -560,3 +560,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [liuhange789/dsh-grill](https://github.com/liuhange789/dsh-grill) —— 编码前就绪度检查：对计划或想法提出尖锐问题，并给出就绪度评分、加固清单与终止标准；无需配置或 API Key。
 - [liuhange789/dsh-regex-explain](https://github.com/liuhange789/dsh-regex-explain) —— 逐 token 解释正则、在带超时保护的子进程中测试，并可从示例构造正则；完全离线，无需配置或 API Key。
 - [liuhange789/dsh-test-gap](https://github.com/liuhange789/dsh-test-gap) —— 找出已改动但缺少测试的函数，在 tests/generated/ 生成骨架测试并只运行这些测试；离线，无需配置或 API Key。
+- [dinhdev666/dsh-game-studio](https://github.com/dinhdev666/dsh-game-studio) —— 面向 DSH 的 AI 辅助游戏开发工作室，提供可调整的工作室流程与 DSH 原生护栏。

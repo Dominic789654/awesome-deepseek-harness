@@ -2837,3 +2837,11 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Leesheng-999/dsh-tap-choice](https://github.com/Leesheng-999/dsh-tap-choice) —— DeepSeek Harness 的可点选选项按钮：模型给出选项，点一下即把该句写入输入框。
 - [luoshuizhiwei/dsh-wetype-voice](https://github.com/luoshuizhiwei/dsh-wetype-voice) —— 把 DSH 输入框旁的麦克风按钮换成微信输入法（WeType）语音听写：点一下唤出微信输入法语音窗，文字直接进草稿；支持快捷键、右键进插件页与说完自动发送（默认关）。仅限 Windows。
 - [mapux-work/dsh-human-captions](https://github.com/mapux-work/dsh-human-captions) —— 非官方 DSH 插件：把 DeepSeek Harness 的状态文案换成更自然的俄语（如 «Думаю»、«Читаю»、«Ищу»），替代生硬官腔。
+- [AgentsHarness/capri-fe](https://github.com/AgentsHarness/capri-fe) —— Agents Harness 的 Web UI，支持 DSH 等多个 agent 后端的多 harness 客户端。
+- [gaolvsuan/dsh-badge](https://github.com/gaolvsuan/dsh-badge) —— 在 DeepSeek Harness 的标签页图标与 Windows 任务栏按钮上显示未读计数，每完成一轮播放一次提示音。
+- [hekaihua666/dsh-prompt-assistant](https://github.com/hekaihua666/dsh-prompt-assistant) —— DSH 输入框的提示词补全插件：回答后预测下一句、匹配会话历史、停顿后续写，并从当前 Harness 配置读取提供方与模型。
+- [lizhijie429/dsh-task-notifier](https://github.com/lizhijie429/dsh-task-notifier) —— DSH 桌面通知插件：任务完成/失败/阻塞、待审批与提问时提醒（可重复响铃），模型请求失败后自动续跑；支持 Windows/macOS/Linux。
+- [smithtomge-alt/dsh-shortcuts-prompt](https://github.com/smithtomge-alt/dsh-shortcuts-prompt) —— 在会话输入框上方保留一条已保存提示词的快捷栏。
+- [so1lab/so1_dafeiyu](https://github.com/so1lab/so1_dafeiyu) —— 为 dsh-pet 桌宠增加桌面趣味交互：感知鼠标、文件、窗口与消息，通过动作、表情和语言作出反应。
+- [wioaa/dsh-config-workbench](https://github.com/wioaa/dsh-config-workbench) —— DSH 原生设置工作台：管理 Agent Teams 默认项，并为会话索引、Node 执行与 DeepSeek 搜索提供可选的实验性控制。
+- [yuyang-lion/dsh-tab-workspace](https://github.com/yuyang-lion/dsh-tab-workspace) —— 给 DSH 全局面板加浏览器式标签页：切换、关闭、+ 选择器与本地持久化。

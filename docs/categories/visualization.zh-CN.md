@@ -383,3 +383,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [IFFIlove-h/cinetic-studio-dsh](https://github.com/IFFIlove-h/cinetic-studio-dsh) —— Cinetic Studio：用于代码驱动发布短片、动态设计与动效的 DSH bundle。
 - [wuyuanjiang1/dsh-widget](https://github.com/wuyuanjiang1/dsh-widget) —— 在 DeepSeek Harness 对话里直接绘制可交互图形：函数曲线、思维导图、电路示意与三维模型，支持滑块、按钮与视角操作。
 - [swizardlv/dsh-plugin-intelligent-ui](https://github.com/swizardlv/dsh-plugin-intelligent-ui) —— DeepSeek Harness 的 Intelligent UI 回答格式：intelligent-ui 代码块会渲染为可交互的 React 组件树。
+- [duyumingze/dsh-aifisher-canvas](https://github.com/duyumingze/dsh-aifisher-canvas) —— 把 AI 创作无限画布做成 DSH 插件：agent 通过 canvas_control 直接建节点、连线、填参与整理素材，支持本地 ComfyUI 与多个云端生成后端。

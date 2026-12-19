@@ -488,3 +488,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [harm-m422/dsh-safety-center](https://github.com/harm-m422/dsh-safety-center) —— 独立于 DSH 进程的本地安全中心：体检插件、profile 与工作区，提供启动救援、修复方案、快照与自动更新，带独立 Electron 窗口。
 - [lyb-java/dsh-credential-bridge](https://github.com/lyb-java/dsh-credential-bridge) —— DSH 凭据桥接：原生面板、审批与审计化的仅使用型凭据工具，由本地 kp-broker 支撑，密码不进入模型。
 - [anwesc/dsh-glassgate](https://github.com/anwesc/dsh-glassgate) —— DSH 的玻璃网关：发送前可见逐项脱敏，出网时自动兜底脱敏与还原（合并 glassbox 与 privacy-gateway）。
+- [korwin86/dsh-clarity](https://github.com/korwin86/dsh-clarity) —— DSH 的协议门插件：agent 先提出计划，得到确认后才修改文件或执行命令。
+- [lizhijie429/dsh-root-temp-guard](https://github.com/lizhijie429/dsh-root-temp-guard) —— DSH 宿主插件：用四层执行机制与回合结束隔离来拦截工作区根目录下的临时文件/目录，并提供图形设置页。

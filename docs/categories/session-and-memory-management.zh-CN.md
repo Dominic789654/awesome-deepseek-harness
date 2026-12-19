@@ -1241,3 +1241,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [xjx2003/dsh-conversation-workbench](https://github.com/xjx2003/dsh-conversation-workbench) —— 在 DeepSeek Harness 中安全地在工作区或未分组之间移动会话，并永久删除已归档会话。
 - [LiuZhiDun/continue-learning](https://github.com/LiuZhiDun/continue-learning) —— 给 AI agent 加的学习层：本地优先知识库与间隔重复（FSRS），让 agent 记得住学过的东西。
 - [MagicInstall/dsh-session-sync](https://github.com/MagicInstall/dsh-session-sync) —— 通过共享文件夹（支持 iCloud）跨设备同步会话与工作区路径，不移动项目文件。
+- [aA111111aa28/nightvoyage](https://github.com/aA111111aa28/nightvoyage) —— 夜航 · 世界书：给 AI 的空间记忆引擎与世界书——记事、关系与可回放事件，含 DSH 插件、Windows 桌面端与 Android 应用。
+- [Chaiyahang/dsh-scratchpad](https://github.com/Chaiyahang/dsh-scratchpad) —— DSH 的便签面板：带标签的笔记、图片/文件附件、Markdown 任务清单、发送到会话、唤醒快捷键、JSON 导入导出与 agent 工具。
+- [proyrbreginald/dsh-session-trash](https://github.com/proyrbreginald/dsh-session-trash) —— DeepSeek Harness 的会话回收站：在左侧栏把会话移入回收站、恢复或永久删除。
+- [xuanyuanchumo/dsh-anic-wiki](https://github.com/xuanyuanchumo/dsh-anic-wiki) —— 带引用的证据检索与本地编译 Wiki，零运行时依赖、功能可降级，附只读 React 工作台。
