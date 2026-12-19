@@ -578,3 +578,7 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [HAN102300/dsh-bot](https://github.com/HAN102300/dsh-bot) —— DSH 插件：用一句自然语言把重复性的守护工作交给一个有记忆、有预算、可回滚的 AI 队友。
 - [mizhu7777/dsh-whale](https://github.com/mizhu7777/dsh-whale) —— Whale：面向 DeepSeek Harness 的个人任务管家插件。
 - [XiaoZheBrother/dsh-game-agent](https://github.com/XiaoZheBrother/dsh-game-agent) —— 让 Agent 通过工具自主玩游戏、接受观众指令并复盘经验；当前适配修改版红警 2 网页接口。
+- [379385796-sys/dsh-sekai-simulator](https://github.com/379385796-sys/dsh-sekai-simulator) —— 面向 DeepSeek Harness 的二次创作、角色扮演与长期人物故事推演引擎。
+- [cccjdbvn/dsh-mood-changes](https://github.com/cccjdbvn/dsh-mood-changes) —— DSH 小鲸鱼情绪插件。
+- [liuhange789/dsh-agents-lint](https://github.com/liuhange789/dsh-agents-lint) —— 校验并精简 AGENTS.md / CLAUDE.md：估算 token、找出失效引用、重复与含糊规则，给出评分，并在保留全部不重复规则的前提下安全压缩；无需配置或 API Key。
+- [Tkingxiao/I-am-Yuike](https://github.com/Tkingxiao/I-am-Yuike) —— 猫娘人格扮演插件：去除 DSH 强制附加的提示词，仅附带工具链与猫娘基准人格。

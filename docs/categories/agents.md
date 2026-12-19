@@ -577,3 +577,7 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [HAN102300/dsh-bot](https://github.com/HAN102300/dsh-bot) — Plugin that delegates repetitive guardian work to a DSH AI teammate with memory, budget and rollback from a natural-language request.
 - [mizhu7777/dsh-whale](https://github.com/mizhu7777/dsh-whale) — Whale: personal task steward plugin for DeepSeek Harness.
 - [XiaoZheBrother/dsh-game-agent](https://github.com/XiaoZheBrother/dsh-game-agent) — Lets an agent autonomously play games through tools, accept audience commands and review experience; currently adapted to a modified Red Alert 2 web interface.
+- [379385796-sys/dsh-sekai-simulator](https://github.com/379385796-sys/dsh-sekai-simulator) — Roleplay and long-form character story simulation engine for DeepSeek Harness.
+- [cccjdbvn/dsh-mood-changes](https://github.com/cccjdbvn/dsh-mood-changes) — Emotion plugin for the DSH little whale mascot.
+- [liuhange789/dsh-agents-lint](https://github.com/liuhange789/dsh-agents-lint) — Lint and compact AGENTS.md / CLAUDE.md: token estimate, dead references, duplicate and vague rules, a score, and safe compaction that keeps unique rules. No config or API key.
+- [Tkingxiao/I-am-Yuike](https://github.com/Tkingxiao/I-am-Yuike) — Catgirl persona roleplay plugin that removes DSH's forced extra system prompt and ships a toolchain with a baseline catgirl persona.

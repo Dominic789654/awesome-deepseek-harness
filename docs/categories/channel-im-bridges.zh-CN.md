@@ -377,3 +377,4 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [mashago/dsh-im-cron](https://github.com/mashago/dsh-im-cron) —— 为 dsh-im 会话增加定时通知、脚本与 Agent 任务。
 - [LeoGoat2004/dsh-memorax-feishu-bridge](https://github.com/LeoGoat2004/dsh-memorax-feishu-bridge) —— MemoraX 飞书群桥接：将 DSH IM 连接器提供的飞书/Lark 群聊通过项目级 API key 绑定到 MemoraX 项目。
 - [wjtfalsa58-eng/dsh-wechat](https://github.com/wjtfalsa58-eng/dsh-wechat) —— DeepSeek Harness（DSH）的微信桥接：pan17/dsh-wechat 的独立分支，已适配 DSH 0.3.0。
+- [bufan528/dsh-qqbot-merge](https://github.com/bufan528/dsh-qqbot-merge) —— 官方 QQ 机器人插件的维护分支：通过非打断式 agent.steer() 合并连续消息，并支持单条回复修订；为 dsh-longterm-memory 提供 qqbotMerge 服务。

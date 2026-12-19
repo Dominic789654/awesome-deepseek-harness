@@ -382,3 +382,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [abdecd/dsh-rich-content](https://github.com/abdecd/dsh-rich-content) —— DSH Web 插件：把聊天中的 Mermaid、SVG、图表等代码块渲染为可交互图文，支持流式渲染、数据表与源图下载。
 - [IFFIlove-h/cinetic-studio-dsh](https://github.com/IFFIlove-h/cinetic-studio-dsh) —— Cinetic Studio：用于代码驱动发布短片、动态设计与动效的 DSH bundle。
 - [wuyuanjiang1/dsh-widget](https://github.com/wuyuanjiang1/dsh-widget) —— 在 DeepSeek Harness 对话里直接绘制可交互图形：函数曲线、思维导图、电路示意与三维模型，支持滑块、按钮与视角操作。
+- [swizardlv/dsh-plugin-intelligent-ui](https://github.com/swizardlv/dsh-plugin-intelligent-ui) —— DeepSeek Harness 的 Intelligent UI 回答格式：intelligent-ui 代码块会渲染为可交互的 React 组件树。

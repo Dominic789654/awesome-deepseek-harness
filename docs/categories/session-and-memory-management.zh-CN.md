@@ -1239,3 +1239,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [fubai-fenzhi/dsh-session-admin](https://github.com/fubai-fenzhi/dsh-session-admin) —— 会话管理：向 agent 提供 session_rename / session_archive / session_team_enable 三个工具，走 Host 会话服务，支持审计与回滚。
 - [pu-han/recallnest](https://github.com/pu-han/recallnest) —— 拾忆 · RecallNest：面向 DeepSeek Harness 的本地长期记忆，支持多路召回、审计链与静态加密，数据不出本机。
 - [xjx2003/dsh-conversation-workbench](https://github.com/xjx2003/dsh-conversation-workbench) —— 在 DeepSeek Harness 中安全地在工作区或未分组之间移动会话，并永久删除已归档会话。
+- [LiuZhiDun/continue-learning](https://github.com/LiuZhiDun/continue-learning) —— 给 AI agent 加的学习层：本地优先知识库与间隔重复（FSRS），让 agent 记得住学过的东西。
+- [MagicInstall/dsh-session-sync](https://github.com/MagicInstall/dsh-session-sync) —— 通过共享文件夹（支持 iCloud）跨设备同步会话与工作区路径，不移动项目文件。

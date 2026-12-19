@@ -2833,3 +2833,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [nvkwo3314200/dsh-plugin-pomodoro-dock](https://github.com/nvkwo3314200/dsh-plugin-pomodoro-dock) —— DSH Client 插件：输入框上方 dock 的番茄钟专注/休息倒计时。
 - [Poy-Coder/Trellis](https://github.com/Poy-Coder/Trellis) —— Windows 与 macOS 本地优先的多 Agent 工作台：统一跟进会话任务、记忆、长期维护、产物与交接。
 - [WeiXinTech/XinZhi_Desk](https://github.com/WeiXinTech/XinZhi_Desk) —— XinZhi Desktop：基于 DeepSeek Harness 构建的日常办公桌面客户端。
+- [Aviatorxx/dsh-theme-anastasia](https://github.com/Aviatorxx/dsh-theme-anastasia) —— 原神冰神安娜丝塔夏（安娜斯塔夏）动态主题：动态壁纸与毛玻璃外观，适用于 DeepSeek Harness。
+- [Leesheng-999/dsh-tap-choice](https://github.com/Leesheng-999/dsh-tap-choice) —— DeepSeek Harness 的可点选选项按钮：模型给出选项，点一下即把该句写入输入框。
+- [luoshuizhiwei/dsh-wetype-voice](https://github.com/luoshuizhiwei/dsh-wetype-voice) —— 把 DSH 输入框旁的麦克风按钮换成微信输入法（WeType）语音听写：点一下唤出微信输入法语音窗，文字直接进草稿；支持快捷键、右键进插件页与说完自动发送（默认关）。仅限 Windows。
+- [mapux-work/dsh-human-captions](https://github.com/mapux-work/dsh-human-captions) —— 非官方 DSH 插件：把 DeepSeek Harness 的状态文案换成更自然的俄语（如 «Думаю»、«Читаю»、«Ищу»），替代生硬官腔。

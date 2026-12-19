@@ -632,3 +632,6 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [schicker108/dsh-plugin-vultr](https://github.com/schicker108/dsh-plugin-vultr) — Vultr Serverless Inference model provider for DSH, with a sidebar box showing remaining credit and Serverless usage.
 - [SilverIodide42/dsh-usage-panel-plus](https://github.com/SilverIodide42/dsh-usage-panel-plus) — Standalone usage statistics plugin: per-session breakdown, per-row cache hit rate, all-time range and CSV export.
 - [wojiaobulu/cacheburn](https://github.com/wojiaobulu/cacheburn) — Watches prompt cache and quota live across coding agents, including DeepSeek Harness, with a sidebar panel and CLI.
+- [Kerwin75631591/dsh-auto-continue-quota](https://github.com/Kerwin75631591/dsh-auto-continue-quota) — Auto-continues a task after an OpenCode Go quota window resets, only when the last turn ended due to quota or rate limiting.
+- [pdkst/dsh-connect-agentrouter](https://github.com/pdkst/dsh-connect-agentrouter) — Connects AgentRouter (agentrouter.org) to DeepSeek Harness: daily quota login, automatic model key retrieval, and registration as an LLM provider with automatic request retries.
+- [thejae/dsh-neuralwatt](https://github.com/thejae/dsh-neuralwatt) — Neuralwatt model provider, energy-aware usage tracking and settings UI for DeepSeek Harness.
