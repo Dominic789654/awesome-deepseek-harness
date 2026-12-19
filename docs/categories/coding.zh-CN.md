@@ -551,3 +551,5 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [Wyh-4/dsh-project-blueprint](https://github.com/Wyh-4/dsh-project-blueprint) —— 在 DeepSeek Harness 创建任何程序前，先生成项目结构与执行逻辑蓝图。
 - [misakadengdeng/DSH-Parallax](https://github.com/misakadengdeng/DSH-Parallax) —— 面向 DeepSeek Harness 的许愿式编程插件：基于信息熵与风险优先级，把一句愿望逐步明确为可执行的开发目标。
 - [wyk4447/dsh-diff-review](https://github.com/wyk4447/dsh-diff-review) —— dsh 的 diff 审核插件。
+- [Asaiuta/dsh-forge](https://github.com/Asaiuta/dsh-forge) —— 面向 DSH 的检索与编辑工具集：模糊查找/grep、tree-sitter 符号、依赖追踪，以及带快照、回滚与静态校验的容错编辑引擎。
+- [Lincoln-cn/dsh-jcodeindex](https://github.com/Lincoln-cn/dsh-jcodeindex) —— JCodeIndex：用于本地 Java 代码索引的内置 MCP server 与使用 skill。

@@ -481,3 +481,4 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [cheklov-spec/hybrid-vault](https://github.com/cheklov-spec/hybrid-vault) — Keeps API keys out of AI conversations and chat history when pasting MCP configurations, built for DeepSeek Harness users.
 - [wxp203/dsh-permission-auto-default](https://github.com/wxp203/dsh-permission-auto-default) — Adds an Auto review option to the new-session default permission mode in DeepSeek Harness.
 - [harm-m422/dsh-safety-center](https://github.com/harm-m422/dsh-safety-center) — Local safety center for DSH: scans plugins, profiles and workspace state, offers startup rescue and repair plans, snapshots and updates, in a standalone Electron window.
+- [lyb-java/dsh-credential-bridge](https://github.com/lyb-java/dsh-credential-bridge) — Credential bridge for DSH: native panel, approvals and audited usage-only credential tools backed by a local kp-broker; passwords never reach the model.

@@ -486,3 +486,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [cheklov-spec/hybrid-vault](https://github.com/cheklov-spec/hybrid-vault) —— 在粘贴 MCP 配置时避免 API Key 进入 AI 对话与聊天记录，面向 DeepSeek Harness 用户。
 - [wxp203/dsh-permission-auto-default](https://github.com/wxp203/dsh-permission-auto-default) —— 为 DeepSeek Harness 新会话的默认权限模式增加「自动审查」选项。
 - [harm-m422/dsh-safety-center](https://github.com/harm-m422/dsh-safety-center) —— 独立于 DSH 进程的本地安全中心：体检插件、profile 与工作区，提供启动救援、修复方案、快照与自动更新，带独立 Electron 窗口。
+- [lyb-java/dsh-credential-bridge](https://github.com/lyb-java/dsh-credential-bridge) —— DSH 凭据桥接：原生面板、审批与审计化的仅使用型凭据工具，由本地 kp-broker 支撑，密码不进入模型。

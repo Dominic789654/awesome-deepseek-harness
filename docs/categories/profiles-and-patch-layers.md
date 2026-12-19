@@ -347,3 +347,4 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [jianghaowenjhw/dsh-writing-preset](https://github.com/jianghaowenjhw/dsh-writing-preset) — A clean-context writing agent preset for DeepSeek Harness.
 - [miorin-chan/dsh-atlas-dev](https://github.com/miorin-chan/dsh-atlas-dev) — Switch installed bundles and aggregate sub-plugins between npm and local workspace checkouts.
 - [Tau-hj/dsh-reforge](https://github.com/Tau-hj/dsh-reforge) — DSH plugin with modular prompt routing, refusal retry, history cleanup, host patches and local backups.
+- [SiqYin/DSH-Prompt-Patcher](https://github.com/SiqYin/DSH-Prompt-Patcher) — Runtime system-prompt patcher for DSH: Core and Tail anchor tag bank, non-destructive profile install, real-assembly verification, diagnostic sweep and one-click restore; a port of WorkBuddy-Prompt-Patcher.
