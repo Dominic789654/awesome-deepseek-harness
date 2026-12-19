@@ -2862,3 +2862,7 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [nvkwo3314200/dsh-plugin-pomodoro-dock](https://github.com/nvkwo3314200/dsh-plugin-pomodoro-dock) — DSH Client plugin: Pomodoro focus/break countdown dock above the input box.
 - [Poy-Coder/Trellis](https://github.com/Poy-Coder/Trellis) — Local-first multi-agent desktop workbench for Windows and macOS: tracks session tasks, memory, long-term maintenance, artifacts and handoffs.
 - [WeiXinTech/XinZhi_Desk](https://github.com/WeiXinTech/XinZhi_Desk) — XinZhi Desktop: an everyday office desktop client built on DeepSeek Harness.
+- [Aviatorxx/dsh-theme-anastasia](https://github.com/Aviatorxx/dsh-theme-anastasia) — Dynamic Genshin Impact Tsaritsa (Anastasya/Anastasia) live wallpaper and frosted-glass theme for DeepSeek Harness.
+- [Leesheng-999/dsh-tap-choice](https://github.com/Leesheng-999/dsh-tap-choice) — Tappable choice buttons for DeepSeek Harness: the model offers options, you tap one, and that sentence lands in the composer.
+- [luoshuizhiwei/dsh-wetype-voice](https://github.com/luoshuizhiwei/dsh-wetype-voice) — Replaces the composer microphone button with WeType (WeChat Input Method) voice dictation: opens the WeType voice window and inserts text into the draft; supports shortcuts and auto-send (off by default). Windows only.
+- [mapux-work/dsh-human-captions](https://github.com/mapux-work/dsh-human-captions) — Unofficial DSH plugin with human-friendly Russian captions for DeepSeek Harness status lines (for example «Думаю», «Читаю», «Ищу») instead of bureaucratic wording.

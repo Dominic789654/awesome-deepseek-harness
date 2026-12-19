@@ -643,3 +643,7 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [mozunking/peipao-planning](https://github.com/mozunking/peipao-planning) —— 学习规划 Agent Skill：从截止日期倒推、按小时计量、ABC 任务分级与 If-Then 备用方案，并以 DSH bundle 形式提供，含参考文档与加载检查器。
 - [0disoft/dsh-natural-korean](https://github.com/0disoft/dsh-natural-korean) —— 为 DSH 项目提供韩语语气与写作风格指导，保留代码与专业术语。
 - [Tian2en/dsh-plugin-modern-web-guidance](https://github.com/Tian2en/dsh-plugin-modern-web-guidance) —— 将 GoogleChrome modern-web-guidance 语料打包为离线 skill，提供 grep 优先的目录与 Web 项目提示。
+- [dinhdev666/dsh-superpowers](https://github.com/dinhdev666/dsh-superpowers) —— 把 obra/superpowers 技能集作为宿主级目录打包的 DSH bundle：每个会话以 using-superpowers 引导开场，并承载本项目自有的 DSH skills。
+- [JagYayu/necrodancer-modding-skill](https://github.com/JagYayu/necrodancer-modding-skill) —— 面向《Crypt of the NecroDancer》及 Synchrony 模组框架的离线、有源码依据的 Agent Skill。
+- [lw24-1936/dsh-agent-prompts](https://github.com/lw24-1936/dsh-agent-prompts) —— 面向真实交付的 DeepSeek Harness 技能包：按场景自动加载，覆盖全栈单体/微服务开发与排障、阿里 Java/F2E 规约、Spring Boot、Vue 3、微信小程序与移动端、前端视觉设计与资源选型及软件工程流程选择；采用渐进披露，含 P0 红线、设计反模式检查与测试/真机/审核清单；技术版本跟随项目 POM/BOM/package.json。
+- [UPLUSX/ai-bgm](https://github.com/UPLUSX/ai-bgm) —— 面向 AI agent 的离线无头 BGM 渲染：基于 Pianobook/Decent Sampler 与 SoundFont/FluidSynth，提供一键安装脚本与 Agent Skill。

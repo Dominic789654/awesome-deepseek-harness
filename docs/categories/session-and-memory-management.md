@@ -1241,3 +1241,5 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [fubai-fenzhi/dsh-session-admin](https://github.com/fubai-fenzhi/dsh-session-admin) — Session management tools for agents: session_rename, session_archive and session_team_enable via the Host session service, with audit and rollback.
 - [pu-han/recallnest](https://github.com/pu-han/recallnest) — RecallNest: local long-term memory for DeepSeek Harness with multi-path recall, audit chain and encryption at rest; data stays on the local machine.
 - [xjx2003/dsh-conversation-workbench](https://github.com/xjx2003/dsh-conversation-workbench) — Safely move conversations between workspaces or Ungrouped, and permanently delete archived conversations in DeepSeek Harness.
+- [LiuZhiDun/continue-learning](https://github.com/LiuZhiDun/continue-learning) — Learning layer for AI agents with a local-first knowledge base and spaced repetition (FSRS), so an agent remembers what it learned.
+- [MagicInstall/dsh-session-sync](https://github.com/MagicInstall/dsh-session-sync) — Cross-device session and workspace-path sync through a shared folder (iCloud friendly), without moving project files.

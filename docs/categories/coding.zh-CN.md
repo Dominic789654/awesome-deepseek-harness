@@ -553,3 +553,10 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [wyk4447/dsh-diff-review](https://github.com/wyk4447/dsh-diff-review) —— dsh 的 diff 审核插件。
 - [Asaiuta/dsh-forge](https://github.com/Asaiuta/dsh-forge) —— 面向 DSH 的检索与编辑工具集：模糊查找/grep、tree-sitter 符号、依赖追踪，以及带快照、回滚与静态校验的容错编辑引擎。
 - [Lincoln-cn/dsh-jcodeindex](https://github.com/Lincoln-cn/dsh-jcodeindex) —— JCodeIndex：用于本地 Java 代码索引的内置 MCP server 与使用 skill。
+- [Lewis973/dsh-plugin-devkit](https://github.com/Lewis973/dsh-plugin-devkit) —— DSH 插件开发助手（Host-only）：dsh-plugin-dev 教学 skill，加 plugin_check、plugin_scaffold、plugin_pack、plugin_trial、plugin_clean，无设置页。
+- [liuhange789/dsh-a11y-audit](https://github.com/liuhange789/dsh-a11y-audit) —— 面向 HTML / JSX / TSX / Vue / Svelte 的静态无障碍审计：缺失 alt、未标注输入框、标题跳级、正 tabindex、对比度等，附 WCAG 条款、文件:行、修复片段与安全自动修复；无需配置或 API Key。
+- [liuhange789/dsh-code-simplify](https://github.com/liuhange789/dsh-code-simplify) —— 找出刚改动代码中的冗余：多余分支、未用导入、过长函数与过深嵌套，并在备份与测试门控回滚下应用安全修复；无需配置或 API Key。
+- [liuhange789/dsh-commit-craft](https://github.com/liuhange789/dsh-commit-craft) —— 基于真实 diff 生成提交信息、变更日志与 PR 描述，使用本地 git 离线工作；无需配置或 API Key。
+- [liuhange789/dsh-grill](https://github.com/liuhange789/dsh-grill) —— 编码前就绪度检查：对计划或想法提出尖锐问题，并给出就绪度评分、加固清单与终止标准；无需配置或 API Key。
+- [liuhange789/dsh-regex-explain](https://github.com/liuhange789/dsh-regex-explain) —— 逐 token 解释正则、在带超时保护的子进程中测试，并可从示例构造正则；完全离线，无需配置或 API Key。
+- [liuhange789/dsh-test-gap](https://github.com/liuhange789/dsh-test-gap) —— 找出已改动但缺少测试的函数，在 tests/generated/ 生成骨架测试并只运行这些测试；离线，无需配置或 API Key。

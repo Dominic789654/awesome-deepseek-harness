@@ -393,3 +393,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [ZzimaR/dsh-cete](https://github.com/ZzimaR/dsh-cete) —— DeepSeek Harness 的原生多智能体工作台与团队房间。
 - [LoveStudyXin/DSH-Swarm](https://github.com/LoveStudyXin/DSH-Swarm) —— 面向 DeepSeek Harness 的多智能体协作插件：多个本机 Agent 加入同一群聊，可分别作答、互相复核或拆解任务，侧栏提供蜂巢成员、任务看板与事件时间轴。
 - [Bai-yuanZzz/dsh-concerto](https://github.com/Bai-yuanZzz/dsh-concerto) —— 多 Agent / 多仓库编排层：每个仓库一个项目主管（Agent 或 Bot），提供台账、worktree 副本、机器门与独立审校、合并闸、主管记忆锚点、现场看板与跨会话投递。
+- [sqlchan/llf-superagent](https://github.com/sqlchan/llf-superagent) —— DeepSeek Harness 原生 Superagent 插件：经授权的 GitHub / 飞书请求转为 Ticket，并在受管理的 DSH 会话中执行。
+- [vecyang1/dsh-main-coordinator](https://github.com/vecyang1/dsh-main-coordinator) —— DeepSeek Harness 的主协调器：一个固定的主导 agent 线程，用于发现、读取、分派并汇总各工作区线程的工作。

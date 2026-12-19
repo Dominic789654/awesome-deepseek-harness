@@ -388,3 +388,4 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [abdecd/dsh-rich-content](https://github.com/abdecd/dsh-rich-content) — DSH Web plugin that renders Mermaid, SVG and chart code blocks in chat as interactive rich content, with streaming render, data tables and source download.
 - [IFFIlove-h/cinetic-studio-dsh](https://github.com/IFFIlove-h/cinetic-studio-dsh) — Cinetic Studio: a DSH bundle for code-directed launch films, motion design and motion graphics.
 - [wuyuanjiang1/dsh-widget](https://github.com/wuyuanjiang1/dsh-widget) — Draw interactive diagrams directly in DSH chat: function curves, mind maps, circuit diagrams and 3D models, with sliders, buttons and orbit controls.
+- [swizardlv/dsh-plugin-intelligent-ui](https://github.com/swizardlv/dsh-plugin-intelligent-ui) — Intelligent UI answer format for DeepSeek Harness: an intelligent-ui fenced block renders as an interactive React component tree.

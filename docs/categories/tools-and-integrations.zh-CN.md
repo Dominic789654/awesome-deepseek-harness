@@ -1474,3 +1474,14 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Lonelylongly/dsh-pet-lcd](https://github.com/Lonelylongly/dsh-pet-lcd) —— 在 Windows 上通过 HID 将 dsh-pet 的工作状态动画镜像到 Lian Li HydroShift 480x480 LCD。
 - [NoelJudeNoel/dshost-plugin](https://github.com/NoelJudeNoel/dshost-plugin) —— DSHost (dshost.me) 远程云端中继插件：可在任意网络访问 dsh Web UI。
 - [theHoleCityIsRain/okplayer-workshop](https://github.com/theHoleCityIsRain/okplayer-workshop) —— Okplayer 工坊：在 DeepSeek Harness 侧边栏中制作、验证并上传 OkpPlugin 站点插件，支持 Okplayer Pro 与 TvBox。
+- [CYQ2007/dsh-prompt-scheduler](https://github.com/CYQ2007/dsh-prompt-scheduler) —— DeepSeek Harness 插件：给发送按钮本身排程，可在低峰时段或自定义时间发送。
+- [Harry-Zhang-Zhong-Yang/dsh-msg](https://github.com/Harry-Zhang-Zhong-Yang/dsh-msg) —— 单文件 CLI 桥接：经局域网移动 API 读写 DSH 桌面会话（协议 v2 E2EE），支持 send/wait/list/delete 与回复即唤醒监督器。
+- [Lh1314-China/weibo-tide](https://github.com/Lh1314-China/weibo-tide) —— 微博潮（weibo-tide）：把微博 H5 接口接进 DSH——热搜、热门流、发博、评论、私信、关注；支持自动巡检与历史墙、评论区守护、模型智能挑选与价值判断、面板扫码登录与会话唤醒。
+- [liuhange789/dsh-contract-lens](https://github.com/liuhange789/dsh-contract-lens) —— 站在某一方（租客、员工、自由职业者、买方或创始人）读合同：逐字引用风险条款、指出缺失保护、给出待问问题与修改请求模板；离线规则会脱敏个人信息，无需配置或 API Key。
+- [liuhange789/dsh-docs-live](https://github.com/liuhange789/dsh-docs-live) —— 从白名单站点（npm、PyPI、crates.io、nodejs.org、react.dev、MDN 等）检索实时库文档，使用 BM25 排序与 24 小时本地缓存；无需配置或 API Key。
+- [liuhange789/dsh-exam-coach](https://github.com/liuhange789/dsh-exam-coach) —— 本地错题本与间隔重复：录入错题、自动分类学科与错误类型、讲解、隐藏答案自测、批改、复习与统计；数据存于 .dsh/exam-coach/wrongbook.json，无需配置或 API Key。
+- [liuyi-07/dsh-receipt](https://github.com/liuyi-07/dsh-receipt) —— 逐条核对 DeepSeek Harness 回答的证据回执：把 agent 声称做过的事与本回合自身的工具记录对照。
+- [Memorial-coder/dsh-remote-plugin](https://github.com/Memorial-coder/dsh-remote-plugin) —— DSH 远程助手（DshRemote）插件：在侧边栏一键把 DeepSeek 助手 Web 面板安全穿透到手机与外网（host + client bundle）。
+- [newstonnate-png/dsh-socratic-prompt-enhance](https://github.com/newstonnate-png/dsh-socratic-prompt-enhance) —— DeepSeek Harness 的苏格拉底式提示词增强：先提出澄清问题，再把草稿改写成可执行的提示词。
+- [wozoulesky/dsh-obsidian](https://github.com/wozoulesky/dsh-obsidian) —— 把 DeepSeek Harness 嵌入 Obsidian 的 AI 协作者插件：聊天侧边栏、内联编辑、@提及与计划模式（连接本地 http://127.0.0.1:3080）。
+- [ywxknxd/dsh-windowguard](https://github.com/ywxknxd/dsh-windowguard) —— DeepSeek Harness 全局上下文窗口插件：在模型菜单加一行「上下文窗口」，所有会话、所有模型统一分母并一键切换；内置自适应压缩守卫。

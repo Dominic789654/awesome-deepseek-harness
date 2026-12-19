@@ -39,3 +39,4 @@ _生成演示文稿、幻灯片、导出 PPT。_
 - [AlbertZJ/dsh-ppt-master-plus](https://github.com/AlbertZJ/dsh-ppt-master-plus) —— DeepSeek Harness 插件：封装上游 ppt-master，支持 Windows 与 POSIX 运行环境、可选 venv 隔离以及插件页配置卡片。
 
 - [twstt/scientific-paper-ppt](https://github.com/twstt/scientific-paper-ppt) —— 用于科研组会与文献汇报的可编辑 PPTX 技能：七步流程、按结论分组、原始图件排版。
+- [Lewis973/better-design](https://github.com/Lewis973/better-design) —— 设计工坊：把 dsh-ppt 与 dsh-guizang-design 融合为一个轻量 DSH 插件，支持可编辑 PPTX/网页放映、网页 PPT、图文卡片、网页排版、去 AI 味、个人语气档案与作品库；工具合并为 design 与 design_library，带轻量页面。

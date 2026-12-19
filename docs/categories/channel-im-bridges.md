@@ -373,3 +373,4 @@ _Bridges DSH into chat platforms and messaging channels._
 - [mashago/dsh-im-cron](https://github.com/mashago/dsh-im-cron) — Adds scheduled notify, script and agent tasks to dsh-im chats.
 - [LeoGoat2004/dsh-memorax-feishu-bridge](https://github.com/LeoGoat2004/dsh-memorax-feishu-bridge) — MemoraX Feishu Group Bridge: binds Feishu/Lark group chats served by the DSH IM connector to MemoraX projects through project-scoped API keys.
 - [wjtfalsa58-eng/dsh-wechat](https://github.com/wjtfalsa58-eng/dsh-wechat) — WeChat bridge for DeepSeek Harness (DSH): independent fork of pan17/dsh-wechat, ported to DSH 0.3.0.
+- [bufan528/dsh-qqbot-merge](https://github.com/bufan528/dsh-qqbot-merge) — Maintained fork of the official QQ bot plugin with consecutive-message merging via non-interrupting agent.steer() and single-message reply revision; provides the qqbotMerge service for dsh-longterm-memory.
