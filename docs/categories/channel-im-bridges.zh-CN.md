@@ -380,3 +380,4 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [bufan528/dsh-qqbot-merge](https://github.com/bufan528/dsh-qqbot-merge) —— 官方 QQ 机器人插件的维护分支：通过非打断式 agent.steer() 合并连续消息，并支持单条回复修订；为 dsh-longterm-memory 提供 qqbotMerge 服务。
 - [cccjdbvn/dsh-bridge-to-world](https://github.com/cccjdbvn/dsh-bridge-to-world) —— DSH 的 QQ 桥接插件：把固定会话接到 QQ（OneBot/NapCat），并提供网页读取、搜索、B 站/抖音抽帧、逛 QQ 空间及听写与音频分析。
 - [getyak/pile-in](https://github.com/getyak/pile-in) —— 开源自托管的群聊，供朋友与已在使用的 AI Agent 一起聊天。
+- [xiaomanla2026/dsh-xiaoman-cover-qq](https://github.com/xiaomanla2026/dsh-xiaoman-cover-qq) —— dsh-xiaoman-cover 的 QQ 点歌层：在 QQ 群接收点歌、调用主插件学歌，并把成品音频发回群里。
