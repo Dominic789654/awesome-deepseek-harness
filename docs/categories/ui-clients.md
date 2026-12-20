@@ -2892,3 +2892,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [zhangjunmiao123/dsh-enter-swap](https://github.com/zhangjunmiao123/dsh-enter-swap) — Enter shortcut swap and optional send confirmation for DeepSeek Harness, controlled by two switches on the same settings page.
 - [zxncjxzg/dsh-folder-tree](https://github.com/zxncjxzg/dsh-folder-tree) — Folder tree, filter tabs and full-text question search for the DeepSeek Harness sidebar.
 - [cmy-A-code/dsh-effort-slider](https://github.com/cmy-A-code/dsh-effort-slider) — Codex-style continuous reasoning-effort slider with WebGL particles for the DeepSeek Harness web GUI.
+- [blizardexe/dsh-plugin-naidanpet](https://github.com/blizardexe/dsh-plugin-naidanpet) — Naidan The Pet: a draggable desktop pet for DeepSeek Harness with gaze tracking, session-driven expressions, light and warm-night skins, lark chirps, custom lines, and rolling mode.
+- [DX3906-0/ClannadTheme](https://github.com/DX3906-0/ClannadTheme) — CLANNAD character themes for the workbench, supporting WorkBuddy and DeepSeek Harness (DSH).
+- [JulyFai/dsh-universal-preview](https://github.com/JulyFai/dsh-universal-preview) — Right-sidebar preview plugin for DSH: streaming video/audio and built-in previews for archives, fonts, subtitles, 3D models, EPUB, TOML, Intel HEX, HEIC/AVIF/TIFF and other formats the built-in viewer cannot open.
+- [miorin-chan/dsh-session-list-toggle](https://github.com/miorin-chan/dsh-session-list-toggle) — Cycle the DeepSeek Harness sidebar between all sessions, a collapsed list, and sessions needing attention.
+- [UI1096/dsh-plan-tree](https://github.com/UI1096/dsh-plan-tree) — Live, expandable plan tree in the DeepSeek Harness sidebar: confirm once, execute within scope, re-confirm only on material deviation or missing prerequisites.
+- [xwOvO/dsh-kittens-game](https://github.com/xwOvO/dsh-kittens-game) — Unofficial DeepSeek Harness plugin for a separately installed Kittens Game, with a native React interface.

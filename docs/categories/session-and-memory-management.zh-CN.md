@@ -1254,3 +1254,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [RocoFish/deepseek-memory](https://github.com/RocoFish/deepseek-memory) —— DeepSeek Harness 的整理式长期记忆：两层纯文本事实、记忆工具、按请求注入与轮后整理。
 - [Sleeping-EN/dsh-whale-soulheart](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 面向 DeepSeek Harness 的开源陪伴连续性插件，让 AI 拥有自己的时间、记忆与日常；提供独立文档与原生插件两种模式，强调数据自主与明确授权。
 - [cmy-A-code/dsh-memory-panel](https://github.com/cmy-A-code/dsh-memory-panel) —— 记忆与灵魂侧边栏面板：浏览、搜索、编辑分层 SQLite 记忆，并带注入开关。
+- [dobelcraft404/dsh-memory-system](https://github.com/dobelcraft404/dsh-memory-system) —— DSH 本地记忆与归档系统：分层记忆、索引化归档，以及记忆/情绪衰减。
+- [Nemoin2784/dsh-session-sync-pro](https://github.com/Nemoin2784/dsh-session-sync-pro) —— 带设置向导与按工作区同步的 DeepSeek Harness 会话同步插件（dsh-session-sync 的 GUI 分支）。
+- [ScreamingMaggot/rcs-context](https://github.com/ScreamingMaggot/rcs-context) —— DSH 上下文压缩插件：逐折压缩、原文可展开、失败无损回退，并支持外置推理、转录日志与带证据的外部记忆。
+- [Seranalover/anima-core](https://github.com/Seranalover/anima-core) —— 连接编码助手与陪伴人格：本地 ONNX+BM25 记忆、叙事情感、隔离的角色扮演沙箱与双写日记，支持 MCP/Antigravity 与 DSH。
+- [xiaohuo130/dsh-memory-evolve](https://github.com/xiaohuo130/dsh-memory-evolve) —— 为 DeepSeek Harness 提供长期记忆、自进化技能、待办与多 agent 协作。

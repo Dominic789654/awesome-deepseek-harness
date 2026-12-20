@@ -136,3 +136,5 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [PerryLink/dsh-decision-record](https://github.com/PerryLink/dsh-decision-record) — Turns a DeepSeek Harness session into an architecture decision record (ADR).
 - [Dongze502/dsh-session-to-doc](https://github.com/Dongze502/dsh-session-to-doc) — Reorganizes a DeepSeek Harness session into a structured Markdown document with outline and TOC, via a model tool, composer button and loopback endpoint.
 - [XIEBINtech/dsh-doc-annotate](https://github.com/XIEBINtech/dsh-doc-annotate) — Sidebar annotations and in-place revision for Markdown and Word documents in DeepSeek Harness.
+- [379385796-sys/dsh-ai-exporter](https://github.com/379385796-sys/dsh-ai-exporter) — Export DSH conversations locally as TXT, Markdown, or searchable PDF, with round selection and native Windows saving.
+- [CiviiShit/dsh-mineru-ebook](https://github.com/CiviiShit/dsh-mineru-ebook) — DeepSeek Harness plugin that parses local PDFs with MinerU and delivers reflowable EPUB (default) or MOBI through Calibre.

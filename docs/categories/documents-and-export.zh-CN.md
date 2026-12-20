@@ -136,3 +136,5 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [PerryLink/dsh-decision-record](https://github.com/PerryLink/dsh-decision-record) —— 把 DeepSeek Harness 会话整理成架构决策记录（ADR）。
 - [Dongze502/dsh-session-to-doc](https://github.com/Dongze502/dsh-session-to-doc) —— 把 DSH 会话整理成带大纲与目录的结构化 Markdown 文档，提供模型工具、输入框按钮与回环端点。
 - [XIEBINtech/dsh-doc-annotate](https://github.com/XIEBINtech/dsh-doc-annotate) —— 在 DeepSeek Harness 侧边栏为 Markdown 与 Word 文档添加批注并就地修订。
+- [379385796-sys/dsh-ai-exporter](https://github.com/379385796-sys/dsh-ai-exporter) —— 把 DSH 对话在本地导出为 TXT、Markdown 或可搜索 PDF，支持按回合选择与 Windows 原生保存。
+- [CiviiShit/dsh-mineru-ebook](https://github.com/CiviiShit/dsh-mineru-ebook) —— 用 MinerU 解析本地 PDF，并通过 Calibre 输出可重排 EPUB（默认）或 MOBI 的 DeepSeek Harness 插件。

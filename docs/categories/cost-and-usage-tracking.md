@@ -638,3 +638,6 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [qijin-3/dsh-opencode-go-insight](https://github.com/qijin-3/dsh-opencode-go-insight) — OpenCode Go quota, model search, AA ranks and cost insights inside DeepSeek Harness.
 - [ZHIRAI-Labs/dsh-token-manager](https://github.com/ZHIRAI-Labs/dsh-token-manager) — ControlX: a DeepSeek Harness plugin for token usage and cost monitoring, efficiency analysis, AUTO reasoning effort and reversible context compression.
 - [yuanarcsin/dsh-token-tide](https://github.com/yuanarcsin/dsh-token-tide) — Token Tide: read-only DeepSeek Harness plugin that turns daily token usage into a GitHub-style yearly heatmap.
+- [fjyfyj/dsh-aggregation-free-jy](https://github.com/fjyfyj/dsh-aggregation-free-jy) — Aggregates free-credit channels for DSH with automatic route switching, credit-priority scheduling and credit visualization.
+- [LunaVeL-Li/dsh-balance](https://github.com/LunaVeL-Li/dsh-balance) — DeepSeek Harness plugin that shows the DeepSeek account balance in the sidebar.
+- [MuChen969/dsh-magpie-gui](https://github.com/MuChen969/dsh-magpie-gui) — Embed the official Magpie model workbench in DeepSeek Harness to manage providers, routes, gateways and model integration from the sidebar.

@@ -639,3 +639,6 @@ _token 用量、成本看板与预算告警插件。_
 - [qijin-3/dsh-opencode-go-insight](https://github.com/qijin-3/dsh-opencode-go-insight) —— 在 DeepSeek Harness 中查看 OpenCode Go 额度、搜索模型、AA 排名与成本洞察。
 - [ZHIRAI-Labs/dsh-token-manager](https://github.com/ZHIRAI-Labs/dsh-token-manager) —— ControlX：DeepSeek Harness 插件，提供 token 用量与成本监控、效率分析、AUTO 推理解析力度与可逆上下文压缩。
 - [yuanarcsin/dsh-token-tide](https://github.com/yuanarcsin/dsh-token-tide) —— 词潮 · Token Tide：只读的 DeepSeek Harness 插件，把每日 token 用量画成 GitHub 风格年度热力图。
+- [fjyfyj/dsh-aggregation-free-jy](https://github.com/fjyfyj/dsh-aggregation-free-jy) —— 为 DSH 聚合多家免费积分渠道，支持路由自动切换、按积分优先调度与积分可视化。
+- [LunaVeL-Li/dsh-balance](https://github.com/LunaVeL-Li/dsh-balance) —— 在侧边栏显示 DeepSeek 账号余额的 DeepSeek Harness 插件。
+- [MuChen969/dsh-magpie-gui](https://github.com/MuChen969/dsh-magpie-gui) —— 在 DeepSeek Harness 侧边栏嵌入 Magpie 官方模型管理工作台，管理 provider、路由、网关与模型接入。

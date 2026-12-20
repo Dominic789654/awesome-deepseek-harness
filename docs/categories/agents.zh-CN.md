@@ -585,3 +585,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [TheStreamCode/dsh-pod](https://github.com/TheStreamCode/dsh-pod) —— 非官方 DeepSeek Harness 插件：Pod，本地自定义专家 agent 团队，支持直接对话、私有记忆、可选例程、Gaze 3D 形象、斜杠命令团队与原生 Agent Teams 委派。
 - [miorin-chan/dsh-workspace-default-preset](https://github.com/miorin-chan/dsh-workspace-default-preset) —— 为每个工作区设置 DeepSeek Harness 新会话的默认 Agent preset。
 - [Tacrine/oh-my-dsh-omo-fork-chs](https://github.com/Tacrine/oh-my-dsh-omo-fork-chs) —— 三角色协作预设（Atlas 编排 + Prometheus 规划）的简体中文分支，打包适配 DeepSeek Harness。
+- [feverZHONG/dsh-plugin-persona-workbench](https://github.com/feverZHONG/dsh-plugin-persona-workbench) —— DSH 角色设定工作台：分组编辑、按会话切换、头像裁剪、受控上下文注入、AI 导入/辅助、角色卡、有界朗读与本地历史；界面与文档中英双语。
