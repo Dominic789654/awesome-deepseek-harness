@@ -581,3 +581,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [cccjdbvn/dsh-mood-changes](https://github.com/cccjdbvn/dsh-mood-changes) — Emotion plugin for the DSH little whale mascot.
 - [liuhange789/dsh-agents-lint](https://github.com/liuhange789/dsh-agents-lint) — Lint and compact AGENTS.md / CLAUDE.md: token estimate, dead references, duplicate and vague rules, a score, and safe compaction that keeps unique rules. No config or API key.
 - [Tkingxiao/I-am-Yuike](https://github.com/Tkingxiao/I-am-Yuike) — Catgirl persona roleplay plugin that removes DSH's forced extra system prompt and ships a toolchain with a baseline catgirl persona.
+- [TheStreamCode/dsh-pod](https://github.com/TheStreamCode/dsh-pod) — Unofficial DeepSeek Harness plugin: Pod, a local crew of custom expert agents with direct chats, private memory, opt-in routines, Gaze 3D portraits, slash-command teams and native Agent Teams delegation.
+- [miorin-chan/dsh-workspace-default-preset](https://github.com/miorin-chan/dsh-workspace-default-preset) — Set the default Agent preset for new DeepSeek Harness sessions in each workspace.

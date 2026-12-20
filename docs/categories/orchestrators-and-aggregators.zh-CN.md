@@ -397,3 +397,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [vecyang1/dsh-main-coordinator](https://github.com/vecyang1/dsh-main-coordinator) —— DeepSeek Harness 的主协调器：一个固定的主导 agent 线程，用于发现、读取、分派并汇总各工作区线程的工作。
 - [AION-Battlecruiser/dsh-worker-orchestrator](https://github.com/AION-Battlecruiser/dsh-worker-orchestrator) —— 面向 DSH 桌面应用的省 token 编排器：主会话只负责拆分任务，由各自对话的 worker 执行；调用上限、延迟校验与窗口轮换均由代码强制执行。
 - [shashanihumanth/nived-factory](https://github.com/shashanihumanth/nived-factory) —— 把 dsh 变成软件工厂的 DeepSeek Harness 插件。
+- [Yuzuriha03/harnesses-orchestrator](https://github.com/Yuzuriha03/harnesses-orchestrator) —— 跨平台 Antigravity 插件与 MCP App：编排可配置的 CLI harness（Pi、Codex、DeepSeek Harness、Claude Code、Gemini CLI、OpenCode 或自定义 CLI），带实时 Workers Monitor 与设置侧栏。

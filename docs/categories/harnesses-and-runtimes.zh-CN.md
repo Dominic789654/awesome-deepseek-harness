@@ -1290,3 +1290,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [paranoidPhantom/cloud-dsh](https://github.com/paranoidPhantom/cloud-dsh) —— 开箱即用的云端 DeepSeek Harness 部署方案，使用 Telegram OAuth 登录。
 - [SparklingAstronaut/dsh-env-kit](https://github.com/SparklingAstronaut/dsh-env-kit) —— 面向官方 DeepSeek Harness（Windows x64）的离线安装包：下载解压后双击 Install.cmd，一次装好一组固定插件，自动备份、可撤销，无需 Node、pnpm 或 GitHub 账号。
 - [xuanyuanchumo/dsh-env-general](https://github.com/xuanyuanchumo/dsh-env-general) —— DeepSeek Harness 的统一环境与运行时管理器。
+- [adsqwui/dsh-subscription-agents](https://github.com/adsqwui/dsh-subscription-agents) —— DeepSeek Harness 插件：把本地 Codex 与 Claude Code 订阅 CLI 用作模型与子 agent。
+- [Archmonger/dsh-antigravity-native](https://github.com/Archmonger/dsh-antigravity-native) —— DeepSeek Harness 的 Antigravity Native 提供方：封装 Google Antigravity CLI（agy）的无头 ACP 与 stream-json 协议，并提供通用 OpenAI 线协议桥接供宿主中间件使用。
+- [Dreftian/dsh-antigravity](https://github.com/Dreftian/dsh-antigravity) —— 把 Antigravity 与 Google AI Studio 作为模型提供方，并为 DeepSeek Harness 提供侧栏面板。
+- [RibatTRW/qwen4-35b-rtx4060-strata](https://github.com/RibatTRW/qwen4-35b-rtx4060-strata) —— 面向 8 GB RTX 4060 笔记本的 Qwen 35B-A3B 本地部署：128K 上下文、CPU 视觉、GPU 专家槽位，可直接配合 DeepSeek Harness 使用（Strata）。

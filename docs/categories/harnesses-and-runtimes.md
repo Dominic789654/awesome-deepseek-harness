@@ -1289,3 +1289,7 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [paranoidPhantom/cloud-dsh](https://github.com/paranoidPhantom/cloud-dsh) — Batteries-included cloud DeepSeek Harness setup using Telegram OAuth.
 - [SparklingAstronaut/dsh-env-kit](https://github.com/SparklingAstronaut/dsh-env-kit) — Offline installer kit for official DeepSeek Harness on Windows x64: unzip and run Install.cmd to install a fixed plugin bundle at once, with automatic backup, undo support and no Node, pnpm or GitHub account required.
 - [xuanyuanchumo/dsh-env-general](https://github.com/xuanyuanchumo/dsh-env-general) — Unified environment and runtime manager for DeepSeek Harness.
+- [adsqwui/dsh-subscription-agents](https://github.com/adsqwui/dsh-subscription-agents) — DeepSeek Harness plugin: use local Codex and Claude Code subscription CLIs as models and child agents.
+- [Archmonger/dsh-antigravity-native](https://github.com/Archmonger/dsh-antigravity-native) — Antigravity Native provider for DeepSeek Harness, wrapping the Google Antigravity CLI (agy) headless ACP and stream-json protocols with a generic OpenAI wire bridge for host middleware.
+- [Dreftian/dsh-antigravity](https://github.com/Dreftian/dsh-antigravity) — Antigravity and Google AI Studio as model providers with a side panel for DeepSeek Harness.
+- [RibatTRW/qwen4-35b-rtx4060-strata](https://github.com/RibatTRW/qwen4-35b-rtx4060-strata) — Local Qwen 35B-A3B setup for an 8 GB RTX 4060 laptop: 128K context, CPU vision, GPU expert slots and DeepSeek Harness readiness (Strata).
