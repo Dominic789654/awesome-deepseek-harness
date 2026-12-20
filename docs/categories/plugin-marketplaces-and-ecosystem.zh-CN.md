@@ -338,3 +338,4 @@ _插件市场、安装管理器、索引与生态工具。_
 
 
 - [guicaiyue/dsh-plugins](https://github.com/guicaiyue/dsh-plugins) —— DeepSeek Harness 插件 monorepo，包含 dsh-leftpanel、dsh-context-domains 与 dsh-archify-projects。
+- [miorin-chan/dsh-local-plugin-reload](https://github.com/miorin-chan/dsh-local-plugin-reload) —— 识别 DeepSeek Harness 中的本地插件，并从其原始来源重新安装。

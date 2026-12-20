@@ -636,3 +636,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [pdkst/dsh-connect-agentrouter](https://github.com/pdkst/dsh-connect-agentrouter) — Connects AgentRouter (agentrouter.org) to DeepSeek Harness: daily quota login, automatic model key retrieval, and registration as an LLM provider with automatic request retries.
 - [thejae/dsh-neuralwatt](https://github.com/thejae/dsh-neuralwatt) — Neuralwatt model provider, energy-aware usage tracking and settings UI for DeepSeek Harness.
 - [qijin-3/dsh-opencode-go-insight](https://github.com/qijin-3/dsh-opencode-go-insight) — OpenCode Go quota, model search, AA ranks and cost insights inside DeepSeek Harness.
+- [ZHIRAI-Labs/dsh-token-manager](https://github.com/ZHIRAI-Labs/dsh-token-manager) — ControlX: a DeepSeek Harness plugin for token usage and cost monitoring, efficiency analysis, AUTO reasoning effort and reversible context compression.

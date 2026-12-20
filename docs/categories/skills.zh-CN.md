@@ -649,3 +649,7 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [UPLUSX/ai-bgm](https://github.com/UPLUSX/ai-bgm) —— 面向 AI agent 的离线无头 BGM 渲染：基于 Pianobook/Decent Sampler 与 SoundFont/FluidSynth，提供一键安装脚本与 Agent Skill。
 - [Iwen-source/mock-reality-check](https://github.com/Iwen-source/mock-reality-check) —— 面向 Python 与 TypeScript 的 agent skill：审计 mock 契约漂移与沙箱微变异测试，可用于 DSH、Claude Code、Codex 与 Antigravity。
 - [KratosLee-6/dsh-ponytail](https://github.com/KratosLee-6/dsh-ponytail) —— 为 DSH 改编的 Ponytail 懒资深开发者模式：最小改动提示词规则、/ponytail 档位与内置审查 skill。Fork 自 DietrichGebert/ponytail（MIT）。
+- [AlpFallen/dsh-charlotte](https://github.com/AlpFallen/dsh-charlotte) —— DSH 技能推荐启动器：对话开始按场景挑技能、回合结束按当前意图推荐，一键把 /技能名 放进输入框；以只读方式挂载 Claude/Codex/ZCode/Cursor/Gemini 技能目录。
+- [foxsave1015/bilibili-toolkit](https://github.com/foxsave1015/bilibili-toolkit) —— 面向 agent 的 B 站技能集：受控读取视频、弹幕、评论、搜索与字幕，agent 自驱动信息流循环，扫码登录，写操作（评论、回复、点赞、投币、收藏、动态、弹幕）需显式 --yes，并支持直播间。
+- [kang1108/dsh-jiyun-cang](https://github.com/kang1108/dsh-jiyun-cang) —— 面向本地优先的机电云仓仓储应用的 DSH 技能包：领料、审批、发料、入库、库存与报审。
+- [lingyu9495-source/agent-skills](https://github.com/lingyu9495-source/agent-skills) —— 词元开物的 Agent Skills 与 DSH 插件：可行性研究引擎（发改委 + 投委会备忘录）、商业计划书套件（路演 deck + 数据室）、共享记忆库与按次计费的办公技能。

@@ -333,3 +333,4 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 
 
 - [guicaiyue/dsh-plugins](https://github.com/guicaiyue/dsh-plugins) — Monorepo of DeepSeek Harness plugins: dsh-leftpanel, dsh-context-domains and dsh-archify-projects.
+- [miorin-chan/dsh-local-plugin-reload](https://github.com/miorin-chan/dsh-local-plugin-reload) — Identify local plugins in DeepSeek Harness and reinstall them from their original source.

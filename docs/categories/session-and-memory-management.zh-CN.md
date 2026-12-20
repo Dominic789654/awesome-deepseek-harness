@@ -1245,3 +1245,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [Chaiyahang/dsh-scratchpad](https://github.com/Chaiyahang/dsh-scratchpad) —— DSH 的便签面板：带标签的笔记、图片/文件附件、Markdown 任务清单、发送到会话、唤醒快捷键、JSON 导入导出与 agent 工具。
 - [proyrbreginald/dsh-session-trash](https://github.com/proyrbreginald/dsh-session-trash) —— DeepSeek Harness 的会话回收站：在左侧栏把会话移入回收站、恢复或永久删除。
 - [xuanyuanchumo/dsh-anic-wiki](https://github.com/xuanyuanchumo/dsh-anic-wiki) —— 带引用的证据检索与本地编译 Wiki，零运行时依赖、功能可降级，附只读 React 工作台。
+- [miorin-chan/dsh-session-rewind](https://github.com/miorin-chan/dsh-session-rewind) —— 回退到更早的 DeepSeek Harness 消息，把文字与附件恢复到输入框，并归档原会话。
+- [miorin-chan/dsh-session-title-history](https://github.com/miorin-chan/dsh-session-title-history) —— 查看历史会话标题与时间戳、重命名当前会话，或在 DeepSeek Harness 中恢复旧标题。
+- [wangzk/memsearch-with-rg](https://github.com/wangzk/memsearch-with-rg) —— DeepSeek Harness 的 MemSearch 插件：向量检索与 ripgrep 原始 Markdown 混合召回，并自动准备 ripgrep。

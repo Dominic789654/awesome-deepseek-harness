@@ -2874,3 +2874,10 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [so1lab/so1_dafeiyu](https://github.com/so1lab/so1_dafeiyu) — Desktop interaction extension for the dsh-pet desktop pet: lets it sense the mouse, files, windows and messages and react with actions, expressions and speech.
 - [wioaa/dsh-config-workbench](https://github.com/wioaa/dsh-config-workbench) — Native DSH settings workbench for Agent Teams defaults and optional experimental controls for session indexing, Node execution and DeepSeek Search.
 - [yuyang-lion/dsh-tab-workspace](https://github.com/yuyang-lion/dsh-tab-workspace) — Browser-style tabs for DeepSeek Harness global panels: switch, close, a + picker and local persistence.
+- [HuaiminHuang/daimao](https://github.com/HuaiminHuang/daimao) — 呆猫 Daimao: Linux desktop pet and Blender animation tool that can run standalone or with Codex and DeepSeek Harness (DSH).
+- [miorin-chan/dsh-sidebar-brand](https://github.com/miorin-chan/dsh-sidebar-brand) — Replaces or hides the sidebar brand while preserving the sidebar toggle.
+- [miorin-chan/dsh-subtle-sidebar](https://github.com/miorin-chan/dsh-subtle-sidebar) — Starts with the left sidebar collapsed and swaps the default left and right sidebar shortcuts.
+- [miorin-chan/dsh-swipe-back](https://github.com/miorin-chan/dsh-swipe-back) — Swipe from the left edge to go back or open the session drawer in DeepSeek Harness on a phone.
+- [miorin-chan/dsh-watched-sessions](https://github.com/miorin-chan/dsh-watched-sessions) — Keep selected DeepSeek Harness sessions at the top of the sidebar and filter them to those needing attention.
+- [miorin-chan/dsh-workspace-title-badge](https://github.com/miorin-chan/dsh-workspace-title-badge) — Show the workspace name beside each session title in DeepSeek Harness.
+- [xiaobu573040026/dsh-xiaobu-style](https://github.com/xiaobu573040026/dsh-xiaobu-style) — Session style customization for DeepSeek Harness with platform templates (Cursor/Codex/Claude/Gemini), per-platform settings, first-frame injection and hot replacement without restart.

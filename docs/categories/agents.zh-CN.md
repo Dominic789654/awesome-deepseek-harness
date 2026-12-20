@@ -582,3 +582,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [cccjdbvn/dsh-mood-changes](https://github.com/cccjdbvn/dsh-mood-changes) —— DSH 小鲸鱼情绪插件。
 - [liuhange789/dsh-agents-lint](https://github.com/liuhange789/dsh-agents-lint) —— 校验并精简 AGENTS.md / CLAUDE.md：估算 token、找出失效引用、重复与含糊规则，给出评分，并在保留全部不重复规则的前提下安全压缩；无需配置或 API Key。
 - [Tkingxiao/I-am-Yuike](https://github.com/Tkingxiao/I-am-Yuike) —— 猫娘人格扮演插件：去除 DSH 强制附加的提示词，仅附带工具链与猫娘基准人格。
+- [TheStreamCode/dsh-pod](https://github.com/TheStreamCode/dsh-pod) —— 非官方 DeepSeek Harness 插件：Pod，本地自定义专家 agent 团队，支持直接对话、私有记忆、可选例程、Gaze 3D 形象、斜杠命令团队与原生 Agent Teams 委派。
+- [miorin-chan/dsh-workspace-default-preset](https://github.com/miorin-chan/dsh-workspace-default-preset) —— 为每个工作区设置 DeepSeek Harness 新会话的默认 Agent preset。

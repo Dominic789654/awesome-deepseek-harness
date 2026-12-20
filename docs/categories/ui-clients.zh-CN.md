@@ -2845,3 +2845,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [so1lab/so1_dafeiyu](https://github.com/so1lab/so1_dafeiyu) —— 为 dsh-pet 桌宠增加桌面趣味交互：感知鼠标、文件、窗口与消息，通过动作、表情和语言作出反应。
 - [wioaa/dsh-config-workbench](https://github.com/wioaa/dsh-config-workbench) —— DSH 原生设置工作台：管理 Agent Teams 默认项，并为会话索引、Node 执行与 DeepSeek 搜索提供可选的实验性控制。
 - [yuyang-lion/dsh-tab-workspace](https://github.com/yuyang-lion/dsh-tab-workspace) —— 给 DSH 全局面板加浏览器式标签页：切换、关闭、+ 选择器与本地持久化。
+- [HuaiminHuang/daimao](https://github.com/HuaiminHuang/daimao) —— 呆猫 Daimao：Linux 高清桌宠与 Blender 动作制作工具，支持独立运行，也支持 Codex 与 DeepSeek Harness（DSH）。
+- [miorin-chan/dsh-sidebar-brand](https://github.com/miorin-chan/dsh-sidebar-brand) —— 替换或隐藏侧栏品牌标识，同时保留侧栏开关。
+- [miorin-chan/dsh-subtle-sidebar](https://github.com/miorin-chan/dsh-subtle-sidebar) —— 启动时默认折叠左侧栏，并互换左右侧栏的默认快捷键。
+- [miorin-chan/dsh-swipe-back](https://github.com/miorin-chan/dsh-swipe-back) —— 在手机上的 DeepSeek Harness 中，从左侧边缘滑动即可返回或打开会话抽屉。
+- [miorin-chan/dsh-watched-sessions](https://github.com/miorin-chan/dsh-watched-sessions) —— 把选中的 DeepSeek Harness 会话固定在侧栏顶部，并可筛选出需要关注的会话。
+- [miorin-chan/dsh-workspace-title-badge](https://github.com/miorin-chan/dsh-workspace-title-badge) —— 在 DeepSeek Harness 中为每个会话标题旁显示工作区名称。
+- [xiaobu573040026/dsh-xiaobu-style](https://github.com/xiaobu573040026/dsh-xiaobu-style) —— DeepSeek Harness 会话样式定制小布：提供 Cursor/Codex/Claude/Gemini 平台模板与对应设定，首帧注入、热替换不重启。

@@ -1490,3 +1490,8 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [liuwenjie74/dsh-codebuddy-cli](https://github.com/liuwenjie74/dsh-codebuddy-cli) —— DSH 的 CodeBuddy CLI 双区统一插件：一个入口接入官方国内版（codebuddy-cli-cn）与国际版（codebuddy-cli-intl），支持双区隔离、多账号与额度轮换、Token 用量看板与本地诊断日志。
 - [Skylin1129/dsh-local-access](https://github.com/Skylin1129/dsh-local-access) —— DSH 的局域网访问插件：让同一局域网的 iPad 通过固定名字和 HTTPS 访问本机 DSH，支持 Web 与 Desktop 两个目标。
 - [Timqt/dsh-rapidocr](https://github.com/Timqt/dsh-rapidocr) —— DSH 的本地离线 OCR 插件：提供 ocr_image 工具，基于纯 Node.js 的 RapidOCR（PP-OCRv3）引擎，无需 GPU、联网或视觉模型。
+- [DevourerM/Deepseek-harness-issue-list](https://github.com/DevourerM/Deepseek-harness-issue-list) —— 为 DSH 提供创建与标记 issue 的功能，让 agent 的工作有迹可循。
+- [gjunyoung/dsh-tela](https://github.com/gjunyoung/dsh-tela) —— 非官方 Windows DSH 插件，对接本地 tela（MiniMax-H3 / H3-Image）引擎：安装与配置引擎、用 AI 读取的换人提示词生成视频与图片、用 RelayVSR 放大、管理片段与图片。
+- [GreyRaphael/dsh-web-fetch-moli](https://github.com/GreyRaphael/dsh-web-fetch-moli) —— DeepSeek Harness 的网页抓取插件。
+- [Stijnus/dsh-supabase](https://github.com/Stijnus/dsh-supabase) —— DeepSeek Harness 的 Supabase 插件：托管 MCP 服务器（带 OAuth）、官方 Supabase 技能与实时设置表单。
+- [TheStreamCode/dsh-prompt-enhancer](https://github.com/TheStreamCode/dsh-prompt-enhancer) —— 非官方 DeepSeek Harness 插件：用所选模型增强对话草稿、编辑或恢复系统提示词，并在 Prompt Enhancer 侧栏页面固定模型。
