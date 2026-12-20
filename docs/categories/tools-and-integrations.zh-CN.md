@@ -1501,3 +1501,4 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [JialeHao/dsh-built-in-browser](https://github.com/JialeHao/dsh-built-in-browser) —— DeepSeek Harness 桌面端内置浏览器插件：让 DSH 自主操作右侧栏浏览器，支持网页导航、页面读取、输入与点击。
 - [mogutofu/dsh-mc-server-ops](https://github.com/mogutofu/dsh-mc-server-ops) —— DeepSeek Harness 插件：托管 Minecraft 服务器并结合 QQ 群做运维（前置：QQ 机器人插件）。
 - [yes-this-app/dsh-plugin-tongkuan](https://github.com/yes-this-app/dsh-plugin-tongkuan) —— YesThis · 同款：DeepSeek Harness 插件，可中英文搜索 AI 工具、Skill 与创意案例，选定参考后生成项目简报。
+- [cmy-A-code/dsh-tool-gate](https://github.com/cmy-A-code/dsh-tool-gate) —— 按会话开关 MCP 服务与技能，并设置新会话默认值。
