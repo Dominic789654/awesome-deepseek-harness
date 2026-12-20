@@ -2863,3 +2863,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [zhangjunmiao123/dsh-enter-swap](https://github.com/zhangjunmiao123/dsh-enter-swap) —— DSH 输入框 Enter 快捷键互换与发送前确认，两个开关在同一设置页。
 - [zxncjxzg/dsh-folder-tree](https://github.com/zxncjxzg/dsh-folder-tree) —— DeepSeek Harness 侧栏文件夹树、筛选标签与问题全文搜索。
 - [cmy-A-code/dsh-effort-slider](https://github.com/cmy-A-code/dsh-effort-slider) —— DSH 官方推理档位下拉替换为连续滑块 + WebGL 流光粒子动效。
+- [blizardexe/dsh-plugin-naidanpet](https://github.com/blizardexe/dsh-plugin-naidanpet) —— Naidan The Pet：DeepSeek Harness 的可拖动桌面宠物，支持视线跟踪、会话驱动的表情、浅色与暖夜皮肤、鸟鸣、自定义台词与滚动模式。
+- [DX3906-0/ClannadTheme](https://github.com/DX3906-0/ClannadTheme) —— 《CLANNAD》角色主题，支持 WorkBuddy 与 DeepSeek Harness（DSH）。
+- [JulyFai/dsh-universal-preview](https://github.com/JulyFai/dsh-universal-preview) —— DSH 右侧栏全能预览：支持视频/音频流式播放，以及压缩包、字体、字幕、3D 模型、EPUB、TOML、Intel HEX、HEIC/AVIF/TIFF 等内置预览不支持的格式。
+- [miorin-chan/dsh-session-list-toggle](https://github.com/miorin-chan/dsh-session-list-toggle) —— 在 DeepSeek Harness 侧边栏的「全部会话」「折叠列表」「需关注会话」视图间切换。
+- [UI1096/dsh-plan-tree](https://github.com/UI1096/dsh-plan-tree) —— DeepSeek Harness 侧边栏的实时可展开计划树：确认一次后在范围内执行，仅在重大偏离或缺少前置条件时再次确认。
+- [xwOvO/dsh-kittens-game](https://github.com/xwOvO/dsh-kittens-game) —— 面向单独安装的 Kittens Game 的非官方 DeepSeek Harness 插件，提供原生 React 界面。

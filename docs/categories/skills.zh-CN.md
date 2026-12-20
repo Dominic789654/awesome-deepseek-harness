@@ -655,3 +655,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [lingyu9495-source/agent-skills](https://github.com/lingyu9495-source/agent-skills) —— 词元开物的 Agent Skills 与 DSH 插件：可行性研究引擎（发改委 + 投委会备忘录）、商业计划书套件（路演 deck + 数据室）、共享记忆库与按次计费的办公技能。
 - [CarryChang/dsh-evoInf-evoInfer](https://github.com/CarryChang/dsh-evoInf-evoInfer) —— DSH Skill：打包 EvoInfer 编排框架与 EvoKernel（hiker）GPU kernel 调优，用于端到端 LLM 推理优化，内置方法 Skill、流程、命令速查与检查清单。
 - [dinhdev666/dsh-taste](https://github.com/dinhdev666/dsh-taste) —— 把 taste-skill 设计 Skill 打包进 DSH 插件，随包附带该 Skill 与检查器，并提供覆盖各 DSH 语言的插件管理器元数据。
+- [suuuuuu-1/other-history](https://github.com/suuuuuu-1/other-history) —— 只读、零依赖的 Agent Skill，用于查看本地 Claude Code、Codex、Antigravity、Cursor/Grok Build、OpenCode 与 dsh 的会话历史。

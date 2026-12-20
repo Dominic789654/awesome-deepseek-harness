@@ -400,3 +400,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [Yuzuriha03/harnesses-orchestrator](https://github.com/Yuzuriha03/harnesses-orchestrator) —— 跨平台 Antigravity 插件与 MCP App：编排可配置的 CLI harness（Pi、Codex、DeepSeek Harness、Claude Code、Gemini CLI、OpenCode 或自定义 CLI），带实时 Workers Monitor 与设置侧栏。
 - [SpringEcho/cairnline](https://github.com/SpringEcho/cairnline) —— DeepSeek Harness 的持久任务运行时：支持持久任务、预算、基于证据的评估、策略与容器级隔离。MIT。
 - [YuLaiZ/dsh-whaleport](https://github.com/YuLaiZ/dsh-whaleport) —— 通过 CLI、MCP 或 HTTP API 让多个 AI 助手同时向本机 DSH（Desktop / Web）派活，附赠 Agent Skills。
+- [dsh-relay/dsh-relay](https://github.com/dsh-relay/dsh-relay) —— 接力（Relay）：把 GitHub / Gitee 的 issue 和 PR 变成类似 Slack 的频道，供人与各自的 AI agent 协同——面向无雇佣关系、时间碎片化且技能差异大的群体。

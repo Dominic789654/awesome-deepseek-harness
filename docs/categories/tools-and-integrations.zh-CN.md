@@ -1502,3 +1502,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [mogutofu/dsh-mc-server-ops](https://github.com/mogutofu/dsh-mc-server-ops) —— DeepSeek Harness 插件：托管 Minecraft 服务器并结合 QQ 群做运维（前置：QQ 机器人插件）。
 - [yes-this-app/dsh-plugin-tongkuan](https://github.com/yes-this-app/dsh-plugin-tongkuan) —— YesThis · 同款：DeepSeek Harness 插件，可中英文搜索 AI 工具、Skill 与创意案例，选定参考后生成项目简报。
 - [cmy-A-code/dsh-tool-gate](https://github.com/cmy-A-code/dsh-tool-gate) —— 按会话开关 MCP 服务与技能，并设置新会话默认值。
+- [0disoft/dsh-chatgpt-connect](https://github.com/0disoft/dsh-chatgpt-connect) —— 通过 ChatGPT 账号登录、发现可用模型并流式调用工具的 DeepSeek Harness 插件。
+- [42ans/dsh-plugin-ipsenav-browser](https://github.com/42ans/dsh-plugin-ipsenav-browser) —— Ipsenav 的 DeepSeek Harness 适配插件：通过核心注册 ipsenav_* 工具驱动真实 Chromium，Linux x64 可选 Firefox，并附带设置页、分章手册与 skills。
+- [500234xx/dsh-supervision](https://github.com/500234xx/dsh-supervision) —— 运行于 DSH 内网多用户智能体平台底座的重点工作督办应用：纪要解析、任务下达与可选的牵头审批、主办闭环与配合知晓、统一待办批量处理、视野隔离驾驶舱与周期报告。
+- [ab1324569/dsh-local-desktop](https://github.com/ab1324569/dsh-local-desktop) —— DSH 插件：在本机隐藏桌面中运行后台虚拟电脑，支持 PrintWindow 小窗预览与窗口消息输入，无需切换屏幕。
+- [dxz-ai/dsh-relay-pool](https://github.com/dxz-ai/dsh-relay-pool) —— 面向 DSH Go 的本地 OpenAI 兼容中转池：接入 WorkBuddy、JoyCode、AutoClaw、ZCode、Trae 与 Qoder 账号，支持多账号池化、积分与原生面板。
+- [iswfa/dsh-session-account-router](https://github.com/iswfa/dsh-session-account-router) —— 为 DeepSeek Harness 的每个会话固定一个 WorkBuddy 账号，会话之间互不干扰，绑定后该会话所有请求串行走同一账号；依赖 dsh-connect-workbuddy 且不修改其代码。
+- [kongbaiming/dsh-mijia](https://github.com/kongbaiming/dsh-mijia) —— DeepSeek Harness 的米家（Xiaomi Home）设备控制面板与工具。
+- [ruri-labs/dsh-learning](https://github.com/ruri-labs/dsh-learning) —— DeepSeek Harness 的 Duolingo 风格学习系统：课程路径含学习/测验/复习关卡、Markdown+LaTeX 页面、即时判分题目、分析、参考资料与学习者档案，由 agent 通过学习工具端到端操作，并附配套 agent skill。
+- [Short-Arm-Ape/dsh-browser-unified](https://github.com/Short-Arm-Ape/dsh-browser-unified) —— DeepSeek Harness（dsh）的统一浏览器插件。
+- [xxxxxs-ssdd/class_choice_system](https://github.com/xxxxxs-ssdd/class_choice_system) —— 选课与培养方案终端：面向计算机类新生的 DeepSeek Harness 插件套件，支持课程/教师/选课规则查询、培养方案解读、学分核算与 Excel/CSV 数据导入。

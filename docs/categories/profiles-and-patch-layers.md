@@ -349,3 +349,4 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [Tau-hj/dsh-reforge](https://github.com/Tau-hj/dsh-reforge) — DSH plugin with modular prompt routing, refusal retry, history cleanup, host patches and local backups.
 - [SiqYin/DSH-Prompt-Patcher](https://github.com/SiqYin/DSH-Prompt-Patcher) — Runtime system-prompt patcher for DSH: Core and Tail anchor tag bank, non-destructive profile install, real-assembly verification, diagnostic sweep and one-click restore; a port of WorkBuddy-Prompt-Patcher.
 - [multielement/yuanyuan-armor](https://github.com/multielement/yuanyuan-armor) — Multi-layer system-prompt injection plugin for DSH, with streaming refusal retry and input-side rewriting; MIT licensed with upstream attribution.
+- [379385796-sys/dsh-prompt-inject](https://github.com/379385796-sys/dsh-prompt-inject) — Named system-prompt templates with global defaults and workspace overrides for DSH.
