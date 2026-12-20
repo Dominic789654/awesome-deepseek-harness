@@ -372,3 +372,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [WeiXiangde1145/pi-agent-skills-packet](https://github.com/WeiXiangde1145/pi-agent-skills-packet) —— 把 DeepSeek Harness 的 purge patch manager 与 razor preset 通过 MCP 桥接给 Pi（earendil-works/pi），并提供 dsh-free-search、dsh-bili-subagent 两个 MCP 服务器的一键接线。
 - [swarajt2/st2-mcp-server](https://github.com/swarajt2/st2-mcp-server) —— 零依赖 MCP 服务器，提供网页转 Markdown、邮箱 MX/DMARC、SEO schema 与印度 GSTIN/IFSC 工具。
 - [jeremy665/au-compliance-mcp](https://github.com/jeremy665/au-compliance-mcp) —— 零依赖 MIT MCP 服务器（stdio 与 Streamable HTTP），提供澳大利亚 ATO Mod-89 ABN 与 GST 发票校验、Privacy Act APP 1.7-1.9 ADM 披露检测、各州通话录音同意规则及公开 AU AI 治理数据集。
+- [PromotedBy.ai](https://promotedby.ai/agents.md) —— 托管远程 Streamable HTTP MCP 服务器（https://promotedby.ai/mcp，零 OAuth，30 个工具）与 A2A v0.3.0 智能体市场（https://promotedby.ai/.well-known/agent.json），支持 Base USDC 推广任务、里程碑托管 A2A 服务与开放 RFP。
