@@ -2862,3 +2862,4 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Saxon-Zeng/dsh-nav-tree](https://github.com/Saxon-Zeng/dsh-nav-tree) —— DSH 侧栏导航树与会话管理：把左栏「工作区 + 会话」平铺列表换成可折叠、可分组、可拖拽、可搜索的导航树，并支持会话重命名、归档、置顶与打开工作区文件夹，零依赖无构建。
 - [zhangjunmiao123/dsh-enter-swap](https://github.com/zhangjunmiao123/dsh-enter-swap) —— DSH 输入框 Enter 快捷键互换与发送前确认，两个开关在同一设置页。
 - [zxncjxzg/dsh-folder-tree](https://github.com/zxncjxzg/dsh-folder-tree) —— DeepSeek Harness 侧栏文件夹树、筛选标签与问题全文搜索。
+- [cmy-A-code/dsh-effort-slider](https://github.com/cmy-A-code/dsh-effort-slider) —— DSH 官方推理档位下拉替换为连续滑块 + WebGL 流光粒子动效。
