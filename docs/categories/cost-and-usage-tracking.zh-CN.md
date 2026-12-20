@@ -638,3 +638,4 @@ _token 用量、成本看板与预算告警插件。_
 - [thejae/dsh-neuralwatt](https://github.com/thejae/dsh-neuralwatt) —— DeepSeek Harness 的 Neuralwatt 模型供应商插件，附能耗感知用量统计与设置界面。
 - [qijin-3/dsh-opencode-go-insight](https://github.com/qijin-3/dsh-opencode-go-insight) —— 在 DeepSeek Harness 中查看 OpenCode Go 额度、搜索模型、AA 排名与成本洞察。
 - [ZHIRAI-Labs/dsh-token-manager](https://github.com/ZHIRAI-Labs/dsh-token-manager) —— ControlX：DeepSeek Harness 插件，提供 token 用量与成本监控、效率分析、AUTO 推理解析力度与可逆上下文压缩。
+- [yuanarcsin/dsh-token-tide](https://github.com/yuanarcsin/dsh-token-tide) —— 词潮 · Token Tide：只读的 DeepSeek Harness 插件，把每日 token 用量画成 GitHub 风格年度热力图。

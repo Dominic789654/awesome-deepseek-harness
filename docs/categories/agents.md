@@ -583,3 +583,4 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [Tkingxiao/I-am-Yuike](https://github.com/Tkingxiao/I-am-Yuike) — Catgirl persona roleplay plugin that removes DSH's forced extra system prompt and ships a toolchain with a baseline catgirl persona.
 - [TheStreamCode/dsh-pod](https://github.com/TheStreamCode/dsh-pod) — Unofficial DeepSeek Harness plugin: Pod, a local crew of custom expert agents with direct chats, private memory, opt-in routines, Gaze 3D portraits, slash-command teams and native Agent Teams delegation.
 - [miorin-chan/dsh-workspace-default-preset](https://github.com/miorin-chan/dsh-workspace-default-preset) — Set the default Agent preset for new DeepSeek Harness sessions in each workspace.
+- [Tacrine/oh-my-dsh-omo-fork-chs](https://github.com/Tacrine/oh-my-dsh-omo-fork-chs) — Simplified-Chinese fork of the tri-agent preset (Atlas orchestration and Prometheus planning), packaged for DeepSeek Harness.

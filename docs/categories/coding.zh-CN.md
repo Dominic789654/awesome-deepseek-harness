@@ -561,3 +561,5 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [liuhange789/dsh-regex-explain](https://github.com/liuhange789/dsh-regex-explain) —— 逐 token 解释正则、在带超时保护的子进程中测试，并可从示例构造正则；完全离线，无需配置或 API Key。
 - [liuhange789/dsh-test-gap](https://github.com/liuhange789/dsh-test-gap) —— 找出已改动但缺少测试的函数，在 tests/generated/ 生成骨架测试并只运行这些测试；离线，无需配置或 API Key。
 - [dinhdev666/dsh-game-studio](https://github.com/dinhdev666/dsh-game-studio) —— 面向 DSH 的 AI 辅助游戏开发工作室，提供可调整的工作室流程与 DSH 原生护栏。
+- [fengxiao868/dsh-oidebug](https://github.com/fengxiao868/dsh-oidebug) —— DeepSeek Harness 的本地 OI 调试工作台：内置调试页、编译器与联网搜索选项，支持对拍、评测、压测与可复现反例。
+- [JingYu-er/dsh-firmware](https://github.com/JingYu-er/dsh-firmware) —— 面向多芯片的固件开发全流程工具（当前支持 STM32）：环境探测、.ioc 配置、工程生成、编译、烧录、调试与实时观测。

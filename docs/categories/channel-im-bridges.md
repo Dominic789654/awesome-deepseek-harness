@@ -375,3 +375,4 @@ _Bridges DSH into chat platforms and messaging channels._
 - [wjtfalsa58-eng/dsh-wechat](https://github.com/wjtfalsa58-eng/dsh-wechat) — WeChat bridge for DeepSeek Harness (DSH): independent fork of pan17/dsh-wechat, ported to DSH 0.3.0.
 - [bufan528/dsh-qqbot-merge](https://github.com/bufan528/dsh-qqbot-merge) — Maintained fork of the official QQ bot plugin with consecutive-message merging via non-interrupting agent.steer() and single-message reply revision; provides the qqbotMerge service for dsh-longterm-memory.
 - [cccjdbvn/dsh-bridge-to-world](https://github.com/cccjdbvn/dsh-bridge-to-world) — QQ bridge plugin for DSH: connects a fixed session to QQ (OneBot/NapCat) and adds web reading, search, Bilibili/Douyin video frame sampling, Qzone browsing, and audio transcription/analysis.
+- [getyak/pile-in](https://github.com/getyak/pile-in) — Open-source self-hosted group chat for friends and the AI agents you already use.

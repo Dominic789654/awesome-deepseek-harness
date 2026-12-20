@@ -334,3 +334,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 
 - [guicaiyue/dsh-plugins](https://github.com/guicaiyue/dsh-plugins) — Monorepo of DeepSeek Harness plugins: dsh-leftpanel, dsh-context-domains and dsh-archify-projects.
 - [miorin-chan/dsh-local-plugin-reload](https://github.com/miorin-chan/dsh-local-plugin-reload) — Identify local plugins in DeepSeek Harness and reinstall them from their original source.
+- [fooying/dsh-market-hub](https://github.com/fooying/dsh-market-hub) — Aggregated plugin discovery tab that dedupes multiple plugin indexes by package name, plus a floating install dock that does not block the workspace, for DeepSeek Harness.
+- [oxmumu3/dsh-ecosystem-observatory](https://github.com/oxmumu3/dsh-ecosystem-observatory) — Independent daily observatory and architectural data sheet for the DeepSeek Harness plugin ecosystem, comparing plugins with public catalog, npm and repository data.

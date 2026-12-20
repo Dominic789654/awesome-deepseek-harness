@@ -124,3 +124,4 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 
 - [Kascox/dsh-toolkit-plan-goal](https://github.com/Kascox/dsh-toolkit-plan-goal) —— 在计划评审卡上增加「以目标模式执行」：把待审计划创建为持久目标并批准，之后每轮自动续行，直到目标完成或需要人工处理。
 - [idoall/dsh-oath](https://github.com/idoall/dsh-oath) —— 守约（Oath）：面向受监督长任务的 DSH 插件，提供冻结目标、确定性验收、范围护栏与零历史会话接力。
+- [CarryChang/dsh-prd-studio](https://github.com/CarryChang/dsh-prd-studio) —— DeepSeek Harness 插件：把原始需求转成可量化的信号规则，自动生成用例与 bench 脚本、记录仿真与实测数据，失败后给出基于证据的修订，人工批准后建版本并跑回归。

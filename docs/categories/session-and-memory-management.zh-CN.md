@@ -1248,3 +1248,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [miorin-chan/dsh-session-rewind](https://github.com/miorin-chan/dsh-session-rewind) —— 回退到更早的 DeepSeek Harness 消息，把文字与附件恢复到输入框，并归档原会话。
 - [miorin-chan/dsh-session-title-history](https://github.com/miorin-chan/dsh-session-title-history) —— 查看历史会话标题与时间戳、重命名当前会话，或在 DeepSeek Harness 中恢复旧标题。
 - [wangzk/memsearch-with-rg](https://github.com/wangzk/memsearch-with-rg) —— DeepSeek Harness 的 MemSearch 插件：向量检索与 ripgrep 原始 Markdown 混合召回，并自动准备 ripgrep。
+- [345dfh1/dsh-meme-book](https://github.com/345dfh1/dsh-meme-book) —— DSH 插件：本地梗与黑话手册，支持拼音感知检索、教学与纠正，数据保存在本地。
+- [Gaudi-XIX/dsbot-session-create](https://github.com/Gaudi-XIX/dsbot-session-create) —— 给 DSH 加会话工具的宿主插件，直接调用宿主会话控制器：派出的会话跟随宿主全局模型与权限档，停下的会话续投同一条而不另开。
+- [krintcal/dsh-muninn](https://github.com/krintcal/dsh-muninn) —— Muninn：DeepSeek Harness 的零依赖长期记忆与 SOUL 引擎，基于 SQLite FTS5、本地 HRR 语义向量、一跳 Graph-RAG，支持会话召回与可视化记忆控制台。
+- [RocoFish/deepseek-memory](https://github.com/RocoFish/deepseek-memory) —— DeepSeek Harness 的整理式长期记忆：两层纯文本事实、记忆工具、按请求注入与轮后整理。
+- [Sleeping-EN/dsh-whale-soulheart](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 面向 DeepSeek Harness 的开源陪伴连续性插件，让 AI 拥有自己的时间、记忆与日常；提供独立文档与原生插件两种模式，强调数据自主与明确授权。

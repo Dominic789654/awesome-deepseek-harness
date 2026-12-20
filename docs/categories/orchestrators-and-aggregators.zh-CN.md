@@ -398,3 +398,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [AION-Battlecruiser/dsh-worker-orchestrator](https://github.com/AION-Battlecruiser/dsh-worker-orchestrator) —— 面向 DSH 桌面应用的省 token 编排器：主会话只负责拆分任务，由各自对话的 worker 执行；调用上限、延迟校验与窗口轮换均由代码强制执行。
 - [shashanihumanth/nived-factory](https://github.com/shashanihumanth/nived-factory) —— 把 dsh 变成软件工厂的 DeepSeek Harness 插件。
 - [Yuzuriha03/harnesses-orchestrator](https://github.com/Yuzuriha03/harnesses-orchestrator) —— 跨平台 Antigravity 插件与 MCP App：编排可配置的 CLI harness（Pi、Codex、DeepSeek Harness、Claude Code、Gemini CLI、OpenCode 或自定义 CLI），带实时 Workers Monitor 与设置侧栏。
+- [SpringEcho/cairnline](https://github.com/SpringEcho/cairnline) —— DeepSeek Harness 的持久任务运行时：支持持久任务、预算、基于证据的评估、策略与容器级隔离。MIT。
+- [YuLaiZ/dsh-whaleport](https://github.com/YuLaiZ/dsh-whaleport) —— 通过 CLI、MCP 或 HTTP API 让多个 AI 助手同时向本机 DSH（Desktop / Web）派活，附赠 Agent Skills。

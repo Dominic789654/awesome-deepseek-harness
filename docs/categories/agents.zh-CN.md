@@ -584,3 +584,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [Tkingxiao/I-am-Yuike](https://github.com/Tkingxiao/I-am-Yuike) —— 猫娘人格扮演插件：去除 DSH 强制附加的提示词，仅附带工具链与猫娘基准人格。
 - [TheStreamCode/dsh-pod](https://github.com/TheStreamCode/dsh-pod) —— 非官方 DeepSeek Harness 插件：Pod，本地自定义专家 agent 团队，支持直接对话、私有记忆、可选例程、Gaze 3D 形象、斜杠命令团队与原生 Agent Teams 委派。
 - [miorin-chan/dsh-workspace-default-preset](https://github.com/miorin-chan/dsh-workspace-default-preset) —— 为每个工作区设置 DeepSeek Harness 新会话的默认 Agent preset。
+- [Tacrine/oh-my-dsh-omo-fork-chs](https://github.com/Tacrine/oh-my-dsh-omo-fork-chs) —— 三角色协作预设（Atlas 编排 + Prometheus 规划）的简体中文分支，打包适配 DeepSeek Harness。
