@@ -2891,3 +2891,4 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Saxon-Zeng/dsh-nav-tree](https://github.com/Saxon-Zeng/dsh-nav-tree) — Sidebar navigation tree and session manager for DeepSeek Harness: replaces the flat workspace/session list with a collapsible, groupable, draggable, searchable tree and adds rename, archive, pin and open-folder actions, with no build step.
 - [zhangjunmiao123/dsh-enter-swap](https://github.com/zhangjunmiao123/dsh-enter-swap) — Enter shortcut swap and optional send confirmation for DeepSeek Harness, controlled by two switches on the same settings page.
 - [zxncjxzg/dsh-folder-tree](https://github.com/zxncjxzg/dsh-folder-tree) — Folder tree, filter tabs and full-text question search for the DeepSeek Harness sidebar.
+- [cmy-A-code/dsh-effort-slider](https://github.com/cmy-A-code/dsh-effort-slider) — Codex-style continuous reasoning-effort slider with WebGL particles for the DeepSeek Harness web GUI.
