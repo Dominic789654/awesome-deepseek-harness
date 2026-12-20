@@ -1523,3 +1523,4 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [TheStreamCode/dsh-search](https://github.com/TheStreamCode/dsh-search) —— 非官方 DeepSeek Harness 插件：免费优先的联网搜索（Exa、Tavily、Brave、DuckDuckGo、Bing）、天气与学术工具，并提供 API key 设置页。
 - [TheStreamCode/dsh-translator](https://github.com/TheStreamCode/dsh-translator) —— 非官方 DeepSeek Harness 插件：用当前对话模型在 187 种语言间翻译文本，提供可搜索的语言选择器、流式输出与滚动历史。
 - [whitsats/kaggle-shim](https://github.com/whitsats/kaggle-shim) —— 零依赖的纯 Node.js Kaggle Model Proxy 插件：自动注册 Kaggle 提供商并续期 2 小时有效的代理 token。
+- [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) —— BullModel 多模型提供商插件（`llm-pi-ai`，OpenAI 兼容聚合 DeepSeek/GPT/Claude/Gemini），内置无 Key 实时比价、`$1` 预算估算与客户端配置生成工具（MIT）。
