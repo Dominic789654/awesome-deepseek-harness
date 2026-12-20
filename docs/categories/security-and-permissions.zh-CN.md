@@ -492,3 +492,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [lizhijie429/dsh-root-temp-guard](https://github.com/lizhijie429/dsh-root-temp-guard) —— DSH 宿主插件：用四层执行机制与回合结束隔离来拦截工作区根目录下的临时文件/目录，并提供图形设置页。
 - [dawn-lc/dsh-fingerprint-lab](https://github.com/dawn-lc/dsh-fingerprint-lab) —— 按规则改写 DSH 出站请求指纹（User-Agent、归因请求头、提示词与正文文本），在 设置 > 指纹实验室 中编辑。
 - [SSSHHHTTTUUUR/jev-proxy](https://github.com/SSSHHHTTTUUUR/jev-proxy) —— DeepSeek Harness 的本地代理：执行安全规则、在上下文压缩过程中跟踪证据，并在关键决策点调用 Jev。
+- [An-Little-Grey/dsh-bash-as-root](https://github.com/An-Little-Grey/dsh-bash-as-root) —— 仅限 root 的 bash 执行插件：每次调用都会向用户请求审批与密码。
+- [zcmwhh/dsh-kickoff-confirm](https://github.com/zcmwhh/dsh-kickoff-confirm) —— DeepSeek Harness 开工确认单插件：动手前由模型把目标、约束、验收标准和待确认问题写成可编辑确认单，用户确认后开工。

@@ -138,3 +138,6 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [XIEBINtech/dsh-doc-annotate](https://github.com/XIEBINtech/dsh-doc-annotate) —— 在 DeepSeek Harness 侧边栏为 Markdown 与 Word 文档添加批注并就地修订。
 - [379385796-sys/dsh-ai-exporter](https://github.com/379385796-sys/dsh-ai-exporter) —— 把 DSH 对话在本地导出为 TXT、Markdown 或可搜索 PDF，支持按回合选择与 Windows 原生保存。
 - [CiviiShit/dsh-mineru-ebook](https://github.com/CiviiShit/dsh-mineru-ebook) —— 用 MinerU 解析本地 PDF，并通过 Calibre 输出可重排 EPUB（默认）或 MOBI 的 DeepSeek Harness 插件。
+- [Dysfunctional-And-Arrogant/dsh-pdf-studio](https://github.com/Dysfunctional-And-Arrogant/dsh-pdf-studio) —— DeepSeek Harness 的 PDF 工作室：本地批注、页面整理、多标签，以及基于 DSH 模型的全文摘要与对话。
+- [NoTimur/dsh-pdf-studio](https://github.com/NoTimur/dsh-pdf-studio) —— 面向 DeepSeek Harness 的本地优先 PDF 编辑器：编辑既有文字、批注、签名、整理页面，可与对话并排使用，提供英文、俄文与简体中文界面及五个 agent 工具。
+- [Ziarant/dsh-jinggao](https://github.com/Ziarant/dsh-jinggao) —— 净稿 · Clean copy：DeepSeek Harness 插件，让 Markdown/Word/Excel/PPT/HTML/PDF 直接输出可外发的终稿，自动去掉过程话术与 AI 痕迹，未完成项阻断交付。

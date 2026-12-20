@@ -2869,3 +2869,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [miorin-chan/dsh-session-list-toggle](https://github.com/miorin-chan/dsh-session-list-toggle) —— 在 DeepSeek Harness 侧边栏的「全部会话」「折叠列表」「需关注会话」视图间切换。
 - [UI1096/dsh-plan-tree](https://github.com/UI1096/dsh-plan-tree) —— DeepSeek Harness 侧边栏的实时可展开计划树：确认一次后在范围内执行，仅在重大偏离或缺少前置条件时再次确认。
 - [xwOvO/dsh-kittens-game](https://github.com/xwOvO/dsh-kittens-game) —— 面向单独安装的 Kittens Game 的非官方 DeepSeek Harness 插件，提供原生 React 界面。
+- [BlackRasion/dsh-chat-avatars](https://github.com/BlackRasion/dsh-chat-avatars) —— 头像工坊 · Avatar Studio for DeepSeek Harness Web：为自己与 AI 团队设置动态头像，展示工作状态与任务交接，拖近头像可击掌，支持照片、动图与视频。
+- [lzx6133-cloud-all/dsh-skydive-win](https://github.com/lzx6133-cloud-all/dsh-skydive-win) —— SkyDive Panel：DSH 桌面浮窗插件，常驻小窗里的独立会话，支持系统级鼠标键盘操作、窗口定位与语音「允许」确认，仅支持 Windows。
+- [whitsats/dsh-composer-pet](https://github.com/whitsats/dsh-composer-pet) —— 面向 DeepSeek Harness Desktop 的非侵入式像素风输入框宠物插件。
+- [zhiyuchen1101/dsh-whale-background](https://github.com/zhiyuchen1101/dsh-whale-background) —— 以影视飓风素材库《蓝鲸-02》打造的 DeepSeek Harness Web GUI 深海玻璃皮肤。

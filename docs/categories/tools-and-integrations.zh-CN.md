@@ -1513,3 +1513,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Short-Arm-Ape/dsh-browser-unified](https://github.com/Short-Arm-Ape/dsh-browser-unified) —— DeepSeek Harness（dsh）的统一浏览器插件。
 - [xxxxxs-ssdd/class_choice_system](https://github.com/xxxxxs-ssdd/class_choice_system) —— 选课与培养方案终端：面向计算机类新生的 DeepSeek Harness 插件套件，支持课程/教师/选课规则查询、培养方案解读、学分核算与 Excel/CSV 数据导入。
 - [haryai-com/dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) —— 把 HaryAI 加为模型供应商，并让 agent 用同一个 HaryAI key 生成视频、图片和音频（npm 包 `dsh-haryai`；MIT）。
+- [99mrliu/bioworkbench-dsh](https://github.com/99mrliu/bioworkbench-dsh) —— 面向 DeepSeek Harness 的生物医学研究插件，基于 ToolUniverse，提供渐进式工具加载与交互式研究工作台。
+- [AI4Alpha/ai2e-auth](https://github.com/AI4Alpha/ai2e-auth) —— DeepSeek Harness 的 AI4A 账号登录插件，提供 AI2E 余额、用量与 API key 管理，key 会自动成为模型路由。
+- [AI4Alpha/ai2e](https://github.com/AI4Alpha/ai2e) —— 面向 DeepSeek Harness 的 AI2E 插件包：AI4A 账号与 AI2E 余额、评审关卡、Linear 委派、架构图、agent skill 与团队记忆。
+- [fufu10103/dsh-mcloud-lingxi](https://github.com/fufu10103/dsh-mcloud-lingxi) —— 中国移动云盘「灵犀」AI 的 DeepSeek Harness 模型提供商插件：手机号登录、流式对话、五档思考、工具调用、图片与文档。
+- [liuhange789/dsh-source-check](https://github.com/liuhange789/dsh-source-check) —— 逐条打开回答里的引用链接并打分：支持、部分支持、不支持、死链或无法访问，抓出假链接与数字对不上的引用。
+- [snowy-nightlegend/dsh-schedule-assistant](https://github.com/snowy-nightlegend/dsh-schedule-assistant) —— DeepSeek Harness 的个人日程插件：按小时视图、手动编辑与 AI 辅助排程。
+- [TheStreamCode/dsh-muse-code](https://github.com/TheStreamCode/dsh-muse-code) —— DeepSeek Harness 的 Muse Code 订阅提供商与设备码登录插件。
+- [TheStreamCode/dsh-search](https://github.com/TheStreamCode/dsh-search) —— 非官方 DeepSeek Harness 插件：免费优先的联网搜索（Exa、Tavily、Brave、DuckDuckGo、Bing）、天气与学术工具，并提供 API key 设置页。
+- [TheStreamCode/dsh-translator](https://github.com/TheStreamCode/dsh-translator) —— 非官方 DeepSeek Harness 插件：用当前对话模型在 187 种语言间翻译文本，提供可搜索的语言选择器、流式输出与滚动历史。
+- [whitsats/kaggle-shim](https://github.com/whitsats/kaggle-shim) —— 零依赖的纯 Node.js Kaggle Model Proxy 插件：自动注册 Kaggle 提供商并续期 2 小时有效的代理 token。

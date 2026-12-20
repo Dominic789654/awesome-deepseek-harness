@@ -1259,3 +1259,10 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [ScreamingMaggot/rcs-context](https://github.com/ScreamingMaggot/rcs-context) —— DSH 上下文压缩插件：逐折压缩、原文可展开、失败无损回退，并支持外置推理、转录日志与带证据的外部记忆。
 - [Seranalover/anima-core](https://github.com/Seranalover/anima-core) —— 连接编码助手与陪伴人格：本地 ONNX+BM25 记忆、叙事情感、隔离的角色扮演沙箱与双写日记，支持 MCP/Antigravity 与 DSH。
 - [xiaohuo130/dsh-memory-evolve](https://github.com/xiaohuo130/dsh-memory-evolve) —— 为 DeepSeek Harness 提供长期记忆、自进化技能、待办与多 agent 协作。
+- [anwesc/dsh-gezhi](https://github.com/anwesc/dsh-gezhi) —— 格·记忆（Ge · Memory）：DSH 的事件溯源人格与记忆插件，涵盖格、心情、关系与记忆。
+- [forever-2416/dsh-session-recycle-bin](https://github.com/forever-2416/dsh-session-recycle-bin) —— DeepSeek Harness 的会话回收站：可从三点菜单删除会话，在设置中恢复或永久删除，并在 30 天后自动清理。
+- [jiunian920/dsh-local-memory](https://github.com/jiunian920/dsh-local-memory) —— 跨会话本地记忆库：SQLite + FTS5 + stdio MCP。
+- [nana-smy/dsh-session-manager](https://github.com/nana-smy/dsh-session-manager) —— DeepSeek Harness 插件：像豆包工作一样删除会话（30 天回收站），并逐条管理消息；AGPL-3.0 开源。
+- [PersistentJZH/dsh-memory-bond](https://github.com/PersistentJZH/dsh-memory-bond) —— DeepSeek Harness 开源插件：本地优先的分层长期记忆，以及可跨工作区编排任务的主动式个人助手。
+- [TheStreamCode/dsh-memory](https://github.com/TheStreamCode/dsh-memory) —— 非官方 DeepSeek Harness 插件：可整理的跨会话记忆，支持自动提示词召回、搜索与编辑。
+- [TyroKeki/dsh-session-studio](https://github.com/TyroKeki/dsh-session-studio) —— DSH 插件：配置新会话默认项——权限、模型、推理等级、Agent Teams、思考语言与人格面具。
