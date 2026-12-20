@@ -1294,3 +1294,9 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [Archmonger/dsh-antigravity-native](https://github.com/Archmonger/dsh-antigravity-native) —— DeepSeek Harness 的 Antigravity Native 提供方：封装 Google Antigravity CLI（agy）的无头 ACP 与 stream-json 协议，并提供通用 OpenAI 线协议桥接供宿主中间件使用。
 - [Dreftian/dsh-antigravity](https://github.com/Dreftian/dsh-antigravity) —— 把 Antigravity 与 Google AI Studio 作为模型提供方，并为 DeepSeek Harness 提供侧栏面板。
 - [RibatTRW/qwen4-35b-rtx4060-strata](https://github.com/RibatTRW/qwen4-35b-rtx4060-strata) —— 面向 8 GB RTX 4060 笔记本的 Qwen 35B-A3B 本地部署：128K 上下文、CPU 视觉、GPU 专家槽位，可直接配合 DeepSeek Harness 使用（Strata）。
+- [9host-bot/dsh-qianfan](https://github.com/9host-bot/dsh-qianfan) —— DeepSeek Harness 的百度千帆大模型 provider 插件，支持多账号与 thinking/vision 元数据。
+- [CanGeng/llm-fallback](https://github.com/CanGeng/llm-fallback) —— DSH 插件：为同名模型提供多级 provider 回退。
+- [curo22/dsh-wb400-guard](https://github.com/curo22/dsh-wb400-guard) —— 在 fetch 层改写系统消息中的 @，修复 DeepSeek Harness 中 WorkBuddy CN 网关的 400 / 11128 错误。
+- [Fushena/dsh-ark-agent-plan](https://github.com/Fushena/dsh-ark-agent-plan) —— DeepSeek Harness 的火山引擎方舟 Agent Plan provider：动态目录快照、DeepSeek 版本展示、文档规格解析、thinking 力度控制、MCP 与多模态工具，以及额度面板。
+- [Fushena/dsh-qwen-token-plan-full](https://github.com/Fushena/dsh-qwen-token-plan-full) —— DeepSeek Harness 的阿里云百炼 Qwen Token Plan 全路由 provider：动态目录与文档规格解析、Responses/Chat 双协议、百炼 MCP 服务、双层额度面板与多模态工具。
+- [juninmd/dsh-plugins](https://github.com/juninmd/dsh-plugins) —— DeepSeek Harness 插件合集，包含 Agent 模式、PR 看板、A2UI 渲染器与 MCP 客户端等插件。

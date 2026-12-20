@@ -637,3 +637,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [thejae/dsh-neuralwatt](https://github.com/thejae/dsh-neuralwatt) — Neuralwatt model provider, energy-aware usage tracking and settings UI for DeepSeek Harness.
 - [qijin-3/dsh-opencode-go-insight](https://github.com/qijin-3/dsh-opencode-go-insight) — OpenCode Go quota, model search, AA ranks and cost insights inside DeepSeek Harness.
 - [ZHIRAI-Labs/dsh-token-manager](https://github.com/ZHIRAI-Labs/dsh-token-manager) — ControlX: a DeepSeek Harness plugin for token usage and cost monitoring, efficiency analysis, AUTO reasoning effort and reversible context compression.
+- [yuanarcsin/dsh-token-tide](https://github.com/yuanarcsin/dsh-token-tide) — Token Tide: read-only DeepSeek Harness plugin that turns daily token usage into a GitHub-style yearly heatmap.

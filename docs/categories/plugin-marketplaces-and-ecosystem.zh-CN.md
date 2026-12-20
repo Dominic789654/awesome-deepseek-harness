@@ -339,3 +339,5 @@ _插件市场、安装管理器、索引与生态工具。_
 
 - [guicaiyue/dsh-plugins](https://github.com/guicaiyue/dsh-plugins) —— DeepSeek Harness 插件 monorepo，包含 dsh-leftpanel、dsh-context-domains 与 dsh-archify-projects。
 - [miorin-chan/dsh-local-plugin-reload](https://github.com/miorin-chan/dsh-local-plugin-reload) —— 识别 DeepSeek Harness 中的本地插件，并从其原始来源重新安装。
+- [fooying/dsh-market-hub](https://github.com/fooying/dsh-market-hub) —— 聚合多个插件索引并按包名去重的「聚合发现」标签页，配不挡工作区的浮窗安装，用于 DeepSeek Harness。
+- [oxmumu3/dsh-ecosystem-observatory](https://github.com/oxmumu3/dsh-ecosystem-observatory) —— 独立的 DSH 插件生态日常观测台与架构数据表，基于公开目录、npm 与仓库数据对比插件。

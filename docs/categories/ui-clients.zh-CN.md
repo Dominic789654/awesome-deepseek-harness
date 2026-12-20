@@ -2852,3 +2852,13 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [miorin-chan/dsh-watched-sessions](https://github.com/miorin-chan/dsh-watched-sessions) —— 把选中的 DeepSeek Harness 会话固定在侧栏顶部，并可筛选出需要关注的会话。
 - [miorin-chan/dsh-workspace-title-badge](https://github.com/miorin-chan/dsh-workspace-title-badge) —— 在 DeepSeek Harness 中为每个会话标题旁显示工作区名称。
 - [xiaobu573040026/dsh-xiaobu-style](https://github.com/xiaobu573040026/dsh-xiaobu-style) —— DeepSeek Harness 会话样式定制小布：提供 Cursor/Codex/Claude/Gemini 平台模板与对应设定，首帧注入、热替换不重启。
+- [1581691211/dsh-glide](https://github.com/1581691211/dsh-glide) —— 灵感来自 Skydive 的 AI 桌面协作插件：透明画布标注、虚拟光标、目标窗口框，以及基于 Windows UIA 的计算机操作。
+- [chuanqq/dsh-next-prompt](https://github.com/chuanqq/dsh-next-prompt) —— DeepSeek Harness Web 的下一句预测：按需预测下一条消息，按 Tab 填入可编辑草稿。
+- [ershisiqiaomingyue/dsh-running-status](https://github.com/ershisiqiaomingyue/dsh-running-status) —— DeepSeek Harness 桌面端插件：把「深度求索中」固定到输入框上方，并把前面的图标换成圆点。
+- [Gaudi-XIX/dsh-pocket-glide](https://github.com/Gaudi-XIX/dsh-pocket-glide) —— DSH 的手机接入插件：宿主按窄屏直接产出页面而不搬桌面像素；通过纯 Web 链接在手机上查看会话、处理审批与排队、切换模型、上传图片和管理团队。
+- [helisz/dsh-acid-theme](https://github.com/helisz/dsh-acid-theme) —— 酸性工业风深色主题，含定制外框与 Pixelarticons 界面图标，适用于 DeepSeek Harness Web UI。
+- [lin-sky23333/dsh-pet-bubble](https://github.com/lin-sky23333/dsh-pet-bubble) —— DSH 执行过程气泡播报 × 桌宠：把查看文件、写入、任务进度和收尾显示在桌宠气泡里，可在 DSH 设置中调节活跃程度。
+- [physicsuniverse/dsh-sidebar-close-all](https://github.com/physicsuniverse/dsh-sidebar-close-all) —— DeepSeek Harness Web 插件：一键关闭当前会话右侧栏打开的全部页面并收起侧栏。
+- [Saxon-Zeng/dsh-nav-tree](https://github.com/Saxon-Zeng/dsh-nav-tree) —— DSH 侧栏导航树与会话管理：把左栏「工作区 + 会话」平铺列表换成可折叠、可分组、可拖拽、可搜索的导航树，并支持会话重命名、归档、置顶与打开工作区文件夹，零依赖无构建。
+- [zhangjunmiao123/dsh-enter-swap](https://github.com/zhangjunmiao123/dsh-enter-swap) —— DSH 输入框 Enter 快捷键互换与发送前确认，两个开关在同一设置页。
+- [zxncjxzg/dsh-folder-tree](https://github.com/zxncjxzg/dsh-folder-tree) —— DeepSeek Harness 侧栏文件夹树、筛选标签与问题全文搜索。

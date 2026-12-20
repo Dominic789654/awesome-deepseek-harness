@@ -349,3 +349,4 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [miorin-chan/dsh-atlas-dev](https://github.com/miorin-chan/dsh-atlas-dev) —— 在 npm 与本地工作区检出之间切换已安装的 bundle 与聚合子插件。
 - [Tau-hj/dsh-reforge](https://github.com/Tau-hj/dsh-reforge) —— 模块化提示词路由、拒答重试、历史清理、宿主补丁与本机备份插件。
 - [SiqYin/DSH-Prompt-Patcher](https://github.com/SiqYin/DSH-Prompt-Patcher) —— DSH 运行时 system prompt 修补器：Core 与 Tail 锚点标签库、非破坏性 profile 安装、真实装配校验、诊断扫描与一键恢复；WorkBuddy-Prompt-Patcher 的移植版。
+- [multielement/yuanyuan-armor](https://github.com/multielement/yuanyuan-armor) —— DSH 多层系统提示词注入插件，包含流式拒答重发与输入侧改写思路；MIT 许可并附上游署名。

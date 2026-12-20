@@ -1495,3 +1495,9 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [GreyRaphael/dsh-web-fetch-moli](https://github.com/GreyRaphael/dsh-web-fetch-moli) —— DeepSeek Harness 的网页抓取插件。
 - [Stijnus/dsh-supabase](https://github.com/Stijnus/dsh-supabase) —— DeepSeek Harness 的 Supabase 插件：托管 MCP 服务器（带 OAuth）、官方 Supabase 技能与实时设置表单。
 - [TheStreamCode/dsh-prompt-enhancer](https://github.com/TheStreamCode/dsh-prompt-enhancer) —— 非官方 DeepSeek Harness 插件：用所选模型增强对话草稿、编辑或恢复系统提示词，并在 Prompt Enhancer 侧栏页面固定模型。
+- [2kiss/dsh-browser-search](https://github.com/2kiss/dsh-browser-search) —— 在 Windows 上通过已安装的 Firefox 或 Microsoft Edge 为 DeepSeek Harness 提供 Google 搜索与页面截图。
+- [asIrPt/AI-hear](https://github.com/asIrPt/AI-hear) —— 让 AI 听懂音乐的音频分析工具：纯 JS 分析内核、HTTP 分析服务、bot 适配器与 MCP 插件，输出调性、旋律、和声、音色、乐器时间线、节奏、情感与歌词对齐等，并提供 DeepSeek Harness 适配。
+- [hy-sde/dsh-web-search-public](https://github.com/hy-sde/dsh-web-search-public) —— 无需凭据的并发网页搜索插件，聚合 Startpage、DuckDuckGo、Ecosia、Google、Mojeek 并做共识合并，作为 web_search 工具提供给 DeepSeek Harness。
+- [JialeHao/dsh-built-in-browser](https://github.com/JialeHao/dsh-built-in-browser) —— DeepSeek Harness 桌面端内置浏览器插件：让 DSH 自主操作右侧栏浏览器，支持网页导航、页面读取、输入与点击。
+- [mogutofu/dsh-mc-server-ops](https://github.com/mogutofu/dsh-mc-server-ops) —— DeepSeek Harness 插件：托管 Minecraft 服务器并结合 QQ 群做运维（前置：QQ 机器人插件）。
+- [yes-this-app/dsh-plugin-tongkuan](https://github.com/yes-this-app/dsh-plugin-tongkuan) —— YesThis · 同款：DeepSeek Harness 插件，可中英文搜索 AI 工具、Skill 与创意案例，选定参考后生成项目简报。

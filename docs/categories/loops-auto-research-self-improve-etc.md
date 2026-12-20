@@ -120,3 +120,4 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 
 - [Kascox/dsh-toolkit-plan-goal](https://github.com/Kascox/dsh-toolkit-plan-goal) — Adds an 'execute in goal mode' option to the plan review card: turns the pending plan into a persistent goal and approves it, then continues automatically after each turn until the goal is complete or needs human input.
 - [idoall/dsh-oath](https://github.com/idoall/dsh-oath) — Oath plugin for supervised long-running work in DSH: frozen goals, deterministic acceptance, scope guardrails, and zero-history session relay.
+- [CarryChang/dsh-prd-studio](https://github.com/CarryChang/dsh-prd-studio) — DeepSeek Harness plugin that traces raw requirements to quantifiable signal rules, generates test cases and bench scripts, records data, proposes evidence-based revisions after failures, and runs versioned regressions after human approval.
