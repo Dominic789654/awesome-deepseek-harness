@@ -1512,3 +1512,4 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [ruri-labs/dsh-learning](https://github.com/ruri-labs/dsh-learning) —— DeepSeek Harness 的 Duolingo 风格学习系统：课程路径含学习/测验/复习关卡、Markdown+LaTeX 页面、即时判分题目、分析、参考资料与学习者档案，由 agent 通过学习工具端到端操作，并附配套 agent skill。
 - [Short-Arm-Ape/dsh-browser-unified](https://github.com/Short-Arm-Ape/dsh-browser-unified) —— DeepSeek Harness（dsh）的统一浏览器插件。
 - [xxxxxs-ssdd/class_choice_system](https://github.com/xxxxxs-ssdd/class_choice_system) —— 选课与培养方案终端：面向计算机类新生的 DeepSeek Harness 插件套件，支持课程/教师/选课规则查询、培养方案解读、学分核算与 Excel/CSV 数据导入。
+- [haryai-com/dsh-plugin-haryai](https://github.com/haryai-com/dsh-plugin-haryai) —— 把 HaryAI 加为模型供应商，并让 agent 用同一个 HaryAI key 生成视频、图片和音频（npm 包 `dsh-haryai`；MIT）。
