@@ -1253,3 +1253,4 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [krintcal/dsh-muninn](https://github.com/krintcal/dsh-muninn) —— Muninn：DeepSeek Harness 的零依赖长期记忆与 SOUL 引擎，基于 SQLite FTS5、本地 HRR 语义向量、一跳 Graph-RAG，支持会话召回与可视化记忆控制台。
 - [RocoFish/deepseek-memory](https://github.com/RocoFish/deepseek-memory) —— DeepSeek Harness 的整理式长期记忆：两层纯文本事实、记忆工具、按请求注入与轮后整理。
 - [Sleeping-EN/dsh-whale-soulheart](https://github.com/Sleeping-EN/dsh-whale-soulheart) —— 面向 DeepSeek Harness 的开源陪伴连续性插件，让 AI 拥有自己的时间、记忆与日常；提供独立文档与原生插件两种模式，强调数据自主与明确授权。
+- [cmy-A-code/dsh-memory-panel](https://github.com/cmy-A-code/dsh-memory-panel) —— 记忆与灵魂侧边栏面板：浏览、搜索、编辑分层 SQLite 记忆，并带注入开关。
