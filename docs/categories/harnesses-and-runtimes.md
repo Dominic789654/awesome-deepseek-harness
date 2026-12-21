@@ -1,6 +1,6 @@
 # Harnesses & Runtimes
 
-1166 entries · [← Index](../README.md) · [简体中文](./harnesses-and-runtimes.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/harnesses-and-runtimes.html)
+1166 entries · [← Index](../../README.md) · [简体中文](./harnesses-and-runtimes.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/harnesses-and-runtimes.html)
 
 _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime-level infrastructure (diagnostics, ops, session management, approval policies)._
 

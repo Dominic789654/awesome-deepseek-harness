@@ -1,6 +1,6 @@
 # Loops (Auto-Research, Self-Improve, etc.)
 
-82 entries · [← Index](../README.md) · [简体中文](./loops-auto-research-self-improve-etc.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/loops-auto-research-self-improve-etc.html)
+82 entries · [← Index](../../README.md) · [简体中文](./loops-auto-research-self-improve-etc.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/loops-auto-research-self-improve-etc.html)
 
 _Long-running loop workflows: auto-research, deep-research, self-refine, iterative build._
 

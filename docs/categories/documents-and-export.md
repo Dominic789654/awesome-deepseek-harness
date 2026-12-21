@@ -1,6 +1,6 @@
 # Documents & Export
 
-78 entries · [← Index](../README.md) · [简体中文](./documents-and-export.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/documents-and-export.html)
+78 entries · [← Index](../../README.md) · [简体中文](./documents-and-export.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/documents-and-export.html)
 
 _Convert documents in and out of the workspace — Markdown, Word and other formats._
 
