@@ -40,3 +40,4 @@ _生成演示文稿、幻灯片、导出 PPT。_
 
 - [twstt/scientific-paper-ppt](https://github.com/twstt/scientific-paper-ppt) —— 用于科研组会与文献汇报的可编辑 PPTX 技能：七步流程、按结论分组、原始图件排版。
 - [Lewis973/better-design](https://github.com/Lewis973/better-design) —— 设计工坊：把 dsh-ppt 与 dsh-guizang-design 融合为一个轻量 DSH 插件，支持可编辑 PPTX/网页放映、网页 PPT、图文卡片、网页排版、去 AI 味、个人语气档案与作品库；工具合并为 design 与 design_library，带轻量页面。
+- [mdharps/dsh-marp-live-preview](https://github.com/mdharps/dsh-marp-live-preview) —— DeepSeek Harness 的 Marp 实时预览：首次运行留白，选择存放幻灯片的目录，在原生编码对话旁编辑，可选引导式演示，支持导出 HTML/PDF/PPTX 并将幻灯片仓库与 Git 同步。

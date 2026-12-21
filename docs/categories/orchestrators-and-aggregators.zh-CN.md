@@ -406,3 +406,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [leapmux/leapmux](https://github.com/leapmux/leapmux) —— AI 编码 agent 多路复用器：在同一工作区运行多个 agent 与 shell 终端，为每个 agent 指定 git worktree 与分支，支持平铺或浮动视图、会话跨重启保持，提供浏览器与原生桌面客户端；支持 DeepSeek Harness 等多种 agent。FSL-1.1-ALv2。
 - [HuangWeiLong-dot/dsh-workflow-atlas](https://github.com/HuangWeiLong-dot/dsh-workflow-atlas) —— Workflow Atlas：面向 DeepSeek Harness 的分阶段门控 Manager–Planner–Worker 工作流插件。
 - [Kuner/dsh-pipeline](https://github.com/Kuner/dsh-pipeline) —— DeepSeek Harness 的交付流水线：从需求卡到发布的每次交付都记录在统一事件日志中，发布门禁仅由用户放行。
+- [12yierye/dsh-plusgins](https://github.com/12yierye/dsh-plusgins) —— DeepSeek Harness 插件，支持不同插件之间互相联动。
+- [ZJ929-max/dsh-agent-bus](https://github.com/ZJ929-max/dsh-agent-bus) —— DSH 插件：同一 profile 内的会话互通，支持名字/标题/标记三层身份，以及防对喷与扇出预算。

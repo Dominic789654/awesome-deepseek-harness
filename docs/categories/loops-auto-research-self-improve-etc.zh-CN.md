@@ -126,3 +126,5 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [idoall/dsh-oath](https://github.com/idoall/dsh-oath) —— 守约（Oath）：面向受监督长任务的 DSH 插件，提供冻结目标、确定性验收、范围护栏与零历史会话接力。
 - [CarryChang/dsh-prd-studio](https://github.com/CarryChang/dsh-prd-studio) —— DeepSeek Harness 插件：把原始需求转成可量化的信号规则，自动生成用例与 bench 脚本、记录仿真与实测数据，失败后给出基于证据的修订，人工批准后建版本并跑回归。
 - [hhpositive9-star/Learning-and-creating-machine](https://github.com/hhpositive9-star/Learning-and-creating-machine) —— 学创机（XCJ）：DSH 插件，把学习与创造机流水线封装为工具集，包含记忆检索、入库门禁与循环状态机。MIT。
+- [TryWorld2026/dsh-astra-mode](https://github.com/TryWorld2026/dsh-astra-mode) —— 面向 DeepSeek Harness 的 Astra 风格无限持久模式：原生目标循环、机器验收关卡与实际耗时/停滞刹车。
+- [zuishengmengsi2026/dsh-task-watchdog](https://github.com/zuishengmengsi2026/dsh-task-watchdog) —— 为卡住的 AI 回合提供硬超时：阻断失控的工具调用并强制模型收尾；DeepSeek Harness 插件。
