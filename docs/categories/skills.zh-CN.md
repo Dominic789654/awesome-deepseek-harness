@@ -658,3 +658,7 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [suuuuuu-1/other-history](https://github.com/suuuuuu-1/other-history) —— 只读、零依赖的 Agent Skill，用于查看本地 Claude Code、Codex、Antigravity、Cursor/Grok Build、OpenCode 与 dsh 的会话历史。
 - [blacksheep1118/solvenotes-skills](https://github.com/blacksheep1118/solvenotes-skills) —— 把课件与网页资料转成学习笔记、整理笔记集合并制作研究演示文稿的 Agent Skills，适配 DSH、Claude Code、Codex 与 WorkBuddy。MIT。
 - [Freedy-FA/software-copyright-pipeline](https://github.com/Freedy-FA/software-copyright-pipeline) —— 软著全流程 agent 技能：联网选题、用户确认、多子代理开发可运行软件，再生成软著申请材料与 PDF；支持 Claude Code、Codex 与 DeepSeek Harness，并自动配置环境。MIT。
+- [Anserss/svg-art-reproduction](https://github.com/Anserss/svg-art-reproduction) —— DeepSeek Harness skill：先核验唯一主参考再生成研究性纯 SVG 画作，包含多轮真实渲染与高规格 PNG 输出。
+- [psilent-dev/telegram-miniapp-ordering-skill](https://github.com/psilent-dev/telegram-miniapp-ordering-skill) —— 面向 DeepSeek Harness 的 Agent Skill：为本地商家构建 Telegram Mini App 点单流程，包含目录、订单、状态、通知、SQLite 与测试，提供流程与质量模板而非现成副本。
+- [taok6528-spec/chaoxing-homework](https://github.com/taok6528-spec/chaoxing-homework) —— DeepSeek Harness 学习通逐题作业 skill。
+- [taskeee/dabaihua-skill](https://github.com/taskeee/dabaihua-skill) —— 面向 AI agent 的行为约束 skill：在宣布完成前强制要求可验证、用户可见的验收，适合不读代码的用户。

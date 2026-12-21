@@ -2899,3 +2899,4 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [ryan9611/dsh-next-turn-ghost](https://github.com/ryan9611/dsh-next-turn-ghost) —— DeepSeek Harness 的同模型下一轮补全预测（ghost text），无需额外调用一次推理。
 - [Sakura7301/dsh-model-deck](https://github.com/Sakura7301/dsh-model-deck) —— DSH 输入框的卡片式模型选择器：悬停展开提供方列，固定高度的模型列表带文本 / 视觉标识，并提供行内思考强度滑块。
 - [unknown3310v0/dsh-markdown-enhanced-preview](https://github.com/unknown3310v0/dsh-markdown-enhanced-preview) —— DeepSeek Harness 右侧边栏的增强 Markdown 预览：支持图表、大纲、引用按钮、图片灯箱，并可切换 markstream-vue 渲染器。
+- [Quietude04/dsh-plan-board](https://github.com/Quietude04/dsh-plan-board) —— DSH 插件与独立 Windows 桌面组件：把规划对话整理成目标、步骤、建议与下一步行动。

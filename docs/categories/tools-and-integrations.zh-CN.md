@@ -1558,3 +1558,12 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [shenli306/dsh-github-repos](https://github.com/shenli306/dsh-github-repos) —— DeepSeek Harness 插件：输入框中的 GitHub 按钮，支持 GitHub 登录（浏览器设备流或 PAT）、列出仓库，并一键克隆到本地、注册为工作区并打开编辑。
 - [svchord/dsh-tool-gitbash](https://github.com/svchord/dsh-tool-gitbash) —— DeepSeek Harness 的 Windows Git Bash shell 插件：兼容官方接口的 bash 工具（后台任务、超时提升、沙箱升级、审批），隐藏内置 pwsh 工具，附带诊断与设置卡片；不内置 shell 可执行文件。
 - [zyn3036501997-del/dsh-gtiit-moodle](https://github.com/zyn3036501997-del/dsh-gtiit-moodle) —— DeepSeek Harness 的 GTIIT Moodle 插件：提供学生门户信息、截止日期雷达、精选资料、错题回顾与 Outlook 简报。
+- [angelky7/dsh-origin-bridge](https://github.com/angelky7/dsh-origin-bridge) —— 在对话中驱动本机 Origin/OriginPro：导入 .dat/.csv/.txt 与工作站 .bin，绘图、拟合、调整样式、导出图片并保存可编辑的 .opju；DSH 插件，第三方工具，与 OriginLab 无关联。
+- [drscrewdriver/dsh-union-search](https://github.com/drscrewdriver/dsh-union-search) —— DeepSeek Harness 联合搜索插件：聚合免费免密钥引擎与付费搜索 API，支持智能路由、多实例 SearXNG 与 advance_fetch 的 DOM 转 Markdown。
+- [Lh1314-China/douyin-tide](https://github.com/Lh1314-China/douyin-tide) —— 把抖音接入 DeepSeek Harness：搜索、作品详情、评论、博主与发现流，基于 CDP 的图文/视频发布（默认干跑），巡检历史/记忆/日记，风控熔断与会话唤醒；专用 Edge profile，零 npm 依赖。
+- [Lh1314-China/toutiao-tide](https://github.com/Lh1314-China/toutiao-tide) —— 把今日头条接入 DSH：热榜、搜索、文章/微头条/视频详情与评论，基于 CDP 的微头条与文章发布（默认干跑），点赞收藏评论与楼中楼，巡检/记忆/日记与月归档，风控熔断与会话唤醒；专用 Edge profile，零 npm 依赖。
+- [see708737-ctrl/Tailscale-Parsec-Remote-Control-for-Antigravity-DeepSeekHarness-Codex-Claude](https://github.com/see708737-ctrl/Tailscale-Parsec-Remote-Control-for-Antigravity-DeepSeekHarness-Codex-Claude) —— 面向 Antigravity、DeepSeek Harness、Codex 与 Claude 的 Tailscale + Parsec 远程控制方案（Win7/Win10/Win11/macOS/Linux，支持 Multi-Mesh 与 Multi-GUI MCP）。
+- [supakiat-debug/dsh-plugin-toolscode](https://github.com/supakiat-debug/dsh-plugin-toolscode) —— 在提示组装阶段压缩面向模型的工具 schema、MCP 服务器说明与 PTC SDK 声明，并在模型参数被拒时重新挂载真实 schema。
+- [suzvka/DClilt](https://github.com/suzvka/DClilt) —— 面向对话 agent 的 SVS 歌声合成：把 MIDI 乐谱学进本地歌曲库，再让 agent 查看、编辑并演唱；DeepSeek Harness 是适配端之一，核心与宿主无关。
+- [The-five-stooges/dsh-tencent-model-sync](https://github.com/The-five-stooges/dsh-tencent-model-sync) —— 自动将腾讯 TokenHub 模型目录同步到 DeepSeek Harness Desktop 的 tencent provider。
+- [YuigahamaHawk/dsh-paperhub](https://github.com/YuigahamaHawk/dsh-paperhub) —— DeepSeek Harness 插件：内置阅读器的文献库管理，支持 AI 排版、双语交替翻译与伴读助手，可从 Zotero 一键导入。

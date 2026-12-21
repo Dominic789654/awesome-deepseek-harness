@@ -389,3 +389,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [leapmux/leapmux](https://github.com/leapmux/leapmux) — AI coding agent multiplexer: runs several agents and shell terminals in one workspace, with per-agent git worktree and branch, tiled or floating views, persistent sessions and browser or native desktop clients; supports DeepSeek Harness among other agents. FSL-1.1-ALv2.
 - [HuangWeiLong-dot/dsh-workflow-atlas](https://github.com/HuangWeiLong-dot/dsh-workflow-atlas) — Workflow Atlas: stage-gated Manager–Planner–Worker workflow plugin for DeepSeek Harness.
 - [Kuner/dsh-pipeline](https://github.com/Kuner/dsh-pipeline) — Delivery pipeline for DeepSeek Harness: every delivery from requirement card to release in one event log, with release gates that only the user can pass.
+- [12yierye/dsh-plusgins](https://github.com/12yierye/dsh-plusgins) — DeepSeek Harness plugin that lets different plugins interact with each other.
+- [ZJ929-max/dsh-agent-bus](https://github.com/ZJ929-max/dsh-agent-bus) — DSH plugin for cross-session messaging within one profile: name/title/tag three-layer identity, anti-flame protection and fan-out budgets.

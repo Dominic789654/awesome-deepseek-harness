@@ -2928,3 +2928,4 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [ryan9611/dsh-next-turn-ghost](https://github.com/ryan9611/dsh-next-turn-ghost) — Same-model next-turn ghost-text prediction for DeepSeek Harness, without a second inference call.
 - [Sakura7301/dsh-model-deck](https://github.com/Sakura7301/dsh-model-deck) — Card-style model picker for the DSH composer: a provider column that opens on hover, a fixed-height model list with text/vision badges and an inline thinking-effort slider.
 - [unknown3310v0/dsh-markdown-enhanced-preview](https://github.com/unknown3310v0/dsh-markdown-enhanced-preview) — Enhanced Markdown preview for the DeepSeek Harness right sidebar: diagrams, outline, citation buttons, image lightbox and a markstream-vue renderer switch.
+- [Quietude04/dsh-plan-board](https://github.com/Quietude04/dsh-plan-board) — DSH plugin and standalone Windows desktop widget that turns planning conversations into goals, steps, advice and next actions.

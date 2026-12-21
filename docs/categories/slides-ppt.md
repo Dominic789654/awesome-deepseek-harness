@@ -37,3 +37,4 @@ _Generate presentations, decks, slide exports._
 
 - [twstt/scientific-paper-ppt](https://github.com/twstt/scientific-paper-ppt) — Editable PPTX skill for research group meetings and literature reports: seven-step workflow, grouping by conclusion, and layout with original figures.
 - [Lewis973/better-design](https://github.com/Lewis973/better-design) — Design workshop that merges dsh-ppt and dsh-guizang-design into a lightweight DSH plugin: editable PPTX/web slideshows, web PPT, image-text cards, web layout, AI-tone removal, personal tone profiles and a works library; tools are merged as design and design_library with a lightweight page.
+- [mdharps/dsh-marp-live-preview](https://github.com/mdharps/dsh-marp-live-preview) — Blank-first-run live Marp preview for DeepSeek Harness: choose a home folder of decks, edit beside a native coding chat, optional guided tour, export HTML/PDF/PPTX and sync the deck repository with Git.

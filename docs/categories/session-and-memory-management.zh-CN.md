@@ -1274,3 +1274,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [ramwin/dsh-session-title-link](https://github.com/ramwin/dsh-session-title-link) —— DeepSeek Harness 会话链接插件：通过 `?session=***&title=` 直达会话，标题栏一键复制链接，打开链接时折叠其它工作区目录，并提供 session_link 模型工具。
 - [timefarer/dsh-chat-search](https://github.com/timefarer/dsh-chat-search) —— DeepSeek Harness 对话检索插件：支持全局及会话内搜索，覆盖段落与文件级结果，按“会话 → 问题 → 段落”三级展开，关键词高亮并支持点击跳转。
 - [wzn16/dsh-session-health](https://github.com/wzn16/dsh-session-health) —— DeepSeek Harness 会话健康度插件：顶部三态胶囊、体感校准、本地交接包，以及带上下文开启新会话。
+- [Arid-G1FT/ctx-handoff-sentinel](https://github.com/Arid-G1FT/ctx-handoff-sentinel) —— 交接前的行为级上下文自检：DeepSeek Harness 插件，同时提供可移植 Agent Skill，适配 Claude Code / Codex。
+- [good-saltfish/dsh-multi-session](https://github.com/good-saltfish/dsh-multi-session) —— 多会话一体：在单个会话中并排显示多个会话的实时状态与对话正文，可钉住多个会话同时查看，并直接发消息或打断。
+- [hayes-hz/dsh-layered-memory](https://github.com/hayes-hz/dsh-layered-memory) —— DeepSeek Harness 双层记忆插件：全局与工作区 MEMORY.md 加追加式日志，会话启动时自动注入，零运行时依赖。
+- [xrn1997/dsh-session-delete](https://github.com/xrn1997/dsh-session-delete) —— DeepSeek Harness 会话回收站。
+- [yingning1991/dsh-pbyugujia](https://github.com/yingning1991/dsh-pbyugujia) —— 给 AI Agent 的思考与记忆骨架（非人设包）：事实为根、记忆三行、冲突裁决与硬回滚；纯文本脱敏可携带，零模型调用，断网可运行。

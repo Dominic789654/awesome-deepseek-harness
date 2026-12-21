@@ -569,3 +569,4 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [larrymou/dsh-semi-auto-review](https://github.com/larrymou/dsh-semi-auto-review) — Plan-first cross-model review for existing or sensitive DeepSeek Harness projects: read-only planning, context-aware review decisions, and explicit execution.
 - [YunSheng-T/dsh-ddd-tool](https://github.com/YunSheng-T/dsh-ddd-tool) — DSH DDD modeler: YAML domain model, visual explorer, git tag diff and evidence-backed modeling.
 - [XFY9326/dsh-craftwise](https://github.com/XFY9326/dsh-craftwise) — AI-native software engineering toolkit for DSH: resident engineering principles plus on-demand professional knowledge to support agent judgment and execution. MIT.
+- [tangyixiao/dsh-pr-release-workspace](https://github.com/tangyixiao/dsh-pr-release-workspace) — DSH plugin: a read-only PR and release workspace inside the sidebar — grouped PR lists, diffs, comments, local review notes and independent release facts.

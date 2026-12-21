@@ -589,3 +589,6 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [h958661134/dsh-plugin-dot](https://github.com/h958661134/dsh-plugin-dot) —— Dot：DeepSeek Harness 的个人总管 agent，带记忆、任务、安全规则、会话调度台与桌面宠物。MIT。
 - [KylinMountain/tradingagents-dsh](https://github.com/KylinMountain/tradingagents-dsh) —— A 股多智能体交易插件：TradingAgents DSH 交易插件。
 - [Starfie1d1272/career-compass](https://github.com/Starfie1d1272/career-compass) —— 跨智能体的职业探索、校招跟踪与证据关联 A4 简历工作台，包含 Agent Skill、stdio MCP 服务、本地浏览器 UI、CLI 排版检查与 DSH 插件。
+- [Firestar-S/dsh-slot-agents](https://github.com/Firestar-S/dsh-slot-agents) —— DeepSeek Harness 多智能体协作插件：可复用 agent 团队、隔离角色上下文、独立评审与持久任务历史。
+- [jingyi0605/dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) —— 把外部 Agent CLI、持久终端、工作区调试和远程访问集成到 DSH 原生界面。
+- [PerryLink/dsh-cua-industry-sop](https://github.com/PerryLink/dsh-cua-industry-sop) —— 面向 DeepSeek Harness 的行业 CUA 只读 SOP 包（银行/发票/遗留 ERP），带审批、证据留存与回滚。
