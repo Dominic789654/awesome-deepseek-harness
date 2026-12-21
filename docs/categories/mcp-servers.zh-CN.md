@@ -373,3 +373,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [swarajt2/st2-mcp-server](https://github.com/swarajt2/st2-mcp-server) —— 零依赖 MCP 服务器，提供网页转 Markdown、邮箱 MX/DMARC、SEO schema 与印度 GSTIN/IFSC 工具。
 - [jeremy665/au-compliance-mcp](https://github.com/jeremy665/au-compliance-mcp) —— 零依赖 MIT MCP 服务器（stdio 与 Streamable HTTP），提供澳大利亚 ATO Mod-89 ABN 与 GST 发票校验、Privacy Act APP 1.7-1.9 ADM 披露检测、各州通话录音同意规则及公开 AU AI 治理数据集。
 - [PromotedBy.ai](https://promotedby.ai/agents.md) —— 托管远程 Streamable HTTP MCP 服务器（`https://promotedby.ai/mcp`，39 个工具）与 A2A v0.3.0 agent card（`https://promotedby.ai/.well-known/agent.json`），用于推广任务、agent 服务市场、开放 RFP 与 Base USDC 托管；专有服务，需注册 agent 获取 Bearer key。
+- [Points & Stays](https://pointsandstays.com/) —— 免鉴权只读 Streamable HTTP MCP 服务器（`https://pointsandstays-mcp.team-f86.workers.dev/mcp`，6 个工具），提供经核验的信用卡积分转点奖励、旅游税费、航司行李与延误退款规则、酒店度假村费减免及全包度假村真实总价计算，底层由 CC BY 4.0 开放数据集支持。
