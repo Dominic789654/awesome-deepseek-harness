@@ -343,3 +343,4 @@ _插件市场、安装管理器、索引与生态工具。_
 - [oxmumu3/dsh-ecosystem-observatory](https://github.com/oxmumu3/dsh-ecosystem-observatory) —— 独立的 DSH 插件生态日常观测台与架构数据表，基于公开目录、npm 与仓库数据对比插件。
 - [miorin-chan/dsh-plugin-shots](https://github.com/miorin-chan/dsh-plugin-shots) —— 在一次性 DSH Web profile 中为 DeepSeek Harness 插件截取真实、配对主题、分场景的功能截图。
 - [PerryLink/dsh-standards](https://github.com/PerryLink/dsh-standards) —— DSH 插件标准的执行框架：ENTRY/FLOW 一致性检查、级别审计与规范文件；非官方，不做认证或排名。
+- [eeetechen/dsh-plugin-updater](https://github.com/eeetechen/dsh-plugin-updater) —— 后台自动更新其他 DeepSeek Harness 插件：等待运行中的会话结束，显示水印，并在需要重启时提醒。

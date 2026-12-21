@@ -1548,3 +1548,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [yvaine2007/dsh-free-mini-search](https://github.com/yvaine2007/dsh-free-mini-search) —— DeepSeek Harness 的极简免密钥网页搜索与抓取：Bing / DuckDuckGo / SearXNG / AnySearch 带失败切换与冷却，直接抓取带 SSRF 安全 DNS。MIT。
 - [z11y11w/dsh-context-slimmer](https://github.com/z11y11w/dsh-context-slimmer) —— 把 DSH 主代理每轮为工具说明书支付的 token 收起来：工具按组折叠，模型需要时自行展开。MIT。
 - [keqi-6/dsh-model-availability](https://github.com/keqi-6/dsh-model-availability) —— 为已有 DSH 模型 provider 提供各自独立的关闭 / 只观察 / 自动同步开关。复用原生模型设置与每个 API 自身的 /models 模型源，自动纳入新 ready 模型；原生手动修改暂停并保留，源失败或空列表不删模型，绝不自动切换默认或当前模型。MIT。
+- [Ann5t/dsh-bili-recap](https://github.com/Ann5t/dsh-bili-recap) —— DeepSeek Harness 的 B 站插件：将视频整理成可搜索的图文笔记，支持时间戳回看、画面引用与追问、离线阅读。
+- [chengliang1228/dsh-cyt-forwarder](https://github.com/chengliang1228/dsh-cyt-forwarder) —— chengyuntong 的 DSH 插件。
+- [huandc/dsh-dev-env](https://github.com/huandc/dsh-dev-env) —— DeepSeek Harness 的开发环境仪表盘插件：零依赖宿主探测，以及带本地化健康检查结论的 Settings / 侧边栏面板。
+- [jinlongsha955-gif/dsh-magpie-plugins](https://github.com/jinlongsha955-gif/dsh-magpie-plugins) —— Magpie 插件包：Meta Muse（muse.ai）提供方与 DSH Go 文件卡片，免订阅使用 Muse 聊天、生图、视频、工具调用与手机操控。
+- [juice094/webcode](https://github.com/juice094/webcode) —— DSH 原生浏览器桥接：将网页 AI 连接到本地工作区，支持分级工具授权、工作区 / 角色会话，以及通过 DeepSeek Harness 或 VS Code 使用 MCP / 本地工具。
+- [liu-ganghao/DSH-Skydive](https://github.com/liu-ganghao/DSH-Skydive) —— 通过本地 Codex / Sky UI Automation 运行时，为 DeepSeek Harness 提供快速、精确的 Windows 桌面控制。
+- [qiuYliangM/dsh-codex-bridge](https://github.com/qiuYliangM/dsh-codex-bridge) —— PeerBridge：DeepSeek 与 Codex 的双向协作桥，支持双向消息、项目与会话管理，以及按会话设置模型与推理强度。
+- [shenli306/dsh-github-repos](https://github.com/shenli306/dsh-github-repos) —— DeepSeek Harness 插件：输入框中的 GitHub 按钮，支持 GitHub 登录（浏览器设备流或 PAT）、列出仓库，并一键克隆到本地、注册为工作区并打开编辑。
+- [svchord/dsh-tool-gitbash](https://github.com/svchord/dsh-tool-gitbash) —— DeepSeek Harness 的 Windows Git Bash shell 插件：兼容官方接口的 bash 工具（后台任务、超时提升、沙箱升级、审批），隐藏内置 pwsh 工具，附带诊断与设置卡片；不内置 shell 可执行文件。
+- [zyn3036501997-del/dsh-gtiit-moodle](https://github.com/zyn3036501997-del/dsh-gtiit-moodle) —— DeepSeek Harness 的 GTIIT Moodle 插件：提供学生门户信息、截止日期雷达、精选资料、错题回顾与 Outlook 简报。

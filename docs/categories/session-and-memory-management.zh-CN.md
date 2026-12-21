@@ -1270,3 +1270,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [KeyboardPrince/dsh-memora](https://github.com/KeyboardPrince/dsh-memora) —— DSH 跨会话记忆与人格插件：透明 Markdown 加 L1 专题分片、中文分词 FTS5 与向量混合检索、2-Hop 本地实体图谱、双时态事实时间线，并提供原生 DSH 工作台。MIT。
 - [zhibaiYingChuan/dsh-plugin-lrc](https://github.com/zhibaiYingChuan/dsh-plugin-lrc) —— 把 LRC 的结构化记忆接入 DeepSeek Harness 的上下文压缩流程。MIT。
 - [qiao25700/dsh-meow-suite](https://github.com/qiao25700/dsh-meow-suite) —— Meow 记忆套件：面向 DeepSeek Harness 的跨会话记忆引擎与星图视图。MIT。
+- [147966699/dsh-session-delete](https://github.com/147966699/dsh-session-delete) —— DeepSeek Harness 的非官方插件：永久删除已归档的会话。
+- [ramwin/dsh-session-title-link](https://github.com/ramwin/dsh-session-title-link) —— DeepSeek Harness 会话链接插件：通过 `?session=***&title=` 直达会话，标题栏一键复制链接，打开链接时折叠其它工作区目录，并提供 session_link 模型工具。
+- [timefarer/dsh-chat-search](https://github.com/timefarer/dsh-chat-search) —— DeepSeek Harness 对话检索插件：支持全局及会话内搜索，覆盖段落与文件级结果，按“会话 → 问题 → 段落”三级展开，关键词高亮并支持点击跳转。
+- [wzn16/dsh-session-health](https://github.com/wzn16/dsh-session-health) —— DeepSeek Harness 会话健康度插件：顶部三态胶囊、体感校准、本地交接包，以及带上下文开启新会话。
