@@ -1,6 +1,6 @@
 # Channel / IM Bridges
 
-313 entries · [← Index](../README.md) · [简体中文](./channel-im-bridges.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/channel-im-bridges.html)
+313 entries · [← Index](../../README.md) · [简体中文](./channel-im-bridges.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/channel-im-bridges.html)
 
 _Bridges DSH into chat platforms and messaging channels._
 

@@ -1,6 +1,6 @@
 # Coding
 
-475 entries · [← Index](../README.md) · [简体中文](./coding.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/coding.html)
+475 entries · [← Index](../../README.md) · [简体中文](./coding.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/coding.html)
 
 - [f-e-n-g-0531/dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) — Compare Git and SVN revisions across repositories and export Chinese Markdown release reports.
 

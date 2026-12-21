@@ -1,6 +1,6 @@
 # Channel / IM 桥接
 
-313 条 · [← 返回目录](../README.zh-CN.md) · [English](./channel-im-bridges.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/channel-im-bridges.html)
+313 条 · [← 返回目录](../../README.zh-CN.md) · [English](./channel-im-bridges.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/channel-im-bridges.html)
 
 _把 DSH 桥接到各种聊天平台与消息通道。_
 

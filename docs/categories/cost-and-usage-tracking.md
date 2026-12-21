@@ -1,6 +1,6 @@
 # Cost & Usage Tracking
 
-525 entries · [← Index](../README.md) · [简体中文](./cost-and-usage-tracking.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/cost-and-usage-tracking.html)
+525 entries · [← Index](../../README.md) · [简体中文](./cost-and-usage-tracking.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/cost-and-usage-tracking.html)
 
 _Token usage, cost dashboards, and budget-alert plugins._
 

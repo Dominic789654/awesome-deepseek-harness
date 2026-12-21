@@ -1,6 +1,6 @@
 # 成本与用量统计
 
-525 条 · [← 返回目录](../README.zh-CN.md) · [English](./cost-and-usage-tracking.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/cost-and-usage-tracking.html)
+525 条 · [← 返回目录](../../README.zh-CN.md) · [English](./cost-and-usage-tracking.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/cost-and-usage-tracking.html)
 
 _token 用量、成本看板与预算告警插件。_
 
