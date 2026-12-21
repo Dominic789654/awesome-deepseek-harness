@@ -1,6 +1,6 @@
 # Resources
 
-44 entries · [← Index](../README.md) · [简体中文](./resources.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/resources.html)
+44 entries · [← Index](../../README.md) · [简体中文](./resources.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/resources.html)
 
 - [jonestark12138/deepseek-harness-source-learning](https://github.com/jonestark12138/deepseek-harness-source-learning) — Chinese illustrated source-code tutorial for DeepSeek Harness: hand-drawn analogies explaining Agent Harness, TypeScript, monorepo, and Cordis.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — Official source repo.  `⭐38238`

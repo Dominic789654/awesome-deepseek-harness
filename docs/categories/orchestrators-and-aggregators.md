@@ -1,6 +1,6 @@
 # Orchestrators & Aggregators
 
-282 entries · [← Index](../README.md) · [简体中文](./orchestrators-and-aggregators.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/orchestrators-and-aggregators.html)
+282 entries · [← Index](../../README.md) · [简体中文](./orchestrators-and-aggregators.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/orchestrators-and-aggregators.html)
 
 _Multi-step / multi-agent schedulers and output aggregators._
 

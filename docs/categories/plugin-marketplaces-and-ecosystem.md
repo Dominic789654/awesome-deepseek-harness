@@ -1,6 +1,6 @@
 # Plugin Marketplaces & Ecosystem
 
-272 entries · [← Index](../README.md) · [简体中文](./plugin-marketplaces-and-ecosystem.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/plugin-marketplaces-and-ecosystem.html)
+272 entries · [← Index](../../README.md) · [简体中文](./plugin-marketplaces-and-ecosystem.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/plugin-marketplaces-and-ecosystem.html)
 
 - [fanyingnie2163663/dsh-plugin-slim](https://github.com/fanyingnie2163663/dsh-plugin-slim) — Plugin Slim: finds installed DSH plugins that are unused but still consume context, puts them to sleep in one click and restores them later; adds no agent tools.
 

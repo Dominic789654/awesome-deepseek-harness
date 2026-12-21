@@ -1,6 +1,6 @@
 # Profiles & Patch Layers
 
-278 entries · [← Index](../README.md) · [简体中文](./profiles-and-patch-layers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/profiles-and-patch-layers.html)
+278 entries · [← Index](../../README.md) · [简体中文](./profiles-and-patch-layers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/profiles-and-patch-layers.html)
 
 _DSH's core composition mechanism: a **profile** stacks bundle patch layers, then your own `cordis.patch.yml` (profile-level, then `$DSH_HOME`-level, then `--patch` overlays) — letting you reshape the whole plugin tree without forking. This is the layer where **task-specialized runtime configurations** live: a long-horizon profile, a math-reasoning profile, a slides-editing profile are all just a different bundle stack + patch, not a different codebase. Tools and harnesses that operate at this layer (share/export a profile, or run DSH as a specialized backend under a task-specific patch) belong here rather than under generic plugins._
 
