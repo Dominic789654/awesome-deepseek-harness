@@ -1,6 +1,6 @@
 # Skills
 
-523 entries · [← Index](../README.md) · [简体中文](./skills.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/skills.html)
+523 entries · [← Index](../../README.md) · [简体中文](./skills.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/skills.html)
 
 _Packaged task capabilities (markdown-based skills, tool packs)._
 

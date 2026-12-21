@@ -1,6 +1,6 @@
 # Session & Memory Management
 
-1029 entries · [← Index](../README.md) · [简体中文](./session-and-memory-management.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/session-and-memory-management.html)
+1029 entries · [← Index](../../README.md) · [简体中文](./session-and-memory-management.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/session-and-memory-management.html)
 
 - [citydirector/dsh-session-manager](https://github.com/citydirector/dsh-session-manager) — Offline session manager for DeepSeek Harness: upgrade, archive, trash, loop cleanup, broken-tail and hidden-session repair, shipped as a single-file Windows executable.
 - [KeyboardPrince/dsh-session-hub](https://github.com/KeyboardPrince/dsh-session-hub) — Session hub for the DSH sidebar: permanently delete a session (logs, projection cache and rollback snapshots, with cascading child-agent cleanup and orphan sweep) and order workspaces by recent activity.

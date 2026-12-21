@@ -1,6 +1,6 @@
 # Slides / PPT
 
-26 entries · [← Index](../README.md) · [简体中文](./slides-ppt.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/slides-ppt.html)
+26 entries · [← Index](../../README.md) · [简体中文](./slides-ppt.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/slides-ppt.html)
 
 _Generate presentations, decks, slide exports._
 

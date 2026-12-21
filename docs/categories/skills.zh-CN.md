@@ -1,6 +1,6 @@
 # Skill
 
-523 条 · [← 返回目录](../README.zh-CN.md) · [English](./skills.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/skills.html)
+523 条 · [← 返回目录](../../README.zh-CN.md) · [English](./skills.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/skills.html)
 
 _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 
