@@ -1524,3 +1524,9 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [TheStreamCode/dsh-translator](https://github.com/TheStreamCode/dsh-translator) —— 非官方 DeepSeek Harness 插件：用当前对话模型在 187 种语言间翻译文本，提供可搜索的语言选择器、流式输出与滚动历史。
 - [whitsats/kaggle-shim](https://github.com/whitsats/kaggle-shim) —— 零依赖的纯 Node.js Kaggle Model Proxy 插件：自动注册 Kaggle 提供商并续期 2 小时有效的代理 token。
 - [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) —— BullModel 多模型提供商插件（`llm-pi-ai`，OpenAI 兼容聚合 DeepSeek/GPT/Claude/Gemini），内置无 Key 实时比价、`$1` 预算估算与客户端配置生成工具（MIT）。
+- [CleverWing/dsh-dafeiyu-tts](https://github.com/CleverWing/dsh-dafeiyu-tts) —— DSH 中文语音插件与 Agent Skill：支持音色查询、语气标签、听书与点歌；预录试听免费，云端合成需付费。MIT。
+- [medlabib/android-emulator-agent-kit](https://github.com/medlabib/android-emulator-agent-kit) —— 面向 AI Agent 的本地优先 Android 模拟器工具包：Google Play AVD 配置、ADB 自动化，并集成 Claude Code、Codex 与 DeepSeek Harness。Apache-2.0。
+- [ozcoco/HairDeck-Integrations](https://github.com/ozcoco/HairDeck-Integrations) —— HairDeck 的 DeepSeek Harness 与 Blender 集成：从角色图片生成发片（hair-card）3D 模型。MIT。
+- [qianzuibugui/dsh-freecad-plugin](https://github.com/qianzuibugui/dsh-freecad-plugin) —— DSH 插件：让 AI 直接驱动本机 FreeCAD，支持 GUI 线程 Python、视口截图、几何体检、GLB/STEP/STL/3MF 导出、后台任务、对象增删改查、快照回滚、CalculiX FEM 与零件库；需运行 FreeCADMCP addon。BSD-3-Clause。
+- [scalingx666-ai/EnvDream](https://github.com/scalingx666-ai/EnvDream) —— 面向 DSH 的环境合成工作室：数据处理、EnvScaler 风格可执行环境、沙箱验证与评审工作流。MIT。
+- [yanwenzong1-pixel/xinlan-dsh-plugin](https://github.com/yanwenzong1-pixel/xinlan-dsh-plugin) —— DSH 扩展坞：快速追加、PTC 派活、中断报警与自用桌宠。MIT + No-Claude。

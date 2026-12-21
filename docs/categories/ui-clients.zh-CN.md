@@ -2876,3 +2876,12 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [fatedawn/dsh-client-ui-show-widget](https://github.com/fatedawn/dsh-client-ui-show-widget) —— DSH 插件：注册 show_widget 工具，把模型写的内联 HTML/SVG 小组件渲染成消息流里的卡片，内置 Mermaid 与 KaTeX，沙箱 iframe 渲染，不外链。
 - [fatedawn/dsh-client-ui-showcase](https://github.com/fatedawn/dsh-client-ui-showcase) —— DSH Web 插件：把代码围栏升级为富组件——内联 SVG/HTML、离线 Mermaid 与 KaTeX、Artifact 卡片、可折叠推理/工具块、复制按钮与主题美化。
 - [fatedawn/agent-session-center](https://github.com/fatedawn/agent-session-center) —— 覆盖八个 Coding Agent 加 DeepSeek Harness 的桌面会话中心：浏览、搜索、恢复会话，按 Agent 统计 token 用量，飞书推送审批。
+- [1781005133/gpt-niang-dsh](https://github.com/1781005133/gpt-niang-dsh) —— GPT-Niang 龙娘桌面挂件的 DSH 适配版（上游：T7moris/GPT-Niang）。MIT。
+- [1shero/dsh-pinocchio](https://github.com/1shero/dsh-pinocchio) —— Pinocchio（匹诺曹桌面）：DSH 内的原生桌面文件管理器与 AI 工作台。MIT。
+- [fedorka812/dsh-chat-sounds](https://github.com/fedorka812/dsh-chat-sounds) —— DSH 聊天音效：合成提示音、侧栏注意标记与折叠侧栏状态灯。MIT。
+- [kuznecov-anatoliy/dsh-opencode-classic-sidebar](https://github.com/kuznecov-anatoliy/dsh-opencode-classic-sidebar) —— DSH 的 OpenCode 经典（改版前）侧栏布局：项目列、按项目分组的会话列表与操作、Windows 标题栏面板按钮及余额徽章。MIT。
+- [minger-hsxz/dsh-eminence](https://github.com/minger-hsxz/dsh-eminence) —— DSH 的影实主题插件：个人房间作息、生日提醒、角色全年龄单人对话，并可联动影实资料检索时间线与档案。MIT。
+- [shixun926-dotcom/dsh-deep-whale-desktop](https://github.com/shixun926-dotcom/dsh-deep-whale-desktop) —— DSH 桌面端（Electron）鲸鱼娘皮肤整理版：深海女仆工坊、虎鲸链路与皮肤管理器；非原创，仅供非商业使用。
+- [shixun926-dotcom/dsh-whale-widget-desktop](https://github.com/shixun926-dotcom/dsh-whale-widget-desktop) —— DSH 桌面端（Electron）DeepSeek 余额小鲸鱼挂件整理版；非原创，仅供非商业使用。
+- [yunzheluo222/sleep](https://github.com/yunzheluo222/sleep) —— 睡眠疗愈（Sleep Tracking and Healing）：DSH 桌面版常驻左侧栏的睡眠记录页，记录仅保存在本机浏览器。MIT。
+- [zerger324/dsh-session-new-tab](https://github.com/zerger324/dsh-session-new-tab) —— 在 DSH Web 原生会话菜单中把已有会话打开到新的浏览器标签页。MIT。

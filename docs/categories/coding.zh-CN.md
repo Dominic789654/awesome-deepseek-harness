@@ -565,3 +565,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [JingYu-er/dsh-firmware](https://github.com/JingYu-er/dsh-firmware) —— 面向多芯片的固件开发全流程工具（当前支持 STM32）：环境探测、.ioc 配置、工程生成、编译、烧录、调试与实时观测。
 - [larrymou/dsh-semi-auto-review](https://github.com/larrymou/dsh-semi-auto-review) —— 面向已有或敏感 DeepSeek Harness 项目的计划优先跨模型评审：只读规划、结合上下文的评审决策与显式执行。
 - [YunSheng-T/dsh-ddd-tool](https://github.com/YunSheng-T/dsh-ddd-tool) —— DSH DDD 建模工具：YAML 领域模型、可视化浏览器、git tag 差异对比与带证据的建模。
+- [XFY9326/dsh-craftwise](https://github.com/XFY9326/dsh-craftwise) —— 面向 DSH 的 AI 原生软件工程工具集：以常驻工程原则与按需加载的专业知识增强 Agent 的判断与执行。MIT。
