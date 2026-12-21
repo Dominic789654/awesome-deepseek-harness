@@ -141,3 +141,6 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [Dysfunctional-And-Arrogant/dsh-pdf-studio](https://github.com/Dysfunctional-And-Arrogant/dsh-pdf-studio) —— DeepSeek Harness 的 PDF 工作室：本地批注、页面整理、多标签，以及基于 DSH 模型的全文摘要与对话。
 - [NoTimur/dsh-pdf-studio](https://github.com/NoTimur/dsh-pdf-studio) —— 面向 DeepSeek Harness 的本地优先 PDF 编辑器：编辑既有文字、批注、签名、整理页面，可与对话并排使用，提供英文、俄文与简体中文界面及五个 agent 工具。
 - [Ziarant/dsh-jinggao](https://github.com/Ziarant/dsh-jinggao) —— 净稿 · Clean copy：DeepSeek Harness 插件，让 Markdown/Word/Excel/PPT/HTML/PDF 直接输出可外发的终稿，自动去掉过程话术与 AI 痕迹，未完成项阻断交付。
+- [PerryLink/dsh-ingest](https://github.com/PerryLink/dsh-ingest) —— DeepSeek Harness 的文档摄入与 OCR 提供方接缝：探测 PDF / 图像，将文本层表格交给本地解析器，桥接本地 OCR 引擎，并在任何云端 VLM / OCR 调用前要求显式外发审批。
+- [PerryLink/dsh-officegen](https://github.com/PerryLink/dsh-officegen) —— DeepSeek Harness 的纯 JS 正式办公文档生成（PPTX、DOCX、XLSX、PDF）：不依赖 Office COM，内置 CJK 宽度溢出预检、企业主题 token，可选本地 Typst / LibreOffice 预览桥接。
+- [zhusheng0312-cpu/dsh-plugin-freeframe](https://github.com/zhusheng0312-cpu/dsh-plugin-freeframe) —— DeepSeek Harness 右侧栏文档面板，支持自由框选：框住区域并写评论，把截图与评论暂存到输入框；同时为内置 PDF / Office 预览加入自由框选模式。MIT。

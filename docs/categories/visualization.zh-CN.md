@@ -385,3 +385,5 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [swizardlv/dsh-plugin-intelligent-ui](https://github.com/swizardlv/dsh-plugin-intelligent-ui) —— DeepSeek Harness 的 Intelligent UI 回答格式：intelligent-ui 代码块会渲染为可交互的 React 组件树。
 - [duyumingze/dsh-aifisher-canvas](https://github.com/duyumingze/dsh-aifisher-canvas) —— 把 AI 创作无限画布做成 DSH 插件：agent 通过 canvas_control 直接建节点、连线、填参与整理素材，支持本地 ComfyUI 与多个云端生成后端。
 - [macnversion/dsh-drawnix](https://github.com/macnversion/dsh-drawnix) —— 非官方 Drawnix 白板插件：右侧栏标签页、工作区自动保存，以及供 Agent 使用的画板工具。
+- [PerryLink/dsh-chartforge](https://github.com/PerryLink/dsh-chartforge) —— DeepSeek Harness 的零 Chromium 确定性图表 SVG / PNG 生成器：支持 Mermaid / chart SVG 渲染、CJK 字体回退、SVG 布局与 XSS 检查，并可嵌入 dsh-officegen。
+- [Roshenn/dsh-presentation-modes](https://github.com/Roshenn/dsh-presentation-modes) —— DeepSeek Harness 对话内呈现模式：提供对比矩阵、流程图、思维导图、清单、看板与前后对比六种围栏块，渲染为组件而非纯文本。MIT。
