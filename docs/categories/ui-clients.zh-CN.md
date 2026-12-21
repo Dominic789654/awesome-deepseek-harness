@@ -2873,3 +2873,6 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [lzx6133-cloud-all/dsh-skydive-win](https://github.com/lzx6133-cloud-all/dsh-skydive-win) —— SkyDive Panel：DSH 桌面浮窗插件，常驻小窗里的独立会话，支持系统级鼠标键盘操作、窗口定位与语音「允许」确认，仅支持 Windows。
 - [whitsats/dsh-composer-pet](https://github.com/whitsats/dsh-composer-pet) —— 面向 DeepSeek Harness Desktop 的非侵入式像素风输入框宠物插件。
 - [zhiyuchen1101/dsh-whale-background](https://github.com/zhiyuchen1101/dsh-whale-background) —— 以影视飓风素材库《蓝鲸-02》打造的 DeepSeek Harness Web GUI 深海玻璃皮肤。
+- [fatedawn/dsh-client-ui-show-widget](https://github.com/fatedawn/dsh-client-ui-show-widget) —— DSH 插件：注册 show_widget 工具，把模型写的内联 HTML/SVG 小组件渲染成消息流里的卡片，内置 Mermaid 与 KaTeX，沙箱 iframe 渲染，不外链。
+- [fatedawn/dsh-client-ui-showcase](https://github.com/fatedawn/dsh-client-ui-showcase) —— DSH Web 插件：把代码围栏升级为富组件——内联 SVG/HTML、离线 Mermaid 与 KaTeX、Artifact 卡片、可折叠推理/工具块、复制按钮与主题美化。
+- [fatedawn/agent-session-center](https://github.com/fatedawn/agent-session-center) —— 覆盖八个 Coding Agent 加 DeepSeek Harness 的桌面会话中心：浏览、搜索、恢复会话，按 Agent 统计 token 用量，飞书推送审批。
