@@ -1,6 +1,6 @@
 # 工具与集成
 
-1104 条 · [← 返回目录](../README.zh-CN.md) · [English](./tools-and-integrations.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/tools-and-integrations.html)
+1104 条 · [← 返回目录](../../README.zh-CN.md) · [English](./tools-and-integrations.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/tools-and-integrations.html)
 
 _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能力的插件。_
 

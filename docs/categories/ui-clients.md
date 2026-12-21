@@ -1,6 +1,6 @@
 # UI / Clients
 
-2542 entries · [← Index](../README.md) · [简体中文](./ui-clients.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/ui-clients.html)
+2542 entries · [← Index](../../README.md) · [简体中文](./ui-clients.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/ui-clients.html)
 
 - [vecnode/vn-code](https://github.com/vecnode/vn-code) — OSS Node ADE (agent development environment) built on core DSH, with 38 plugins and 64 skills for engineering and design work.
 

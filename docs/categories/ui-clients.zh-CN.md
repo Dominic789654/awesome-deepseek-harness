@@ -1,6 +1,6 @@
 # UI / 客户端
 
-2542 条 · [← 返回目录](../README.zh-CN.md) · [English](./ui-clients.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/ui-clients.html)
+2542 条 · [← 返回目录](../../README.zh-CN.md) · [English](./ui-clients.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/ui-clients.html)
 
 - [vecnode/vn-code](https://github.com/vecnode/vn-code) —— 基于 DSH 内核的开源 Node ADE（Agent 开发环境），内置 38 个插件与 64 个 Skill，面向工程与设计工作。
 

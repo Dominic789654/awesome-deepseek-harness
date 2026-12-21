@@ -1,6 +1,6 @@
 # Visualization
 
-333 entries · [← Index](../README.md) · [简体中文](./visualization.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/visualization.html)
+333 entries · [← Index](../../README.md) · [简体中文](./visualization.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/visualization.html)
 
 _Plugins that turn data / results into charts, diagrams, dashboards._
 
