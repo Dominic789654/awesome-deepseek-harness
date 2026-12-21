@@ -642,3 +642,4 @@ _token 用量、成本看板与预算告警插件。_
 - [fjyfyj/dsh-aggregation-free-jy](https://github.com/fjyfyj/dsh-aggregation-free-jy) —— 为 DSH 聚合多家免费积分渠道，支持路由自动切换、按积分优先调度与积分可视化。
 - [LunaVeL-Li/dsh-balance](https://github.com/LunaVeL-Li/dsh-balance) —— 在侧边栏显示 DeepSeek 账号余额的 DeepSeek Harness 插件。
 - [MuChen969/dsh-magpie-gui](https://github.com/MuChen969/dsh-magpie-gui) —— 在 DeepSeek Harness 侧边栏嵌入 Magpie 官方模型管理工作台，管理 provider、路由、网关与模型接入。
+- [fangweixuan26-hash/dsh-dual-balance](https://github.com/fangweixuan26-hash/dsh-dual-balance) —— DSH 插件：在输入框统计栏中以一个胶囊同时显示已登录 DeepSeek 账号的平台钱包余额与 DEEPSEEK_API_KEY 余额。

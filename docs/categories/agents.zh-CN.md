@@ -587,3 +587,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [Tacrine/oh-my-dsh-omo-fork-chs](https://github.com/Tacrine/oh-my-dsh-omo-fork-chs) —— 三角色协作预设（Atlas 编排 + Prometheus 规划）的简体中文分支，打包适配 DeepSeek Harness。
 - [feverZHONG/dsh-plugin-persona-workbench](https://github.com/feverZHONG/dsh-plugin-persona-workbench) —— DSH 角色设定工作台：分组编辑、按会话切换、头像裁剪、受控上下文注入、AI 导入/辅助、角色卡、有界朗读与本地历史；界面与文档中英双语。
 - [h958661134/dsh-plugin-dot](https://github.com/h958661134/dsh-plugin-dot) —— Dot：DeepSeek Harness 的个人总管 agent，带记忆、任务、安全规则、会话调度台与桌面宠物。MIT。
+- [KylinMountain/tradingagents-dsh](https://github.com/KylinMountain/tradingagents-dsh) —— A 股多智能体交易插件：TradingAgents DSH 交易插件。
+- [Starfie1d1272/career-compass](https://github.com/Starfie1d1272/career-compass) —— 跨智能体的职业探索、校招跟踪与证据关联 A4 简历工作台，包含 Agent Skill、stdio MCP 服务、本地浏览器 UI、CLI 排版检查与 DSH 插件。

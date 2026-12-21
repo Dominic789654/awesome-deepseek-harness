@@ -641,3 +641,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [fjyfyj/dsh-aggregation-free-jy](https://github.com/fjyfyj/dsh-aggregation-free-jy) — Aggregates free-credit channels for DSH with automatic route switching, credit-priority scheduling and credit visualization.
 - [LunaVeL-Li/dsh-balance](https://github.com/LunaVeL-Li/dsh-balance) — DeepSeek Harness plugin that shows the DeepSeek account balance in the sidebar.
 - [MuChen969/dsh-magpie-gui](https://github.com/MuChen969/dsh-magpie-gui) — Embed the official Magpie model workbench in DeepSeek Harness to manage providers, routes, gateways and model integration from the sidebar.
+- [fangweixuan26-hash/dsh-dual-balance](https://github.com/fangweixuan26-hash/dsh-dual-balance) — DSH plugin: shows the signed-in DeepSeek account's platform wallet next to the DEEPSEEK_API_KEY balance as one pill in the composer stats band.

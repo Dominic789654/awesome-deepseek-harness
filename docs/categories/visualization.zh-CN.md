@@ -387,3 +387,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [macnversion/dsh-drawnix](https://github.com/macnversion/dsh-drawnix) —— 非官方 Drawnix 白板插件：右侧栏标签页、工作区自动保存，以及供 Agent 使用的画板工具。
 - [PerryLink/dsh-chartforge](https://github.com/PerryLink/dsh-chartforge) —— DeepSeek Harness 的零 Chromium 确定性图表 SVG / PNG 生成器：支持 Mermaid / chart SVG 渲染、CJK 字体回退、SVG 布局与 XSS 检查，并可嵌入 dsh-officegen。
 - [Roshenn/dsh-presentation-modes](https://github.com/Roshenn/dsh-presentation-modes) —— DeepSeek Harness 对话内呈现模式：提供对比矩阵、流程图、思维导图、清单、看板与前后对比六种围栏块，渲染为组件而非纯文本。MIT。
+- [wenyuan12345/dsh-arcgis-services-viewer](https://github.com/wenyuan12345/dsh-arcgis-services-viewer) —— DeepSeek Harness 插件：浏览 ArcGIS 服务、构建多视图地图、设置图层样式并快速导出地图。

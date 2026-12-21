@@ -2892,3 +2892,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [jscodev/dsh-turn-changes](https://github.com/jscodev/dsh-turn-changes) —— DeepSeek Harness 每轮变更文件卡片：列出本轮由文件工具与 shell 脚本写入、修改或删除的文件（工作区内或外），附行数与 unified diff；重启后可从会话历史恢复。MIT。
 - [qdmz/dsh-android-app](https://github.com/qdmz/dsh-android-app) —— DeepSeek Harness 的 Android 原生客户端（Kotlin + Jetpack Compose + Material 3）：与电脑端 DSH 加密配对，支持聊天、审批、扩展页、收藏离线库、产物预览，以及插件 / 模型渠道 / 消息通道 / 宿主设置 / 定时任务 / 工作区与 Git 管理。
 - [UTwelve/dsh-win11mica](https://github.com/UTwelve/dsh-win11mica) —— DeepSeek Harness 的 Win11Mica 玻璃主题：跟随浅色 / 深色外观，可调模糊、磨砂和透明度；Windows 11 桌面版可选云母或亚克力。
+- [0825bingo-glitch/dsh-hello-pcr](https://github.com/0825bingo-glitch/dsh-hello-pcr) —— 《公主连结 Re:Dive》主题的 DeepSeek Harness 陪伴插件：提供对话角色、界面主题与会记账的看板娘。
+- [hakudi-a/Eva_dsh_Asuka_Rei](https://github.com/hakudi-a/Eva_dsh_Asuka_Rei) —— DeepSeek Harness Web UI 的两套《新世纪福音战士》配色：深色模式下明日香的石墨与红，浅色模式下绫波的瓷白与蓝。
+- [miosleet/dsh-photo-view-and-selector](https://github.com/miosleet/dsh-photo-view-and-selector) —— DeepSeek Harness 的图片浏览、勾选、整理与导出插件，支持 RAW 文件。
+- [QuYue/dsh-task-pulse](https://github.com/QuYue/dsh-task-pulse) —— 面向 DSH 智能体的实时任务进度看板：按会话管理任务、展示步骤进度，支持 SSE 更新、通知与远程写入。
+- [ryan9611/dsh-next-turn-ghost](https://github.com/ryan9611/dsh-next-turn-ghost) —— DeepSeek Harness 的同模型下一轮补全预测（ghost text），无需额外调用一次推理。
+- [Sakura7301/dsh-model-deck](https://github.com/Sakura7301/dsh-model-deck) —— DSH 输入框的卡片式模型选择器：悬停展开提供方列，固定高度的模型列表带文本 / 视觉标识，并提供行内思考强度滑块。
+- [unknown3310v0/dsh-markdown-enhanced-preview](https://github.com/unknown3310v0/dsh-markdown-enhanced-preview) —— DeepSeek Harness 右侧边栏的增强 Markdown 预览：支持图表、大纲、引用按钮、图片灯箱，并可切换 markstream-vue 渲染器。
