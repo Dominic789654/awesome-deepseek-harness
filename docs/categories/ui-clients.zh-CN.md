@@ -2873,3 +2873,12 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [lzx6133-cloud-all/dsh-skydive-win](https://github.com/lzx6133-cloud-all/dsh-skydive-win) —— SkyDive Panel：DSH 桌面浮窗插件，常驻小窗里的独立会话，支持系统级鼠标键盘操作、窗口定位与语音「允许」确认，仅支持 Windows。
 - [whitsats/dsh-composer-pet](https://github.com/whitsats/dsh-composer-pet) —— 面向 DeepSeek Harness Desktop 的非侵入式像素风输入框宠物插件。
 - [zhiyuchen1101/dsh-whale-background](https://github.com/zhiyuchen1101/dsh-whale-background) —— 以影视飓风素材库《蓝鲸-02》打造的 DeepSeek Harness Web GUI 深海玻璃皮肤。
+- [1781005133/gpt-niang-dsh](https://github.com/1781005133/gpt-niang-dsh) —— GPT-Niang 龙娘桌面挂件的 DSH 适配版（上游：T7moris/GPT-Niang）。MIT。
+- [1shero/dsh-pinocchio](https://github.com/1shero/dsh-pinocchio) —— Pinocchio（匹诺曹桌面）：DSH 内的原生桌面文件管理器与 AI 工作台。MIT。
+- [fedorka812/dsh-chat-sounds](https://github.com/fedorka812/dsh-chat-sounds) —— DSH 聊天音效：合成提示音、侧栏注意标记与折叠侧栏状态灯。MIT。
+- [kuznecov-anatoliy/dsh-opencode-classic-sidebar](https://github.com/kuznecov-anatoliy/dsh-opencode-classic-sidebar) —— DSH 的 OpenCode 经典（改版前）侧栏布局：项目列、按项目分组的会话列表与操作、Windows 标题栏面板按钮及余额徽章。MIT。
+- [minger-hsxz/dsh-eminence](https://github.com/minger-hsxz/dsh-eminence) —— DSH 的影实主题插件：个人房间作息、生日提醒、角色全年龄单人对话，并可联动影实资料检索时间线与档案。MIT。
+- [shixun926-dotcom/dsh-deep-whale-desktop](https://github.com/shixun926-dotcom/dsh-deep-whale-desktop) —— DSH 桌面端（Electron）鲸鱼娘皮肤整理版：深海女仆工坊、虎鲸链路与皮肤管理器；非原创，仅供非商业使用。
+- [shixun926-dotcom/dsh-whale-widget-desktop](https://github.com/shixun926-dotcom/dsh-whale-widget-desktop) —— DSH 桌面端（Electron）DeepSeek 余额小鲸鱼挂件整理版；非原创，仅供非商业使用。
+- [yunzheluo222/sleep](https://github.com/yunzheluo222/sleep) —— 睡眠疗愈（Sleep Tracking and Healing）：DSH 桌面版常驻左侧栏的睡眠记录页，记录仅保存在本机浏览器。MIT。
+- [zerger324/dsh-session-new-tab](https://github.com/zerger324/dsh-session-new-tab) —— 在 DSH Web 原生会话菜单中把已有会话打开到新的浏览器标签页。MIT。

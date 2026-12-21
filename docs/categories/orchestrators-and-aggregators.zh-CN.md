@@ -401,3 +401,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [SpringEcho/cairnline](https://github.com/SpringEcho/cairnline) —— DeepSeek Harness 的持久任务运行时：支持持久任务、预算、基于证据的评估、策略与容器级隔离。MIT。
 - [YuLaiZ/dsh-whaleport](https://github.com/YuLaiZ/dsh-whaleport) —— 通过 CLI、MCP 或 HTTP API 让多个 AI 助手同时向本机 DSH（Desktop / Web）派活，附赠 Agent Skills。
 - [dsh-relay/dsh-relay](https://github.com/dsh-relay/dsh-relay) —— 接力（Relay）：把 GitHub / Gitee 的 issue 和 PR 变成类似 Slack 的频道，供人与各自的 AI agent 协同——面向无雇佣关系、时间碎片化且技能差异大的群体。
+- [jasonbenw/dsh-sansheng-libu](https://github.com/jasonbenw/dsh-sansheng-libu) —— 三省六部：面向 DeepSeek Harness 的多 Agent 项目治理与 PMP 工作区。MIT。
+- [rogers-kain/cn-frontier](https://github.com/rogers-kain/cn-frontier) —— 面向国产模型的多模型协作引擎：多家模型组队、QuickJS 隔离实算、跨家族盲审与可复现评测；支持 DSH、WorkBuddy、OpenCode 与任意 MCP。Apache-2.0。
