@@ -1547,3 +1547,4 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [PerryLink/dsh-sqlbox](https://github.com/PerryLink/dsh-sqlbox) —— DeepSeek Harness 的只读优先多数据库 SQL 工作台：Node 24 node:sqlite 与纯 JS 的 PG / MySQL / ClickHouse / DuckDB 适配器、SQL 防绕过、凭据注入与流式 CSV 导出。
 - [yvaine2007/dsh-free-mini-search](https://github.com/yvaine2007/dsh-free-mini-search) —— DeepSeek Harness 的极简免密钥网页搜索与抓取：Bing / DuckDuckGo / SearXNG / AnySearch 带失败切换与冷却，直接抓取带 SSRF 安全 DNS。MIT。
 - [z11y11w/dsh-context-slimmer](https://github.com/z11y11w/dsh-context-slimmer) —— 把 DSH 主代理每轮为工具说明书支付的 token 收起来：工具按组折叠，模型需要时自行展开。MIT。
+- [keqi-6/dsh-model-availability](https://github.com/keqi-6/dsh-model-availability) —— 为已有 DSH 模型 provider 提供各自独立的关闭 / 只观察 / 自动同步开关。复用原生模型设置与每个 API 自身的 /models 模型源，自动纳入新 ready 模型；原生手动修改暂停并保留，源失败或空列表不删模型，绝不自动切换默认或当前模型。MIT。
