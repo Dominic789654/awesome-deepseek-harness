@@ -1530,3 +1530,20 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [qianzuibugui/dsh-freecad-plugin](https://github.com/qianzuibugui/dsh-freecad-plugin) —— DSH 插件：让 AI 直接驱动本机 FreeCAD，支持 GUI 线程 Python、视口截图、几何体检、GLB/STEP/STL/3MF 导出、后台任务、对象增删改查、快照回滚、CalculiX FEM 与零件库；需运行 FreeCADMCP addon。BSD-3-Clause。
 - [scalingx666-ai/EnvDream](https://github.com/scalingx666-ai/EnvDream) —— 面向 DSH 的环境合成工作室：数据处理、EnvScaler 风格可执行环境、沙箱验证与评审工作流。MIT。
 - [yanwenzong1-pixel/xinlan-dsh-plugin](https://github.com/yanwenzong1-pixel/xinlan-dsh-plugin) —— DSH 扩展坞：快速追加、PTC 派活、中断报警与自用桌宠。MIT + No-Claude。
+- [KevinZhangNothing/dsh-nico](https://github.com/KevinZhangNothing/dsh-nico) —— 按住右 ⌘ 说一句，本地 AI 替你操作电脑：本地 SenseVoice 识别进入 DSH 固定会话，CosyVoice2 流式播报，可选 Live2D 鲸鱼娘悬浮窗。MIT。
+- [liangmianya/dsh-whaley](https://github.com/liangmianya/dsh-whaley) —— 鲸灵 Whaley：开口说话，由 DSH 替你操作电脑；支持多种语音识别服务的 DSH 语音输入插件。
+- [mutucun/dsh-Linux-Computer-Use](https://github.com/mutucun/dsh-Linux-Computer-Use) —— 面向 DeepSeek Harness 的 Linux 桌面 Computer Use：提供 niri、Sway、Hyprland、通用 Wayland、X11 与 xdg-desktop-portal 适配器，以及官方 DSH cua provider。MIT。
+- [PerryLink/dsh-api-lab](https://github.com/PerryLink/dsh-api-lab) —— DeepSeek Harness 的 OpenAPI 3.1 与 GraphQL API 工作台：索引式端点搜索、dsh-keyseam 请求头注入、SSRF 拦截，并对变更型 HTTP / GraphQL 调用实行 fail-closed 审批。
+- [PerryLink/dsh-avbrief](https://github.com/PerryLink/dsh-avbrief) —— DeepSeek Harness 的本地音视频转写与 REP v1 时间戳证据锚定：不内置 Python 或二进制，桥接本地 ffmpeg + whisper.cpp / FunASR GGUF / sherpa-onnx，可导出 SRT 与引用片段。
+- [PerryLink/dsh-browserbox](https://github.com/PerryLink/dsh-browserbox) —— DeepSeek Harness 的受控系统浏览器 CDP 自动化与 REP v1 证据采集：隔离配置目录、紧凑 ARIA 快照、严格 SSRF / 内网 IP 拦截，并对变更操作要求 fail-closed 审批。
+- [PerryLink/dsh-cal](https://github.com/PerryLink/dsh-cal) —— DeepSeek Harness 的 CalDAV 与 ICS 日历桥接：内置 CLDR Windows 到 IANA 时区映射、忙闲查询，以及防止误删外部参会人事件的多重保护。
+- [PerryLink/dsh-cronkit](https://github.com/PerryLink/dsh-cronkit) —— DeepSeek Harness 的本地 Cron、防抖 fs.watch 与回环 127.0.0.1 HMAC-SHA256 webhook 事件触发器，带预算熔断（maxRunsPerHour、maxTokensPerRun、maxDailyCost）与重入锁。
+- [PerryLink/dsh-gitforge](https://github.com/PerryLink/dsh-gitforge) —— DeepSeek Harness 的 GitLab 与 Gitee 代码托管连接器：原生 fetch、自定义企业 CA、有界 diff 截断、dsh-keyseam 认证，以及只读评审 / issue 写入保护。
+- [PerryLink/dsh-iac](https://github.com/PerryLink/dsh-iac) —— DeepSeek Harness 的只读 Terraform / OpenTofu plan.json 风险分析器、月度成本变化估算、漂移检测与 REP v1 发布前评审导出。
+- [PerryLink/dsh-issues](https://github.com/PerryLink/dsh-issues) —— DeepSeek Harness 的工程 issue 追踪桥接（Jira、Linear、禅道、Plane）：统一状态归一化、MR / PR 双向关联、dsh-keyseam 认证与只读写入保护。
+- [PerryLink/dsh-mailgate](https://github.com/PerryLink/dsh-mailgate) —— DeepSeek Harness 的多协议 IMAP / SMTP / JMAP 邮件桥接与 .eml 证据归档：支持 163 / 126 / QQ IMAP ID 握手、dsh-keyseam 认证、dsh-mask 出站扫描，并对 mail_send 实行 fail-closed 审批。
+- [PerryLink/dsh-ops-pilot](https://github.com/PerryLink/dsh-ops-pilot) —— DeepSeek Harness 的只读优先 Docker、Compose、Kubernetes 与 SSH 运维诊断：支持 Windows Named Pipe //./pipe/docker_engine、K8s 命名空间白名单、日志脱敏截断与命令防绕过。
+- [PerryLink/dsh-pkm](https://github.com/PerryLink/dsh-pkm) —— DeepSeek Harness 的多 PKM 仓库桥接（Obsidian、思源、Logseq、Notion）：乐观锁 SHA-256 diff 补丁、.conflict.md 分支保护、wikilink 反向链接同步与 realpath 仓库防护。
+- [PerryLink/dsh-sqlbox](https://github.com/PerryLink/dsh-sqlbox) —— DeepSeek Harness 的只读优先多数据库 SQL 工作台：Node 24 node:sqlite 与纯 JS 的 PG / MySQL / ClickHouse / DuckDB 适配器、SQL 防绕过、凭据注入与流式 CSV 导出。
+- [yvaine2007/dsh-free-mini-search](https://github.com/yvaine2007/dsh-free-mini-search) —— DeepSeek Harness 的极简免密钥网页搜索与抓取：Bing / DuckDuckGo / SearXNG / AnySearch 带失败切换与冷却，直接抓取带 SSRF 安全 DNS。MIT。
+- [z11y11w/dsh-context-slimmer](https://github.com/z11y11w/dsh-context-slimmer) —— 把 DSH 主代理每轮为工具说明书支付的 token 收起来：工具按组折叠，模型需要时自行展开。MIT。

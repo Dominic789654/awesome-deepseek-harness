@@ -381,3 +381,4 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [cccjdbvn/dsh-bridge-to-world](https://github.com/cccjdbvn/dsh-bridge-to-world) —— DSH 的 QQ 桥接插件：把固定会话接到 QQ（OneBot/NapCat），并提供网页读取、搜索、B 站/抖音抽帧、逛 QQ 空间及听写与音频分析。
 - [getyak/pile-in](https://github.com/getyak/pile-in) —— 开源自托管的群聊，供朋友与已在使用的 AI Agent 一起聊天。
 - [xiaomanla2026/dsh-xiaoman-cover-qq](https://github.com/xiaomanla2026/dsh-xiaoman-cover-qq) —— dsh-xiaoman-cover 的 QQ 点歌层：在 QQ 群接收点歌、调用主插件学歌，并把成品音频发回群里。
+- [Frostyume/xiaojingyu](https://github.com/Frostyume/xiaojingyu) —— 住在 QQ 群聊和私聊里的陪伴型 AI：大部分时间安静潜水、被叫到才接话，记得你说过的事和与每位群友的相处进度，有自己的阅读、心情与作息；能把一句吐槽写成带验收标准的开发提案交给你的 agent。思考用 DeepSeek Harness，收发用 SnowLuma。MIT。

@@ -403,3 +403,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [dsh-relay/dsh-relay](https://github.com/dsh-relay/dsh-relay) —— 接力（Relay）：把 GitHub / Gitee 的 issue 和 PR 变成类似 Slack 的频道，供人与各自的 AI agent 协同——面向无雇佣关系、时间碎片化且技能差异大的群体。
 - [jasonbenw/dsh-sansheng-libu](https://github.com/jasonbenw/dsh-sansheng-libu) —— 三省六部：面向 DeepSeek Harness 的多 Agent 项目治理与 PMP 工作区。MIT。
 - [rogers-kain/cn-frontier](https://github.com/rogers-kain/cn-frontier) —— 面向国产模型的多模型协作引擎：多家模型组队、QuickJS 隔离实算、跨家族盲审与可复现评测；支持 DSH、WorkBuddy、OpenCode 与任意 MCP。Apache-2.0。
+- [leapmux/leapmux](https://github.com/leapmux/leapmux) —— AI 编码 agent 多路复用器：在同一工作区运行多个 agent 与 shell 终端，为每个 agent 指定 git worktree 与分支，支持平铺或浮动视图、会话跨重启保持，提供浏览器与原生桌面客户端；支持 DeepSeek Harness 等多种 agent。FSL-1.1-ALv2。

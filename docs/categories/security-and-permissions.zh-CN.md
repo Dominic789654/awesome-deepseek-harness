@@ -494,3 +494,8 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [SSSHHHTTTUUUR/jev-proxy](https://github.com/SSSHHHTTTUUUR/jev-proxy) —— DeepSeek Harness 的本地代理：执行安全规则、在上下文压缩过程中跟踪证据，并在关键决策点调用 Jev。
 - [An-Little-Grey/dsh-bash-as-root](https://github.com/An-Little-Grey/dsh-bash-as-root) —— 仅限 root 的 bash 执行插件：每次调用都会向用户请求审批与密码。
 - [zcmwhh/dsh-kickoff-confirm](https://github.com/zcmwhh/dsh-kickoff-confirm) —— DeepSeek Harness 开工确认单插件：动手前由模型把目标、约束、验收标准和待确认问题写成可编辑确认单，用户确认后开工。
+- [PerryLink/dsh-keyseam](https://github.com/PerryLink/dsh-keyseam) —— DeepSeek Harness 的宿主侧凭据注入接缝：在宿主内存中解析密钥句柄，绑定宿主 / 插件，支持 Windows Credential Manager 分块，不向模型或日志暴露明文。
+- [PerryLink/dsh-policylens](https://github.com/PerryLink/dsh-policylens) —— DeepSeek Harness 的只读企业策略控制面（Windows HKLM / macOS MDM / Linux /etc）：单调收紧执行，并提供离线内网镜像索引生成。
+- [PerryLink/dsh-sbom](https://github.com/PerryLink/dsh-sbom) —— DeepSeek Harness 的软件供应链安全插件：从 pnpm / npm / Cargo / Poetry / Go lockfile 生成 CycloneDX 1.6 SBOM，带 SSRF 防护的 OSV 漏洞扫描、Copyleft 许可策略检查与 lockfile 完整性校验。
+- [z11y11w/dsh-subagent-tool-guard](https://github.com/z11y11w/dsh-subagent-tool-guard) —— 让每个 DSH 子代理仅能使用其 agent 预设声明的工具，并移除从全局层继承的工具；主代理不受影响。MIT。
+- [ZeldricXu/DSH_AutoReviewDetails](https://github.com/ZeldricXu/DSH_AutoReviewDetails) —— DeepSeek Harness 的非官方补丁：为 Auto review 审批卡片增加结构化、具体的解释。MIT。

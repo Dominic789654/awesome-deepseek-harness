@@ -2885,3 +2885,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [shixun926-dotcom/dsh-whale-widget-desktop](https://github.com/shixun926-dotcom/dsh-whale-widget-desktop) —— DSH 桌面端（Electron）DeepSeek 余额小鲸鱼挂件整理版；非原创，仅供非商业使用。
 - [yunzheluo222/sleep](https://github.com/yunzheluo222/sleep) —— 睡眠疗愈（Sleep Tracking and Healing）：DSH 桌面版常驻左侧栏的睡眠记录页，记录仅保存在本机浏览器。MIT。
 - [zerger324/dsh-session-new-tab](https://github.com/zerger324/dsh-session-new-tab) —— 在 DSH Web 原生会话菜单中把已有会话打开到新的浏览器标签页。MIT。
+- [Autumnfieldmaple/dsh-long-chat-lite](https://github.com/Autumnfieldmaple/dsh-long-chat-lite) —— 面向长对话的保守式屏外历史管理插件：只处理滚出视口的历史行，保持可见行与实时行不变。MIT。
+- [Daobaoni/dsh-task-notifier](https://github.com/Daobaoni/dsh-task-notifier) —— DeepSeek Harness 任务完成提醒插件（Windows）：任务结束时在桌面右下角滑入圆角卡片，显示状态、会话标题与倒计时进度条；自适应浅色 / 深色主题，纯本地运行。MIT。
+- [EpiphanyWPF/dsh-fish-pond](https://github.com/EpiphanyWPF/dsh-fish-pond) —— DeepSeek Harness 养鱼插件：一条会自己醒来、写日记并保留长期记忆的鱼。MIT。
+- [JERRY-hub26/dsh-claude-pet](https://github.com/JERRY-hub26/dsh-claude-pet) —— DeepSeek Harness 桌宠：Q 版 / 青年版 / 成年版三种形象，带眨眼、举放大镜思考、握羽毛笔书写等动画；设置页与碎碎念气泡有可调玻璃质感，最小化后仍留在桌面，拖动带弹簧跟随与惯性。
+- [jscodev/dsh-turn-changes](https://github.com/jscodev/dsh-turn-changes) —— DeepSeek Harness 每轮变更文件卡片：列出本轮由文件工具与 shell 脚本写入、修改或删除的文件（工作区内或外），附行数与 unified diff；重启后可从会话历史恢复。MIT。
+- [qdmz/dsh-android-app](https://github.com/qdmz/dsh-android-app) —— DeepSeek Harness 的 Android 原生客户端（Kotlin + Jetpack Compose + Material 3）：与电脑端 DSH 加密配对，支持聊天、审批、扩展页、收藏离线库、产物预览，以及插件 / 模型渠道 / 消息通道 / 宿主设置 / 定时任务 / 工作区与 Git 管理。
+- [UTwelve/dsh-win11mica](https://github.com/UTwelve/dsh-win11mica) —— DeepSeek Harness 的 Win11Mica 玻璃主题：跟随浅色 / 深色外观，可调模糊、磨砂和透明度；Windows 11 桌面版可选云母或亚克力。

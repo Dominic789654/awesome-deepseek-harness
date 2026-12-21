@@ -1269,3 +1269,4 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [feiyuwsg/dsh-shiguang-fold](https://github.com/feiyuwsg/dsh-shiguang-fold) —— 上下文折叠插件：把已结束的旧对话压成模型自行撰写的摘要块，带提醒、到期遗忘与提及续期；本地 JSONL，不联网。MIT。
 - [KeyboardPrince/dsh-memora](https://github.com/KeyboardPrince/dsh-memora) —— DSH 跨会话记忆与人格插件：透明 Markdown 加 L1 专题分片、中文分词 FTS5 与向量混合检索、2-Hop 本地实体图谱、双时态事实时间线，并提供原生 DSH 工作台。MIT。
 - [zhibaiYingChuan/dsh-plugin-lrc](https://github.com/zhibaiYingChuan/dsh-plugin-lrc) —— 把 LRC 的结构化记忆接入 DeepSeek Harness 的上下文压缩流程。MIT。
+- [qiao25700/dsh-meow-suite](https://github.com/qiao25700/dsh-meow-suite) —— Meow 记忆套件：面向 DeepSeek Harness 的跨会话记忆引擎与星图视图。MIT。
