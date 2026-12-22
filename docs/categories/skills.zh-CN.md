@@ -665,3 +665,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [JackWangSIA/dsh-skia-vector](https://github.com/JackWangSIA/dsh-skia-vector) —— 给 AI 用的矢量绘图技能：用 Python + Skia 把想法画成海报、封面与科学示意图等矢量图。DSH 已实测，也兼容支持 Agent Skills 的助手。
 - [kochetkov-ma/brewpage-publish-plugins](https://github.com/kochetkov-ma/brewpage-publish-plugins) —— BrewPage 发布 skills 与原生适配器：托管 HTML 页面与静态站点，发布 AI 产物，分享 Markdown、文档、报告或任意文件。
 - [vecnode/skills](https://github.com/vecnode/skills) —— 面向 Codex、Claude Code、DeepSeek Harness 与 Cursor 的专业 Agent Skills 集合。
+- [onischolar/skills](https://github.com/onischolar/skills) —— 为 AI 智能体打造的文献管理，读写引排，一处完成。对 DeepSeek Harness 说一句话，就能在 OniScholar 文献库里找文献、读全文、写引用，写完直接排版成 PDF。MIT。
