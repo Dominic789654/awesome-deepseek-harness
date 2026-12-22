@@ -2919,3 +2919,4 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [L1yuxuan/dsh-live-feedback](https://github.com/L1yuxuan/dsh-live-feedback) —— 在 DSH 原生输入框实时插话：运行中按 Enter 即刻获得独立监督回应，可纠偏或叫停过时旧稿；反馈卡片与可追溯记录在重载后保留。
 - [liugangnhm/agents-dock](https://github.com/liugangnhm/agents-dock) —— 跨 agent 桌面会话中枢与一键切换 HUD：支持 Antigravity、DeepSeek Harness 及可扩展终端适配器。
 - [lyonleeeee/dsh-antigravity-soul](https://github.com/lyonleeeee/dsh-antigravity-soul) —— Google Antigravity 风格 DSH 主题（保留 DeepSeek 鲸鱼品牌）：鲸鱼首页水印与问候语、输入框上方节日雪点带、四边铺满表面。
+- [OnesZhang/dsh-ongoing-sessions](https://github.com/OnesZhang/dsh-ongoing-sessions) —— 在 DSH 侧边栏的「更多」与「工作区」之间加一个可折叠的「进行中会话」分区，集中显示需要我处理、正在运行、已完成未读以及近期活跃（最多五条）的会话，每行带状态点、工作区短标和相对时间，点击即可打开会话。（MIT）
