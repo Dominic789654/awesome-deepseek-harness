@@ -1596,3 +1596,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [ZJ929-max/dsh-bili-peek](https://github.com/ZJ929-max/dsh-bili-peek) —— DSH 插件：B 站搜索、视频与评论的只读查询，不登录、无后台。
 - [ZJ929-max/dsh-tool-fold](https://github.com/ZJ929-max/dsh-tool-fold) —— DSH 工具折叠插件；折叠能力已并入 dsh-tokeneconomizer，本仓库保留历史。
 - [ZJ929-max/dsh-view-image](https://github.com/ZJ929-max/dsh-view-image) —— DSH 插件：打开 read_image 读不了的图片（jxl / avif / heic / bmp / tif）。
+- [Bogdan2027/dsh-ukrainian-voice](https://github.com/Bogdan2027/dsh-ukrainian-voice) —— 为 DeepSeek Harness 提供基于 Whisper 的本地乌克兰语语音输入与乌克兰语界面本地化。
+- [Cpt-Ryo/dsh-gemlatch](https://github.com/Cpt-Ryo/dsh-gemlatch) —— 即装即用的 GemLatch DSH 插件：引导式首次设置、设置页、托管的网关/代理/隧道守护、doctor 与 Gemini 委托。
+- [data-ai-platform/dsh-semantic-layer](https://github.com/data-ai-platform/dsh-semantic-layer) —— DSH 语义层插件：AI 数据分析、自然语言转 SQL、业务指标管理、语义建模与只读数据库查询。
+- [goolw374-arch/dsh-requirement-aligner](https://github.com/goolw374-arch/dsh-requirement-aligner) —— DSH 需求对齐插件：需求模糊、中途变更或 AI 不确定时强制弹窗追问并生成《需求对齐报告》，弹窗期间全局只读。
+- [gougou1993/dsh-json-editor](https://github.com/gougou1993/dsh-json-editor) —— DeepSeek Harness 的 JSON 编辑器插件。
+- [L3Earn/novel-studio-panel](https://github.com/L3Earn/novel-studio-panel) —— DeepSeek Harness 的本地优先 AI 长篇小说工作台：文件型项目、大纲 Binder、专属小说对话、实时伴写与 Token 用量统计。
+- [luocheng812/dsh-vidglean](https://github.com/luocheng812/dsh-vidglean) —— VidGlean（观笺）：在 DSH 中把 Bilibili / YouTube / yt-dlp 视频转成摘要、笔记、闪卡、测验与问答。
+- [parth271216/RepoStride](https://github.com/parth271216/RepoStride) —— 在重复编码任务中记住曾配合工作的文件与测试以节省 token；本地优先的开源工具，支持 Claude Code、Codex 与 DeepSeek Harness。
+- [shallinta/dsh-session-gateway](https://github.com/shallinta/dsh-session-gateway) —— 让外部 Agent 与 DSH 里已有的会话沟通。
+- [Z2IRIM/DshLink](https://github.com/Z2IRIM/DshLink) —— DSH 远程手机访问：支持 TLS、按用户角色、Cloudflare Tunnel、mTLS / WebCrypto 设备授权与蜜罐入口。

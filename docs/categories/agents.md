@@ -599,3 +599,4 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [osman3n/dsh-multi-goals](https://github.com/osman3n/dsh-multi-goals) — Multi-goal board for DeepSeek Harness: the built-in goal as main goal plus an ordered list of side goals.
 - [ConnerJeff/darwin-life-tree](https://github.com/ConnerJeff/darwin-life-tree) — Darwin Life Tree: a sanitized open-source DeepSeek Harness agent plugin pack, released independently without historical data.
 - [songzijiang/dsh-multi-subagent](https://github.com/songzijiang/dsh-multi-subagent) — Run Antigravity CLI, Codex CLI and Claude Code CLI as switchable external ACP subagents in DeepSeek Harness, with model, permission and prompting controls.
+- [Turroise/dsh-agent-identity](https://github.com/Turroise/dsh-agent-identity) — Session identity (Main/Sub, Lead/Member), a dsh-bridge tool/CLI and a policy.json-driven cost gate for DeepSeek Harness.

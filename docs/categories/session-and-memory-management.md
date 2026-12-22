@@ -1297,3 +1297,6 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [Rayzenchen/dsh-workspace-folder-manager](https://github.com/Rayzenchen/dsh-workspace-folder-manager) — DSH plugin: live workspace-folder association checks, missing-folder badges and in-place rebinding with session migration.
 - [Watermelcn/dsh-long-term-memory](https://github.com/Watermelcn/dsh-long-term-memory) — Cross-session long-term memory for DeepSeek Harness using local bge-m3 embeddings and SQLite, with no external memory service.
 - [ZJ929-max/dsh-ctx-kernel](https://github.com/ZJ929-max/dsh-ctx-kernel) — DeepSeek Harness plugin for deterministic pre-compaction cleanup with a byte-exact recall ledger.
+- [3542967095/dsh-session-delete](https://github.com/3542967095/dsh-session-delete) — Adds conversation deletion and a recycle bin to DeepSeek Harness: delete from the menu, preview in the sidebar, restore, and permanently delete.
+- [Fengur/dsh-sweep](https://github.com/Fengur/dsh-sweep) — Zero-dependency local tool that cleans up DeepSeek Harness sessions and workspaces, with a macOS app launcher.
+- [unlimited233/dsh-session-cleaner](https://github.com/unlimited233/dsh-session-cleaner) — Reversible session artifact audit and cleanup for DeepSeek Harness: scan, recoverable trash, safe delete, restore and an in-page cleanup UI.

@@ -1295,3 +1295,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [Rayzenchen/dsh-workspace-folder-manager](https://github.com/Rayzenchen/dsh-workspace-folder-manager) —— DSH 插件：实时检查工作区文件夹关联，显示缺失文件夹标记，并支持就地重新绑定并迁移会话。
 - [Watermelcn/dsh-long-term-memory](https://github.com/Watermelcn/dsh-long-term-memory) —— DeepSeek Harness 跨会话长期记忆：本地 bge-m3 嵌入 + SQLite，无需外部记忆服务。
 - [ZJ929-max/dsh-ctx-kernel](https://github.com/ZJ929-max/dsh-ctx-kernel) —— DeepSeek Harness 插件：确定性压缩前清理，并附字节级精确的召回账本。
+- [3542967095/dsh-session-delete](https://github.com/3542967095/dsh-session-delete) —— 为 DeepSeek Harness 增加对话删除与回收站：菜单删除、侧边栏预览、恢复与彻底删除。
+- [Fengur/dsh-sweep](https://github.com/Fengur/dsh-sweep) —— 零依赖本地工具：清理 DeepSeek Harness 会话与工作区，带 macOS 应用启动器。
+- [unlimited233/dsh-session-cleaner](https://github.com/unlimited233/dsh-session-cleaner) —— DSH 会话产物可逆审计与清理：扫描、可恢复回收站、安全删除、恢复与页内清理界面。

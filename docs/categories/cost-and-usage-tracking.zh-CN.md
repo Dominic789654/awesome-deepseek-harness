@@ -647,3 +647,7 @@ _token 用量、成本看板与预算告警插件。_
 - [gbm777/dsh-freemodels-router](https://github.com/gbm777/dsh-freemodels-router) —— DSH 插件：虚拟 freemodels provider，提供免费优先、感知额度的自动路由模型（freemodels/auto）。
 - [ningh123/dsh-sub-quota](https://github.com/ningh123/dsh-sub-quota) —— DeepSeek Harness 的 coding plan 订阅额度与用量追踪插件。
 - [ZJ929-max/tokeneconomizer-dsh](https://github.com/ZJ929-max/tokeneconomizer-dsh) —— TokenEconomizer 的 DeepSeek Harness 移植版：micro-skills、循环守卫与工具裁剪。
+- [lczgls/dsh-token-float](https://github.com/lczgls/dsh-token-float) —— 在 DSH 侧边栏底部固定显示当前会话的 token 用量与估算金额：官方峰谷价、真实账号余额、按日落盘的账本与消耗状态标记，自带设置页。
+- [Li-Binzhuang/dsh-whale-widget-custom](https://github.com/Li-Binzhuang/dsh-whale-widget-custom) —— DSH 小鲸鱼记账挂件个人定制版：可切换主余额来源，并可自定义余额/账单接口。
+- [LMKcn/dsh-opencode-go-credit](https://github.com/LMKcn/dsh-opencode-go-credit) —— 在 DeepSeek Harness 中预测可用 token，并在美元与人民币之间换算 OpenCode Go / Go Plus 额度价值。
+- [LxxfyHcc/dsh-antdigital-credits](https://github.com/LxxfyHcc/dsh-antdigital-credits) —— 在 DeepSeek Harness 中显示 AntDigital MaaS Token Plan 的额度、到期时间与余额，支持一键登录控制台。

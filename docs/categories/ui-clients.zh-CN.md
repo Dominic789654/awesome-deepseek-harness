@@ -2912,3 +2912,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [hackerxun/dsh-five-star-red-skin](https://github.com/hackerxun/dsh-five-star-red-skin) —— 五星红旗 / 中国红 DSH Web 皮肤（源可见商业许可，需激活）。
 - [ikunops/dsh-live-html](https://github.com/ikunops/dsh-live-html) —— DSH 桌面端插件：在回环地址提供工作区 HTML 文件并打开于侧边栏浏览器，编辑即自动刷新，焦点镜头跟随正在写入的区块。
 - [proyrbreginald/dsh-launcher](https://github.com/proyrbreginald/dsh-launcher) —— 面向 Fedora 的 Electron 桌面外壳，用于运行 DeepSeek Harness。
+- [better-er/mi14-webview](https://github.com/better-er/mi14-webview) —— 极简安卓 WebView 外壳：把自建站点包成 App，首次填写地址，自签名证书与 HTTP Basic 认证确认后记住；可作为 DSH 等自建 Web 服务的轻量手机端入口。
+- [bot-for-imitoy/ds-harness-remote-lite](https://github.com/bot-for-imitoy/ds-harness-remote-lite) —— ds-harness-remote DSH 插件的本地优先 Remote Lite Web UI：工作区、会话、模型、本地缓存与空闲预取。
+- [DogeMassaji/dsh-jing-tui](https://github.com/DogeMassaji/dsh-jing-tui) —— DeepSeek Harness 终端界面，以 DSH Cordis bundle 插件形式打包。
+- [HandsomeLink/dsh-quit-restart](https://github.com/HandsomeLink/dsh-quit-restart) —— 在侧边栏通过按钮退出并重新启动 DeepSeek Harness。
+- [L1yuxuan/dsh-live-feedback](https://github.com/L1yuxuan/dsh-live-feedback) —— 在 DSH 原生输入框实时插话：运行中按 Enter 即刻获得独立监督回应，可纠偏或叫停过时旧稿；反馈卡片与可追溯记录在重载后保留。
+- [liugangnhm/agents-dock](https://github.com/liugangnhm/agents-dock) —— 跨 agent 桌面会话中枢与一键切换 HUD：支持 Antigravity、DeepSeek Harness 及可扩展终端适配器。
+- [lyonleeeee/dsh-antigravity-soul](https://github.com/lyonleeeee/dsh-antigravity-soul) —— Google Antigravity 风格 DSH 主题（保留 DeepSeek 鲸鱼品牌）：鲸鱼首页水印与问候语、输入框上方节日雪点带、四边铺满表面。

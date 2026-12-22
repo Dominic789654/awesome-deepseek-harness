@@ -668,3 +668,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [onischolar/skills](https://github.com/onischolar/skills) —— 为 AI 智能体打造的文献管理，读写引排，一处完成。对 DeepSeek Harness 说一句话，就能在 OniScholar 文献库里找文献、读全文、写引用，写完直接排版成 PDF。MIT。
 - [Gaoqian-lab/video-compliance-skill](https://github.com/Gaoqian-lab/video-compliance-skill) —— 面向多模态电商短视频合规预审的 Agent Skill，附带本地交互式复核台。
 - [tancy9527/fanqie-novel-studio](https://github.com/tancy9527/fanqie-novel-studio) —— 面向 AI 编程助手的中文小说创作 Skill：先提问理清想法、按门禁检查前置条件，再规划、写作与改写，支持长篇与中短篇。
+- [catsenior507/mcm-workbench](https://github.com/catsenior507/mcm-workbench) —— 非官方的 MCM/ICM 竞赛工作台：OpenAlex/Crossref/arXiv 文献检索、方法卡片、可运行的 Python 模板、LaTeX 起步模板、AI 使用记录与提交检查。
+- [muyangplus/oi-workbench](https://github.com/muyangplus/oi-workbench) —— OI 出题工作台：知识点锁定、数据构造、本地评测，打包 Hydro/HOJ 原生题目包；DSH 的可选 skill-first 插件。

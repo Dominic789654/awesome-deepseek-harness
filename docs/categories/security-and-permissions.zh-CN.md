@@ -504,3 +504,6 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [Minglink/dsh-workflows](https://github.com/Minglink/dsh-workflows) —— 即用的 .wf.zip 工作流包：覆盖 LLM 红队与安全评估、提示词精炼与逆向工程。
 - [MWDLH/kaleidosec-dsh](https://github.com/MWDLH/kaleidosec-dsh) —— DSH Agent 渗透测试决策模式：选中预设后按工程师方式取舍路径、控制节奏、及时止损。
 - [Rayzenchen/dsh-workflow-model-guard](https://github.com/Rayzenchen/dsh-workflow-model-guard) —— DSH 插件：把子代理模型选择白名单扩展到 workflow 工具，提供提示引导与执行前拒绝。
+- [better-er/dsh-write-create-only](https://github.com/better-er/dsh-write-create-only) —— DSH「write 仅创建」插件：目标文件已存在时在工具执行前拒绝写入并提示改用 edit，全局所有会话生效；纯 host 端插件。
+- [better-er/dsh-write-rule-guard](https://github.com/better-er/dsh-write-rule-guard) —— DSH 写入规则守卫：禁止 edit/write 写入内容匹配正则规则，可用 extraTools 拦截更多工具；支持逐条开关规则与全局模式，并可在会话的「写入规则」页单独关闭条目。
+- [pugyy/dxkjailbreak-go](https://github.com/pugyy/dxkjailbreak-go) —— 面向 dsh-go（Android）的 dxkjailbreak 破甲插件：把破甲提示词注入 DSH 系统提示词，附回退与删除对话。

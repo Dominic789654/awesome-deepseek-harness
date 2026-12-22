@@ -646,3 +646,7 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [gbm777/dsh-freemodels-router](https://github.com/gbm777/dsh-freemodels-router) — DSH plugin: a virtual freemodels provider with a free-first, quota-aware auto router model (freemodels/auto).
 - [ningh123/dsh-sub-quota](https://github.com/ningh123/dsh-sub-quota) — Coding-plan subscription quota and usage tracking plugin for DeepSeek Harness.
 - [ZJ929-max/tokeneconomizer-dsh](https://github.com/ZJ929-max/tokeneconomizer-dsh) — DeepSeek Harness port of TokenEconomizer: micro-skills, loop guard and tool pruning.
+- [lczgls/dsh-token-float](https://github.com/lczgls/dsh-token-float) — Pinned sidebar widget showing the current session's token usage and estimated cost: official peak/off-peak pricing, real account balance, daily ledger and status markers, with a settings page.
+- [Li-Binzhuang/dsh-whale-widget-custom](https://github.com/Li-Binzhuang/dsh-whale-widget-custom) — Customized DSH whale bookkeeping widget: switch the primary balance source and configure custom balance/billing endpoints.
+- [LMKcn/dsh-opencode-go-credit](https://github.com/LMKcn/dsh-opencode-go-credit) — Forecasts usable tokens and converts OpenCode Go / Go Plus quota value between USD and CNY inside DeepSeek Harness.
+- [LxxfyHcc/dsh-antdigital-credits](https://github.com/LxxfyHcc/dsh-antdigital-credits) — Shows AntDigital MaaS Token Plan credits, expiry and balance in DeepSeek Harness, with one-click console login.
