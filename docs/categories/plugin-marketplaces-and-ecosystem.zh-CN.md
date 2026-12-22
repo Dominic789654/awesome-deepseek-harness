@@ -344,3 +344,7 @@ _插件市场、安装管理器、索引与生态工具。_
 - [miorin-chan/dsh-plugin-shots](https://github.com/miorin-chan/dsh-plugin-shots) —— 在一次性 DSH Web profile 中为 DeepSeek Harness 插件截取真实、配对主题、分场景的功能截图。
 - [PerryLink/dsh-standards](https://github.com/PerryLink/dsh-standards) —— DSH 插件标准的执行框架：ENTRY/FLOW 一致性检查、级别审计与规范文件；非官方，不做认证或排名。
 - [eeetechen/dsh-plugin-updater](https://github.com/eeetechen/dsh-plugin-updater) —— 后台自动更新其他 DeepSeek Harness 插件：等待运行中的会话结束，显示水印，并在需要重启时提醒。
+- [Silicon-Based-Latent-Space/dsh-enhance-silicon-based](https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based) —— 面向 DeepSeek Harness 的增强合集。
+- [Y2ggg/dsh-plugins](https://github.com/Y2ggg/dsh-plugins) —— DeepSeek Harness 插件集：任务通知、会话工具、token 花费与工作区状态。
+- [yogsoth-ai/bindrune](https://github.com/yogsoth-ai/bindrune) —— 用一条命令在不同 AI Agent 间启用或停用 skill 包的 CLI。
+- [ZJ929-max/dsh-plugins](https://github.com/ZJ929-max/dsh-plugins) —— DSH 插件整合包：一次装齐或按需单装的元包，附 format 1 市场索引。

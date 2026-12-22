@@ -410,3 +410,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [ZJ929-max/dsh-agent-bus](https://github.com/ZJ929-max/dsh-agent-bus) —— DSH 插件：同一 profile 内的会话互通，支持名字/标题/标记三层身份，以及防对喷与扇出预算。
 - [yakumioto/dsh-workspace-superagent](https://github.com/yakumioto/dsh-workspace-superagent) —— 把 DSH 工作区绑定到 Git 仓库与 IM 机器人，将消息转成 Issue、Run 与 pull request 供人工审核。
 - [cndoin/dsh-agent-meeting](https://github.com/cndoin/dsh-agent-meeting) —— 内置于 DeepSeek Harness 侧边栏的会议插件：由独立子代理参与并生成带引用的纪要。
+- [happySong66/dsh-plugin](https://github.com/happySong66/dsh-plugin) —— DeepSeek Harness 插件：串行任务队列与 Codex 到 DSH 的历史桥接。
+- [sgzxs/dsh-device-fleet](https://github.com/sgzxs/dsh-device-fleet) —— 把 DeepSeek Harness 设备接入同一机群，支持远程工具调用、共享 Room 与跨设备 Agent 委派。

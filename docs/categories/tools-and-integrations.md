@@ -1580,3 +1580,20 @@ _Plugins that give the agent tools for external services (container registries, 
 - [tianjianping/dsh-workspace-sync](https://github.com/tianjianping/dsh-workspace-sync) — Workspace sync: sync repositories from multiple Gitea and GitHub accounts and servers into the local DSH workspace.
 - [whstr4539/dsh-asklens](https://github.com/whstr4539/dsh-asklens) — DSH plugin for text-selection and screenshot Q&A plus translation.
 - [ZiOstudio/dsh-video-hybrid](https://github.com/ZiOstudio/dsh-video-hybrid) — video-hybrid: a general Windows x64 agent video-editing pipeline usable from DSH, Codex, Claude Code, and WorkBuddy; read-only hardware preflight, one-click install, local Qwen dictation, and ChatCut free-tier packaging with acceptance archive.
+- [caotanglq/dsh-muhan-studio](https://github.com/caotanglq/dsh-muhan-studio) — Muhan Studio: a WeChat Official Account writing workbench with hot lists, account benchmarking, local image hosting and typesetting push to drafts.
+- [DetLFY/dsh-ssh-remote](https://github.com/DetLFY/dsh-ssh-remote) — DeepSeek Harness plugin bundle that exposes SSH hosts as remote workspaces and agent tools.
+- [Haobot/Projennial](https://github.com/Haobot/Projennial) — Projennial: a long-term project-care tool that keeps projects maintained over time, with a DSH plugin.
+- [HarperGo/dsh-paper-trail](https://github.com/HarperGo/dsh-paper-trail) — Local-first literature discovery, reading-note and research-map workbench for DeepSeek Harness.
+- [menhaiez/sun-plan](https://github.com/menhaiez/sun-plan) — Sun Plan (Сунь Плань): a minimalist timeline checklist for DeepSeek Harness; edit items and add new ones in the current turn.
+- [miller-owo/dsh-image-gen-plugin](https://github.com/miller-owo/dsh-image-gen-plugin) — GPT Image image-generator plugin for DeepSeek Harness.
+- [Quietude04/dsh-rising](https://github.com/Quietude04/dsh-rising) — Rising: a DeepSeek Harness plugin that turns planning conversations into goals, steps and next actions, with a standalone Windows desktop widget.
+- [SamuelChung2010/dsh-better-github](https://github.com/SamuelChung2010/dsh-better-github) — A GitHub plugin for DeepSeek Harness with a native-style UI for managing issues, reviewing pull requests and collaborating with AI agents.
+- [sizhe03/dsh-muse-connect](https://github.com/sizhe03/dsh-muse-connect) — Use a signed-in personal Muse account as a model provider in DeepSeek Harness.
+- [teletes/dsh-plan-assistant](https://github.com/teletes/dsh-plan-assistant) — Plan-assistant plugin for DeepSeek Harness with calendar, Eisenhower-matrix and to-do features.
+- [TsubasaKotori/dsh-qingzhou](https://github.com/TsubasaKotori/dsh-qingzhou) — Zero-intrusion performance companion for DeepSeek Harness 0.3+: read-only diagnostics, reversible cold archiving and CSS-only rendering optimization.
+- [Weaxs/dsh-feeds](https://github.com/Weaxs/dsh-feeds) — Feeds: brings RSS, Atom and posts from X, Instagram, Zhihu, Weibo, Xiaohongshu and Jike into one timeline in DeepSeek Harness, with grouped accounts and inline translation.
+- [xuanyuanchumo/dsh-plugin-anicgate](https://github.com/xuanyuanchumo/dsh-plugin-anicgate) — DSH tool-gateway plugin: workspace-scoped minimal tool sets, progressive disclosure, dynamic filtering and cache-first visibility control.
+- [yrrjjj/dsh-side-question](https://github.com/yrrjjj/dsh-side-question) — Unofficial DSH plugin for read-only side questions and explicit executable side tasks on selected conversation text, with structured handoff back to the main conversation.
+- [ZJ929-max/dsh-bili-peek](https://github.com/ZJ929-max/dsh-bili-peek) — Read-only Bilibili plugin for DSH: search, video and comment queries with no login and no background service.
+- [ZJ929-max/dsh-tool-fold](https://github.com/ZJ929-max/dsh-tool-fold) — DSH tool-folding plugin; the folding capability has been merged into dsh-tokeneconomizer and this repository keeps the history.
+- [ZJ929-max/dsh-view-image](https://github.com/ZJ929-max/dsh-view-image) — DSH plugin for opening images that read_image cannot read: jxl, avif, heic, bmp and tif.

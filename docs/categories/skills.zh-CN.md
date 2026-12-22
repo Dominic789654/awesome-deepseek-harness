@@ -667,3 +667,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [vecnode/skills](https://github.com/vecnode/skills) —— 面向 Codex、Claude Code、DeepSeek Harness 与 Cursor 的专业 Agent Skills 集合。
 - [onischolar/skills](https://github.com/onischolar/skills) —— 为 AI 智能体打造的文献管理，读写引排，一处完成。对 DeepSeek Harness 说一句话，就能在 OniScholar 文献库里找文献、读全文、写引用，写完直接排版成 PDF。MIT。
 - [Gaoqian-lab/video-compliance-skill](https://github.com/Gaoqian-lab/video-compliance-skill) —— 面向多模态电商短视频合规预审的 Agent Skill，附带本地交互式复核台。
+- [tancy9527/fanqie-novel-studio](https://github.com/tancy9527/fanqie-novel-studio) —— 面向 AI 编程助手的中文小说创作 Skill：先提问理清想法、按门禁检查前置条件，再规划、写作与改写，支持长篇与中短篇。

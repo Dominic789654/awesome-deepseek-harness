@@ -1292,3 +1292,8 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [wzn16/dsh-task-capsule](https://github.com/wzn16/dsh-task-capsule) — Task capsule for DSH sessions: shows what ran, how long it took, and whether it failed or was interrupted; notifications and reminders configurable in settings.
 - [ZJ136/dsh-memory-book](https://github.com/ZJ136/dsh-memory-book) — Local-first shared long-term memory plugin for DeepSeek Harness: curated memories, grounded recall, session/pet exclusions, agent tools, and dsh-pet support.
 - [zmm863-commits/dsh-longscroll](https://github.com/zmm863-commits/dsh-longscroll) — LongScroll: zero-model lossless context rollover for DeepSeek Harness with whole-window archiving, handoff anchors, working notes, a white-cat button, and a visual Settings section.
+- [Lyuunz/dsh-auto-workspace](https://github.com/Lyuunz/dsh-auto-workspace) — DSH desktop plugin: each new session gets its own time-named workspace, with the sidebar split into recent, pinned, quick sessions and workspaces.
+- [Rayzenchen/dsh-delete-session](https://github.com/Rayzenchen/dsh-delete-session) — DSH session-deletion plugin.
+- [Rayzenchen/dsh-workspace-folder-manager](https://github.com/Rayzenchen/dsh-workspace-folder-manager) — DSH plugin: live workspace-folder association checks, missing-folder badges and in-place rebinding with session migration.
+- [Watermelcn/dsh-long-term-memory](https://github.com/Watermelcn/dsh-long-term-memory) — Cross-session long-term memory for DeepSeek Harness using local bge-m3 embeddings and SQLite, with no external memory service.
+- [ZJ929-max/dsh-ctx-kernel](https://github.com/ZJ929-max/dsh-ctx-kernel) — DeepSeek Harness plugin for deterministic pre-compaction cleanup with a byte-exact recall ledger.

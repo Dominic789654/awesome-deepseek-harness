@@ -598,3 +598,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [hi-harness/hi-harness](https://github.com/hi-harness/hi-harness) —— 把 harness 变成记得你的目标并主动跟进的个人代理。
 - [hjkl950217/dsh-ck-mode](https://github.com/hjkl950217/dsh-ck-mode) —— DeepSeek Harness 的 CK 会话模式：模型干活时持续汇报进度，工具调用沿用 PTC 的程序化方式。
 - [osman3n/dsh-multi-goals](https://github.com/osman3n/dsh-multi-goals) —— DeepSeek Harness 的多目标面板：以内置 goal 为主目标，另有可排序的支线目标列表。
+- [ConnerJeff/darwin-life-tree](https://github.com/ConnerJeff/darwin-life-tree) —— 达尔文生命树：脱敏开源的 DeepSeek Harness Agent 插件包（独立版，不含历史数据）。
+- [songzijiang/dsh-multi-subagent](https://github.com/songzijiang/dsh-multi-subagent) —— 在 DeepSeek Harness 中把 Antigravity CLI、Codex CLI、Claude Code CLI 作为可切换的外部 ACP 子代理运行，支持模型、权限与提示控制。

@@ -1290,3 +1290,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [wzn16/dsh-task-capsule](https://github.com/wzn16/dsh-task-capsule) —— DSH 会话任务胶囊：一眼看到跑过什么、跑了多久、失败还是被中断；设置页可配通知与提醒。
 - [ZJ136/dsh-memory-book](https://github.com/ZJ136/dsh-memory-book) —— DeepSeek Harness 的本地优先共享长期记忆插件：精选记忆、有据召回、会话/宠物排除、代理工具与 dsh-pet 支持。
 - [zmm863-commits/dsh-longscroll](https://github.com/zmm863-commits/dsh-longscroll) —— 长卷 LongScroll——DSH 的零模型无损上下文换窗插件：整窗归档、交接锚点、工作笔记、白猫按钮与可视化设置界面。
+- [Lyuunz/dsh-auto-workspace](https://github.com/Lyuunz/dsh-auto-workspace) —— DSH 桌面端插件：每个新会话自动获得以时间命名的独立工作区，侧栏分为「近期 / 置顶 / 快速会话 / 工作区」四段。
+- [Rayzenchen/dsh-delete-session](https://github.com/Rayzenchen/dsh-delete-session) —— DSH 会话删除插件。
+- [Rayzenchen/dsh-workspace-folder-manager](https://github.com/Rayzenchen/dsh-workspace-folder-manager) —— DSH 插件：实时检查工作区文件夹关联，显示缺失文件夹标记，并支持就地重新绑定并迁移会话。
+- [Watermelcn/dsh-long-term-memory](https://github.com/Watermelcn/dsh-long-term-memory) —— DeepSeek Harness 跨会话长期记忆：本地 bge-m3 嵌入 + SQLite，无需外部记忆服务。
+- [ZJ929-max/dsh-ctx-kernel](https://github.com/ZJ929-max/dsh-ctx-kernel) —— DeepSeek Harness 插件：确定性压缩前清理，并附字节级精确的召回账本。

@@ -339,3 +339,7 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [miorin-chan/dsh-plugin-shots](https://github.com/miorin-chan/dsh-plugin-shots) — Capture real, theme-paired, staged feature screenshots for DeepSeek Harness plugins in disposable DSH Web profiles.
 - [PerryLink/dsh-standards](https://github.com/PerryLink/dsh-standards) — Execution umbrella for DSH plugin standards: ENTRY/FLOW conformance checks, level audit, and spec files; non-official, with no certification or ranking.
 - [eeetechen/dsh-plugin-updater](https://github.com/eeetechen/dsh-plugin-updater) — Auto-update other DeepSeek Harness plugins in the background: waits for running sessions, shows a watermark and reminds when a restart is needed.
+- [Silicon-Based-Latent-Space/dsh-enhance-silicon-based](https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based) — Enhancement bundle for DeepSeek Harness.
+- [Y2ggg/dsh-plugins](https://github.com/Y2ggg/dsh-plugins) — Plugins for DeepSeek Harness: task notifications, session tools, token cost and workspace status.
+- [yogsoth-ai/bindrune](https://github.com/yogsoth-ai/bindrune) — CLI to enable and disable skill packages across AI agents with a single command.
+- [ZJ929-max/dsh-plugins](https://github.com/ZJ929-max/dsh-plugins) — DSH plugin pack: an all-in-one or pick-what-you-need meta-package with a format-1 marketplace index.

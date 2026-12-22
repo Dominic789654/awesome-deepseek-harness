@@ -2938,3 +2938,6 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [HorrorCat18/dsh-side-ask](https://github.com/HorrorCat18/dsh-side-ask) — Right-sidebar side conversation for DeepSeek Harness that inherits the full main chat, plus a live background-job board with read-only tools, logs, and stop reasons.
 - [lfslang/dsh-session-split](https://github.com/lfslang/dsh-session-split) — DSH Split View: multi-session split view, shared composer, focus mode, and task monitoring for DeepSeek Harness.
 - [wobushilixi/dsh-composer-ghost-text](https://github.com/wobushilixi/dsh-composer-ghost-text) — Composer predictions for DeepSeek Harness: a faded next-prompt suggestion in the empty composer; Tab fills it into an editable draft and never sends automatically.
+- [hackerxun/dsh-five-star-red-skin](https://github.com/hackerxun/dsh-five-star-red-skin) — Five-star red flag and China red web skin for DSH, under a source-visible commercial license.
+- [ikunops/dsh-live-html](https://github.com/ikunops/dsh-live-html) — DSH desktop plugin that serves a workspace HTML file on loopback and opens it in the sidebar browser, with auto-reload on edit and a focus camera that follows the block being written.
+- [proyrbreginald/dsh-launcher](https://github.com/proyrbreginald/dsh-launcher) — Fedora-first Electron desktop shell for DeepSeek Harness.

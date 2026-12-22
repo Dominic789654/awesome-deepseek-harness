@@ -646,3 +646,4 @@ _token 用量、成本看板与预算告警插件。_
 - [d3vmeh/dsh-local-doctor](https://github.com/d3vmeh/dsh-local-doctor) —— 读取 DSH 会话日志，展示本地模型的时间花在哪里，并指出该调整哪个设置。
 - [gbm777/dsh-freemodels-router](https://github.com/gbm777/dsh-freemodels-router) —— DSH 插件：虚拟 freemodels provider，提供免费优先、感知额度的自动路由模型（freemodels/auto）。
 - [ningh123/dsh-sub-quota](https://github.com/ningh123/dsh-sub-quota) —— DeepSeek Harness 的 coding plan 订阅额度与用量追踪插件。
+- [ZJ929-max/tokeneconomizer-dsh](https://github.com/ZJ929-max/tokeneconomizer-dsh) —— TokenEconomizer 的 DeepSeek Harness 移植版：micro-skills、循环守卫与工具裁剪。
