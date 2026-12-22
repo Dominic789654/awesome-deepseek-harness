@@ -1587,7 +1587,6 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [menhaiez/sun-plan](https://github.com/menhaiez/sun-plan) —— Sun Plan（Сунь Плань）：极简时间线清单，可在当前回合直接修改条目并追加新项。
 - [miller-owo/dsh-image-gen-plugin](https://github.com/miller-owo/dsh-image-gen-plugin) —— DeepSeek Harness 的 GPT Image 图片生成插件。
 - [Quietude04/dsh-rising](https://github.com/Quietude04/dsh-rising) —— 日行（Rising）：把与 DSH 的规划对话整理成目标、步骤与下一步的插件，附带可独立运行的 Windows 桌面挂件。
-- [SamuelChung2010/dsh-better-github](https://github.com/SamuelChung2010/dsh-better-github) —— DeepSeek Harness 的 GitHub 插件：以原生风格界面管理 issue、评审 PR 并与 AI Agent 协作。
 - [sizhe03/dsh-muse-connect](https://github.com/sizhe03/dsh-muse-connect) —— 在 DeepSeek Harness 中把已登录的个人 Muse 账号用作模型提供方。
 - [teletes/dsh-plan-assistant](https://github.com/teletes/dsh-plan-assistant) —— DSH 规划助手插件，支持日历、艾森豪威尔矩阵与待办。
 - [TsubasaKotori/dsh-qingzhou](https://github.com/TsubasaKotori/dsh-qingzhou) —— 面向 DeepSeek Harness 0.3+ 的零侵入性能护航插件：只读诊断、可逆冷归档与纯 CSS 渲染优化。

@@ -1587,7 +1587,6 @@ _Plugins that give the agent tools for external services (container registries, 
 - [menhaiez/sun-plan](https://github.com/menhaiez/sun-plan) — Sun Plan (Сунь Плань): a minimalist timeline checklist for DeepSeek Harness; edit items and add new ones in the current turn.
 - [miller-owo/dsh-image-gen-plugin](https://github.com/miller-owo/dsh-image-gen-plugin) — GPT Image image-generator plugin for DeepSeek Harness.
 - [Quietude04/dsh-rising](https://github.com/Quietude04/dsh-rising) — Rising: a DeepSeek Harness plugin that turns planning conversations into goals, steps and next actions, with a standalone Windows desktop widget.
-- [SamuelChung2010/dsh-better-github](https://github.com/SamuelChung2010/dsh-better-github) — A GitHub plugin for DeepSeek Harness with a native-style UI for managing issues, reviewing pull requests and collaborating with AI agents.
 - [sizhe03/dsh-muse-connect](https://github.com/sizhe03/dsh-muse-connect) — Use a signed-in personal Muse account as a model provider in DeepSeek Harness.
 - [teletes/dsh-plan-assistant](https://github.com/teletes/dsh-plan-assistant) — Plan-assistant plugin for DeepSeek Harness with calendar, Eisenhower-matrix and to-do features.
 - [TsubasaKotori/dsh-qingzhou](https://github.com/TsubasaKotori/dsh-qingzhou) — Zero-intrusion performance companion for DeepSeek Harness 0.3+: read-only diagnostics, reversible cold archiving and CSS-only rendering optimization.
