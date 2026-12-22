@@ -1572,3 +1572,4 @@ _Plugins that give the agent tools for external services (container registries, 
 - [chrischjh/dsh-google-modern-web-guide](https://github.com/chrischjh/dsh-google-modern-web-guide) — Offline GoogleChrome modern-web-guidance search, retrieval and legacy-scan exposed as native DSH agent tools.
 - [KanzakiD/DSH-DeepSuki-Autostart](https://github.com/KanzakiD/DSH-DeepSuki-Autostart) — DSH-DeepSuki launcher: manages start/stop, status, installation and version updates for QSign, QQNT and WebUI from within DeepSeek Harness.
 - [tlooto/dsh-academic-humanizer](https://github.com/tlooto/dsh-academic-humanizer) — Academic Humanizer for DSH: rewrites papers with an academic AI and a style model trained on your own papers.
+- [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) — Zero-dependency Node.js CLI to verify LLM gateway TTFT, SSE streaming, HTTP 429/529 pre-TTFT failover, and `/v1/models` scope, with DSH config recipes.

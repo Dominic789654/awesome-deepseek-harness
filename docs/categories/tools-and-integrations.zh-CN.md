@@ -1572,3 +1572,4 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [chrischjh/dsh-google-modern-web-guide](https://github.com/chrischjh/dsh-google-modern-web-guide) —— 把 GoogleChrome modern-web-guidance 的离线检索、取用与遗留用法扫描做成 DSH 原生 agent 工具。
 - [KanzakiD/DSH-DeepSuki-Autostart](https://github.com/KanzakiD/DSH-DeepSuki-Autostart) —— DSH-DeepSuki 启动器：在 DeepSeek Harness 中管理 QSign、QQNT、WebUI 的启停、状态、安装与版本更新。
 - [tlooto/dsh-academic-humanizer](https://github.com/tlooto/dsh-academic-humanizer) —— DSH 的 Academic Humanizer：用学术 AI 与基于你自己论文训练的写作风格模型改写论文。
+- [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) —— 零依赖 Node.js CLI：验证大模型网关 TTFT、SSE 流式输出、HTTP 429/529 首字前切换与 `/v1/models` 范围，附 DSH 配置模板。
