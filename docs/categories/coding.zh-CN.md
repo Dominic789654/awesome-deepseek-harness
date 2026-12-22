@@ -570,3 +570,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [XFY9326/dsh-craftwise](https://github.com/XFY9326/dsh-craftwise) —— 面向 DSH 的 AI 原生软件工程工具集：以常驻工程原则与按需加载的专业知识增强 Agent 的判断与执行。MIT。
 - [tangyixiao/dsh-pr-release-workspace](https://github.com/tangyixiao/dsh-pr-release-workspace) —— DSH 插件：侧边栏内的只读 PR 与发布工作区——分组 PR 列表、diff、评论、本地评审笔记与多项独立发布事实。
 - [osman3n/dsh-auto-git](https://github.com/osman3n/dsh-auto-git) —— DeepSeek Harness 的价值优先自动提交与多账号 Git 推送插件，在主对话之外运行。
+- [MajidAsghariTabrizi/dsh-workbench-context](https://github.com/MajidAsghariTabrizi/dsh-workbench-context) —— 在文件数量和字节预算内，为指定符号筛选定义、调用位置和相关测试。

@@ -573,3 +573,4 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [XFY9326/dsh-craftwise](https://github.com/XFY9326/dsh-craftwise) — AI-native software engineering toolkit for DSH: resident engineering principles plus on-demand professional knowledge to support agent judgment and execution. MIT.
 - [tangyixiao/dsh-pr-release-workspace](https://github.com/tangyixiao/dsh-pr-release-workspace) — DSH plugin: a read-only PR and release workspace inside the sidebar — grouped PR lists, diffs, comments, local review notes and independent release facts.
 - [osman3n/dsh-auto-git](https://github.com/osman3n/dsh-auto-git) — Value-first auto-commit and multi-account Git push for DeepSeek Harness, running outside the main conversation.
+- [MajidAsghariTabrizi/dsh-workbench-context](https://github.com/MajidAsghariTabrizi/dsh-workbench-context) — Selects definitions, callers and related tests for a symbol within file and byte limits.
