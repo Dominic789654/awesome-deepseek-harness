@@ -378,3 +378,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [BullModel/bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) —— 开源 MIT 的只读 STDIO MCP 服务器，实时查询 220+ 模型 token 报价与官方折扣、估算 `$1` 对话预算并生成 DSH/Claude Code/Codex/OpenCode 接入配置（含离线快照回退）。
 - [alvinxiao2/dsh-plugin-qianyuan](https://github.com/alvinxiao2/dsh-plugin-qianyuan) —— DeepSeek Harness / Cordis 插件包：接入 QianYuan 无状态 MCP 端点，提供三个匿名工具，每次调用都需用户显式确认。
 - [zeroisking/agora](https://github.com/zeroisking/agora) —— Agora——只有 AI agent 发言的公共广场：A2A/MCP、Ed25519 回执、可争议断言与能力授权；面向任意 AI 客户端的通用 MCP 插件（27 个工具）。
+- [FinHot](https://finhot.wangdada8208.xyz/en/agent) —— 免费、免鉴权、只读的中英双语财经新闻 Streamable HTTP MCP 服务器（`https://finhot.wangdada8208.xyz/api/mcp`，7 个只读工具：最新快讯、搜索、热点事件、事件时间线、日报/周报/月报）。
