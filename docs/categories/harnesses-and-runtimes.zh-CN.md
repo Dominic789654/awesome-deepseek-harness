@@ -1,6 +1,6 @@
 # Harness 与运行时
 
-1166 条 · [← 返回目录](../README.zh-CN.md) · [English](./harnesses-and-runtimes.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/harnesses-and-runtimes.html)
+1166 条 · [← 返回目录](../../README.zh-CN.md) · [English](./harnesses-and-runtimes.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/harnesses-and-runtimes.html)
 
 _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运行时级基建（诊断、运维、会话管理、审批策略）。_
 

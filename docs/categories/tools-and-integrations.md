@@ -1,6 +1,6 @@
 # Tools & Integrations
 
-1104 entries · [← Index](../README.md) · [简体中文](./tools-and-integrations.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/tools-and-integrations.html)
+1104 entries · [← Index](../../README.md) · [简体中文](./tools-and-integrations.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/tools-and-integrations.html)
 
 _Plugins that give the agent tools for external services (container registries, incident response, support desks)._
 

@@ -1,6 +1,6 @@
 # Profile 与 Patch 层
 
-278 条 · [← 返回目录](../README.zh-CN.md) · [English](./profiles-and-patch-layers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/profiles-and-patch-layers.html)
+278 条 · [← 返回目录](../../README.zh-CN.md) · [English](./profiles-and-patch-layers.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/profiles-and-patch-layers.html)
 
 _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层，再叠加你自己的 `cordis.patch.yml`（profile 级 → `$DSH_HOME` 级 → `--patch` overlay），无需 fork 就能重新编排整棵插件树。**任务专精的运行时配方**就活在这一层：长程任务 profile、数学推理 profile、幻灯片编辑 profile，本质都只是不同的 bundle 组合 + patch，不是不同的代码库。凡是在这一层操作的工具/harness（分享或导出整套 profile，或用任务专属 patch 把 DSH 跑成专用后端）都归在这里，而不是塞进通用插件堆里。_
 

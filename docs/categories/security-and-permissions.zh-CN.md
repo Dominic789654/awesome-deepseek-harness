@@ -1,6 +1,6 @@
 # 安全与权限
 
-402 条 · [← 返回目录](../README.zh-CN.md) · [English](./security-and-permissions.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/security-and-permissions.html)
+402 条 · [← 返回目录](../../README.zh-CN.md) · [English](./security-and-permissions.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/security-and-permissions.html)
 
 _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 

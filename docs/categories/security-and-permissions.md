@@ -1,6 +1,6 @@
 # Security & Permissions
 
-402 entries · [← Index](../README.md) · [简体中文](./security-and-permissions.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/security-and-permissions.html)
+402 entries · [← Index](../../README.md) · [简体中文](./security-and-permissions.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/security-and-permissions.html)
 
 _Permission rules, approval review, security audits, and policy-check plugins._
 

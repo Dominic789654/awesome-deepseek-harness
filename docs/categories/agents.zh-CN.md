@@ -1,6 +1,6 @@
 # Agent
 
-470 条 · [← 返回目录](../README.zh-CN.md) · [English](./agents.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/agents.html)
+470 条 · [← 返回目录](../../README.zh-CN.md) · [English](./agents.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/agents.html)
 
 _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 

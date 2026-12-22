@@ -1,6 +1,6 @@
 # 写代码
 
-475 条 · [← 返回目录](../README.zh-CN.md) · [English](./coding.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/coding.html)
+475 条 · [← 返回目录](../../README.zh-CN.md) · [English](./coding.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/coding.html)
 
 - [f-e-n-g-0531/dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) —— 跨仓库比较 Git/SVN 版本差异，并导出中文 Markdown 发布报告。
 

@@ -1,6 +1,6 @@
 # 会话与记忆管理
 
-1029 条 · [← 返回目录](../README.zh-CN.md) · [English](./session-and-memory-management.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/session-and-memory-management.html)
+1029 条 · [← 返回目录](../../README.zh-CN.md) · [English](./session-and-memory-management.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/session-and-memory-management.html)
 
 - [citydirector/dsh-session-manager](https://github.com/citydirector/dsh-session-manager) —— 离线会话管理器：升级、归档、回收站、循环清理、断裂尾部与隐藏会话修复，单文件 Windows 可执行程序。
 - [KeyboardPrince/dsh-session-hub](https://github.com/KeyboardPrince/dsh-session-hub) —— DSH 会话管理中枢：在会话行菜单永久删除会话（日志目录、投影缓存与回退快照，级联清理子代理并支持孤儿清扫），并按最近活动排列侧边栏工作区。

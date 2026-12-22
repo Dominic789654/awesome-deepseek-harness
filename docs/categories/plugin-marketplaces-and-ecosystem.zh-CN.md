@@ -1,6 +1,6 @@
 # 插件市场与生态
 
-272 条 · [← 返回目录](../README.zh-CN.md) · [English](./plugin-marketplaces-and-ecosystem.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/plugin-marketplaces-and-ecosystem.html)
+272 条 · [← 返回目录](../../README.zh-CN.md) · [English](./plugin-marketplaces-and-ecosystem.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/plugin-marketplaces-and-ecosystem.html)
 
 _插件市场、安装管理器、索引与生态工具。_
 

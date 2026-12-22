@@ -1,6 +1,6 @@
 # 资源
 
-44 条 · [← 返回目录](../README.zh-CN.md) · [English](./resources.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/resources.html)
+44 条 · [← 返回目录](../../README.zh-CN.md) · [English](./resources.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/resources.html)
 
 - [jonestark12138/deepseek-harness-source-learning](https://github.com/jonestark12138/deepseek-harness-source-learning) —— DeepSeek Harness 中文图文源码教程：用手绘比喻讲解 Agent Harness、TypeScript、monorepo 与 Cordis。
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) —— 官方源码仓库。  `⭐38238`

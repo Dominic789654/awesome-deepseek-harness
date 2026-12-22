@@ -1,6 +1,6 @@
 # 可视化
 
-333 条 · [← 返回目录](../README.zh-CN.md) · [English](./visualization.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/visualization.html)
+333 条 · [← 返回目录](../../README.zh-CN.md) · [English](./visualization.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/visualization.html)
 
 _把数据 / 结果变成图表、图形、看板的插件。_
 

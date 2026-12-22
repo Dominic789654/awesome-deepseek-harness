@@ -1,6 +1,6 @@
 # 循环（自动研究 / 自我改进等）
 
-82 条 · [← 返回目录](../README.zh-CN.md) · [English](./loops-auto-research-self-improve-etc.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/loops-auto-research-self-improve-etc.html)
+82 条 · [← 返回目录](../../README.zh-CN.md) · [English](./loops-auto-research-self-improve-etc.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/loops-auto-research-self-improve-etc.html)
 
 _长时运行的循环工作流：自动研究、深度调研、自我精炼、迭代构建。_
 

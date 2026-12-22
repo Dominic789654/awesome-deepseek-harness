@@ -1,6 +1,6 @@
 # 文档与导出
 
-78 条 · [← 返回目录](../README.zh-CN.md) · [English](./documents-and-export.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/documents-and-export.html)
+78 条 · [← 返回目录](../../README.zh-CN.md) · [English](./documents-and-export.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/documents-and-export.html)
 
 _在工作区内外转换文档——Markdown、Word 等格式。_
 

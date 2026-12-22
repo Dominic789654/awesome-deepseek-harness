@@ -1,6 +1,6 @@
 # Agents
 
-470 entries · [← Index](../README.md) · [简体中文](./agents.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/agents.html)
+470 entries · [← Index](../../README.md) · [简体中文](./agents.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/agents.html)
 
 _Reusable sub-agents / specialized agent packs runnable inside DSH._
 

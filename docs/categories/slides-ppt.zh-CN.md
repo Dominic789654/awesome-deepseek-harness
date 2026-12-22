@@ -1,6 +1,6 @@
 # 幻灯片 / PPT
 
-26 条 · [← 返回目录](../README.zh-CN.md) · [English](./slides-ppt.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/slides-ppt.html)
+26 条 · [← 返回目录](../../README.zh-CN.md) · [English](./slides-ppt.md) · [网页版](https://dominic789654.github.io/awesome-deepseek-harness/c/slides-ppt.html)
 
 _生成演示文稿、幻灯片、导出 PPT。_
 

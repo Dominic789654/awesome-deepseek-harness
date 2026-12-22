@@ -1,6 +1,6 @@
 # MCP Servers
 
-296 entries · [← Index](../README.md) · [简体中文](./mcp-servers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
+296 entries · [← Index](../../README.md) · [简体中文](./mcp-servers.zh-CN.md) · [Web version](https://dominic789654.github.io/awesome-deepseek-harness/c/mcp-servers.html)
 
 _Model Context Protocol servers that contribute tools / prompts / resources to DSH._
 
