@@ -15,6 +15,7 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [G0aT-Shen/dsh-godot-mcp](https://github.com/G0aT-Shen/dsh-godot-mcp) — Control the Godot engine from DSH (and any MCP client): an L1 headless operation layer, an L2 live editor bridge and L3 running-game control; one-command install (node scripts/setup.mjs).
 
 <!-- Add entries here. -->
+- [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) — Lightweight pure-Rust MCP server for background desktop automation, browser control, shell execution, and file tools without stealing focus (macOS, Windows, Linux). MIT/Apache-2.0.
 - [fumingyang2004/Tulpa](https://github.com/fumingyang2004/Tulpa) — MCP bridge that gives almost any desktop agent access to local QQ / WeChat data and functions, including joining QQ group chats as your AI groupmate (Windows 10/11).
 - [busabase/busabase-dsh-plugin](https://github.com/busabase/busabase-dsh-plugin) — Connects DeepSeek Harness to Busabase knowledge and structured data over MCP, renders records and ChangeRequests in a live inspector, and keeps agent writes behind human review.
 - [xiaokaizhou/dsh-llm-multimodal](https://github.com/xiaokaizhou/dsh-llm-multimodal) — DSH plugin: image/video generation tools in chat, backed by an OpenAI-compatible API.
