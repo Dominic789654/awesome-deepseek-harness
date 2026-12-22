@@ -144,3 +144,5 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [PerryLink/dsh-ingest](https://github.com/PerryLink/dsh-ingest) —— DeepSeek Harness 的文档摄入与 OCR 提供方接缝：探测 PDF / 图像，将文本层表格交给本地解析器，桥接本地 OCR 引擎，并在任何云端 VLM / OCR 调用前要求显式外发审批。
 - [PerryLink/dsh-officegen](https://github.com/PerryLink/dsh-officegen) —— DeepSeek Harness 的纯 JS 正式办公文档生成（PPTX、DOCX、XLSX、PDF）：不依赖 Office COM，内置 CJK 宽度溢出预检、企业主题 token，可选本地 Typst / LibreOffice 预览桥接。
 - [zhusheng0312-cpu/dsh-plugin-freeframe](https://github.com/zhusheng0312-cpu/dsh-plugin-freeframe) —— DeepSeek Harness 右侧栏文档面板，支持自由框选：框住区域并写评论，把截图与评论暂存到输入框；同时为内置 PDF / Office 预览加入自由框选模式。MIT。
+- [alexqingfu/dsh-book-reader](https://github.com/alexqingfu/dsh-book-reader) —— 读书台——DeepSeek Harness 的读书插件：导入 TXT/MD/EPUB/PDF 与读书记录包、选段向 AI 提问、笔记检索、导出分享。
+- [GIT121995/dsh-readkit](https://github.com/GIT121995/dsh-readkit) —— 把本地书籍（EPUB/PDF/DOCX）转为可检索章节的 DSH 插件，提供费曼式阅读、阅读库侧边栏、翻译、查词、生词本与 FSRS 复习。

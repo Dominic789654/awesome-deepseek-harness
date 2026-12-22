@@ -665,3 +665,4 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [kochetkov-ma/brewpage-publish-plugins](https://github.com/kochetkov-ma/brewpage-publish-plugins) — BrewPage publishing skills and native adapters for hosting HTML pages and static sites, publishing AI artifacts, and sharing Markdown, documents, reports or other files.
 - [vecnode/skills](https://github.com/vecnode/skills) — Professional agent skills for Codex, Claude Code, DeepSeek Harness and Cursor.
 - [onischolar/skills](https://github.com/onischolar/skills) — Reference management, rebuilt for AI agents, with typesetting built in. Say what you need, and DeepSeek Harness finds, reads and cites the papers in your OniScholar library, then typesets your manuscript to PDF. MIT.
+- [Gaoqian-lab/video-compliance-skill](https://github.com/Gaoqian-lab/video-compliance-skill) — Agent Skill for multimodal e-commerce short-video compliance pre-audit, with a local interactive review station.

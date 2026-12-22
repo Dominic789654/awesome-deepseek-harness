@@ -2905,3 +2905,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [shuhonggang51-wq/dsh-live-status-hud](https://github.com/shuhonggang51-wq/dsh-live-status-hud) —— DSH 实时活动状态与中文思维链气泡插件，适配 Tdsh Android 移动端。
 - [Slopzilla/Get-Glassed](https://github.com/Slopzilla/Get-Glassed) —— 可定制的 DeepSeek Harness 玻璃质感 UI 主题，主打轻量与流畅。
 - [xiaobaga281/dsh-effort-mosaic](https://github.com/xiaobaga281/dsh-effort-mosaic) —— DSH 模型菜单里的推理等级像素马赛克轨道：右侧是静止密实墙，越往左越散开。
+- [ccr-wer/dsh-pool-water-theme](https://github.com/ccr-wer/dsh-pool-water-theme) —— DSH Web GUI 的动态泳池水面背景主题插件（WebGL）。
+- [HorrorCat18/dsh-side-ask](https://github.com/HorrorCat18/dsh-side-ask) —— DeepSeek Harness 的右侧边栏侧边对话：继承完整主对话，并提供实时后台任务面板（只读工具、日志与停止原因）。
+- [lfslang/dsh-session-split](https://github.com/lfslang/dsh-session-split) —— DSH 分屏插件：多会话分屏视图、共享输入框、专注模式与任务监控。
+- [wobushilixi/dsh-composer-ghost-text](https://github.com/wobushilixi/dsh-composer-ghost-text) —— DeepSeek Harness 的输入框预测：空输入框里显示淡色的下一句提示，Tab 填入可编辑草稿且不会自动发送。

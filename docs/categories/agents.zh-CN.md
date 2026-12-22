@@ -593,3 +593,8 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [jingyi0605/dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) —— 把外部 Agent CLI、持久终端、工作区调试和远程访问集成到 DSH 原生界面。
 - [PerryLink/dsh-cua-industry-sop](https://github.com/PerryLink/dsh-cua-industry-sop) —— 面向 DeepSeek Harness 的行业 CUA 只读 SOP 包（银行/发票/遗留 ERP），带审批、证据留存与回滚。
 - [ruanbw/dsh-plugin-novel](https://github.com/ruanbw/dsh-plugin-novel) —— DSH 多智能体长篇小说工作室：Web 工作台、17 个工具、质量关卡、分支、拆书与节奏控制。
+- [fzy3232/dsh-chinese-language](https://github.com/fzy3232/dsh-chinese-language) —— 通过 system prompt 段落与运行时上下文提醒，让 DeepSeek Harness 代理用简体中文思考和回答，长会话或恢复的会话同样生效。
+- [genzai-project/dsh-genzai-sim-agi](https://github.com/genzai-project/dsh-genzai-sim-agi) —— GENZAI——DSH 的单主人 sim-agi 模拟插件：会记忆、会遗忘、有作息、带桌宠。
+- [hi-harness/hi-harness](https://github.com/hi-harness/hi-harness) —— 把 harness 变成记得你的目标并主动跟进的个人代理。
+- [hjkl950217/dsh-ck-mode](https://github.com/hjkl950217/dsh-ck-mode) —— DeepSeek Harness 的 CK 会话模式：模型干活时持续汇报进度，工具调用沿用 PTC 的程序化方式。
+- [osman3n/dsh-multi-goals](https://github.com/osman3n/dsh-multi-goals) —— DeepSeek Harness 的多目标面板：以内置 goal 为主目标，另有可排序的支线目标列表。

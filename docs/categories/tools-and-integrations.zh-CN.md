@@ -1572,3 +1572,11 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [chrischjh/dsh-google-modern-web-guide](https://github.com/chrischjh/dsh-google-modern-web-guide) —— 把 GoogleChrome modern-web-guidance 的离线检索、取用与遗留用法扫描做成 DSH 原生 agent 工具。
 - [KanzakiD/DSH-DeepSuki-Autostart](https://github.com/KanzakiD/DSH-DeepSuki-Autostart) —— DSH-DeepSuki 启动器：在 DeepSeek Harness 中管理 QSign、QQNT、WebUI 的启停、状态、安装与版本更新。
 - [tlooto/dsh-academic-humanizer](https://github.com/tlooto/dsh-academic-humanizer) —— DSH 的 Academic Humanizer：用学术 AI 与基于你自己论文训练的写作风格模型改写论文。
+- [acd407/dsh-plugins](https://github.com/acd407/dsh-plugins) —— DSH 插件集：子代理默认模型、仅 GPT 的 apply_patch，以及可重试的上游容量拒绝处理。
+- [jiuchen2026/dsh-desktop-suite](https://github.com/jiuchen2026/dsh-desktop-suite) —— DeepSeek Harness 的 Windows 桌面控制套件：在同一个工具里提供窗口枚举、UIA 树、点击/输入/按键/滚动与截图。
+- [rhinewg/dsh-music-box](https://github.com/rhinewg/dsh-music-box) —— DeepSeek Harness 的本地音乐播放器与歌单插件。
+- [supernova2185/dsh-voice-extensions](https://github.com/supernova2185/dsh-voice-extensions) —— DeepSeek Harness 语音朗读插件：为内置朗读功能增加小米 MiMo TTS 引擎、模型、音色与精选音色预设。
+- [Swcmb/dsh-opencode-compat](https://github.com/Swcmb/dsh-opencode-compat) —— 把 OpenCode 风格工具名（shell / todowrite / webfetch / websearch）映射到 DSH 原生工具并安全委派的 DSH 插件。
+- [tianjianping/dsh-workspace-sync](https://github.com/tianjianping/dsh-workspace-sync) —— 工作区同步：将多个 Gitea 与 GitHub 账号及服务器上的仓库同步到本地 DSH 工作区。
+- [whstr4539/dsh-asklens](https://github.com/whstr4539/dsh-asklens) —— DSH 插件：支持划词与截图问答、翻译。
+- [ZiOstudio/dsh-video-hybrid](https://github.com/ZiOstudio/dsh-video-hybrid) —— video-hybrid：Windows x64 通用 Agent 剪辑流水线，DSH、Codex、Claude Code、WorkBuddy 等均可使用；提供只读硬件预检、一键安装、本地 Qwen 听写、ChatCut 免费层包装与验收归档。

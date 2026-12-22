@@ -2934,3 +2934,7 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [shuhonggang51-wq/dsh-live-status-hud](https://github.com/shuhonggang51-wq/dsh-live-status-hud) — Real-time live activity and Chinese chain-of-thought bubble plugin for DSH, mobile-adapted for Tdsh Android.
 - [Slopzilla/Get-Glassed](https://github.com/Slopzilla/Get-Glassed) — Customizable glass UI theme for DeepSeek Harness, designed to stay fast and lightweight.
 - [xiaobaga281/dsh-effort-mosaic](https://github.com/xiaobaga281/dsh-effort-mosaic) — A pixel-mosaic reasoning-effort track for the DSH model menu: a solid wall on the right that disperses toward the left.
+- [ccr-wer/dsh-pool-water-theme](https://github.com/ccr-wer/dsh-pool-water-theme) — Animated pool-water backdrop theme plugin for the DSH Web GUI (WebGL).
+- [HorrorCat18/dsh-side-ask](https://github.com/HorrorCat18/dsh-side-ask) — Right-sidebar side conversation for DeepSeek Harness that inherits the full main chat, plus a live background-job board with read-only tools, logs, and stop reasons.
+- [lfslang/dsh-session-split](https://github.com/lfslang/dsh-session-split) — DSH Split View: multi-session split view, shared composer, focus mode, and task monitoring for DeepSeek Harness.
+- [wobushilixi/dsh-composer-ghost-text](https://github.com/wobushilixi/dsh-composer-ghost-text) — Composer predictions for DeepSeek Harness: a faded next-prompt suggestion in the empty composer; Tab fills it into an editable draft and never sends automatically.

@@ -499,3 +499,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [PerryLink/dsh-sbom](https://github.com/PerryLink/dsh-sbom) —— DeepSeek Harness 的软件供应链安全插件：从 pnpm / npm / Cargo / Poetry / Go lockfile 生成 CycloneDX 1.6 SBOM，带 SSRF 防护的 OSV 漏洞扫描、Copyleft 许可策略检查与 lockfile 完整性校验。
 - [z11y11w/dsh-subagent-tool-guard](https://github.com/z11y11w/dsh-subagent-tool-guard) —— 让每个 DSH 子代理仅能使用其 agent 预设声明的工具，并移除从全局层继承的工具；主代理不受影响。MIT。
 - [ZeldricXu/DSH_AutoReviewDetails](https://github.com/ZeldricXu/DSH_AutoReviewDetails) —— DeepSeek Harness 的非官方补丁：为 Auto review 审批卡片增加结构化、具体的解释。MIT。
+- [SofyNelly/dsh-screen-read-confirm](https://github.com/SofyNelly/dsh-screen-read-confirm) —— DSH 读屏门禁：读屏前弹出授权确认卡，窗口内放行纯读屏与普通操作，打开应用与删除类操作每次确认（用于 DSH Go 手机操控）。

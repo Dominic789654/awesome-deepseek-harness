@@ -1572,3 +1572,11 @@ _Plugins that give the agent tools for external services (container registries, 
 - [chrischjh/dsh-google-modern-web-guide](https://github.com/chrischjh/dsh-google-modern-web-guide) — Offline GoogleChrome modern-web-guidance search, retrieval and legacy-scan exposed as native DSH agent tools.
 - [KanzakiD/DSH-DeepSuki-Autostart](https://github.com/KanzakiD/DSH-DeepSuki-Autostart) — DSH-DeepSuki launcher: manages start/stop, status, installation and version updates for QSign, QQNT and WebUI from within DeepSeek Harness.
 - [tlooto/dsh-academic-humanizer](https://github.com/tlooto/dsh-academic-humanizer) — Academic Humanizer for DSH: rewrites papers with an academic AI and a style model trained on your own papers.
+- [acd407/dsh-plugins](https://github.com/acd407/dsh-plugins) — DSH plugin set: subagent model defaults, a GPT-only apply_patch, and retryable upstream-capacity refusals.
+- [jiuchen2026/dsh-desktop-suite](https://github.com/jiuchen2026/dsh-desktop-suite) — Windows desktop control suite for DeepSeek Harness: window enumeration, UIA tree, click/type/key/scroll, and screenshot in one tool.
+- [rhinewg/dsh-music-box](https://github.com/rhinewg/dsh-music-box) — Local music player and playlist plugin for DeepSeek Harness.
+- [supernova2185/dsh-voice-extensions](https://github.com/supernova2185/dsh-voice-extensions) — Voice-readout plugin for DeepSeek Harness that adds Xiaomi MiMo TTS engine, models, voices, and curated voice presets to the built-in read-aloud feature.
+- [Swcmb/dsh-opencode-compat](https://github.com/Swcmb/dsh-opencode-compat) — DSH plugin mapping OpenCode-style tool names (shell / todowrite / webfetch / websearch) to native DSH tools with safe delegation.
+- [tianjianping/dsh-workspace-sync](https://github.com/tianjianping/dsh-workspace-sync) — Workspace sync: sync repositories from multiple Gitea and GitHub accounts and servers into the local DSH workspace.
+- [whstr4539/dsh-asklens](https://github.com/whstr4539/dsh-asklens) — DSH plugin for text-selection and screenshot Q&A plus translation.
+- [ZiOstudio/dsh-video-hybrid](https://github.com/ZiOstudio/dsh-video-hybrid) — video-hybrid: a general Windows x64 agent video-editing pipeline usable from DSH, Codex, Claude Code, and WorkBuddy; read-only hardware preflight, one-click install, local Qwen dictation, and ChatCut free-tier packaging with acceptance archive.

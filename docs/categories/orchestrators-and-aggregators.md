@@ -392,3 +392,4 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [12yierye/dsh-plusgins](https://github.com/12yierye/dsh-plusgins) — DeepSeek Harness plugin that lets different plugins interact with each other.
 - [ZJ929-max/dsh-agent-bus](https://github.com/ZJ929-max/dsh-agent-bus) — DSH plugin for cross-session messaging within one profile: name/title/tag three-layer identity, anti-flame protection and fan-out budgets.
 - [yakumioto/dsh-workspace-superagent](https://github.com/yakumioto/dsh-workspace-superagent) — Binds DSH workspaces to Git repositories and IM bots; turns messages into Issues, Runs and pull requests for human review.
+- [cndoin/dsh-agent-meeting](https://github.com/cndoin/dsh-agent-meeting) — Moderated meetings with independent subagents and cited summaries, built into the DeepSeek Harness sidebar.

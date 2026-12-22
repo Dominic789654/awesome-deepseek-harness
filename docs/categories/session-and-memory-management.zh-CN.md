@@ -1285,3 +1285,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [Username-1481472693/dsh-memagent](https://github.com/Username-1481472693/dsh-memagent) —— 基于 SQLite 的 DSH 长期记忆插件。
 - [xthingillu-sketch/dsh-mnemos-continuity](https://github.com/xthingillu-sketch/dsh-mnemos-continuity) —— DSH 的跨模型连续性：记忆、技能与规则保存在本地文件中。
 - [ziyingzhishang/resido](https://github.com/ziyingzhishang/resido) —— 面向长时运行 AI agent 的注意力预算上下文治理。
+- [Dangerous828/dsh-kt-rewind](https://github.com/Dangerous828/dsh-kt-rewind) —— DeepSeek Harness 的原地对话回退、交接与旧会话整理插件。
+- [tanson515/dsh-shared-memory](https://github.com/tanson515/dsh-shared-memory) —— DeepSeek Harness 的跨代理经验库：可本地多代理共享，或用 HTTP 连接远程团队服务器，提供 kb_search / kb_get / kb_upsert 工具。
+- [wzn16/dsh-task-capsule](https://github.com/wzn16/dsh-task-capsule) —— DSH 会话任务胶囊：一眼看到跑过什么、跑了多久、失败还是被中断；设置页可配通知与提醒。
+- [ZJ136/dsh-memory-book](https://github.com/ZJ136/dsh-memory-book) —— DeepSeek Harness 的本地优先共享长期记忆插件：精选记忆、有据召回、会话/宠物排除、代理工具与 dsh-pet 支持。
+- [zmm863-commits/dsh-longscroll](https://github.com/zmm863-commits/dsh-longscroll) —— 长卷 LongScroll——DSH 的零模型无损上下文换窗插件：整窗归档、交接锚点、工作笔记、白猫按钮与可视化设置界面。
