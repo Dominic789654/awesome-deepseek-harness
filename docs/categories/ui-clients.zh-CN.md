@@ -2900,3 +2900,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Sakura7301/dsh-model-deck](https://github.com/Sakura7301/dsh-model-deck) —— DSH 输入框的卡片式模型选择器：悬停展开提供方列，固定高度的模型列表带文本 / 视觉标识，并提供行内思考强度滑块。
 - [unknown3310v0/dsh-markdown-enhanced-preview](https://github.com/unknown3310v0/dsh-markdown-enhanced-preview) —— DeepSeek Harness 右侧边栏的增强 Markdown 预览：支持图表、大纲、引用按钮、图片灯箱，并可切换 markstream-vue 渲染器。
 - [Quietude04/dsh-plan-board](https://github.com/Quietude04/dsh-plan-board) —— DSH 插件与独立 Windows 桌面组件：把规划对话整理成目标、步骤、建议与下一步行动。
+- [magalz/dsh-claude-sidebar](https://github.com/magalz/dsh-claude-sidebar) —— DSH 的 Claude Desktop 风格右侧栏：图标栏，Environment / Git / Jobs / Subagents 标签页，对话代码块的 Run 按钮，面板尺寸调节与 open_in_browser 工具。
+- [magalz/dsh-subagent-panel-plus](https://github.com/magalz/dsh-subagent-panel-plus) —— DSH 子代理面板插件（Subagent Panel Plus）。
+- [shuhonggang51-wq/dsh-live-status-hud](https://github.com/shuhonggang51-wq/dsh-live-status-hud) —— DSH 实时活动状态与中文思维链气泡插件，适配 Tdsh Android 移动端。
+- [Slopzilla/Get-Glassed](https://github.com/Slopzilla/Get-Glassed) —— 可定制的 DeepSeek Harness 玻璃质感 UI 主题，主打轻量与流畅。
+- [xiaobaga281/dsh-effort-mosaic](https://github.com/xiaobaga281/dsh-effort-mosaic) —— DSH 模型菜单里的推理等级像素马赛克轨道：右侧是静止密实墙，越往左越散开。

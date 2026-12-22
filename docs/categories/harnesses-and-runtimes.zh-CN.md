@@ -1303,3 +1303,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [YarXVI/dsh-npu](https://github.com/YarXVI/dsh-npu) —— 燧心 / Hearthcore：基于 AMD NPU + GPU 本地推理的 DSH 插件，按需点火、零残留进程、对外提供单个 OpenAI 兼容端口，并用 amd-hybrid 双引擎协同。
 - [ALwith-ai/dsh-agent](https://github.com/ALwith-ai/dsh-agent) —— 面向 DeepSeek Harness 的交互式 ACP v2 桥接：流式输出、运行状态上报与权限处理；ALwith Desktop 是其参考客户端。MIT。
 - [modelgo/dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) —— DeepSeek Harness 的 ModelGo 提供方：通过一个密钥将 ModelGo 聊天模型接入 DSH 模型选择器。
+- [NycticoraxWatt/dsh-custom-provider-tweak](https://github.com/NycticoraxWatt/dsh-custom-provider-tweak) —— dsh-custom-provider-settings 的 DSH 0.3 社区分支：全局与按 provider 的请求头、推理默认值与协议兼容性。

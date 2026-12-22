@@ -643,3 +643,5 @@ _token 用量、成本看板与预算告警插件。_
 - [LunaVeL-Li/dsh-balance](https://github.com/LunaVeL-Li/dsh-balance) —— 在侧边栏显示 DeepSeek 账号余额的 DeepSeek Harness 插件。
 - [MuChen969/dsh-magpie-gui](https://github.com/MuChen969/dsh-magpie-gui) —— 在 DeepSeek Harness 侧边栏嵌入 Magpie 官方模型管理工作台，管理 provider、路由、网关与模型接入。
 - [fangweixuan26-hash/dsh-dual-balance](https://github.com/fangweixuan26-hash/dsh-dual-balance) —— DSH 插件：在输入框统计栏中以一个胶囊同时显示已登录 DeepSeek 账号的平台钱包余额与 DEEPSEEK_API_KEY 余额。
+- [d3vmeh/dsh-local-doctor](https://github.com/d3vmeh/dsh-local-doctor) —— 读取 DSH 会话日志，展示本地模型的时间花在哪里，并指出该调整哪个设置。
+- [gbm777/dsh-freemodels-router](https://github.com/gbm777/dsh-freemodels-router) —— DSH 插件：虚拟 freemodels provider，提供免费优先、感知额度的自动路由模型（freemodels/auto）。
