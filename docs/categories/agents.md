@@ -592,3 +592,8 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [jingyi0605/dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) — Brings external agent CLIs, persistent terminals, workspace debugging and remote access into the native DeepSeek Harness UI.
 - [PerryLink/dsh-cua-industry-sop](https://github.com/PerryLink/dsh-cua-industry-sop) — Industry CUA read-only SOP pack for DeepSeek Harness (banking, invoicing, legacy ERP), with approvals, evidence retention and rollback.
 - [ruanbw/dsh-plugin-novel](https://github.com/ruanbw/dsh-plugin-novel) — Multi-agent long-form fiction studio for DSH: web workbench, 17 tools, quality gates, branches, deconstruction and pacing.
+- [fzy3232/dsh-chinese-language](https://github.com/fzy3232/dsh-chinese-language) — Keeps DeepSeek Harness agents thinking and answering in Simplified Chinese via a system-prompt section and a runtime-context reminder that also reaches long or resumed sessions.
+- [genzai-project/dsh-genzai-sim-agi](https://github.com/genzai-project/dsh-genzai-sim-agi) — GENZAI: a single-owner sim-agi simulation plugin for DSH with memory, forgetting, daily routines, and a desktop pet.
+- [hi-harness/hi-harness](https://github.com/hi-harness/hi-harness) — Turns a harness into a personal agent that remembers your goals and proactively follows up.
+- [hjkl950217/dsh-ck-mode](https://github.com/hjkl950217/dsh-ck-mode) — CK session mode for DeepSeek Harness: the model reports progress while working, with tool calls using the PTC programmatic style.
+- [osman3n/dsh-multi-goals](https://github.com/osman3n/dsh-multi-goals) — Multi-goal board for DeepSeek Harness: the built-in goal as main goal plus an ordered list of side goals.

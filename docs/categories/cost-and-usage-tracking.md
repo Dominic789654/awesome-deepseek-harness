@@ -644,3 +644,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [fangweixuan26-hash/dsh-dual-balance](https://github.com/fangweixuan26-hash/dsh-dual-balance) — DSH plugin: shows the signed-in DeepSeek account's platform wallet next to the DEEPSEEK_API_KEY balance as one pill in the composer stats band.
 - [d3vmeh/dsh-local-doctor](https://github.com/d3vmeh/dsh-local-doctor) — Reads DSH session logs to show where time went on local models and which setting to change.
 - [gbm777/dsh-freemodels-router](https://github.com/gbm777/dsh-freemodels-router) — DSH plugin: a virtual freemodels provider with a free-first, quota-aware auto router model (freemodels/auto).
+- [ningh123/dsh-sub-quota](https://github.com/ningh123/dsh-sub-quota) — Coding-plan subscription quota and usage tracking plugin for DeepSeek Harness.

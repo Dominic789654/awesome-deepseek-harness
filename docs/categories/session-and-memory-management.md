@@ -1287,3 +1287,8 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [Username-1481472693/dsh-memagent](https://github.com/Username-1481472693/dsh-memagent) — Long-term memory plugin for DSH backed by SQLite.
 - [xthingillu-sketch/dsh-mnemos-continuity](https://github.com/xthingillu-sketch/dsh-mnemos-continuity) — Cross-model continuity for DSH: memory, skills and rules kept in local files.
 - [ziyingzhishang/resido](https://github.com/ziyingzhishang/resido) — Attention-budget context governance for long-running AI agents.
+- [Dangerous828/dsh-kt-rewind](https://github.com/Dangerous828/dsh-kt-rewind) — In-place conversation rewind, handoff, and old-conversation tidy plugin for DeepSeek Harness.
+- [tanson515/dsh-shared-memory](https://github.com/tanson515/dsh-shared-memory) — Cross-agent experience library for DeepSeek Harness: local shared store or remote team server over HTTP, with kb_search / kb_get / kb_upsert tools.
+- [wzn16/dsh-task-capsule](https://github.com/wzn16/dsh-task-capsule) — Task capsule for DSH sessions: shows what ran, how long it took, and whether it failed or was interrupted; notifications and reminders configurable in settings.
+- [ZJ136/dsh-memory-book](https://github.com/ZJ136/dsh-memory-book) — Local-first shared long-term memory plugin for DeepSeek Harness: curated memories, grounded recall, session/pet exclusions, agent tools, and dsh-pet support.
+- [zmm863-commits/dsh-longscroll](https://github.com/zmm863-commits/dsh-longscroll) — LongScroll: zero-model lossless context rollover for DeepSeek Harness with whole-window archiving, handoff anchors, working notes, a white-cat button, and a visual Settings section.

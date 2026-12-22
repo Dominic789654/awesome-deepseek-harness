@@ -389,3 +389,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [Roshenn/dsh-presentation-modes](https://github.com/Roshenn/dsh-presentation-modes) —— DeepSeek Harness 对话内呈现模式：提供对比矩阵、流程图、思维导图、清单、看板与前后对比六种围栏块，渲染为组件而非纯文本。MIT。
 - [wenyuan12345/dsh-arcgis-services-viewer](https://github.com/wenyuan12345/dsh-arcgis-services-viewer) —— DeepSeek Harness 插件：浏览 ArcGIS 服务、构建多视图地图、设置图层样式并快速导出地图。
 - [lyh20073/orca-intelligent-ui](https://github.com/lyh20073/orca-intelligent-ui) —— 在 Orca 与 DeepSeek Harness 对话中渲染交互图解：可组合可复用组件、联动滑块与图表，并附带示例演示；双端交互图解与组件库。
+- [hjyya/dsh-breath-show](https://github.com/hjyya/dsh-breath-show) —— 把第三方 DSH 插件、工具与技能的调用显示为「鬼灭之刃」风格的呼吸法招式。
