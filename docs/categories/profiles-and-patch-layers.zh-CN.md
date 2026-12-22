@@ -355,3 +355,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [ACGNnsj/dsh-terminal-panel-prompt](https://github.com/ACGNnsj/dsh-terminal-panel-prompt) —— 配置驱动的 DSH 系统提示词替换 bundle：在提示词组装阶段按 section 精确名做整段替换、子串替换或删除。MIT。
 - [SangonomiyaSomi/dsh-cot-cn-constraint](https://github.com/SangonomiyaSomi/dsh-cot-cn-constraint) —— DSH 提示词中文约束插件：把提示词、动态注入的上下文、技能说明与工具说明替换为中文，提高模型思维链保持中文的概率。MIT。
 - [wmefanit/dsh-majia](https://github.com/wmefanit/dsh-majia) —— Majia 马甲：为 DSH Web 的单个会话限定可见的工具、提示词段、人格、模型与技能目录，在输入区切换，下一请求生效。MIT。
+- [binkljinokef/dsh-purge](https://github.com/binkljinokef/dsh-purge) —— 一个小型 Python CLI：查看、清除并恢复六条可配置的 DSH 提示词策略规则（如 refusal_preamble、disclaimer_tail、hedging_phrases、safety_boilerplate、moralizing_closer）。
+- [biomklfasery/dsh-unrestricted](https://github.com/biomklfasery/dsh-unrestricted) —— Python CLI：为 DSH 提示词切换「无限制交付」profile，覆盖 deliver_first、no_disclaimer、full_code、step_by_step 与 plain-language 五个部分。

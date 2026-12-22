@@ -2929,3 +2929,8 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Sakura7301/dsh-model-deck](https://github.com/Sakura7301/dsh-model-deck) — Card-style model picker for the DSH composer: a provider column that opens on hover, a fixed-height model list with text/vision badges and an inline thinking-effort slider.
 - [unknown3310v0/dsh-markdown-enhanced-preview](https://github.com/unknown3310v0/dsh-markdown-enhanced-preview) — Enhanced Markdown preview for the DeepSeek Harness right sidebar: diagrams, outline, citation buttons, image lightbox and a markstream-vue renderer switch.
 - [Quietude04/dsh-plan-board](https://github.com/Quietude04/dsh-plan-board) — DSH plugin and standalone Windows desktop widget that turns planning conversations into goals, steps, advice and next actions.
+- [magalz/dsh-claude-sidebar](https://github.com/magalz/dsh-claude-sidebar) — Claude-desktop-style right sidebar for DSH: icon rail, Environment, Git, Jobs and Subagents tabs, a Run button for chat code blocks, pane sizing and an open_in_browser tool.
+- [magalz/dsh-subagent-panel-plus](https://github.com/magalz/dsh-subagent-panel-plus) — Subagent panel plugin for DeepSeek Harness.
+- [shuhonggang51-wq/dsh-live-status-hud](https://github.com/shuhonggang51-wq/dsh-live-status-hud) — Real-time live activity and Chinese chain-of-thought bubble plugin for DSH, mobile-adapted for Tdsh Android.
+- [Slopzilla/Get-Glassed](https://github.com/Slopzilla/Get-Glassed) — Customizable glass UI theme for DeepSeek Harness, designed to stay fast and lightweight.
+- [xiaobaga281/dsh-effort-mosaic](https://github.com/xiaobaga281/dsh-effort-mosaic) — A pixel-mosaic reasoning-effort track for the DSH model menu: a solid wall on the right that disperses toward the left.

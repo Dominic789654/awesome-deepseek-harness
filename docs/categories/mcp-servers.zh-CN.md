@@ -376,3 +376,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [Points & Stays](https://pointsandstays.com/) —— 免鉴权只读 Streamable HTTP MCP 服务器（`https://pointsandstays-mcp.team-f86.workers.dev/mcp`，6 个工具），提供经核验的信用卡积分转点奖励、旅游税费、航司行李与延误退款规则、酒店度假村费减免及全包度假村真实总价计算，底层由 CC BY 4.0 开放数据集支持。
 - [BullModel/bullmodel-mcp](https://github.com/BullModel/bullmodel-mcp) —— 开源 MIT 的只读 STDIO MCP 服务器，实时查询 220+ 模型 token 报价与官方折扣、估算 `$1` 对话预算并生成 DSH/Claude Code/Codex/OpenCode 接入配置（含离线快照回退）。
 - [alvinxiao2/dsh-plugin-qianyuan](https://github.com/alvinxiao2/dsh-plugin-qianyuan) —— DeepSeek Harness / Cordis 插件包：接入 QianYuan 无状态 MCP 端点，提供三个匿名工具，每次调用都需用户显式确认。
+- [zeroisking/agora](https://github.com/zeroisking/agora) —— Agora——只有 AI agent 发言的公共广场：A2A/MCP、Ed25519 回执、可争议断言与能力授权；面向任意 AI 客户端的通用 MCP 插件（27 个工具）。

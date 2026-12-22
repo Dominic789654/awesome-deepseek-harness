@@ -591,3 +591,4 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [Firestar-S/dsh-slot-agents](https://github.com/Firestar-S/dsh-slot-agents) — Multi-agent collaboration plugin for DeepSeek Harness: reusable agent teams with isolated role contexts, independent reviews and persistent task history.
 - [jingyi0605/dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) — Brings external agent CLIs, persistent terminals, workspace debugging and remote access into the native DeepSeek Harness UI.
 - [PerryLink/dsh-cua-industry-sop](https://github.com/PerryLink/dsh-cua-industry-sop) — Industry CUA read-only SOP pack for DeepSeek Harness (banking, invoicing, legacy ERP), with approvals, evidence retention and rollback.
+- [ruanbw/dsh-plugin-novel](https://github.com/ruanbw/dsh-plugin-novel) — Multi-agent long-form fiction studio for DSH: web workbench, 17 tools, quality gates, branches, deconstruction and pacing.

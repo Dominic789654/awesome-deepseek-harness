@@ -592,3 +592,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [Firestar-S/dsh-slot-agents](https://github.com/Firestar-S/dsh-slot-agents) —— DeepSeek Harness 多智能体协作插件：可复用 agent 团队、隔离角色上下文、独立评审与持久任务历史。
 - [jingyi0605/dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) —— 把外部 Agent CLI、持久终端、工作区调试和远程访问集成到 DSH 原生界面。
 - [PerryLink/dsh-cua-industry-sop](https://github.com/PerryLink/dsh-cua-industry-sop) —— 面向 DeepSeek Harness 的行业 CUA 只读 SOP 包（银行/发票/遗留 ERP），带审批、证据留存与回滚。
+- [ruanbw/dsh-plugin-novel](https://github.com/ruanbw/dsh-plugin-novel) —— DSH 多智能体长篇小说工作室：Web 工作台、17 个工具、质量关卡、分支、拆书与节奏控制。

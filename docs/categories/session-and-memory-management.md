@@ -1281,3 +1281,9 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [hayes-hz/dsh-layered-memory](https://github.com/hayes-hz/dsh-layered-memory) — Layered memory plugin for DeepSeek Harness: global and workspace MEMORY.md plus append-only logs, auto-injected at session start; zero runtime dependencies.
 - [xrn1997/dsh-session-delete](https://github.com/xrn1997/dsh-session-delete) — Session recycle bin for DeepSeek Harness.
 - [yingning1991/dsh-pbyugujia](https://github.com/yingning1991/dsh-pbyugujia) — Thinking and memory skeleton for AI agents (not a persona pack): facts as the root, three-line memory, conflict resolution and hard rollback; plain-text and portable with no model calls, runs offline.
+- [gourry1985/gms](https://github.com/gourry1985/gms) — Gradient Memory System (GMS): a config-driven, stateless memory recorder for AI agents, DSH-ready.
+- [KanzakiD/DSH-Astrbot-MemoryBridge](https://github.com/KanzakiD/DSH-Astrbot-MemoryBridge) — Memory-palace bridge plugin for DSH: listens to AstrBot message streams (local or cloud) and writes them into dsh-engram memory, with a sidebar panel and version-update checks.
+- [RayW999/dsh-my-prompt](https://github.com/RayW999/dsh-my-prompt) — Private prompt archive for DSH: search, browse, copy and organize prompts across DSH sessions.
+- [Username-1481472693/dsh-memagent](https://github.com/Username-1481472693/dsh-memagent) — Long-term memory plugin for DSH backed by SQLite.
+- [xthingillu-sketch/dsh-mnemos-continuity](https://github.com/xthingillu-sketch/dsh-mnemos-continuity) — Cross-model continuity for DSH: memory, skills and rules kept in local files.
+- [ziyingzhishang/resido](https://github.com/ziyingzhishang/resido) — Attention-budget context governance for long-running AI agents.

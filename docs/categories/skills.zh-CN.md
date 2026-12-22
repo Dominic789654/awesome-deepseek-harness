@@ -662,3 +662,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [psilent-dev/telegram-miniapp-ordering-skill](https://github.com/psilent-dev/telegram-miniapp-ordering-skill) —— 面向 DeepSeek Harness 的 Agent Skill：为本地商家构建 Telegram Mini App 点单流程，包含目录、订单、状态、通知、SQLite 与测试，提供流程与质量模板而非现成副本。
 - [taok6528-spec/chaoxing-homework](https://github.com/taok6528-spec/chaoxing-homework) —— DeepSeek Harness 学习通逐题作业 skill。
 - [taskeee/dabaihua-skill](https://github.com/taskeee/dabaihua-skill) —— 面向 AI agent 的行为约束 skill：在宣布完成前强制要求可验证、用户可见的验收，适合不读代码的用户。
+- [JackWangSIA/dsh-skia-vector](https://github.com/JackWangSIA/dsh-skia-vector) —— 给 AI 用的矢量绘图技能：用 Python + Skia 把想法画成海报、封面与科学示意图等矢量图。DSH 已实测，也兼容支持 Agent Skills 的助手。
+- [kochetkov-ma/brewpage-publish-plugins](https://github.com/kochetkov-ma/brewpage-publish-plugins) —— BrewPage 发布 skills 与原生适配器：托管 HTML 页面与静态站点，发布 AI 产物，分享 Markdown、文档、报告或任意文件。
+- [vecnode/skills](https://github.com/vecnode/skills) —— 面向 Codex、Claude Code、DeepSeek Harness 与 Cursor 的专业 Agent Skills 集合。

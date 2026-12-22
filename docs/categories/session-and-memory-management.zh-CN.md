@@ -1279,3 +1279,9 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [hayes-hz/dsh-layered-memory](https://github.com/hayes-hz/dsh-layered-memory) —— DeepSeek Harness 双层记忆插件：全局与工作区 MEMORY.md 加追加式日志，会话启动时自动注入，零运行时依赖。
 - [xrn1997/dsh-session-delete](https://github.com/xrn1997/dsh-session-delete) —— DeepSeek Harness 会话回收站。
 - [yingning1991/dsh-pbyugujia](https://github.com/yingning1991/dsh-pbyugujia) —— 给 AI Agent 的思考与记忆骨架（非人设包）：事实为根、记忆三行、冲突裁决与硬回滚；纯文本脱敏可携带，零模型调用，断网可运行。
+- [gourry1985/gms](https://github.com/gourry1985/gms) —— Gradient Memory System（GMS）：配置驱动、无状态的 AI 记忆记录器，可直接用于 DSH。
+- [KanzakiD/DSH-Astrbot-MemoryBridge](https://github.com/KanzakiD/DSH-Astrbot-MemoryBridge) —— DSH 记忆宫殿桥接插件：监听 AstrBot（本机/云端）消息流并写入 dsh-engram 记忆宫殿，自带侧栏面板与版本更新检测。
+- [RayW999/dsh-my-prompt](https://github.com/RayW999/dsh-my-prompt) —— DSH 的私人提示词档案：跨会话搜索、浏览、复制并整理所有提示词。
+- [Username-1481472693/dsh-memagent](https://github.com/Username-1481472693/dsh-memagent) —— 基于 SQLite 的 DSH 长期记忆插件。
+- [xthingillu-sketch/dsh-mnemos-continuity](https://github.com/xthingillu-sketch/dsh-mnemos-continuity) —— DSH 的跨模型连续性：记忆、技能与规则保存在本地文件中。
+- [ziyingzhishang/resido](https://github.com/ziyingzhishang/resido) —— 面向长时运行 AI agent 的注意力预算上下文治理。

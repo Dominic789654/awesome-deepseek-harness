@@ -1567,3 +1567,8 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [suzvka/DClilt](https://github.com/suzvka/DClilt) —— 面向对话 agent 的 SVS 歌声合成：把 MIDI 乐谱学进本地歌曲库，再让 agent 查看、编辑并演唱；DeepSeek Harness 是适配端之一，核心与宿主无关。
 - [The-five-stooges/dsh-tencent-model-sync](https://github.com/The-five-stooges/dsh-tencent-model-sync) —— 自动将腾讯 TokenHub 模型目录同步到 DeepSeek Harness Desktop 的 tencent provider。
 - [YuigahamaHawk/dsh-paperhub](https://github.com/YuigahamaHawk/dsh-paperhub) —— DeepSeek Harness 插件：内置阅读器的文献库管理，支持 AI 排版、双语交替翻译与伴读助手，可从 Zotero 一键导入。
+- [adithyanraj03/dsh-terraform-viewer](https://github.com/adithyanraj03/dsh-terraform-viewer) —— 在 DSH 文件（Files）标签页中预览格式化的 Terraform HCL 与 .tfplan：计划总览、代码视图，以及使用托管的 Terraform 二进制就地执行 plan。
+- [agentic-os-labs/dsh-metasearch](https://github.com/agentic-os-labs/dsh-metasearch) —— 面向 DeepSeek Harness 原生 web_search 的后端无关元搜索 provider。
+- [chrischjh/dsh-google-modern-web-guide](https://github.com/chrischjh/dsh-google-modern-web-guide) —— 把 GoogleChrome modern-web-guidance 的离线检索、取用与遗留用法扫描做成 DSH 原生 agent 工具。
+- [KanzakiD/DSH-DeepSuki-Autostart](https://github.com/KanzakiD/DSH-DeepSuki-Autostart) —— DSH-DeepSuki 启动器：在 DeepSeek Harness 中管理 QSign、QQNT、WebUI 的启停、状态、安装与版本更新。
+- [tlooto/dsh-academic-humanizer](https://github.com/tlooto/dsh-academic-humanizer) —— DSH 的 Academic Humanizer：用学术 AI 与基于你自己论文训练的写作风格模型改写论文。
