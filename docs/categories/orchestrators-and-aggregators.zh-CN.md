@@ -412,3 +412,6 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [cndoin/dsh-agent-meeting](https://github.com/cndoin/dsh-agent-meeting) —— 内置于 DeepSeek Harness 侧边栏的会议插件：由独立子代理参与并生成带引用的纪要。
 - [happySong66/dsh-plugin](https://github.com/happySong66/dsh-plugin) —— DeepSeek Harness 插件：串行任务队列与 Codex 到 DSH 的历史桥接。
 - [sgzxs/dsh-device-fleet](https://github.com/sgzxs/dsh-device-fleet) —— 把 DeepSeek Harness 设备接入同一机群，支持远程工具调用、共享 Room 与跨设备 Agent 委派。
+- [maxid/dsh-kanban-master](https://github.com/maxid/dsh-kanban-master) —— DSH 统一任务中心：把会话洞察、任务编排、agent 执行与人工验收放进同一块看板。
+- [wayblink/using-kanban](https://github.com/wayblink/using-kanban) —— 人与 AI agent 共用的事件溯源看板：提供 CLI、MCP、REST/SSE 与 Web UI，并有 Pi 与 DeepSeek Harness 插件。
+- [yanglanyin19/dsh-cli-team-console](https://github.com/yanglanyin19/dsh-cli-team-console) —— 把本机已安装的编程 CLI 组成一支可在同一面板中指挥的团队；DSH 插件。

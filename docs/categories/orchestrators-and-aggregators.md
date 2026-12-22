@@ -395,3 +395,6 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [cndoin/dsh-agent-meeting](https://github.com/cndoin/dsh-agent-meeting) — Moderated meetings with independent subagents and cited summaries, built into the DeepSeek Harness sidebar.
 - [happySong66/dsh-plugin](https://github.com/happySong66/dsh-plugin) — DeepSeek Harness plugins: a serial task queue and a Codex to DSH history bridge.
 - [sgzxs/dsh-device-fleet](https://github.com/sgzxs/dsh-device-fleet) — Connect DeepSeek Harness devices into a fleet for remote tool calls, shared Rooms and cross-device agent delegation.
+- [maxid/dsh-kanban-master](https://github.com/maxid/dsh-kanban-master) — Unified task center for DeepSeek Harness: brings session insights, task orchestration, agent execution and human acceptance into one kanban board.
+- [wayblink/using-kanban](https://github.com/wayblink/using-kanban) — Shared event-sourced kanban for people and coding agents, with CLI, MCP, REST/SSE and Web UI, plus Pi and DeepSeek Harness plugins.
+- [yanglanyin19/dsh-cli-team-console](https://github.com/yanglanyin19/dsh-cli-team-console) — Turns the local coding CLIs installed on the machine into a team addressable from one panel; a DeepSeek Harness plugin.

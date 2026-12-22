@@ -1303,3 +1303,4 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [ALwith-ai/dsh-agent](https://github.com/ALwith-ai/dsh-agent) — Interactive ACP v2 bridge for DeepSeek Harness (dsh): streaming, run-state reporting and permissions. ALwith Desktop is its reference client. MIT.
 - [modelgo/dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) — ModelGo provider for DeepSeek Harness: brings ModelGo chat models into the DSH model picker with one key.
 - [NycticoraxWatt/dsh-custom-provider-tweak](https://github.com/NycticoraxWatt/dsh-custom-provider-tweak) — DSH 0.3 community fork of dsh-custom-provider-settings: global and per-provider request headers, reasoning defaults and wire compatibility.
+- [erkanguven/deepseek-harness-docker](https://github.com/erkanguven/deepseek-harness-docker) — ARM64 Docker image and plugin ecosystem for DeepSeek Harness.
