@@ -2909,3 +2909,6 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [HorrorCat18/dsh-side-ask](https://github.com/HorrorCat18/dsh-side-ask) —— DeepSeek Harness 的右侧边栏侧边对话：继承完整主对话，并提供实时后台任务面板（只读工具、日志与停止原因）。
 - [lfslang/dsh-session-split](https://github.com/lfslang/dsh-session-split) —— DSH 分屏插件：多会话分屏视图、共享输入框、专注模式与任务监控。
 - [wobushilixi/dsh-composer-ghost-text](https://github.com/wobushilixi/dsh-composer-ghost-text) —— DeepSeek Harness 的输入框预测：空输入框里显示淡色的下一句提示，Tab 填入可编辑草稿且不会自动发送。
+- [hackerxun/dsh-five-star-red-skin](https://github.com/hackerxun/dsh-five-star-red-skin) —— 五星红旗 / 中国红 DSH Web 皮肤（源可见商业许可，需激活）。
+- [ikunops/dsh-live-html](https://github.com/ikunops/dsh-live-html) —— DSH 桌面端插件：在回环地址提供工作区 HTML 文件并打开于侧边栏浏览器，编辑即自动刷新，焦点镜头跟随正在写入的区块。
+- [proyrbreginald/dsh-launcher](https://github.com/proyrbreginald/dsh-launcher) —— 面向 Fedora 的 Electron 桌面外壳，用于运行 DeepSeek Harness。

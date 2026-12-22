@@ -1580,3 +1580,19 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [tianjianping/dsh-workspace-sync](https://github.com/tianjianping/dsh-workspace-sync) —— 工作区同步：将多个 Gitea 与 GitHub 账号及服务器上的仓库同步到本地 DSH 工作区。
 - [whstr4539/dsh-asklens](https://github.com/whstr4539/dsh-asklens) —— DSH 插件：支持划词与截图问答、翻译。
 - [ZiOstudio/dsh-video-hybrid](https://github.com/ZiOstudio/dsh-video-hybrid) —— video-hybrid：Windows x64 通用 Agent 剪辑流水线，DSH、Codex、Claude Code、WorkBuddy 等均可使用；提供只读硬件预检、一键安装、本地 Qwen 听写、ChatCut 免费层包装与验收归档。
+- [caotanglq/dsh-muhan-studio](https://github.com/caotanglq/dsh-muhan-studio) —— 沐涵成稿台：公众号成稿工作台，含热点榜、公众号对标、本地图床与排版直推草稿箱。
+- [DetLFY/dsh-ssh-remote](https://github.com/DetLFY/dsh-ssh-remote) —— DeepSeek Harness 插件包：将 SSH 主机作为远程工作区与 Agent 工具接入。
+- [Haobot/Projennial](https://github.com/Haobot/Projennial) —— 延续项目生命的长期主义工具，提供 DSH 插件。
+- [HarperGo/dsh-paper-trail](https://github.com/HarperGo/dsh-paper-trail) —— 面向 DeepSeek Harness 的本地优先文献发现、阅读笔记与研究地图工作台。
+- [menhaiez/sun-plan](https://github.com/menhaiez/sun-plan) —— Sun Plan（Сунь Плань）：极简时间线清单，可在当前回合直接修改条目并追加新项。
+- [miller-owo/dsh-image-gen-plugin](https://github.com/miller-owo/dsh-image-gen-plugin) —— DeepSeek Harness 的 GPT Image 图片生成插件。
+- [Quietude04/dsh-rising](https://github.com/Quietude04/dsh-rising) —— 日行（Rising）：把与 DSH 的规划对话整理成目标、步骤与下一步的插件，附带可独立运行的 Windows 桌面挂件。
+- [sizhe03/dsh-muse-connect](https://github.com/sizhe03/dsh-muse-connect) —— 在 DeepSeek Harness 中把已登录的个人 Muse 账号用作模型提供方。
+- [teletes/dsh-plan-assistant](https://github.com/teletes/dsh-plan-assistant) —— DSH 规划助手插件，支持日历、艾森豪威尔矩阵与待办。
+- [TsubasaKotori/dsh-qingzhou](https://github.com/TsubasaKotori/dsh-qingzhou) —— 面向 DeepSeek Harness 0.3+ 的零侵入性能护航插件：只读诊断、可逆冷归档与纯 CSS 渲染优化。
+- [Weaxs/dsh-feeds](https://github.com/Weaxs/dsh-feeds) —— 把 RSS、Atom 以及 X、Instagram、知乎、微博、小红书、即刻的动态汇成一条时间线，支持跨平台账号分组与原文下翻译。
+- [xuanyuanchumo/dsh-plugin-anicgate](https://github.com/xuanyuanchumo/dsh-plugin-anicgate) —— DSH 工具网关插件：按工作区限定最小工具集，提供渐进披露、动态过滤与缓存优先的可见性控制。
+- [yrrjjj/dsh-side-question](https://github.com/yrrjjj/dsh-side-question) —— 非官方 DSH 插件：针对选中的对话文本发起只读旁问或显式可执行的旁路任务，并将结果结构化交回主对话。
+- [ZJ929-max/dsh-bili-peek](https://github.com/ZJ929-max/dsh-bili-peek) —— DSH 插件：B 站搜索、视频与评论的只读查询，不登录、无后台。
+- [ZJ929-max/dsh-tool-fold](https://github.com/ZJ929-max/dsh-tool-fold) —— DSH 工具折叠插件；折叠能力已并入 dsh-tokeneconomizer，本仓库保留历史。
+- [ZJ929-max/dsh-view-image](https://github.com/ZJ929-max/dsh-view-image) —— DSH 插件：打开 read_image 读不了的图片（jxl / avif / heic / bmp / tif）。

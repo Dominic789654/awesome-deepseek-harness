@@ -393,3 +393,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [ZJ929-max/dsh-agent-bus](https://github.com/ZJ929-max/dsh-agent-bus) — DSH plugin for cross-session messaging within one profile: name/title/tag three-layer identity, anti-flame protection and fan-out budgets.
 - [yakumioto/dsh-workspace-superagent](https://github.com/yakumioto/dsh-workspace-superagent) — Binds DSH workspaces to Git repositories and IM bots; turns messages into Issues, Runs and pull requests for human review.
 - [cndoin/dsh-agent-meeting](https://github.com/cndoin/dsh-agent-meeting) — Moderated meetings with independent subagents and cited summaries, built into the DeepSeek Harness sidebar.
+- [happySong66/dsh-plugin](https://github.com/happySong66/dsh-plugin) — DeepSeek Harness plugins: a serial task queue and a Codex to DSH history bridge.
+- [sgzxs/dsh-device-fleet](https://github.com/sgzxs/dsh-device-fleet) — Connect DeepSeek Harness devices into a fleet for remote tool calls, shared Rooms and cross-device agent delegation.

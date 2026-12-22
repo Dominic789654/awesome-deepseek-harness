@@ -597,3 +597,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [hi-harness/hi-harness](https://github.com/hi-harness/hi-harness) — Turns a harness into a personal agent that remembers your goals and proactively follows up.
 - [hjkl950217/dsh-ck-mode](https://github.com/hjkl950217/dsh-ck-mode) — CK session mode for DeepSeek Harness: the model reports progress while working, with tool calls using the PTC programmatic style.
 - [osman3n/dsh-multi-goals](https://github.com/osman3n/dsh-multi-goals) — Multi-goal board for DeepSeek Harness: the built-in goal as main goal plus an ordered list of side goals.
+- [ConnerJeff/darwin-life-tree](https://github.com/ConnerJeff/darwin-life-tree) — Darwin Life Tree: a sanitized open-source DeepSeek Harness agent plugin pack, released independently without historical data.
+- [songzijiang/dsh-multi-subagent](https://github.com/songzijiang/dsh-multi-subagent) — Run Antigravity CLI, Codex CLI and Claude Code CLI as switchable external ACP subagents in DeepSeek Harness, with model, permission and prompting controls.

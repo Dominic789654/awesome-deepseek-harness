@@ -500,3 +500,7 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [z11y11w/dsh-subagent-tool-guard](https://github.com/z11y11w/dsh-subagent-tool-guard) —— 让每个 DSH 子代理仅能使用其 agent 预设声明的工具，并移除从全局层继承的工具；主代理不受影响。MIT。
 - [ZeldricXu/DSH_AutoReviewDetails](https://github.com/ZeldricXu/DSH_AutoReviewDetails) —— DeepSeek Harness 的非官方补丁：为 Auto review 审批卡片增加结构化、具体的解释。MIT。
 - [SofyNelly/dsh-screen-read-confirm](https://github.com/SofyNelly/dsh-screen-read-confirm) —— DSH 读屏门禁：读屏前弹出授权确认卡，窗口内放行纯读屏与普通操作，打开应用与删除类操作每次确认（用于 DSH Go 手机操控）。
+- [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) —— 可视化破甲制作工作流插件：画布到方案提示词的引擎，配合 dsh-workflows 用于 LLM 红队与安全研究。
+- [Minglink/dsh-workflows](https://github.com/Minglink/dsh-workflows) —— 即用的 .wf.zip 工作流包：覆盖 LLM 红队与安全评估、提示词精炼与逆向工程。
+- [MWDLH/kaleidosec-dsh](https://github.com/MWDLH/kaleidosec-dsh) —— DSH Agent 渗透测试决策模式：选中预设后按工程师方式取舍路径、控制节奏、及时止损。
+- [Rayzenchen/dsh-workflow-model-guard](https://github.com/Rayzenchen/dsh-workflow-model-guard) —— DSH 插件：把子代理模型选择白名单扩展到 workflow 工具，提供提示引导与执行前拒绝。

@@ -381,3 +381,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [eeeee54/wechat-dsh-bridge](https://github.com/eeeee54/wechat-dsh-bridge) — WeChat account ↔ DeepSeek Harness automated RPA bridge with a Tkinter console (for technical learning).
 - [liullai/dsh_douyin_sx](https://github.com/liullai/dsh_douyin_sx) — Douyin direct-message auto-reply plugin for DeepSeek Harness: opens only conversations with unread messages, uses enterprise materials as a knowledge base, AI persona, source-text verification and local browser login.
 - [PzMNo1/MAgentforWechat](https://github.com/PzMNo1/MAgentforWechat) — WeChat group agent stack: Linux WeChat runtime integration, multi-group bot, media bridge, Ciphertool/DSH sandbox, and DSH superagent.
+- [74sharlock/dsh-wechat-gateway](https://github.com/74sharlock/dsh-wechat-gateway) — WeChat gateway for DeepSeek Harness: QR-code binding, send commands and receive results from the phone, with an optional persona for the chat bot.
+- [Brickkkkkk/DChat-Lite](https://github.com/Brickkkkkk/DChat-Lite) — Lightweight one-to-one P2P text chat plugin for DeepSeek Harness across Codex and WorkBuddy.
