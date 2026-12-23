@@ -2774,7 +2774,7 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [cccccccccccccy/dsh-session-reminder](https://github.com/cccccccccccccy/dsh-session-reminder) — Left-sidebar reminder for DeepSeek Harness showing counts of running sessions and finished-but-unread sessions.
 - [hugoacfs/dsh-vesta-theme](https://github.com/hugoacfs/dsh-vesta-theme) — Phone-first theme for DeepSeek Harness Web.
 - [Verisw/dsh-skydive](https://github.com/Verisw/dsh-skydive) — Real-time desktop HUD pilot for DeepSeek Harness with screen preview, voice input, annotation and hand-off controls.
-- [seeyaSisyphus/cyberslots](https://github.com/seeyaSisyphus/cyberslots) — Multi-engine desktop AI agent client supporting Codex, Claude Code, Kimi Code, opencode, Pi, DSH and Antigravity.
+- [seeyaSisyphus/cyberslots](https://github.com/seeyaSisyphus/cyberslots) — MIT desktop and mobile PWA client for DeepSeek Harness and 7 other local coding CLIs (Claude Code, Codex, Kimi Code, opencode, Oh My Pi, Pi, Antigravity) with zero API proxy, mid-chat engine switching, cross-engine MCP subagents (XAgent), multi-model plan/critique/audit racing, worktrees, shadow Git rollback, and a built-in DevTools browser.
 - [xiaokuoluo1993/DSH-ideal-studio](https://github.com/xiaokuoluo1993/DSH-ideal-studio) — Local-first designer workbench for DeepSeek Harness with a Liquid Glass interface, adaptive context dock and local snapshots.
 - [Zephinel/dsh-power-suite](https://github.com/Zephinel/dsh-power-suite) — Web-shell extension adding a running/recent sessions panel, session artifacts browser, prompt history, draft attachments and UI annotation.
 
