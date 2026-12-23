@@ -345,3 +345,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [ZJ929-max/dsh-plugins](https://github.com/ZJ929-max/dsh-plugins) — DSH plugin pack: an all-in-one or pick-what-you-need meta-package with a format-1 marketplace index.
 - [Salixialu/dsh-cross-profile](https://github.com/Salixialu/dsh-cross-profile) — Linear-style plugin manager for DeepSeek Harness: compare, install, mount and organize plugins across profiles, plus clone and safely delete profiles.
 - [XTA007/dsh-ai-plugin-manager](https://github.com/XTA007/dsh-ai-plugin-manager) — Plugin manager for DeepSeek Harness that shows installed plugins as cards with AI-written Chinese display names and one-line summaries, plus one-click toggles.
+- [1xjinfeng2/deep-seek](https://github.com/1xjinfeng2/deep-seek) — DSH plugin marketplace plugin: search, inspect and install DSH plugins through agent tools, with a discover/installed web panel in the plugin manager.
+- [Lornatang/dsh-plugin](https://github.com/Lornatang/dsh-plugin) — Independently installable DeepSeek Harness plugin bundles maintained by Lornatang, covering Atlassian, GitHub, security and workflow plugins.

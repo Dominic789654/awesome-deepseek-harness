@@ -652,3 +652,4 @@ _token 用量、成本看板与预算告警插件。_
 - [LMKcn/dsh-opencode-go-credit](https://github.com/LMKcn/dsh-opencode-go-credit) —— 在 DeepSeek Harness 中预测可用 token，并在美元与人民币之间换算 OpenCode Go / Go Plus 额度价值。
 - [LxxfyHcc/dsh-antdigital-credits](https://github.com/LxxfyHcc/dsh-antdigital-credits) —— 在 DeepSeek Harness 中显示 AntDigital MaaS Token Plan 的额度、到期时间与余额，支持一键登录控制台。
 - [syuan326/dsh-model-guard](https://github.com/syuan326/dsh-model-guard) —— DSH 的 LLM 中间件：侧任务路由、确定性工具排序、reasoningEffort 固定与 KV 缓存命中率哨兵。
+- [ShenpingDD/dsh-arkcodingplan-usage](https://github.com/ShenpingDD/dsh-arkcodingplan-usage) —— DeepSeek Harness 的火山方舟 Coding Plan 用量条：在 Web 输入框右侧显示近 5 小时、每周、每月剩余额度与重置倒计时。

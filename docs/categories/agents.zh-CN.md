@@ -603,3 +603,6 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [Turroise/dsh-agent-identity](https://github.com/Turroise/dsh-agent-identity) —— DSH 会话身份（Main/Sub、Lead/Member）、dsh-bridge 工具与 CLI，以及由 policy.json 驱动的成本闸门。
 - [kelvinxuande/dsh-apps](https://github.com/kelvinxuande/dsh-apps) —— DeepSeek Harness 的 Apps Agent：一次构建、复用已验证部件，新部件在沙盒中试运行，由宿主代码而非 agent 决定是否安装。
 - [WuMingZe01/ecommerce-visual-workbench](https://github.com/WuMingZe01/ecommerce-visual-workbench) —— DSH 桌面版视觉工作台：按款号与颜色整理商品实拍，本地制作主图、详情页与视频。
+- [NNNightglow/dsh-work-discipline](https://github.com/NNNightglow/dsh-work-discipline) —— DeepSeek Harness 的工作纪律插件：定时向用户同步进展的检查点、可选的工具调用预算，以及根因停线。
+- [scotthuang/agent-knock-knock](https://github.com/scotthuang/agent-knock-knock) —— 从 OpenClaw、Pi 或 DeepSeek Harness 向已有的 Codex CLI、Codex Desktop 与 Claude Code 会话委派任务，并跟踪进度与结果。
+- [xyonium/dsh-subagent-agy-slots](https://github.com/xyonium/dsh-subagent-agy-slots) —— 把 Google Antigravity CLI（agy）作为 DeepSeek Harness 子代理：支持每次调用指定模型、推理强度、模式与多账号槽位。

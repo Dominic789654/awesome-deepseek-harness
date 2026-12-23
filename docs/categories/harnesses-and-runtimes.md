@@ -1305,3 +1305,7 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [NycticoraxWatt/dsh-custom-provider-tweak](https://github.com/NycticoraxWatt/dsh-custom-provider-tweak) — DSH 0.3 community fork of dsh-custom-provider-settings: global and per-provider request headers, reasoning defaults and wire compatibility.
 - [erkanguven/deepseek-harness-docker](https://github.com/erkanguven/deepseek-harness-docker) — ARM64 Docker image and plugin ecosystem for DeepSeek Harness.
 - [yukitakasama/dsh-ptc-python-win](https://github.com/yukitakasama/dsh-ptc-python-win) — CPython PTC runtime provider for DeepSeek Harness on Windows.
+- [hcsolakoglu/dsh-turkish](https://github.com/hcsolakoglu/dsh-turkish) — Turkish language pack for the DeepSeek Harness interface.
+- [iffiX/neutrino](https://github.com/iffiX/neutrino) — Neutrino Hub: self-hosted one-click deployment of AI apps — coding agents, harnesses, chat bots and local models — usable from a phone or laptop.
+- [Seduce0068/cordis-rs](https://github.com/Seduce0068/cordis-rs) — Cordis-compatible plugin runtime in Rust for the DSH GPUI reimplementation proof of concept.
+- [Turroise/dsh-longer-turn](https://github.com/Turroise/dsh-longer-turn) — Event-driven resident single-turn execution and Claude-style process folding for DeepSeek Harness.

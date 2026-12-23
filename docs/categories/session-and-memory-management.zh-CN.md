@@ -1302,3 +1302,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [syuan326/dsh-session-janitor](https://github.com/syuan326/dsh-session-janitor) —— DSH 会话清理插件：扫描并精简 .jsonl 与多帧 .jsonl.zstd 会话，移入可恢复的回收站，并提供侧边栏回收站视图。
 - [syuan326/dsh-side-chat](https://github.com/syuan326/dsh-side-chat) —— 为 DSH 增加 /side（/btw）旁路问答：使用隔离的零工具 LLM 流，不污染主历史与 KV 缓存。
 - [zrrrrrrr77/dsh-destroyer](https://github.com/zrrrrrrr77/dsh-destroyer) —— DSH 会话管理插件。
+- [JinghaoW/dsh-session-recycle-bin](https://github.com/JinghaoW/dsh-session-recycle-bin) —— DeepSeek Harness 会话回收站：可恢复的删除、还原与永久移除。
+- [Lewis973/dsh-session-tidy-recovery](https://github.com/Lewis973/dsh-session-tidy-recovery) —— 安全、可恢复的 DSH 会话清理：处理会话残留、孤儿附件与回收站内容。
