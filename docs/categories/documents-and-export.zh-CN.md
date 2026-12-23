@@ -146,3 +146,4 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [zhusheng0312-cpu/dsh-plugin-freeframe](https://github.com/zhusheng0312-cpu/dsh-plugin-freeframe) —— DeepSeek Harness 右侧栏文档面板，支持自由框选：框住区域并写评论，把截图与评论暂存到输入框；同时为内置 PDF / Office 预览加入自由框选模式。MIT。
 - [alexqingfu/dsh-book-reader](https://github.com/alexqingfu/dsh-book-reader) —— 读书台——DeepSeek Harness 的读书插件：导入 TXT/MD/EPUB/PDF 与读书记录包、选段向 AI 提问、笔记检索、导出分享。
 - [GIT121995/dsh-readkit](https://github.com/GIT121995/dsh-readkit) —— 把本地书籍（EPUB/PDF/DOCX）转为可检索章节的 DSH 插件，提供费曼式阅读、阅读库侧边栏、翻译、查词、生词本与 FSRS 复习。
+- [syuan326/dsh-worklog-auto](https://github.com/syuan326/dsh-worklog-auto) —— DSH 工作日志生成器：汇总多仓库 Git 提交与 DSH 会话活动，输出每日与每周 Markdown 报告。

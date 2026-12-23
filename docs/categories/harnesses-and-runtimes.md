@@ -1304,3 +1304,5 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [modelgo/dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) — ModelGo provider for DeepSeek Harness: brings ModelGo chat models into the DSH model picker with one key.
 - [NycticoraxWatt/dsh-custom-provider-tweak](https://github.com/NycticoraxWatt/dsh-custom-provider-tweak) — DSH 0.3 community fork of dsh-custom-provider-settings: global and per-provider request headers, reasoning defaults and wire compatibility.
 - [erkanguven/deepseek-harness-docker](https://github.com/erkanguven/deepseek-harness-docker) — ARM64 Docker image and plugin ecosystem for DeepSeek Harness.
+- [disoto78/deepseek-cli](https://github.com/disoto78/deepseek-cli) — Command-line client that sends prompts to the DeepSeek API and prints model responses in the terminal.
+- [yukitakasama/dsh-ptc-python-win](https://github.com/yukitakasama/dsh-ptc-python-win) — CPython PTC runtime provider for DeepSeek Harness on Windows.

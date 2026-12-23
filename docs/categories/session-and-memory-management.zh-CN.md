@@ -1298,3 +1298,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [3542967095/dsh-session-delete](https://github.com/3542967095/dsh-session-delete) —— 为 DeepSeek Harness 增加对话删除与回收站：菜单删除、侧边栏预览、恢复与彻底删除。
 - [Fengur/dsh-sweep](https://github.com/Fengur/dsh-sweep) —— 零依赖本地工具：清理 DeepSeek Harness 会话与工作区，带 macOS 应用启动器。
 - [unlimited233/dsh-session-cleaner](https://github.com/unlimited233/dsh-session-cleaner) —— DSH 会话产物可逆审计与清理：扫描、可恢复回收站、安全删除、恢复与页内清理界面。
+- [pckkk/dsh-session-files](https://github.com/pckkk/dsh-session-files) —— DeepSeek Harness 会话文件浏览器：Markdown 预览、收藏夹、整理归档、状态管理与按会话导出 ZIP。
+- [syuan326/dsh-session-janitor](https://github.com/syuan326/dsh-session-janitor) —— DSH 会话清理插件：扫描并精简 .jsonl 与多帧 .jsonl.zstd 会话，移入可恢复的回收站，并提供侧边栏回收站视图。
+- [syuan326/dsh-side-chat](https://github.com/syuan326/dsh-side-chat) —— 为 DSH 增加 /side（/btw）旁路问答：使用隔离的零工具 LLM 流，不污染主历史与 KV 缓存。
+- [zrrrrrrr77/dsh-destroyer](https://github.com/zrrrrrrr77/dsh-destroyer) —— DSH 会话管理插件。

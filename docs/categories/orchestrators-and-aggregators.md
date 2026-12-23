@@ -398,3 +398,4 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [maxid/dsh-kanban-master](https://github.com/maxid/dsh-kanban-master) — Unified task center for DeepSeek Harness: brings session insights, task orchestration, agent execution and human acceptance into one kanban board.
 - [wayblink/using-kanban](https://github.com/wayblink/using-kanban) — Shared event-sourced kanban for people and coding agents, with CLI, MCP, REST/SSE and Web UI, plus Pi and DeepSeek Harness plugins.
 - [yanglanyin19/dsh-cli-team-console](https://github.com/yanglanyin19/dsh-cli-team-console) — Turns the local coding CLIs installed on the machine into a team addressable from one panel; a DeepSeek Harness plugin.
+- [spec-editor/spec-editor](https://github.com/spec-editor/spec-editor) — Turns requirements docs into structured specs through multi-agent debate, with @implements annotations and support for seven languages.

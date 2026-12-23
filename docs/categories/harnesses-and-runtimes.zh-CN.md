@@ -1305,3 +1305,5 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [modelgo/dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) —— DeepSeek Harness 的 ModelGo 提供方：通过一个密钥将 ModelGo 聊天模型接入 DSH 模型选择器。
 - [NycticoraxWatt/dsh-custom-provider-tweak](https://github.com/NycticoraxWatt/dsh-custom-provider-tweak) —— dsh-custom-provider-settings 的 DSH 0.3 社区分支：全局与按 provider 的请求头、推理默认值与协议兼容性。
 - [erkanguven/deepseek-harness-docker](https://github.com/erkanguven/deepseek-harness-docker) —— 面向 DeepSeek Harness 的 ARM64 Docker 镜像与插件生态。
+- [disoto78/deepseek-cli](https://github.com/disoto78/deepseek-cli) —— 命令行客户端：向 DeepSeek API 发送提示词并在终端直接输出模型回复。
+- [yukitakasama/dsh-ptc-python-win](https://github.com/yukitakasama/dsh-ptc-python-win) —— Windows 上的 DSH CPython PTC 运行时提供程序。

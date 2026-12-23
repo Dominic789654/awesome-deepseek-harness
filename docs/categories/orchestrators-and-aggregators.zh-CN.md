@@ -415,3 +415,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [maxid/dsh-kanban-master](https://github.com/maxid/dsh-kanban-master) —— DSH 统一任务中心：把会话洞察、任务编排、agent 执行与人工验收放进同一块看板。
 - [wayblink/using-kanban](https://github.com/wayblink/using-kanban) —— 人与 AI agent 共用的事件溯源看板：提供 CLI、MCP、REST/SSE 与 Web UI，并有 Pi 与 DeepSeek Harness 插件。
 - [yanglanyin19/dsh-cli-team-console](https://github.com/yanglanyin19/dsh-cli-team-console) —— 把本机已安装的编程 CLI 组成一支可在同一面板中指挥的团队；DSH 插件。
+- [spec-editor/spec-editor](https://github.com/spec-editor/spec-editor) —— 把需求文档经多 agent 辩论转成结构化规格，支持 @implements 标注与七种语言。

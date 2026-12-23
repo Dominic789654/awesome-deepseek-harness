@@ -1606,3 +1606,6 @@ _Plugins that give the agent tools for external services (container registries, 
 - [parth271216/RepoStride](https://github.com/parth271216/RepoStride) — Remembers which files and tests worked together on repeat coding tasks to save tokens; local-first and open source, with Claude Code, Codex and DeepSeek Harness support.
 - [shallinta/dsh-session-gateway](https://github.com/shallinta/dsh-session-gateway) — Lets external agents communicate with existing sessions in DeepSeek Harness.
 - [Z2IRIM/DshLink](https://github.com/Z2IRIM/DshLink) — Remote mobile access for DeepSeek Harness with TLS, per-user roles, Cloudflare Tunnel, mTLS / WebCrypto device authorization and a honeypot entry.
+- [ceasarXuu/narwal-dsh-remote](https://github.com/ceasarXuu/narwal-dsh-remote) — DSH desktop plugin for the Narwal iOS app.
+- [CLAREdevelop/dsh-web-bookmarks](https://github.com/CLAREdevelop/dsh-web-bookmarks) — Local-first bookmark shelf for DeepSeek Harness that opens saved pages in the built-in browser.
+- [unera/dshcli](https://github.com/unera/dshcli) — Unix-socket gateway into a running DeepSeek Harness host, exposing sessions, agent tools and hooks to the dshcli CLI.

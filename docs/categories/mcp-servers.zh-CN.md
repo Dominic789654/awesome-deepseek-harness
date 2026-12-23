@@ -379,3 +379,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [alvinxiao2/dsh-plugin-qianyuan](https://github.com/alvinxiao2/dsh-plugin-qianyuan) —— DeepSeek Harness / Cordis 插件包：接入 QianYuan 无状态 MCP 端点，提供三个匿名工具，每次调用都需用户显式确认。
 - [zeroisking/agora](https://github.com/zeroisking/agora) —— Agora——只有 AI agent 发言的公共广场：A2A/MCP、Ed25519 回执、可争议断言与能力授权；面向任意 AI 客户端的通用 MCP 插件（27 个工具）。
 - [FinHot](https://finhot.wangdada8208.xyz/en/agent) —— 免费、免鉴权、只读的中英双语财经新闻 Streamable HTTP MCP 服务器（`https://finhot.wangdada8208.xyz/api/mcp`，7 个只读工具：最新快讯、搜索、热点事件、事件时间线、日报/周报/月报）。
+- [4zhmv6zvj2-afk/essay-writer](https://github.com/4zhmv6zvj2-afk/essay-writer) —— 本地学术论文与参考文献 MCP 服务器，可用于 DeepSeek Harness 及标准 stdio MCP 客户端：生成 PDF、支持英澳 Harvard 与 APA 7th 引用格式，并导出 Word .docx。
+- [Mr-Maidong/dsh-mcp-mcp-status](https://github.com/Mr-Maidong/dsh-mcp-mcp-status) —— DSH Web 设置对话框中的 MCP 服务器清单：显示每个已配置 MCP 服务器的状态、传输方式、目标与工具，并支持启用/停用。

@@ -1300,3 +1300,7 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [3542967095/dsh-session-delete](https://github.com/3542967095/dsh-session-delete) — Adds conversation deletion and a recycle bin to DeepSeek Harness: delete from the menu, preview in the sidebar, restore, and permanently delete.
 - [Fengur/dsh-sweep](https://github.com/Fengur/dsh-sweep) — Zero-dependency local tool that cleans up DeepSeek Harness sessions and workspaces, with a macOS app launcher.
 - [unlimited233/dsh-session-cleaner](https://github.com/unlimited233/dsh-session-cleaner) — Reversible session artifact audit and cleanup for DeepSeek Harness: scan, recoverable trash, safe delete, restore and an in-page cleanup UI.
+- [pckkk/dsh-session-files](https://github.com/pckkk/dsh-session-files) — Session file browser for DeepSeek Harness: Markdown preview, favorites, filing and archiving, status management and per-session ZIP export.
+- [syuan326/dsh-session-janitor](https://github.com/syuan326/dsh-session-janitor) — Session janitor for DeepSeek Harness: scans and slims .jsonl and multi-frame .jsonl.zstd sessions, moves them to a restorable trash and adds a sidebar Trash view.
+- [syuan326/dsh-side-chat](https://github.com/syuan326/dsh-side-chat) — Adds /side (/btw) side-channel Q&A to DeepSeek Harness using an isolated zero-tool LLM stream, without polluting the main history or KV cache.
+- [zrrrrrrr77/dsh-destroyer](https://github.com/zrrrrrrr77/dsh-destroyer) — Session management plugin for DeepSeek Harness.

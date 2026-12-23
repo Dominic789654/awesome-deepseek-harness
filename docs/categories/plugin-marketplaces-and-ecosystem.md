@@ -344,3 +344,4 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [yogsoth-ai/bindrune](https://github.com/yogsoth-ai/bindrune) — CLI to enable and disable skill packages across AI agents with a single command.
 - [ZJ929-max/dsh-plugins](https://github.com/ZJ929-max/dsh-plugins) — DSH plugin pack: an all-in-one or pick-what-you-need meta-package with a format-1 marketplace index.
 - [Salixialu/dsh-cross-profile](https://github.com/Salixialu/dsh-cross-profile) — Linear-style plugin manager for DeepSeek Harness: compare, install, mount and organize plugins across profiles, plus clone and safely delete profiles.
+- [XTA007/dsh-ai-plugin-manager](https://github.com/XTA007/dsh-ai-plugin-manager) — Plugin manager for DeepSeek Harness that shows installed plugins as cards with AI-written Chinese display names and one-line summaries, plus one-click toggles.

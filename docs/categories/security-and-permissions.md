@@ -502,3 +502,5 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [better-er/dsh-write-create-only](https://github.com/better-er/dsh-write-create-only) — DSH write create-only guard: denies write when the target file already exists and suggests using edit instead, applied globally across sessions; a host-side plugin.
 - [better-er/dsh-write-rule-guard](https://github.com/better-er/dsh-write-rule-guard) — Write-rule guard for DSH: blocks edit/write content matching configured regex rules, with extraTools for additional tools, per-rule settings toggles and a session-level rule page.
 - [pugyy/dxkjailbreak-go](https://github.com/pugyy/dxkjailbreak-go) — dxkjailbreak plugin for the Android dsh-go build: injects armor prompts into the DSH system prompt, with fallback and conversation deletion.
+- [syuan326/dsh-data-masker](https://github.com/syuan326/dsh-data-masker) — Reversible data masker for DeepSeek Harness: deterministic pseudonymization of text and files backed by a local vault, with one-click unmasking.
+- [xlixseek/dsh-ops-preset](https://github.com/xlixseek/dsh-ops-preset) — Ops-mode preset and safety guardrails for DeepSeek Harness.
