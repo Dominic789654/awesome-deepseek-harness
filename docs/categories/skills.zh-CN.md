@@ -670,3 +670,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [tancy9527/fanqie-novel-studio](https://github.com/tancy9527/fanqie-novel-studio) —— 面向 AI 编程助手的中文小说创作 Skill：先提问理清想法、按门禁检查前置条件，再规划、写作与改写，支持长篇与中短篇。
 - [catsenior507/mcm-workbench](https://github.com/catsenior507/mcm-workbench) —— 非官方的 MCM/ICM 竞赛工作台：OpenAlex/Crossref/arXiv 文献检索、方法卡片、可运行的 Python 模板、LaTeX 起步模板、AI 使用记录与提交检查。
 - [muyangplus/oi-workbench](https://github.com/muyangplus/oi-workbench) —— OI 出题工作台：知识点锁定、数据构造、本地评测，打包 Hydro/HOJ 原生题目包；DSH 的可选 skill-first 插件。
+- [15566lala-hub/git-task-history](https://github.com/15566lala-hub/git-task-history) —— 按任务记录 DeepSeek Harness 的 Git 工作区改动，支持预览和撤销单次任务，保留后续不冲突的修改。MIT 许可。
