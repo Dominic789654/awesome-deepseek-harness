@@ -381,3 +381,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [FinHot](https://finhot.wangdada8208.xyz/en/agent) —— 免费、免鉴权、只读的中英双语财经新闻 Streamable HTTP MCP 服务器（`https://finhot.wangdada8208.xyz/api/mcp`，7 个只读工具：最新快讯、搜索、热点事件、事件时间线、日报/周报/月报）。
 - [4zhmv6zvj2-afk/essay-writer](https://github.com/4zhmv6zvj2-afk/essay-writer) —— 本地学术论文与参考文献 MCP 服务器，可用于 DeepSeek Harness 及标准 stdio MCP 客户端：生成 PDF、支持英澳 Harvard 与 APA 7th 引用格式，并导出 Word .docx。
 - [Mr-Maidong/dsh-mcp-mcp-status](https://github.com/Mr-Maidong/dsh-mcp-mcp-status) —— DSH Web 设置对话框中的 MCP 服务器清单：显示每个已配置 MCP 服务器的状态、传输方式、目标与工具，并支持启用/停用。
+- [95xp4qk8y5-code/axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) —— 本地 MCP 服务器，提供离线安全检查：EVM 字节码反汇编、MCP 工具投毒扫描、依赖 CVE 门禁与 HTTP 402 支付预检。
