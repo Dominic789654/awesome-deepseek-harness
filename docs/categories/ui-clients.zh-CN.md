@@ -2745,7 +2745,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [cccccccccccccy/dsh-session-reminder](https://github.com/cccccccccccccy/dsh-session-reminder) —— DSH 左侧栏提醒：显示运行中的会话数与已完成未读会话数。
 - [hugoacfs/dsh-vesta-theme](https://github.com/hugoacfs/dsh-vesta-theme) —— 面向手机优先的 DeepSeek Harness Web 主题。
 - [Verisw/dsh-skydive](https://github.com/Verisw/dsh-skydive) —— DSH 实时桌面领航 HUD：带屏幕预览、语音输入、标注与接管控制。
-- [seeyaSisyphus/cyberslots](https://github.com/seeyaSisyphus/cyberslots) —— 多引擎桌面 AI agent 客户端，支持 Codex、Claude Code、Kimi Code、opencode、Pi、DSH 与 Antigravity。
+- [seeyaSisyphus/cyberslots](https://github.com/seeyaSisyphus/cyberslots) —— MIT 开源桌面与手机 PWA 客户端，零代理直连 DeepSeek Harness 及另外 7 个本地编程 CLI（Claude Code、Codex、Kimi Code、opencode、Oh My Pi、Pi、Antigravity），支持对话中途保留上下文切换引擎、跨引擎 MCP 子代理（XAgent）、多模型规划/反驳/审计赛马、worktree、影子 Git 回滚与内置 DevTools 浏览器。
 - [xiaokuoluo1993/DSH-ideal-studio](https://github.com/xiaokuoluo1993/DSH-ideal-studio) —— 本地优先的设计工作台：Liquid Glass 界面、自适应上下文坞与本地快照。
 - [Zephinel/dsh-power-suite](https://github.com/Zephinel/dsh-power-suite) —— Web 端界面扩展：增加运行与近期会话面板、会话产物浏览、提示词历史、草稿附件与界面标注。
 
