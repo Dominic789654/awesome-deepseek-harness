@@ -419,3 +419,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [qunzhi007/dsh-task-pilot](https://github.com/qunzhi007/dsh-task-pilot) —— 无人值守自动化完成项目的 DSH 插件：自动审批代答、危险脚本审查、方向纠偏、进度分析、上下文过大自动换新会话、按方案建计划、回收站防误删与双项目协同。
 - [zycskylove520/dsh-engineering-craft](https://github.com/zycskylove520/dsh-engineering-craft) —— DeepSeek Harness 插件套件：阶段闸门、交接产物、项目记忆与多角色子代理流水线，仅基于 DSH 内置插件构建。
 - [ingk888766-cloud/agent-teams-requirement-flow](https://github.com/ingk888766-cloud/agent-teams-requirement-flow) —— 面向多智能体团队的 SPEC 门禁、DAG 有序需求交付流程：已批准 SPEC → 门禁 DAG → 任务 → 证据 → 度量，并提供 DeepSeek Harness Agent Teams 适配器。
+- [xyh892/dsh-better-team](https://github.com/xyh892/dsh-better-team) —— 为 DeepSeek Harness 的智能团队补上生命周期可靠性控制：停止时级联收掉整棵子树、失败成员自动复活、父回合等待子任务、额度耗尽或持续限流时整树切换备用模型，以及卡住任务回收。
