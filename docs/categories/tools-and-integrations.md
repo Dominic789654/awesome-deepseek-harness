@@ -1609,3 +1609,4 @@ _Plugins that give the agent tools for external services (container registries, 
 - [ceasarXuu/narwal-dsh-remote](https://github.com/ceasarXuu/narwal-dsh-remote) — DSH desktop plugin for the Narwal iOS app.
 - [CLAREdevelop/dsh-web-bookmarks](https://github.com/CLAREdevelop/dsh-web-bookmarks) — Local-first bookmark shelf for DeepSeek Harness that opens saved pages in the built-in browser.
 - [unera/dshcli](https://github.com/unera/dshcli) — Unix-socket gateway into a running DeepSeek Harness host, exposing sessions, agent tools and hooks to the dshcli CLI.
+- [MetatechID/dsh-nodehelix](https://github.com/MetatechID/dsh-nodehelix) — NodeHelix model provider for DeepSeek Harness: DeepSeek, GLM and Seed chat models through one OpenAI-compatible API key (paid service, prepaid); MIT.
