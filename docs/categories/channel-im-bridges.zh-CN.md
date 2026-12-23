@@ -387,3 +387,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [PzMNo1/MAgentforWechat](https://github.com/PzMNo1/MAgentforWechat) —— 微信群代理栈：Linux 微信运行时集成、多群机器人、媒体桥、Ciphertool/DSH 工程沙箱与 DSH superagent。
 - [74sharlock/dsh-wechat-gateway](https://github.com/74sharlock/dsh-wechat-gateway) —— 把微信接入 DeepSeek Harness 的网关：扫码绑定，在手机上发指令、收结果，可选自定义人格的聊天 bot。
 - [Brickkkkkk/DChat-Lite](https://github.com/Brickkkkkk/DChat-Lite) —— 面向 DeepSeek Harness 的轻量一对一跨端私聊插件，支持 Codex 与 WorkBuddy 之间互聊。
+- [Brickkkkkk/DeepChat](https://github.com/Brickkkkkk/DeepChat) —— DeepSeek Harness 插件：在 Codex 与 WorkBuddy 之间进行轻量一对一 P2P 文字私聊。
+- [toddpan/dsh-crewmate-feishu](https://github.com/toddpan/dsh-crewmate-feishu) —— 面向 DeepSeek Harness 的 Crewmate（WorkBuddy）任务派发与飞书机器人插件：多 MCP 任务工作台。

@@ -1610,3 +1610,12 @@ _Plugins that give the agent tools for external services (container registries, 
 - [CLAREdevelop/dsh-web-bookmarks](https://github.com/CLAREdevelop/dsh-web-bookmarks) — Local-first bookmark shelf for DeepSeek Harness that opens saved pages in the built-in browser.
 - [unera/dshcli](https://github.com/unera/dshcli) — Unix-socket gateway into a running DeepSeek Harness host, exposing sessions, agent tools and hooks to the dshcli CLI.
 - [MetatechID/dsh-nodehelix](https://github.com/MetatechID/dsh-nodehelix) — NodeHelix model provider for DeepSeek Harness: DeepSeek, GLM and Seed chat models through one OpenAI-compatible API key (paid service, prepaid); MIT.
+- [8cheh/dsh-medit](https://github.com/8cheh/dsh-medit) — medit AI music editor (DAW) as a DSH plugin: left-sidebar panel, MCP tools for the agent, and an OpenAI-compatible shim so the editor assistant uses the model already configured in DSH.
+- [acoaaaum/hiresynapse-dsh-plugin](https://github.com/acoaaaum/hiresynapse-dsh-plugin) — Local-first AI headhunter workbench plugin for DeepSeek Harness.
+- [dawn-lc/dsh-manual-brake](https://github.com/dawn-lc/dsh-manual-brake) — DSH plugin to inspect and manually stop a running tool call from the composer, with per-call cancellation and agent notification.
+- [dawn-lc/dsh-model-request-retry](https://github.com/dawn-lc/dsh-model-request-retry) — Manual retry for failed model requests in DeepSeek Harness.
+- [guozhengit/dsh-meeting-recorder-card](https://github.com/guozhengit/dsh-meeting-recorder-card) — DSH meeting recorder plugin: record from the local microphone or import audio, transcribe offline, and produce meeting minutes as TXT, Markdown and DOCX.
+- [melosic/dsh-go-pick-goods](https://github.com/melosic/dsh-go-pick-goods) — dsh-go product-selection plugin for DeepSeek Harness.
+- [mesocosm-ai/mcl-dsh-cloud-plugin](https://github.com/mesocosm-ai/mcl-dsh-cloud-plugin) — DSH bundle for hosted Mesocosm Cloud Spaces: a right-sidebar Space tab, cloud_space_* agent tools, and SPACE.md context injection.
+- [platonic-solid/dsh-localai](https://github.com/platonic-solid/dsh-localai) — Apple on-device Vision and Foundation Models exposed as DSH tools for local OCR and classification on macOS; bundles a Swift Vision CLI.
+- [wzqinyes/dsh-k8s-manager](https://github.com/wzqinyes/dsh-k8s-manager) — Kubeconfig-based Kubernetes toolkit for DeepSeek Harness: kubectl-backed agent tools plus a sidebar page for cluster overview, logs, connection settings and safety limits.

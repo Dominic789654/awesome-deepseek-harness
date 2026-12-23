@@ -416,3 +416,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [wayblink/kanbanplus](https://github.com/wayblink/kanbanplus) —— KanbanPlus（/kb）：人机共享的事件溯源看板与 `/kb-loop` 多模型持续并发交付流水线（分环节路由中枢/开发/修复/独立只读审查模型、git worktree 滑动槽位调度），提供一站式 `kanbanplus` CLI/MCP/Web UI 与 `@wayblink/kanbanplus-dsh` DSH 插件。
 - [yanglanyin19/dsh-cli-team-console](https://github.com/yanglanyin19/dsh-cli-team-console) —— 把本机已安装的编程 CLI 组成一支可在同一面板中指挥的团队；DSH 插件。
 - [spec-editor/spec-editor](https://github.com/spec-editor/spec-editor) —— 把需求文档经多 agent 辩论转成结构化规格，支持 @implements 标注与七种语言。
+- [qunzhi007/dsh-task-pilot](https://github.com/qunzhi007/dsh-task-pilot) —— 无人值守自动化完成项目的 DSH 插件：自动审批代答、危险脚本审查、方向纠偏、进度分析、上下文过大自动换新会话、按方案建计划、回收站防误删与双项目协同。
+- [zycskylove520/dsh-engineering-craft](https://github.com/zycskylove520/dsh-engineering-craft) —— DeepSeek Harness 插件套件：阶段闸门、交接产物、项目记忆与多角色子代理流水线，仅基于 DSH 内置插件构建。

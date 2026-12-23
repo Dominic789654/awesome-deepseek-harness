@@ -574,3 +574,8 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [tangyixiao/dsh-pr-release-workspace](https://github.com/tangyixiao/dsh-pr-release-workspace) — DSH plugin: a read-only PR and release workspace inside the sidebar — grouped PR lists, diffs, comments, local review notes and independent release facts.
 - [osman3n/dsh-auto-git](https://github.com/osman3n/dsh-auto-git) — Value-first auto-commit and multi-account Git push for DeepSeek Harness, running outside the main conversation.
 - [MajidAsghariTabrizi/dsh-workbench-context](https://github.com/MajidAsghariTabrizi/dsh-workbench-context) — Selects definitions, callers and related tests for a symbol within file and byte limits.
+- [EastChilde/dsh-svn](https://github.com/EastChilde/dsh-svn) — TortoiseSVN-style SVN panel for DeepSeek Harness: working-copy changes, commit history, revision diffs, blame, update/commit/resolve, plus read-only agent tools; handles Windows CJK paths.
+- [gjcmj/dsh-jenkins-release](https://github.com/gjcmj/dsh-jenkins-release) — DeepSeek Harness plugin for triggering, monitoring and releasing Jenkins jobs.
+- [measureer/dsh-overleaf-sync](https://github.com/measureer/dsh-overleaf-sync) — Sync a local LaTeX folder with an Overleaf project from DeepSeek Harness: pull, push, diff, watch and git init.
+- [satanail1122/dsh-mingbai](https://github.com/satanail1122/dsh-mingbai) — Mingbai (明白) for DeepSeek Harness: local code map, project guide and automatic memory for the coding assistant.
+- [StarsExpress/Contour](https://github.com/StarsExpress/Contour) — Version control governance plugin and skill: one policy file defines branch, commit, pull request and merge rules, read by agents and checked by CI.

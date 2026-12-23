@@ -1306,3 +1306,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [NycticoraxWatt/dsh-custom-provider-tweak](https://github.com/NycticoraxWatt/dsh-custom-provider-tweak) —— dsh-custom-provider-settings 的 DSH 0.3 社区分支：全局与按 provider 的请求头、推理默认值与协议兼容性。
 - [erkanguven/deepseek-harness-docker](https://github.com/erkanguven/deepseek-harness-docker) —— 面向 DeepSeek Harness 的 ARM64 Docker 镜像与插件生态。
 - [yukitakasama/dsh-ptc-python-win](https://github.com/yukitakasama/dsh-ptc-python-win) —— Windows 上的 DSH CPython PTC 运行时提供程序。
+- [hcsolakoglu/dsh-turkish](https://github.com/hcsolakoglu/dsh-turkish) —— DeepSeek Harness 界面的土耳其语语言包。
+- [iffiX/neutrino](https://github.com/iffiX/neutrino) —— Neutrino Hub：在自有电脑上一键部署 AI 应用的自托管中枢，集成编码 agent、harness、聊天机器人与本地模型，可从手机或笔记本使用。
+- [Seduce0068/cordis-rs](https://github.com/Seduce0068/cordis-rs) —— 为 DSH 的 GPUI 重实现 PoC 提供的 Rust 版 Cordis 兼容插件运行时。
+- [Turroise/dsh-longer-turn](https://github.com/Turroise/dsh-longer-turn) —— 为 DeepSeek Harness 提供事件驱动的常驻单轮执行与 Claude 风格的过程折叠。

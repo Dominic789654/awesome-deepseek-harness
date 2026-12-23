@@ -383,3 +383,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [PzMNo1/MAgentforWechat](https://github.com/PzMNo1/MAgentforWechat) — WeChat group agent stack: Linux WeChat runtime integration, multi-group bot, media bridge, Ciphertool/DSH sandbox, and DSH superagent.
 - [74sharlock/dsh-wechat-gateway](https://github.com/74sharlock/dsh-wechat-gateway) — WeChat gateway for DeepSeek Harness: QR-code binding, send commands and receive results from the phone, with an optional persona for the chat bot.
 - [Brickkkkkk/DChat-Lite](https://github.com/Brickkkkkk/DChat-Lite) — Lightweight one-to-one P2P text chat plugin for DeepSeek Harness across Codex and WorkBuddy.
+- [Brickkkkkk/DeepChat](https://github.com/Brickkkkkk/DeepChat) — DeepSeek Harness plugin for lightweight one-to-one P2P text chat across Codex and WorkBuddy.
+- [toddpan/dsh-crewmate-feishu](https://github.com/toddpan/dsh-crewmate-feishu) — Crewmate (WorkBuddy) task dispatch plus a Feishu bot for DeepSeek Harness: multi-MCP task workbench and Feishu bot plugin.

@@ -2923,3 +2923,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [aiyinduiwoxiao/dsh-turn](https://github.com/aiyinduiwoxiao/dsh-turn) —— DSH Web 辅助插件：深链、右键与滚轮切换轮次、轮次目录以及目标传送。
 - [Konata9/dsh-terminal-toggle](https://github.com/Konata9/dsh-terminal-toggle) —— DSH 浮动终端面板：Cmd/Ctrl+J 切换，支持多标签、分屏、预热与快捷键。
 - [surpaimb/deepseek-harness-ios](https://github.com/surpaimb/deepseek-harness-ios) —— 在 iPhone 与 iPad 应用中运行 DeepSeek Harness 的独立 Swift SDK：流式 ACP 会话、MCP 工具与用户审批。
+- [Alice-P197/dsh-voice-control](https://github.com/Alice-P197/dsh-voice-control) —— DeepSeek Harness 语音控制插件：唤醒词、声纹、自动发送、语音回复，以及会话/工作区语音命令。
+- [coyomii/dsh-fish-stock](https://github.com/coyomii/dsh-fish-stock) —— DeepSeek Harness 右侧栏自选行情：A 股、指数与港股报价。
+- [dengxiangtian114-cloud/dsh-ohos](https://github.com/dengxiangtian114-cloud/dsh-ohos) —— DeepSeek Harness 的 HarmonyOS / OpenHarmony ArkTS 外壳：内嵌 libnode 运行 dsh web，以 ArkWeb 呈现界面，提供终端、Agents 面板与应用内更新。
+- [fanmao87/dsh-followup](https://github.com/fanmao87/dsh-followup) —— DSH Web 插件：在左侧选中内容后结合会话上下文生成追问，可在侧栏面板或浮窗中显示。
+- [liryu631263/dsh-moonfox-boot](https://github.com/liryu631263/dsh-moonfox-boot) —— 非官方同人制作的 DeepSeek Harness 启动动画（Hsin the Moon Fox），配 AI 生成插画。
+- [zjh19921008/dsh-topbar-tasks](https://github.com/zjh19921008/dsh-topbar-tasks) —— DeepSeek Harness 插件：细长的顶部栏，显示跨工作区的运行中、等待中与出错任务状态。

@@ -2952,3 +2952,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [aiyinduiwoxiao/dsh-turn](https://github.com/aiyinduiwoxiao/dsh-turn) — DSH Web helper: deep links, right-click and mouse-wheel turn switching, a turn table of contents and jump-to-target navigation.
 - [Konata9/dsh-terminal-toggle](https://github.com/Konata9/dsh-terminal-toggle) — Floating terminal panel for DeepSeek Harness, toggled with Cmd/Ctrl+J, with multiple tabs, split view, prewarm and keyboard shortcuts.
 - [surpaimb/deepseek-harness-ios](https://github.com/surpaimb/deepseek-harness-ios) — Independent Swift SDK for running DeepSeek Harness inside iPhone and iPad apps, with streaming ACP sessions, MCP tools and user approvals.
+- [Alice-P197/dsh-voice-control](https://github.com/Alice-P197/dsh-voice-control) — Voice control for DeepSeek Harness: wake word, voiceprint, auto-send, spoken replies and voice commands for sessions and workspaces.
+- [coyomii/dsh-fish-stock](https://github.com/coyomii/dsh-fish-stock) — Right-sidebar watchlist for A-share, index and Hong Kong stock quotes in DeepSeek Harness.
+- [dengxiangtian114-cloud/dsh-ohos](https://github.com/dengxiangtian114-cloud/dsh-ohos) — HarmonyOS / OpenHarmony ArkTS shell for DeepSeek Harness: embedded libnode runs dsh web in an ArkWeb view, with terminal, agents panel and in-app update.
+- [fanmao87/dsh-followup](https://github.com/fanmao87/dsh-followup) — DSH web plugin: select content on the left to get follow-up questions with session context, shown in a sidebar panel or floating window.
+- [liryu631263/dsh-moonfox-boot](https://github.com/liryu631263/dsh-moonfox-boot) — Unofficial fan-made Hsin the Moon Fox boot animation for DeepSeek Harness with AI-generated fan art.
+- [zjh19921008/dsh-topbar-tasks](https://github.com/zjh19921008/dsh-topbar-tasks) — DeepSeek Harness plugin: a slim top bar showing running, waiting and error task status across workspaces.

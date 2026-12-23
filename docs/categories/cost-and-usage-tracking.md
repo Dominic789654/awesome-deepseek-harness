@@ -651,3 +651,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [LMKcn/dsh-opencode-go-credit](https://github.com/LMKcn/dsh-opencode-go-credit) — Forecasts usable tokens and converts OpenCode Go / Go Plus quota value between USD and CNY inside DeepSeek Harness.
 - [LxxfyHcc/dsh-antdigital-credits](https://github.com/LxxfyHcc/dsh-antdigital-credits) — Shows AntDigital MaaS Token Plan credits, expiry and balance in DeepSeek Harness, with one-click console login.
 - [syuan326/dsh-model-guard](https://github.com/syuan326/dsh-model-guard) — LLM middleware for DeepSeek Harness: side-task routing, deterministic tool ordering, reasoningEffort pinning and a KV cache hit-rate sentinel.
+- [ShenpingDD/dsh-arkcodingplan-usage](https://github.com/ShenpingDD/dsh-arkcodingplan-usage) — Volcano Ark Coding Plan usage bar for DeepSeek Harness: remaining 5-hour, weekly and monthly quota and reset countdown beside the web composer.

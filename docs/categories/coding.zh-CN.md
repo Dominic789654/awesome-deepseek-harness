@@ -571,3 +571,8 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [tangyixiao/dsh-pr-release-workspace](https://github.com/tangyixiao/dsh-pr-release-workspace) —— DSH 插件：侧边栏内的只读 PR 与发布工作区——分组 PR 列表、diff、评论、本地评审笔记与多项独立发布事实。
 - [osman3n/dsh-auto-git](https://github.com/osman3n/dsh-auto-git) —— DeepSeek Harness 的价值优先自动提交与多账号 Git 推送插件，在主对话之外运行。
 - [MajidAsghariTabrizi/dsh-workbench-context](https://github.com/MajidAsghariTabrizi/dsh-workbench-context) —— 在文件数量和字节预算内，为指定符号筛选定义、调用位置和相关测试。
+- [EastChilde/dsh-svn](https://github.com/EastChilde/dsh-svn) —— DSH 的 TortoiseSVN 风格 SVN 面板：工作副本变更、提交历史、版本差异、blame、update/commit/resolve，并提供只读 agent 工具；兼容 Windows 中文路径。
+- [gjcmj/dsh-jenkins-release](https://github.com/gjcmj/dsh-jenkins-release) —— 用于触发、监控与发布 Jenkins 任务的 DeepSeek Harness 插件。
+- [measureer/dsh-overleaf-sync](https://github.com/measureer/dsh-overleaf-sync) —— 在 DeepSeek Harness 中把本地 LaTeX 目录与 Overleaf 项目同步：支持 pull、push、diff、watch 与 git init。
+- [satanail1122/dsh-mingbai](https://github.com/satanail1122/dsh-mingbai) —— 明白 Mingbai：DeepSeek Harness 的本地代码地图、项目说明书与编程助手自动记忆插件。
+- [StarsExpress/Contour](https://github.com/StarsExpress/Contour) —— 版本控制治理插件与 skill：用一份策略文件定义分支、提交、PR 与合并规则，供 agent 读取并由 CI 校验。

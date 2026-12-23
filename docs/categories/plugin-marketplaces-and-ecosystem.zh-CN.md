@@ -350,3 +350,5 @@ _插件市场、安装管理器、索引与生态工具。_
 - [ZJ929-max/dsh-plugins](https://github.com/ZJ929-max/dsh-plugins) —— DSH 插件整合包：一次装齐或按需单装的元包，附 format 1 市场索引。
 - [Salixialu/dsh-cross-profile](https://github.com/Salixialu/dsh-cross-profile) —— Linear 风格的 DSH 插件管理器：跨 profile 对比、安装、挂载与整理插件，并支持克隆与安全删除 profile。
 - [XTA007/dsh-ai-plugin-manager](https://github.com/XTA007/dsh-ai-plugin-manager) —— DSH 插件管理器：以卡片形式展示已安装插件，附 AI 生成的中文名称与一句话说明，并支持一键开关。
+- [1xjinfeng2/deep-seek](https://github.com/1xjinfeng2/deep-seek) —— DSH 插件市场插件：通过 agent 工具搜索、查看与安装 DSH 插件，并在插件管理器中提供发现/已安装面板。
+- [Lornatang/dsh-plugin](https://github.com/Lornatang/dsh-plugin) —— Lornatang 维护的一组可独立安装的 DeepSeek Harness 插件包，覆盖 Atlassian、GitHub、安全与工作流等方向。

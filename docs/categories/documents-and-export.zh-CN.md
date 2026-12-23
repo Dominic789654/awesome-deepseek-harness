@@ -147,3 +147,4 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [alexqingfu/dsh-book-reader](https://github.com/alexqingfu/dsh-book-reader) —— 读书台——DeepSeek Harness 的读书插件：导入 TXT/MD/EPUB/PDF 与读书记录包、选段向 AI 提问、笔记检索、导出分享。
 - [GIT121995/dsh-readkit](https://github.com/GIT121995/dsh-readkit) —— 把本地书籍（EPUB/PDF/DOCX）转为可检索章节的 DSH 插件，提供费曼式阅读、阅读库侧边栏、翻译、查词、生词本与 FSRS 复习。
 - [syuan326/dsh-worklog-auto](https://github.com/syuan326/dsh-worklog-auto) —— DSH 工作日志生成器：汇总多仓库 Git 提交与 DSH 会话活动，输出每日与每周 Markdown 报告。
+- [EastChilde/dsh-worklog](https://github.com/EastChilde/dsh-worklog) —— DSH 工作记录插件：今天/回顾/项目三视图、快速记录与撤销、月历回看与周报，并提供 agent 工具；数据只存本机 JSON。

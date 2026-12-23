@@ -1610,3 +1610,12 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [CLAREdevelop/dsh-web-bookmarks](https://github.com/CLAREdevelop/dsh-web-bookmarks) —— 本地优先的书签架插件，在 DSH 内置浏览器中打开收藏的页面。
 - [unera/dshcli](https://github.com/unera/dshcli) —— 通过 Unix socket 接入运行中的 DSH 宿主，向 dshcli 命令行暴露会话、agent 工具与钩子。
 - [MetatechID/dsh-nodehelix](https://github.com/MetatechID/dsh-nodehelix) —— DeepSeek Harness 的 NodeHelix 模型提供方插件：用一个 OpenAI 兼容的 API 密钥使用 DeepSeek、GLM 与 Seed 对话模型（付费服务，预充值），MIT 许可。
+- [8cheh/dsh-medit](https://github.com/8cheh/dsh-medit) —— 把 medit AI 音乐编辑器（DAW）做成 DSH 插件：左侧栏面板、供 agent 使用的 MCP 工具，以及让编辑器助手复用 DSH 已配置模型的 OpenAI 兼容层。
+- [acoaaaum/hiresynapse-dsh-plugin](https://github.com/acoaaaum/hiresynapse-dsh-plugin) —— 面向 DeepSeek Harness 的本地优先 AI 猎头工作台插件。
+- [dawn-lc/dsh-manual-brake](https://github.com/dawn-lc/dsh-manual-brake) —— DSH 插件：从输入框查看并手动中止正在运行的工具调用，支持按次取消并通知 agent。
+- [dawn-lc/dsh-model-request-retry](https://github.com/dawn-lc/dsh-model-request-retry) —— 为 DeepSeek Harness 中失败的模型请求提供手动重试。
+- [guozhengit/dsh-meeting-recorder-card](https://github.com/guozhengit/dsh-meeting-recorder-card) —— DSH 会议录音插件：本机麦克风录音或导入音频，离线转写，输出 TXT、Markdown 与 DOCX 会议纪要。
+- [melosic/dsh-go-pick-goods](https://github.com/melosic/dsh-go-pick-goods) —— DSH 的 dsh-go 选品插件。
+- [mesocosm-ai/mcl-dsh-cloud-plugin](https://github.com/mesocosm-ai/mcl-dsh-cloud-plugin) —— 面向托管 Mesocosm Cloud Spaces 的 DSH 插件包：右侧栏 Space 标签页、cloud_space_* agent 工具，以及 SPACE.md 上下文注入。
+- [platonic-solid/dsh-localai](https://github.com/platonic-solid/dsh-localai) —— 把 Apple 端侧 Vision 与 Foundation Models 作为 DSH 工具，用于 macOS 本地 OCR 与分类；内置 Swift Vision 命令行工具。
+- [wzqinyes/dsh-k8s-manager](https://github.com/wzqinyes/dsh-k8s-manager) —— 面向 DeepSeek Harness 的 Kubeconfig Kubernetes 工具集：基于 kubectl 的 agent 工具，并提供集群概览、日志、连接设置与安全限制的侧边栏页面。
