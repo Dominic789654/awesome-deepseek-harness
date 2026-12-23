@@ -579,3 +579,5 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [measureer/dsh-overleaf-sync](https://github.com/measureer/dsh-overleaf-sync) — Sync a local LaTeX folder with an Overleaf project from DeepSeek Harness: pull, push, diff, watch and git init.
 - [satanail1122/dsh-mingbai](https://github.com/satanail1122/dsh-mingbai) — Mingbai (明白) for DeepSeek Harness: local code map, project guide and automatic memory for the coding assistant.
 - [StarsExpress/Contour](https://github.com/StarsExpress/Contour) — Version control governance plugin and skill: one policy file defines branch, commit, pull request and merge rules, read by agents and checked by CI.
+- [0disoft/dsh-blindspot](https://github.com/0disoft/dsh-blindspot) — Context-aware coding reminders and opt-in verification for DeepSeek Flash in DeepSeek Harness.
+- [luzhenxing/dsh-git-card](https://github.com/luzhenxing/dsh-git-card) — Show Git status, branches, changes, recent commits and stashes inside DeepSeek Harness conversations.

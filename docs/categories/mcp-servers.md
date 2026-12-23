@@ -389,3 +389,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [4zhmv6zvj2-afk/essay-writer](https://github.com/4zhmv6zvj2-afk/essay-writer) — Local MCP server for academic essays and referencing, usable with DeepSeek Harness and standard stdio MCP clients: PDF output, UK/AU Harvard and APA 7th citation styles, and Word .docx export.
 - [Mr-Maidong/dsh-mcp-mcp-status](https://github.com/Mr-Maidong/dsh-mcp-mcp-status) — MCP server inventory in the DSH Web settings dialog: status, transport, target, tools and enable/disable controls for each configured MCP server.
 - [95xp4qk8y5-code/axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Local MCP server with offline security checks: EVM bytecode disassembly, MCP tool-poisoning scanning, dependency CVE gating and HTTP 402 payment preflight.
+- [morning-start/dsh-context-enhance](https://github.com/morning-start/dsh-context-enhance) — Toggle context-enhancement MCP providers (CodeGraph, Sidegraph, Serena, Context Mode) from Settings.
+- [zylhuang/DSH-excelcli](https://github.com/zylhuang/DSH-excelcli) — ExcelMcp excelcli plugin for live desktop Excel workbooks.

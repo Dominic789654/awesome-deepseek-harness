@@ -148,3 +148,5 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [GIT121995/dsh-readkit](https://github.com/GIT121995/dsh-readkit) —— 把本地书籍（EPUB/PDF/DOCX）转为可检索章节的 DSH 插件，提供费曼式阅读、阅读库侧边栏、翻译、查词、生词本与 FSRS 复习。
 - [syuan326/dsh-worklog-auto](https://github.com/syuan326/dsh-worklog-auto) —— DSH 工作日志生成器：汇总多仓库 Git 提交与 DSH 会话活动，输出每日与每周 Markdown 报告。
 - [EastChilde/dsh-worklog](https://github.com/EastChilde/dsh-worklog) —— DSH 工作记录插件：今天/回顾/项目三视图、快速记录与撤销、月历回看与周报，并提供 agent 工具；数据只存本机 JSON。
+- [azkbzxf/dsh-RetainPDF](https://github.com/azkbzxf/dsh-RetainPDF) —— 保留版式的 PDF 翻译：本地 PP-OCRv6 OCR、复用 DSH 模型、双语对照校对。
+- [boboand31/dsh-produced-files](https://github.com/boboand31/dsh-produced-files) —— 对话中的文件夹按钮：列出通过 DeepSeek Harness 产出的 Word/PDF/PPT/Excel 文档与输出文件夹，并可侧栏预览。

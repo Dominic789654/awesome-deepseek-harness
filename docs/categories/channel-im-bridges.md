@@ -385,3 +385,4 @@ _Bridges DSH into chat platforms and messaging channels._
 - [Brickkkkkk/DChat-Lite](https://github.com/Brickkkkkk/DChat-Lite) — Lightweight one-to-one P2P text chat plugin for DeepSeek Harness across Codex and WorkBuddy.
 - [Brickkkkkk/DeepChat](https://github.com/Brickkkkkk/DeepChat) — DeepSeek Harness plugin for lightweight one-to-one P2P text chat across Codex and WorkBuddy.
 - [toddpan/dsh-crewmate-feishu](https://github.com/toddpan/dsh-crewmate-feishu) — Crewmate (WorkBuddy) task dispatch plus a Feishu bot for DeepSeek Harness: multi-MCP task workbench and Feishu bot plugin.
+- [imysl0/DSH-DC-Bridge](https://github.com/imysl0/DSH-DC-Bridge) — DeltaChat bot bridge for DeepSeek Harness (webxdc app support).

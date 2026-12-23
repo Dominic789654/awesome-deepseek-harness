@@ -389,3 +389,4 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [Brickkkkkk/DChat-Lite](https://github.com/Brickkkkkk/DChat-Lite) —— 面向 DeepSeek Harness 的轻量一对一跨端私聊插件，支持 Codex 与 WorkBuddy 之间互聊。
 - [Brickkkkkk/DeepChat](https://github.com/Brickkkkkk/DeepChat) —— DeepSeek Harness 插件：在 Codex 与 WorkBuddy 之间进行轻量一对一 P2P 文字私聊。
 - [toddpan/dsh-crewmate-feishu](https://github.com/toddpan/dsh-crewmate-feishu) —— 面向 DeepSeek Harness 的 Crewmate（WorkBuddy）任务派发与飞书机器人插件：多 MCP 任务工作台。
+- [imysl0/DSH-DC-Bridge](https://github.com/imysl0/DSH-DC-Bridge) —— DeepSeek Harness 的 DeltaChat 机器人桥接（支持 webxdc 应用）。

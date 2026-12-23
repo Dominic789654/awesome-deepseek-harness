@@ -605,3 +605,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [NNNightglow/dsh-work-discipline](https://github.com/NNNightglow/dsh-work-discipline) — Work-discipline plugin for DeepSeek Harness: periodic progress checkpoints to the user, optional tool-call budgets, and a root-cause stop line.
 - [scotthuang/agent-knock-knock](https://github.com/scotthuang/agent-knock-knock) — Delegate from OpenClaw, Pi or DeepSeek Harness to existing Codex CLI, Codex Desktop and Claude Code sessions, tracking progress and results.
 - [xyonium/dsh-subagent-agy-slots](https://github.com/xyonium/dsh-subagent-agy-slots) — DeepSeek Harness subagent for Google Antigravity CLI (agy): per-call model, effort, mode and multi-account slots.
+- [3xzn/dsh-inquiry](https://github.com/3xzn/dsh-inquiry) — 问学 · Inquiry: self-directed learning plugin — follow your own questions across disciplines, retrace how an idea took shape, and let the AI adapt its teaching.
+- [CMD128/dsh-super-assistant](https://github.com/CMD128/dsh-super-assistant) — Personal assistant plugin: cross-session delegation, task board, result callbacks and Markdown memory.

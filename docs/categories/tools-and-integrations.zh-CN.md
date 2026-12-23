@@ -1619,3 +1619,7 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [mesocosm-ai/mcl-dsh-cloud-plugin](https://github.com/mesocosm-ai/mcl-dsh-cloud-plugin) —— 面向托管 Mesocosm Cloud Spaces 的 DSH 插件包：右侧栏 Space 标签页、cloud_space_* agent 工具，以及 SPACE.md 上下文注入。
 - [platonic-solid/dsh-localai](https://github.com/platonic-solid/dsh-localai) —— 把 Apple 端侧 Vision 与 Foundation Models 作为 DSH 工具，用于 macOS 本地 OCR 与分类；内置 Swift Vision 命令行工具。
 - [wzqinyes/dsh-k8s-manager](https://github.com/wzqinyes/dsh-k8s-manager) —— 面向 DeepSeek Harness 的 Kubeconfig Kubernetes 工具集：基于 kubectl 的 agent 工具，并提供集群概览、日志、连接设置与安全限制的侧边栏页面。
+- [changjiang91/dsh-whale-cj](https://github.com/changjiang91/dsh-whale-cj) —— B 站 + 抖音双平台刷视频插件：推荐流、看视频，以及半自动 / 全自动评论。
+- [Fishquito7/dsh-gitbash](https://github.com/Fishquito7/dsh-gitbash) —— 在 Windows 上给 DSH 真正的 bash 工具：直接调用 bash，无需 PowerShell 转义，也没有引号地狱。
+- [iimaguest/dsh-automated-instructions](https://github.com/iimaguest/dsh-automated-instructions) —— 确定性触发器：准备文本并将其送入 DeepSeek Harness 会话。
+- [ikeyuchen/dsh-motrix](https://github.com/ikeyuchen/dsh-motrix) —— 用本地 Motrix 引擎下载大文件：多线程、断点续传，支持 HTTP/FTP/磁力/.torrent。

@@ -1310,3 +1310,5 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [iffiX/neutrino](https://github.com/iffiX/neutrino) —— Neutrino Hub：在自有电脑上一键部署 AI 应用的自托管中枢，集成编码 agent、harness、聊天机器人与本地模型，可从手机或笔记本使用。
 - [Seduce0068/cordis-rs](https://github.com/Seduce0068/cordis-rs) —— 为 DSH 的 GPUI 重实现 PoC 提供的 Rust 版 Cordis 兼容插件运行时。
 - [Turroise/dsh-longer-turn](https://github.com/Turroise/dsh-longer-turn) —— 为 DeepSeek Harness 提供事件驱动的常驻单轮执行与 Claude 风格的过程折叠。
+- [222Cube/dsh-brain-route](https://github.com/222Cube/dsh-brain-route) —— DSH 上下文预处理插件：本地闸门与路由、简单任务通道、双语别名、候选分类与夜间报告，可选接入 embedding / LLM 命名。
+- [yuhuzizai123651/dsh-longcat-pool](https://github.com/yuhuzizai123651/dsh-longcat-pool) —— LongCat 多 Key 轮换池：填入多个 API Key 后请求自动轮换，并在 429/402/401 时自动故障转移。

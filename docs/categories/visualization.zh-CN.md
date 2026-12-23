@@ -391,3 +391,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [lyh20073/orca-intelligent-ui](https://github.com/lyh20073/orca-intelligent-ui) —— 在 Orca 与 DeepSeek Harness 对话中渲染交互图解：可组合可复用组件、联动滑块与图表，并附带示例演示；双端交互图解与组件库。
 - [hjyya/dsh-breath-show](https://github.com/hjyya/dsh-breath-show) —— 把第三方 DSH 插件、工具与技能的调用显示为「鬼灭之刃」风格的呼吸法招式。
 - [gifts1912/markdown-mindmap-inkmap](https://github.com/gifts1912/markdown-mindmap-inkmap) —— 适用于 DeepSeek Harness、VS Code、Cursor 与 Claude 的 Markdown 思维导图与 Mermaid 流程图插件：把 AI 生成的 Markdown 转为可编辑思维导图与逻辑图，支持画布编辑表格与图表、粘贴图片到 .assets。
+- [Jerryyyyy1/dsh-blocks](https://github.com/Jerryyyyy1/dsh-blocks) —— DSH 对话回复的主题自适应结构化块（YAML 围栏）：callout、指标、图表、对比、时间线、步骤、进度、事实、四象限与表格。
