@@ -601,3 +601,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [ConnerJeff/darwin-life-tree](https://github.com/ConnerJeff/darwin-life-tree) —— 达尔文生命树：脱敏开源的 DeepSeek Harness Agent 插件包（独立版，不含历史数据）。
 - [songzijiang/dsh-multi-subagent](https://github.com/songzijiang/dsh-multi-subagent) —— 在 DeepSeek Harness 中把 Antigravity CLI、Codex CLI、Claude Code CLI 作为可切换的外部 ACP 子代理运行，支持模型、权限与提示控制。
 - [Turroise/dsh-agent-identity](https://github.com/Turroise/dsh-agent-identity) —— DSH 会话身份（Main/Sub、Lead/Member）、dsh-bridge 工具与 CLI，以及由 policy.json 驱动的成本闸门。
+- [kelvinxuande/dsh-apps](https://github.com/kelvinxuande/dsh-apps) —— DeepSeek Harness 的 Apps Agent：一次构建、复用已验证部件，新部件在沙盒中试运行，由宿主代码而非 agent 决定是否安装。
+- [WuMingZe01/ecommerce-visual-workbench](https://github.com/WuMingZe01/ecommerce-visual-workbench) —— DSH 桌面版视觉工作台：按款号与颜色整理商品实拍，本地制作主图、详情页与视频。

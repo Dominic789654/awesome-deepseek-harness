@@ -1606,3 +1606,6 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [parth271216/RepoStride](https://github.com/parth271216/RepoStride) —— 在重复编码任务中记住曾配合工作的文件与测试以节省 token；本地优先的开源工具，支持 Claude Code、Codex 与 DeepSeek Harness。
 - [shallinta/dsh-session-gateway](https://github.com/shallinta/dsh-session-gateway) —— 让外部 Agent 与 DSH 里已有的会话沟通。
 - [Z2IRIM/DshLink](https://github.com/Z2IRIM/DshLink) —— DSH 远程手机访问：支持 TLS、按用户角色、Cloudflare Tunnel、mTLS / WebCrypto 设备授权与蜜罐入口。
+- [ceasarXuu/narwal-dsh-remote](https://github.com/ceasarXuu/narwal-dsh-remote) —— 面向 Narwal iOS 应用的 DSH 桌面插件。
+- [CLAREdevelop/dsh-web-bookmarks](https://github.com/CLAREdevelop/dsh-web-bookmarks) —— 本地优先的书签架插件，在 DSH 内置浏览器中打开收藏的页面。
+- [unera/dshcli](https://github.com/unera/dshcli) —— 通过 Unix socket 接入运行中的 DSH 宿主，向 dshcli 命令行暴露会话、agent 工具与钩子。

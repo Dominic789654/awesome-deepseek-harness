@@ -349,3 +349,4 @@ _插件市场、安装管理器、索引与生态工具。_
 - [yogsoth-ai/bindrune](https://github.com/yogsoth-ai/bindrune) —— 用一条命令在不同 AI Agent 间启用或停用 skill 包的 CLI。
 - [ZJ929-max/dsh-plugins](https://github.com/ZJ929-max/dsh-plugins) —— DSH 插件整合包：一次装齐或按需单装的元包，附 format 1 市场索引。
 - [Salixialu/dsh-cross-profile](https://github.com/Salixialu/dsh-cross-profile) —— Linear 风格的 DSH 插件管理器：跨 profile 对比、安装、挂载与整理插件，并支持克隆与安全删除 profile。
+- [XTA007/dsh-ai-plugin-manager](https://github.com/XTA007/dsh-ai-plugin-manager) —— DSH 插件管理器：以卡片形式展示已安装插件，附 AI 生成的中文名称与一句话说明，并支持一键开关。

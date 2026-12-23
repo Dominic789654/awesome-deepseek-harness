@@ -2920,3 +2920,6 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [liugangnhm/agents-dock](https://github.com/liugangnhm/agents-dock) —— 跨 agent 桌面会话中枢与一键切换 HUD：支持 Antigravity、DeepSeek Harness 及可扩展终端适配器。
 - [lyonleeeee/dsh-antigravity-soul](https://github.com/lyonleeeee/dsh-antigravity-soul) —— Google Antigravity 风格 DSH 主题（保留 DeepSeek 鲸鱼品牌）：鲸鱼首页水印与问候语、输入框上方节日雪点带、四边铺满表面。
 - [OnesZhang/dsh-ongoing-sessions](https://github.com/OnesZhang/dsh-ongoing-sessions) —— 在 DSH 侧边栏的「更多」与「工作区」之间加一个可折叠的「进行中会话」分区，集中显示需要我处理、正在运行、已完成未读以及近期活跃（最多五条）的会话，每行带状态点、工作区短标和相对时间，点击即可打开会话。（MIT）
+- [aiyinduiwoxiao/dsh-turn](https://github.com/aiyinduiwoxiao/dsh-turn) —— DSH Web 辅助插件：深链、右键与滚轮切换轮次、轮次目录以及目标传送。
+- [Konata9/dsh-terminal-toggle](https://github.com/Konata9/dsh-terminal-toggle) —— DSH 浮动终端面板：Cmd/Ctrl+J 切换，支持多标签、分屏、预热与快捷键。
+- [surpaimb/deepseek-harness-ios](https://github.com/surpaimb/deepseek-harness-ios) —— 在 iPhone 与 iPad 应用中运行 DeepSeek Harness 的独立 Swift SDK：流式 ACP 会话、MCP 工具与用户审批。

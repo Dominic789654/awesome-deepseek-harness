@@ -651,3 +651,4 @@ _token 用量、成本看板与预算告警插件。_
 - [Li-Binzhuang/dsh-whale-widget-custom](https://github.com/Li-Binzhuang/dsh-whale-widget-custom) —— DSH 小鲸鱼记账挂件个人定制版：可切换主余额来源，并可自定义余额/账单接口。
 - [LMKcn/dsh-opencode-go-credit](https://github.com/LMKcn/dsh-opencode-go-credit) —— 在 DeepSeek Harness 中预测可用 token，并在美元与人民币之间换算 OpenCode Go / Go Plus 额度价值。
 - [LxxfyHcc/dsh-antdigital-credits](https://github.com/LxxfyHcc/dsh-antdigital-credits) —— 在 DeepSeek Harness 中显示 AntDigital MaaS Token Plan 的额度、到期时间与余额，支持一键登录控制台。
+- [syuan326/dsh-model-guard](https://github.com/syuan326/dsh-model-guard) —— DSH 的 LLM 中间件：侧任务路由、确定性工具排序、reasoningEffort 固定与 KV 缓存命中率哨兵。
