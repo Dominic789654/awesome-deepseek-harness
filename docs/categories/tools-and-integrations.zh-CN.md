@@ -1609,3 +1609,4 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [ceasarXuu/narwal-dsh-remote](https://github.com/ceasarXuu/narwal-dsh-remote) —— 面向 Narwal iOS 应用的 DSH 桌面插件。
 - [CLAREdevelop/dsh-web-bookmarks](https://github.com/CLAREdevelop/dsh-web-bookmarks) —— 本地优先的书签架插件，在 DSH 内置浏览器中打开收藏的页面。
 - [unera/dshcli](https://github.com/unera/dshcli) —— 通过 Unix socket 接入运行中的 DSH 宿主，向 dshcli 命令行暴露会话、agent 工具与钩子。
+- [MetatechID/dsh-nodehelix](https://github.com/MetatechID/dsh-nodehelix) —— DeepSeek Harness 的 NodeHelix 模型提供方插件：用一个 OpenAI 兼容的 API 密钥使用 DeepSeek、GLM 与 Seed 对话模型（付费服务，预充值），MIT 许可。
