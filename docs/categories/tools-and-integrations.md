@@ -1619,3 +1619,7 @@ _Plugins that give the agent tools for external services (container registries, 
 - [mesocosm-ai/mcl-dsh-cloud-plugin](https://github.com/mesocosm-ai/mcl-dsh-cloud-plugin) — DSH bundle for hosted Mesocosm Cloud Spaces: a right-sidebar Space tab, cloud_space_* agent tools, and SPACE.md context injection.
 - [platonic-solid/dsh-localai](https://github.com/platonic-solid/dsh-localai) — Apple on-device Vision and Foundation Models exposed as DSH tools for local OCR and classification on macOS; bundles a Swift Vision CLI.
 - [wzqinyes/dsh-k8s-manager](https://github.com/wzqinyes/dsh-k8s-manager) — Kubeconfig-based Kubernetes toolkit for DeepSeek Harness: kubectl-backed agent tools plus a sidebar page for cluster overview, logs, connection settings and safety limits.
+- [changjiang91/dsh-whale-cj](https://github.com/changjiang91/dsh-whale-cj) — Video-browsing plugin for Bilibili and Douyin: recommendation feed, video playback and semi-automatic or automatic commenting.
+- [Fishquito7/dsh-gitbash](https://github.com/Fishquito7/dsh-gitbash) — Give DSH a real bash tool on Windows: call bash directly, without PowerShell escaping or quoting issues.
+- [iimaguest/dsh-automated-instructions](https://github.com/iimaguest/dsh-automated-instructions) — Deterministic triggers that prepare text and steer it into a DeepSeek Harness session.
+- [ikeyuchen/dsh-motrix](https://github.com/ikeyuchen/dsh-motrix) — Download large files with the local Motrix engine: multi-threaded, resumable downloads over HTTP/FTP/magnet/.torrent.

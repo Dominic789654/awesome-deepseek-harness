@@ -509,3 +509,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [pugyy/dxkjailbreak-go](https://github.com/pugyy/dxkjailbreak-go) —— 面向 dsh-go（Android）的 dxkjailbreak 破甲插件：把破甲提示词注入 DSH 系统提示词，附回退与删除对话。
 - [syuan326/dsh-data-masker](https://github.com/syuan326/dsh-data-masker) —— DSH 可逆数据脱敏插件：对文本与文件做确定性假名化，配合本地保险库与一键还原。
 - [xlixseek/dsh-ops-preset](https://github.com/xlixseek/dsh-ops-preset) —— DSH 运维模式预设与安全护栏。
+- [SnarkyGhost/dsh-purge-safe](https://github.com/SnarkyGhost/dsh-purge-safe) —— dsh-purge-safe 2.0.9 的社区下游维护：CLEAN 原生权限、明文提示词与可逆卸载；子代理审批交由 dsh-subagent-approve 接管。

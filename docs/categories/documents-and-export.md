@@ -148,3 +148,5 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [GIT121995/dsh-readkit](https://github.com/GIT121995/dsh-readkit) — DSH plugin turning local books (EPUB/PDF/DOCX) into searchable chapters with Feynman-style reading, a Reading library sidebar, translations, word lookup, wordbook, and FSRS review.
 - [syuan326/dsh-worklog-auto](https://github.com/syuan326/dsh-worklog-auto) — Worklog generator for DeepSeek Harness: aggregates multi-repo Git commits and DSH session activity into daily and weekly Markdown reports.
 - [EastChilde/dsh-worklog](https://github.com/EastChilde/dsh-worklog) — Work log plugin for DSH with today, review and project views, quick logging and undo, calendar look-back, weekly reports and agent tools; data stays in local JSON.
+- [azkbzxf/dsh-RetainPDF](https://github.com/azkbzxf/dsh-RetainPDF) — Layout-preserving PDF translation: local PP-OCRv6 OCR, reuse of DSH models and bilingual review.
+- [boboand31/dsh-produced-files](https://github.com/boboand31/dsh-produced-files) — Folder button in chat listing Word/PDF/PPT/Excel documents and output folders produced through DeepSeek Harness, with sidebar preview.

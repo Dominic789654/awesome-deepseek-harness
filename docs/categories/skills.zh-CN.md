@@ -671,3 +671,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [catsenior507/mcm-workbench](https://github.com/catsenior507/mcm-workbench) —— 非官方的 MCM/ICM 竞赛工作台：OpenAlex/Crossref/arXiv 文献检索、方法卡片、可运行的 Python 模板、LaTeX 起步模板、AI 使用记录与提交检查。
 - [muyangplus/oi-workbench](https://github.com/muyangplus/oi-workbench) —— OI 出题工作台：知识点锁定、数据构造、本地评测，打包 Hydro/HOJ 原生题目包；DSH 的可选 skill-first 插件。
 - [15566lala-hub/git-task-history](https://github.com/15566lala-hub/git-task-history) —— 按任务记录 DeepSeek Harness 的 Git 工作区改动，支持预览和撤销单次任务，保留后续不冲突的修改。MIT 许可。
+- [Hamlinliao/dsh-creative-studio](https://github.com/Hamlinliao/dsh-creative-studio) —— 基于 skill 的插件：以 agent 化创作流程把想法做成完整的交互式数字作品。

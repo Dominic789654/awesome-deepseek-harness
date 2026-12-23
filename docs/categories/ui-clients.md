@@ -2958,3 +2958,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [fanmao87/dsh-followup](https://github.com/fanmao87/dsh-followup) — DSH web plugin: select content on the left to get follow-up questions with session context, shown in a sidebar panel or floating window.
 - [liryu631263/dsh-moonfox-boot](https://github.com/liryu631263/dsh-moonfox-boot) — Unofficial fan-made Hsin the Moon Fox boot animation for DeepSeek Harness with AI-generated fan art.
 - [zjh19921008/dsh-topbar-tasks](https://github.com/zjh19921008/dsh-topbar-tasks) — DeepSeek Harness plugin: a slim top bar showing running, waiting and error task status across workspaces.
+- [2750599332-art/dsh-inkwell](https://github.com/2750599332-art/dsh-inkwell) — One-click prompt enhancement in the composer toolbar, with style keywords and an independent enhancement-model setting.
+- [ash-qw/dsh-theme-prts](https://github.com/ash-qw/dsh-theme-prts) — Unofficial, personal non-commercial Arknights P.R.T.S. fan UI theme for DeepSeek Harness.
+- [KeYu0Fan/dsh-notepad-ctrlf](https://github.com/KeYu0Fan/dsh-notepad-ctrlf) — Notepad-style Ctrl+F for DeepSeek Harness: full-history in-chat find with native selection highlight.
+- [nemoMeng/dsh-presence-mode](https://github.com/nemoMeng/dsh-presence-mode) — Per-chat live-operator switch: the AI can pause complex or vague work to ask one key question, with editable suggested answers, a custom reply or "let AI decide".
+- [WANG235-CELL/dsh-prompt-improver](https://github.com/WANG235-CELL/dsh-prompt-improver) — Prompt enhancer button in the composer: iterative LLM optimization with a local rule-engine fallback.
+- [ZhongYiSS/body-of-fish](https://github.com/ZhongYiSS/body-of-fish) — Body of the Fish (本鱼陪伴 · 身体): a blue big-fat-fish desktop companion on Windows — a standalone Electron window that can connect to DeepSeek Harness.

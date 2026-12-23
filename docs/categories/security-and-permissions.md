@@ -504,3 +504,4 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [pugyy/dxkjailbreak-go](https://github.com/pugyy/dxkjailbreak-go) — dxkjailbreak plugin for the Android dsh-go build: injects armor prompts into the DSH system prompt, with fallback and conversation deletion.
 - [syuan326/dsh-data-masker](https://github.com/syuan326/dsh-data-masker) — Reversible data masker for DeepSeek Harness: deterministic pseudonymization of text and files backed by a local vault, with one-click unmasking.
 - [xlixseek/dsh-ops-preset](https://github.com/xlixseek/dsh-ops-preset) — Ops-mode preset and safety guardrails for DeepSeek Harness.
+- [SnarkyGhost/dsh-purge-safe](https://github.com/SnarkyGhost/dsh-purge-safe) — Community downstream maintenance of dsh-purge-safe 2.0.9: clean native permissions, plain-text prompts and reversible uninstall; subagent approval is handled by dsh-subagent-approve.

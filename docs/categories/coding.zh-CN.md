@@ -576,3 +576,5 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [measureer/dsh-overleaf-sync](https://github.com/measureer/dsh-overleaf-sync) —— 在 DeepSeek Harness 中把本地 LaTeX 目录与 Overleaf 项目同步：支持 pull、push、diff、watch 与 git init。
 - [satanail1122/dsh-mingbai](https://github.com/satanail1122/dsh-mingbai) —— 明白 Mingbai：DeepSeek Harness 的本地代码地图、项目说明书与编程助手自动记忆插件。
 - [StarsExpress/Contour](https://github.com/StarsExpress/Contour) —— 版本控制治理插件与 skill：用一份策略文件定义分支、提交、PR 与合并规则，供 agent 读取并由 CI 校验。
+- [0disoft/dsh-blindspot](https://github.com/0disoft/dsh-blindspot) —— 面向 DeepSeek Harness 的上下文感知编码提醒，以及可选的 DeepSeek Flash 验证。
+- [luzhenxing/dsh-git-card](https://github.com/luzhenxing/dsh-git-card) —— 在 DeepSeek Harness 对话中展示 Git 状态、分支、改动、最近提交与 stash。

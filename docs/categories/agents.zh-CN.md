@@ -606,3 +606,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [NNNightglow/dsh-work-discipline](https://github.com/NNNightglow/dsh-work-discipline) —— DeepSeek Harness 的工作纪律插件：定时向用户同步进展的检查点、可选的工具调用预算，以及根因停线。
 - [scotthuang/agent-knock-knock](https://github.com/scotthuang/agent-knock-knock) —— 从 OpenClaw、Pi 或 DeepSeek Harness 向已有的 Codex CLI、Codex Desktop 与 Claude Code 会话委派任务，并跟踪进度与结果。
 - [xyonium/dsh-subagent-agy-slots](https://github.com/xyonium/dsh-subagent-agy-slots) —— 把 Google Antigravity CLI（agy）作为 DeepSeek Harness 子代理：支持每次调用指定模型、推理强度、模式与多账号槽位。
+- [3xzn/dsh-inquiry](https://github.com/3xzn/dsh-inquiry) —— 问学 · Inquiry：自主式学习插件，围绕自己的问题跨学科探索，回溯想法形成过程，并让 AI 按你的尝试与卡点调整讲解。
+- [CMD128/dsh-super-assistant](https://github.com/CMD128/dsh-super-assistant) —— 私人助理插件：跨会话交办、任务看板、结果回传与 Markdown 记忆。

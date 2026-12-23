@@ -2929,3 +2929,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [fanmao87/dsh-followup](https://github.com/fanmao87/dsh-followup) —— DSH Web 插件：在左侧选中内容后结合会话上下文生成追问，可在侧栏面板或浮窗中显示。
 - [liryu631263/dsh-moonfox-boot](https://github.com/liryu631263/dsh-moonfox-boot) —— 非官方同人制作的 DeepSeek Harness 启动动画（Hsin the Moon Fox），配 AI 生成插画。
 - [zjh19921008/dsh-topbar-tasks](https://github.com/zjh19921008/dsh-topbar-tasks) —— DeepSeek Harness 插件：细长的顶部栏，显示跨工作区的运行中、等待中与出错任务状态。
+- [2750599332-art/dsh-inkwell](https://github.com/2750599332-art/dsh-inkwell) —— 输入区工具栏的一键提示词增强：风格关键词，可单独设置增强模型。
+- [ash-qw/dsh-theme-prts](https://github.com/ash-qw/dsh-theme-prts) —— 非官方、个人非商用的明日方舟 P.R.T.S. 同人界面主题，面向 DeepSeek Harness。
+- [KeYu0Fan/dsh-notepad-ctrlf](https://github.com/KeYu0Fan/dsh-notepad-ctrlf) —— DeepSeek Harness 的记事本式 Ctrl+F：在对话内搜索全部历史，并带原生选中高亮。
+- [nemoMeng/dsh-presence-mode](https://github.com/nemoMeng/dsh-presence-mode) —— 按对话的「人在模式」开关：AI 可暂停复杂或含糊的工作，提出一个关键问题，并给出可编辑的建议答案、自定义回复或「让 AI 决定」。
+- [WANG235-CELL/dsh-prompt-improver](https://github.com/WANG235-CELL/dsh-prompt-improver) —— 输入区的提示词增强按钮：多轮 LLM 优化，并带本地规则引擎兜底。
+- [ZhongYiSS/body-of-fish](https://github.com/ZhongYiSS/body-of-fish) —— 本鱼陪伴 · 身体：一只住在 Windows 桌面上的蓝色大肥鱼（Electron 独立小窗，可接 DeepSeek Harness）。
