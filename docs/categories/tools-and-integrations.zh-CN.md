@@ -1630,3 +1630,4 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [luocheng812/dsh-tracker](https://github.com/luocheng812/dsh-tracker) —— DeepSeek Harness 的项目追踪插件：本地 Git 状态、GitHub/Gitee issue、里程碑、PR、CI 检查与 M2 工单引擎。
 - [skillre/dsh-plugin-tavily-firecrawl](https://github.com/skillre/dsh-plugin-tavily-firecrawl) —— 为 DeepSeek Harness 的 web 接口提供 Tavily 搜索与 Firecrawl 抓取 provider，并带可轮换的多 key 凭据池。
 - [tataCrayon/dsh-rampart](https://github.com/tataCrayon/dsh-rampart) —— DeepSeek Harness 的动态并发闸门：读取真实可用内存与进程树 CPU 占用，按实测余量放行，且不阻塞读/写。
+- [hs-yuan/zaikan-deepseek-harness](https://github.com/hs-yuan/zaikan-deepseek-harness) —— DeepSeek Harness 绘图与改图插件（npm 包 `dsh-zaikan-image`，MIT）：先询价确认、会话/全局授权模式、保留历史版本的交互画布，以及将选中版本加入当前会话继续编辑。
