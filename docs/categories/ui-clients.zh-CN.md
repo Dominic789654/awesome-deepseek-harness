@@ -2959,3 +2959,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [tangbendad/dsh-corgi-desk-pets](https://github.com/tangbendad/dsh-corgi-desk-pets) —— DeepSeek Harness 的两只可拖拽柯基桌宠：打字时摇摆、空闲时休息，从打盹的黑色剪影中醒来。
 - [zixiaog/dsh-annual-review](https://github.com/zixiaog/dsh-annual-review) —— DeepSeek Harness 的年度回顾插件：本地会话洞察、人格卡片与可下载海报。
 - [owenzhao/dsh-plugin-session-tags](https://github.com/owenzhao/dsh-plugin-session-tags) —— DeepSeek Harness 的会话标签：为会话状态命名、给侧边栏标题着色、悬停查看标签，并在窗口与设备间实时同步。
+- [chiyuhan59-debug/dsh-quick-restart](https://github.com/chiyuhan59-debug/dsh-quick-restart) —— DSH Desktop 一键重启：标题栏图标带二次确认，分离式看门狗在进程树结束后仍存活。
+- [DXY-z007/dsh-deepseek-web-chat](https://github.com/DXY-z007/dsh-deepseek-web-chat) —— 在 DSH Desktop 内使用 DeepSeek 网页对话：支持历史记录、删除与自动登录，不消耗 Harness token。
+- [javkjc/aera](https://github.com/javkjc/aera) —— DeepSeek Harness 的 Android 客户端。
+- [Lin-Liszt/dsh-lucia-theme](https://github.com/Lin-Liszt/dsh-lucia-theme) —— DSH 的 Lucia 主题：绯黑与玫瑰金界面、视频背景、液态玻璃输入框与卡片，以及头像和壁纸管理。
+- [YL404/eggsoup-dsh-themes](https://github.com/YL404/eggsoup-dsh-themes) —— DSH Web UI 的主题管理器：Nyx 暗色系列，在设置的主题页提供预览卡片。
+- [yuwenlong/dst-hud](https://github.com/yuwenlong/dst-hud) —— DSH TUI 的多行状态 HUD 插件：上下文、token、git、活动指标与多服务商额度。

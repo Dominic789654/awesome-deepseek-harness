@@ -676,3 +676,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [ticketstrychnine111/shorts-kit](https://github.com/ticketstrychnine111/shorts-kit) —— 配合编码 agent 与 Remotion 生成带旁白的竖屏短视频与产品宣传片，从脚本、配音到渲染。
 - [zycskylove520/weave](https://github.com/zycskylove520/weave) —— 一语织物（Weave）：分层代码工程规范与工程记忆，纯 Markdown、agent 无关的通用 skill。
 - [ksmord/khazix-skills-dsh-go](https://github.com/ksmord/khazix-skills-dsh-go) —— 把 KKKKhazix 的 AI 技能做成 dsh-go 原生插件：技能注册、AI 日报、只读空间扫描与多模型协作面板，并跟随上游技能与官方 plugin-kit SDK 更新。
+- [blmugknj/dsh-lazy-skills](https://github.com/blmugknj/dsh-lazy-skills) —— 面向 DeepSeek Harness 的省上下文技能目录：上下文中只留简短目录提示，按需调用 skill_search。
+- [BoWuGit/agent-skills-updater](https://github.com/BoWuGit/agent-skills-updater) —— 在 Claude Code、Codex、DeepSeek Harness、Pi、Amp、Cursor 与 Google Antigravity 中安装并自动更新一套 Agent Skills 组合。
+- [hutiy001/dsh-skill-spec-writing](https://github.com/hutiy001/dsh-skill-spec-writing) —— 把专利说明书撰写与定稿做成 DSH 全局技能：实施例组织法、三区段标号规则、docx 原位插入、标号审计与渲染复核。

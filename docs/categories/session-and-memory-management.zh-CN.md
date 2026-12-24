@@ -1314,3 +1314,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) —— DeepSeek Harness 的第二大脑与项目治理插件：持久记忆、语料、知识库与人机共治的 AI 团队。
 - [Raysnows/dsh-live-compact-x](https://github.com/Raysnows/dsh-live-compact-x) —— DeepSeek Harness 的上下文压缩插件：前缀缓存友好的压缩、节省 token、可检索回读的历史记录与双语面板。
 - [linsijia1002/dsh-groups-create](https://github.com/linsijia1002/dsh-groups-create) —— DeepSeek Harness 侧边栏的命名会话分组与工作区拖拽排序。
+- [loveandbeepbrother/dsh-galatea](https://github.com/loveandbeepbrother/dsh-galatea) —— Galatea：DeepSeek Harness 的记忆与人格框架。
+- [matthias221x-spec/DSH-Gushi-Riverbed](https://github.com/matthias221x-spec/DSH-Gushi-Riverbed) —— DSH 的长对话上下文换代：不靠压缩防信息坍缩，而是换用新的上下文窗口；不是长期记忆系统。
+- [Pale-mist/dsh-carpool](https://github.com/Pale-mist/dsh-carpool) —— DSH 插件「顺风车」：用户开口时把久未提及的本地插件能力递一句给模型以防遗忘，并附带一个受控的 AI 备忘通道；运行时零模型调用。
+- [Qiuizi/ContextSaver](https://github.com/Qiuizi/ContextSaver) —— DeepSeek Harness 的工具输出可恢复预览与本地搜索。
+- [ScienceOE/dsh-recycle-bin](https://github.com/ScienceOE/dsh-recycle-bin) —— DSH 归档回收站插件：还原归档项目，安全永久删除会话记录。

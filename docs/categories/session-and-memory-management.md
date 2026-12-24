@@ -1316,3 +1316,8 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) — Second-brain and project-governance plugin for DeepSeek Harness: persistent memory, corpus, knowledge vault and human-governed AI teams.
 - [Raysnows/dsh-live-compact-x](https://github.com/Raysnows/dsh-live-compact-x) — Context compression plugin for DeepSeek Harness: prefix-cache friendly compaction, token savings, searchable and recallable history, and a bilingual panel.
 - [linsijia1002/dsh-groups-create](https://github.com/linsijia1002/dsh-groups-create) — Named session groups and workspace drag ordering for the DeepSeek Harness sidebar.
+- [loveandbeepbrother/dsh-galatea](https://github.com/loveandbeepbrother/dsh-galatea) — Galatea: memory and persona framework for DeepSeek Harness.
+- [matthias221x-spec/DSH-Gushi-Riverbed](https://github.com/matthias221x-spec/DSH-Gushi-Riverbed) — Long-conversation context handover for DSH that avoids compression-related information collapse by starting a fresh context window; not a long-term memory system.
+- [Pale-mist/dsh-carpool](https://github.com/Pale-mist/dsh-carpool) — DSH plugin that injects a one-line reminder of long-unmentioned local plugin capabilities when you speak, plus a controlled memo channel the agent can write to; no model calls at runtime.
+- [Qiuizi/ContextSaver](https://github.com/Qiuizi/ContextSaver) — Recoverable tool-output previews and local search for DeepSeek Harness.
+- [ScienceOE/dsh-recycle-bin](https://github.com/ScienceOE/dsh-recycle-bin) — Archive recycle bin for DSH: restores archived projects and lets archived session records be deleted permanently.

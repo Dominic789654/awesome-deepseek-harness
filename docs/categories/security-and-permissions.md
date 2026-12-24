@@ -505,3 +505,5 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [syuan326/dsh-data-masker](https://github.com/syuan326/dsh-data-masker) — Reversible data masker for DeepSeek Harness: deterministic pseudonymization of text and files backed by a local vault, with one-click unmasking.
 - [xlixseek/dsh-ops-preset](https://github.com/xlixseek/dsh-ops-preset) — Ops-mode preset and safety guardrails for DeepSeek Harness.
 - [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) — DSH plugin for decision governance in AI agents: policy gates, audit trails, drift detection, preview and verified revisions.
+- [abbaababa/dsh-plugin-ask](https://github.com/abbaababa/dsh-plugin-ask) — Asks before acting: the DSH agent confirms with the user before carrying out a step.
+- [Huziyang520/dsh-mission-control](https://github.com/Huziyang520/dsh-mission-control) — DSH plugin adding two conservative session modes (answer-priority, Plan-only) plus task pacing controls: time limits, reminders, scheduled end and scheduled reports, and a conversation inbox.

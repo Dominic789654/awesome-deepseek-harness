@@ -355,3 +355,4 @@ _插件市场、安装管理器、索引与生态工具。_
 - [lizhijie429/dsh-plugin-runtime-gate](https://github.com/lizhijie429/dsh-plugin-runtime-gate) —— DSH 插件运行时验证闸门与兼容矩阵：在隔离的 headless profile 中用回环 mock LLM 验证打包后的插件，检查 hooks/工具/场景，输出哈希绑定的回执，并可在 DSH 设置页查看状态。
 - [zghoto/dsh-quick-update](https://github.com/zghoto/dsh-quick-update) —— DeepSeek Harness 插件页的逐行检查、更新与卸载控件，支持通过 Git 安装的插件。
 - [skrvlt/dsh-plugins](https://github.com/skrvlt/dsh-plugins) —— DeepSeek Harness 插件合集：逐轮上下文压缩、思考计量、agent CLI 委派、web 搜索 / 抓取 provider、研究预设与英语学习。
+- [setoya/dsh-panel-updater](https://github.com/setoya/dsh-panel-updater) —— DSH 侧栏更新器：检查插件与插件源、静默更新、依赖与扩展问题一键修复，并用同步码跨设备搬运配置。

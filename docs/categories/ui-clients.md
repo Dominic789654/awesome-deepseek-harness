@@ -2988,3 +2988,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [tangbendad/dsh-corgi-desk-pets](https://github.com/tangbendad/dsh-corgi-desk-pets) — Two draggable corgi desk pets for DeepSeek Harness: they sway while you type, rest when idle and wake from a sleepy black silhouette.
 - [zixiaog/dsh-annual-review](https://github.com/zixiaog/dsh-annual-review) — Annual review plugin for DeepSeek Harness: local session insights, a persona card and a downloadable poster.
 - [owenzhao/dsh-plugin-session-tags](https://github.com/owenzhao/dsh-plugin-session-tags) — Session tags for DeepSeek Harness: name a session's state, tint its sidebar title, and see the tag on hover, synced live across windows and devices.
+- [chiyuhan59-debug/dsh-quick-restart](https://github.com/chiyuhan59-debug/dsh-quick-restart) — One-click restart for DSH Desktop: a header icon with two-step confirmation and a detached watchdog that survives the process tree.
+- [DXY-z007/dsh-deepseek-web-chat](https://github.com/DXY-z007/dsh-deepseek-web-chat) — DeepSeek web chat inside DSH Desktop: history, delete and auto-login, without using Harness tokens.
+- [javkjc/aera](https://github.com/javkjc/aera) — Android client for DeepSeek Harness.
+- [Lin-Liszt/dsh-lucia-theme](https://github.com/Lin-Liszt/dsh-lucia-theme) — Lucia theme for DSH: crimson-black and rose-gold UI, video backdrops, liquid-glass composer and cards, plus avatar and wallpaper management.
+- [YL404/eggsoup-dsh-themes](https://github.com/YL404/eggsoup-dsh-themes) — Theme manager for the DeepSeek Harness web UI: the Nyx dark series with preview cards on a Themes page in Settings.
+- [yuwenlong/dst-hud](https://github.com/yuwenlong/dst-hud) — Multi-line status HUD plugin for the DeepSeek Harness TUI: context, token, git and activity metrics plus multi-provider quota.
