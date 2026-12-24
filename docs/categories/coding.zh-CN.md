@@ -581,3 +581,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [Daniel7703/dsh-openspec](https://github.com/Daniel7703/dsh-openspec) —— DeepSeek Harness 的 OpenSpec 规格驱动开发插件：内置工作流技能，并把 openspec CLI 作为模型工具提供。
 - [gifts1912/figma-to-code-design-qa-mockmend](https://github.com/gifts1912/figma-to-code-design-qa-mockmend) —— 面向 DeepSeek Harness、VS Code 与 Cursor 的 Figma 转代码与设计还原度检查插件：设计稿转代码、UI 走查、对比运行页面与设计稿并修正间距、尺寸、颜色与字体差异。
 - [Eric-huang799/deep](https://github.com/Eric-huang799/deep) —— Deep：面向 DeepSeek Harness 的可验证、低注入编程语言，关注 Agent 生成代码与模型安全。
+- [Chenqiaofou/dsh-crossover](https://github.com/Chenqiaofou/dsh-crossover) —— 在改动文件的卡片上加撤销按钮：只退回这条回答改的文件，可以再恢复，之后又改过的不动。另有自定长度的自动压缩、长任务做完发通知、/cost 估算花费，并能读取为 Claude Code、Codex、Cursor 等工具写的命令、规则和技能。MIT 许可。
