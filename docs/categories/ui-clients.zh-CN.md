@@ -2951,3 +2951,11 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [XiaoT1/dsh-reference-lens](https://github.com/XiaoT1/dsh-reference-lens) —— DeepSeek Harness 右侧栏面板：展示每条回复与思考步骤中引用或编辑的文件、代码与文档及其原文。
 - [yywlp/dsh-plugin-better-experience](https://github.com/yywlp/dsh-plugin-better-experience) —— 更好的体验（Better Experience）：提示音、侧栏置顶已完成会话、Windows 任务栏角标（完成/失败/等待）、按功能开关、Ctrl+点击在资源管理器中打开本地文件与目录链接，以及 /btw 旁支提问与临时会话。
 - [zhaochunqi/dsh-magpie-route](https://github.com/zhaochunqi/dsh-magpie-route) —— 在 DeepSeek Harness 输入框停靠栏中显示 Magpie 路由组实际选中的上游 provider / 模型。
+- [duanxin926/dsh-better-display](https://github.com/duanxin926/dsh-better-display) —— DeepSeek Harness 的更清爽阅读视图；aa2246740/dsh-better-display 的 fork，修复行内代码与 TeX 数学渲染。
+- [HuanYuOWQ/dsh-live-task-progress](https://github.com/HuanYuOWQ/dsh-live-task-progress) —— 在 DeepSeek Harness 输入框上方显示长任务进度、ETA、输出与停止控制，并附带报告实测进度的 download_file 下载工具。
+- [lanshi17/dsh-pi](https://github.com/lanshi17/dsh-pi) —— 面向运行中 dsh agent 的终端控制台：派发工单、观察执行过程，并从命令面板中选取命令。
+- [lyonleeeee/dsh-steer](https://github.com/lyonleeeee/dsh-steer) —— DeepSeek Harness 会话头部的实时状态徽标与运行中指导（不打断），支持图片附件与插话历史。
+- [Rice00/dsh-slips](https://github.com/Rice00/dsh-slips) —— DeepSeek Harness Web 界面的便签插件「随手贴」：便签可拖到任意位置并停留原处，删除后还能恢复。
+- [tangbendad/dsh-corgi-desk-pets](https://github.com/tangbendad/dsh-corgi-desk-pets) —— DeepSeek Harness 的两只可拖拽柯基桌宠：打字时摇摆、空闲时休息，从打盹的黑色剪影中醒来。
+- [zixiaog/dsh-annual-review](https://github.com/zixiaog/dsh-annual-review) —— DeepSeek Harness 的年度回顾插件：本地会话洞察、人格卡片与可下载海报。
+- [owenzhao/dsh-plugin-session-tags](https://github.com/owenzhao/dsh-plugin-session-tags) —— DeepSeek Harness 的会话标签：为会话状态命名、给侧边栏标题着色、悬停查看标签，并在窗口与设备间实时同步。

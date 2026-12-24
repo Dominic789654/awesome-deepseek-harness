@@ -609,3 +609,6 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [3xzn/dsh-inquiry](https://github.com/3xzn/dsh-inquiry) —— 问学 · Inquiry：自主式学习插件，围绕自己的问题跨学科探索，回溯想法形成过程，并让 AI 按你的尝试与卡点调整讲解。
 - [CMD128/dsh-super-assistant](https://github.com/CMD128/dsh-super-assistant) —— 私人助理插件：跨会话交办、任务看板、结果回传与 Markdown 记忆。
 - [endlass/dsh-subagent-remote](https://github.com/endlass/dsh-subagent-remote) —— DeepSeek Harness 的跨机器远程子代理 provider：通过 SSH 一次性委派给远程 DSH acp profile，并在插件页提供配置界面。
+- [brokenstring777/dsh-consult-advisor](https://github.com/brokenstring777/dsh-consult-advisor) —— DeepSeek Harness 与 DSH Go 的独立只读第二模型顾问：全量对话复核、交付前检查、脱敏与实时配置。
+- [SwordSifu/dsh-agy-assistant](https://github.com/SwordSifu/dsh-agy-assistant) —— 面向 Windows 上 DeepSeek Harness Desktop 的 Antigravity 工程助手：感知额度的代码评审、任务规划与可选的后台委派。
+- [YaoqiangMa/dsh-agent-mode-switch](https://github.com/YaoqiangMa/dsh-agent-mode-switch) —— 从输入框或用 /mode 切换 DeepSeek Harness 会话的 agent 模式（preset），对话开始后同样可用。

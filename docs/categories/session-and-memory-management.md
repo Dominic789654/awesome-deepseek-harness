@@ -1307,3 +1307,12 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [JinghaoW/dsh-session-recycle-bin](https://github.com/JinghaoW/dsh-session-recycle-bin) — Recoverable session deletion, restoration and permanent removal for DeepSeek Harness.
 - [Lewis973/dsh-session-tidy-recovery](https://github.com/Lewis973/dsh-session-tidy-recovery) — Safe, recoverable cleanup of DSH session residue, orphan attachments and recycle bin contents.
 - [zjdjk/dsh-memory-continuity](https://github.com/zjdjk/dsh-memory-continuity) — Project-scoped persistent memory and task continuity for DeepSeek Harness.
+- [2112179076/dsh-memory-optimizer](https://github.com/2112179076/dsh-memory-optimizer) — Host plugin for DeepSeek Harness that keeps loaded plugins and sessions as a compact in-memory index and reads bodies from disk on demand.
+- [3281936355/dsh-session-eraser](https://github.com/3281936355/dsh-session-eraser) — Permanently delete a DeepSeek Harness session and its derived state.
+- [Aixineiar/dsh-session-archive](https://github.com/Aixineiar/dsh-session-archive) — Manage archived sessions in DeepSeek Harness: bulk archive/unarchive, safe deletion with footprint preview, body search, cache repair and idle cleanup.
+- [dyxang/dsh-memory](https://github.com/dyxang/dsh-memory) — Persistent agent memory plugin for DeepSeek Harness.
+- [Genchen-Arch/dsh-auto-memory](https://github.com/Genchen-Arch/dsh-auto-memory) — Automatic long-term memory for DeepSeek Harness: background extraction, relevance injection, management panel, memory tool and history backfill.
+- [GigaVik/dsh-engram-sync](https://github.com/GigaVik/dsh-engram-sync) — Sync dsh-engram memory with PostgreSQL (DSH plugin).
+- [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) — Second-brain and project-governance plugin for DeepSeek Harness: persistent memory, corpus, knowledge vault and human-governed AI teams.
+- [Raysnows/dsh-live-compact-x](https://github.com/Raysnows/dsh-live-compact-x) — Context compression plugin for DeepSeek Harness: prefix-cache friendly compaction, token savings, searchable and recallable history, and a bilingual panel.
+- [linsijia1002/dsh-groups-create](https://github.com/linsijia1002/dsh-groups-create) — Named session groups and workspace drag ordering for the DeepSeek Harness sidebar.

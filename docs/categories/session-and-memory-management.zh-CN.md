@@ -1305,3 +1305,12 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [JinghaoW/dsh-session-recycle-bin](https://github.com/JinghaoW/dsh-session-recycle-bin) —— DeepSeek Harness 会话回收站：可恢复的删除、还原与永久移除。
 - [Lewis973/dsh-session-tidy-recovery](https://github.com/Lewis973/dsh-session-tidy-recovery) —— 安全、可恢复的 DSH 会话清理：处理会话残留、孤儿附件与回收站内容。
 - [zjdjk/dsh-memory-continuity](https://github.com/zjdjk/dsh-memory-continuity) —— DeepSeek Harness 的项目级持久记忆与任务接续插件。
+- [2112179076/dsh-memory-optimizer](https://github.com/2112179076/dsh-memory-optimizer) —— DeepSeek Harness 的宿主插件：把已加载的插件与会话保存为紧凑的内存索引，按需从磁盘读取正文。
+- [3281936355/dsh-session-eraser](https://github.com/3281936355/dsh-session-eraser) —— 永久删除 DeepSeek Harness 会话及其派生状态。
+- [Aixineiar/dsh-session-archive](https://github.com/Aixineiar/dsh-session-archive) —— DeepSeek Harness 的归档会话管理：批量归档 / 取消归档、带占用预览的安全删除、正文搜索、缓存修复与空闲清理。
+- [dyxang/dsh-memory](https://github.com/dyxang/dsh-memory) —— DeepSeek Harness 的持久化 agent 记忆插件。
+- [Genchen-Arch/dsh-auto-memory](https://github.com/Genchen-Arch/dsh-auto-memory) —— DeepSeek Harness 的自动长期记忆：后台提取、按相关性注入、管理面板、记忆工具与历史回填。
+- [GigaVik/dsh-engram-sync](https://github.com/GigaVik/dsh-engram-sync) —— 用 PostgreSQL 同步 dsh-engram 记忆（DSH 插件）。
+- [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) —— DeepSeek Harness 的第二大脑与项目治理插件：持久记忆、语料、知识库与人机共治的 AI 团队。
+- [Raysnows/dsh-live-compact-x](https://github.com/Raysnows/dsh-live-compact-x) —— DeepSeek Harness 的上下文压缩插件：前缀缓存友好的压缩、节省 token、可检索回读的历史记录与双语面板。
+- [linsijia1002/dsh-groups-create](https://github.com/linsijia1002/dsh-groups-create) —— DeepSeek Harness 侧边栏的命名会话分组与工作区拖拽排序。
