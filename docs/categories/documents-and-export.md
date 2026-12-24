@@ -150,3 +150,4 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [EastChilde/dsh-worklog](https://github.com/EastChilde/dsh-worklog) — Work log plugin for DSH with today, review and project views, quick logging and undo, calendar look-back, weekly reports and agent tools; data stays in local JSON.
 - [azkbzxf/dsh-RetainPDF](https://github.com/azkbzxf/dsh-RetainPDF) — Layout-preserving PDF translation: local PP-OCRv6 OCR, reuse of DSH models and bilingual review.
 - [boboand31/dsh-produced-files](https://github.com/boboand31/dsh-produced-files) — Folder button in chat listing Word/PDF/PPT/Excel documents and output folders produced through DeepSeek Harness, with sidebar preview.
+- [the-syz/dsh-lit-hub](https://github.com/the-syz/dsh-lit-hub) — Literature library plugin for DeepSeek Harness: local PDF library, inbox triage, built-in reading with an assistant, Zotero / IMA / Obsidian sync and citation export.

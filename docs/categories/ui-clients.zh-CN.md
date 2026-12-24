@@ -2935,3 +2935,19 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [nemoMeng/dsh-presence-mode](https://github.com/nemoMeng/dsh-presence-mode) —— 按对话的「人在模式」开关：AI 可暂停复杂或含糊的工作，提出一个关键问题，并给出可编辑的建议答案、自定义回复或「让 AI 决定」。
 - [WANG235-CELL/dsh-prompt-improver](https://github.com/WANG235-CELL/dsh-prompt-improver) —— 输入区的提示词增强按钮：多轮 LLM 优化，并带本地规则引擎兜底。
 - [ZhongYiSS/body-of-fish](https://github.com/ZhongYiSS/body-of-fish) —— 本鱼陪伴 · 身体：一只住在 Windows 桌面上的蓝色大肥鱼（Electron 独立小窗，可接 DeepSeek Harness）。
+- [blockman0321/dsh-sidebar-overlay](https://github.com/blockman0321/dsh-sidebar-overlay) —— DeepSeek Harness 浮动侧栏覆盖层：在官方 shell.overlay 位独立渲染工作区/会话浏览器，不改动官方侧栏与布局网格。
+- [ByteArbor/dsh-whale-isle-wallpaper](https://github.com/ByteArbor/dsh-whale-isle-wallpaper) —— 鲸屿壁纸：DeepSeek Harness 的动态壁纸、界面样式与壁纸工作台插件。
+- [dayutech/dsh-handy](https://github.com/dayutech/dsh-handy) —— DeepSeek Harness Web 插件：会话级笔记、可拖动的关键信息面板、分叉时继承笔记与关键信息、按工作区归组会话、高亮、运行中工作区优先，以及右侧栏页签批量关闭。
+- [endlass/dsh-idea-pool](https://github.com/endlass/dsh-idea-pool) —— DeepSeek Harness 灵感池：侧栏工作台，本机/云端双模存储。
+- [glimmer-hey/harness-deck](https://github.com/glimmer-hey/harness-deck) —— Harness 甲板：侧栏品牌位、版本胶囊与更新说明（含新版扫描），以及插件页搜索页签。
+- [Je-y/dsh-fishbowl](https://github.com/Je-y/dsh-fishbowl) —— 鱼缸（Fishbowl）：DeepSeek Harness 插件，提供壁纸、开屏、手机专场、扔纸、图鉴、待办与灵感。
+- [jetecho/dsh-side-browser-plus](https://github.com/jetecho/dsh-side-browser-plus) —— DSH 插件：把侧栏浏览器替换为可自由调整尺寸的视口模式，提供聊天驱动的 browser_* 工具，并在全屏页面上悬浮聊天卡片。
+- [Jeromekio/Hot-Daily-DSH](https://github.com/Jeromekio/Hot-Daily-DSH) —— Hot Daily：DeepSeek Harness 可配置的热点榜面板插件，支持侧栏、设置页与右上角入口，带长简介、搜索、刷新与拼音缩写分组。
+- [owenzhao/dsh-plugin-desktop-notify](https://github.com/owenzhao/dsh-plugin-desktop-notify) —— DeepSeek Harness 桌面通知：回合完成、提出问题、等待审批时提醒，点击可跳回对应对话。
+- [shanchuann/dsh-remote](https://github.com/shanchuann/dsh-remote) —— DSH Remote：DeepSeek Harness 的安卓远程客户端，配合电脑端插件按项目查看对话、发送文字与图片、实时跟进模型回复/工具调用/任务进度、查看代码改动与生成文件，并可在手机上处理审批。
+- [w6022511/dsh-reply-suggestion](https://github.com/w6022511/dsh-reply-suggestion) —— 给 DeepSeek Harness 的输入框加一句会看语境的「下一句推荐回复」：助手回答完成后以 placeholder 出现，按 Tab 采纳到草稿，再自由编辑或发送。
+- [Xiaofei-fei/dsh-prompt-history](https://github.com/Xiaofei-fei/dsh-prompt-history) —— DSH Web 插件：终端风格输入框，支持 shell 历史（前缀搜索、Ctrl+R）、补全与下一句预测、划选工具栏（复制/引用/旁聊）、右键粘贴、可拖动会话目录，以及右侧栏并行旁聊。
+- [XiaoleC05/dsh-notepaper](https://github.com/XiaoleC05/dsh-notepaper) —— DeepSeek Harness 侧边栏便签插件：Notion 风格桌面便签，自动保存到本机。
+- [XiaoT1/dsh-reference-lens](https://github.com/XiaoT1/dsh-reference-lens) —— DeepSeek Harness 右侧栏面板：展示每条回复与思考步骤中引用或编辑的文件、代码与文档及其原文。
+- [yywlp/dsh-plugin-better-experience](https://github.com/yywlp/dsh-plugin-better-experience) —— 更好的体验（Better Experience）：提示音、侧栏置顶已完成会话、Windows 任务栏角标（完成/失败/等待）、按功能开关、Ctrl+点击在资源管理器中打开本地文件与目录链接，以及 /btw 旁支提问与临时会话。
+- [zhaochunqi/dsh-magpie-route](https://github.com/zhaochunqi/dsh-magpie-route) —— 在 DeepSeek Harness 输入框停靠栏中显示 Magpie 路由组实际选中的上游 provider / 模型。

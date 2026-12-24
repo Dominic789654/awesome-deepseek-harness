@@ -385,3 +385,6 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [AL-Global-Org/martllm](https://github.com/AL-Global-Org/martllm) —— 托管 MCP server 与 CLI，在对话之外提供图像、视频、音乐与语音模型；`quote` 在调用前报价，`max_cost` 拒绝超预算的调用。工具列表有无需密钥的只读公共端点。MIT。
 - [morning-start/dsh-context-enhance](https://github.com/morning-start/dsh-context-enhance) —— 在设置页开关上下文增强 MCP 提供方（CodeGraph、Sidegraph、Serena、Context Mode）。
 - [zylhuang/DSH-excelcli](https://github.com/zylhuang/DSH-excelcli) —— 通过 ExcelMcp excelcli 操作实时桌面 Excel 工作簿的插件。
+- [dboy1981/ob-nano](https://github.com/dboy1981/ob-nano) —— 无状态、免数据库、免控制台、无 npm 依赖的 MCP 视频生产引擎，附带轻量本地 grep 与 LLM wiki 记忆，可用于 DeepSeek Harness 等 AI Agent 平台。
+- [wagalicn/dsh-mcp-connector](https://github.com/wagalicn/dsh-mcp-connector) —— DeepSeek Harness 的 MCP Connector（内网分支）：通用 MCP 连接（探测、OAuth/PKCE、API key、HTTP/stdio），支持搜索工具与排查连接，并提供企业内网白名单、私有 CA 与 HTTP 代理支持。
+- [Zmang-Tech/dsh-mcp-store](https://github.com/Zmang-Tech/dsh-mcp-store) —— DeepSeek Harness 的 MCP Store：侧栏控制台，用于管理 MCP 服务器、测试连接、浏览工具、查看插件，并从 ModelScope MCP 广场安装（带本地索引与精选兜底）。

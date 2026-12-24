@@ -608,3 +608,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [xyonium/dsh-subagent-agy-slots](https://github.com/xyonium/dsh-subagent-agy-slots) —— 把 Google Antigravity CLI（agy）作为 DeepSeek Harness 子代理：支持每次调用指定模型、推理强度、模式与多账号槽位。
 - [3xzn/dsh-inquiry](https://github.com/3xzn/dsh-inquiry) —— 问学 · Inquiry：自主式学习插件，围绕自己的问题跨学科探索，回溯想法形成过程，并让 AI 按你的尝试与卡点调整讲解。
 - [CMD128/dsh-super-assistant](https://github.com/CMD128/dsh-super-assistant) —— 私人助理插件：跨会话交办、任务看板、结果回传与 Markdown 记忆。
+- [endlass/dsh-subagent-remote](https://github.com/endlass/dsh-subagent-remote) —— DeepSeek Harness 的跨机器远程子代理 provider：通过 SSH 一次性委派给远程 DSH acp profile，并在插件页提供配置界面。
