@@ -1311,3 +1311,4 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [Turroise/dsh-longer-turn](https://github.com/Turroise/dsh-longer-turn) — Event-driven resident single-turn execution and Claude-style process folding for DeepSeek Harness.
 - [222Cube/dsh-brain-route](https://github.com/222Cube/dsh-brain-route) — Context-preprocessing plugin: local gate and routing, a simple-task lane, bilingual aliases, candidate taxonomy and a nightly report; optional embedding/LLM naming.
 - [yuhuzizai123651/dsh-longcat-pool](https://github.com/yuhuzizai123651/dsh-longcat-pool) — LongCat multi-key rotation pool: paste multiple API keys and requests rotate across them, with automatic 429/402/401 failover.
+- [unifilitence/dsh-light-guard](https://github.com/unifilitence/dsh-light-guard) — Runtime guard for DeepSeek Harness: zero-polling performance guard, reversible session cold-archiver and on-demand storage doctor.

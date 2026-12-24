@@ -421,3 +421,8 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [ingk888766-cloud/agent-teams-requirement-flow](https://github.com/ingk888766-cloud/agent-teams-requirement-flow) —— 面向多智能体团队的 SPEC 门禁、DAG 有序需求交付流程：已批准 SPEC → 门禁 DAG → 任务 → 证据 → 度量，并提供 DeepSeek Harness Agent Teams 适配器。
 - [BioAIEvolu/dsh-orca-hub](https://github.com/BioAIEvolu/dsh-orca-hub) —— DS Bot ⇄ Orca 多 Agent 编排中枢：一个 dsh_orca_hub 工具调用 Orca 的 Run、Task、Worker、Worktree、终端与浏览器/桌面自动化。
 - [zycskylove520/dsh-weave](https://github.com/zycskylove520/dsh-weave) —— 一语织物（Weave）· DSH 插件：多角色分工、阶段门拍板留痕、交接物与工程记忆、织造面板。
+- [chenwudao/Weave](https://github.com/chenwudao/Weave) —— 基于 DeepSeek Harness 的本地优先 AI 项目工作区：把项目对话、资料、任务分派、实验记录与交付文件放在一起，科研是主要应用场景。
+- [geesonwong/dsh-piline](https://github.com/geesonwong/dsh-piline) —— PiLine 的 DSH 插件：任务编排、工作流与人工闸门。
+- [Hayaweh/dsh-workstreams](https://github.com/Hayaweh/dsh-workstreams) —— DSH 的 AI Agent 团队：按角色设置模型与推理强度，在独立 Git worktree 中规划、实现与评审。
+- [shashanihumanth/shashani-factory](https://github.com/shashanihumanth/shashani-factory) —— 把 DeepSeek Harness 改造成软件工厂的插件。
+- [zhouzhaoming/dsh-omo](https://github.com/zhouzhaoming/dsh-omo) —— 移植自 oh-my-openagent（OmO）的 DSH 插件：按角色或分类选择模型与提示词，用 ULW 并行委派 DSH 原生子代理，结合 Plan 审批与 Goal 跟进执行。采用 Sustainable Use License 1.0。

@@ -510,3 +510,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [syuan326/dsh-data-masker](https://github.com/syuan326/dsh-data-masker) —— DSH 可逆数据脱敏插件：对文本与文件做确定性假名化，配合本地保险库与一键还原。
 - [xlixseek/dsh-ops-preset](https://github.com/xlixseek/dsh-ops-preset) —— DSH 运维模式预设与安全护栏。
 - [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) —— DSH 插件：面向 AI agent 的决策治理，提供策略闸门、审计留痕、漂移检测、预览与可验证修订。
+- [abbaababa/dsh-plugin-ask](https://github.com/abbaababa/dsh-plugin-ask) —— DSH 插件：先问后做，Agent 执行前先与用户确认。
+- [Huziyang520/dsh-mission-control](https://github.com/Huziyang520/dsh-mission-control) —— DSH 任务指挥台：仅回答 / 仅 Plan 两种克制的会话模式，以及任务限时、提醒、定时结束、定时汇报与对话收件箱。

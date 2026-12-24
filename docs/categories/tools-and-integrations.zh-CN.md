@@ -1637,3 +1637,14 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [huhu-awa/dsh-rtp](https://github.com/huhu-awa/dsh-rtp) —— DeepSeek Harness 的 RTP 随机坐标生成器：按 Minecraft 版本计算世界边界采样，支持命名历史、可编辑预设与 /tp 命令复制。
 - [ihero3/dsh-image-video](https://github.com/ihero3/dsh-image-video) —— DeepSeek Harness 的文生图与文生视频工具：支持 minimax-h3、wan3.0-video、Seedance2.5 服务商切换、异步轮询与爆款视频克隆。
 - [pinb9668/dsh-web](https://github.com/pinb9668/dsh-web) —— DeepSeek Harness 的远程访问插件：通过 Cpolar、SSH、Cloudflare 或自建中继暴露 DSH Web UI 与本地服务。
+- [17637973293cntw-wq/dsh-xiaoyu-plugin](https://github.com/17637973293cntw-wq/dsh-xiaoyu-plugin) —— 小鱼 DSH 插件：把本机 DSH/DSHA/Ollama 暴露为桌宠可自动发现的 OpenAI 兼容服务。
+- [blmugknj/dsh-lazy-tools-lite](https://github.com/blmugknj/dsh-lazy-tools-lite) —— 为 DeepSeek Harness 提供按 Agent 的延迟工具加载。
+- [CX7799SR/dsh-plugin-freemind](https://github.com/CX7799SR/dsh-plugin-freemind) —— DSH 插件：把摘要、翻译、润色、改格式、出初稿这类机械活外包给 FreeMind 的免费模型链，主模型只做验收。
+- [Elmeis/dsh-plugin-duckduckgo-search](https://github.com/Elmeis/dsh-plugin-duckduckgo-search) —— DSH 的免密钥 DuckDuckGo 搜索提供方：内置 web_search 无需 API Key 或额外基础设施，使用 HTML/Lite 端点并做结果去重。
+- [ggyqjm/dsh-pcb-layout-sandbox](https://github.com/ggyqjm/dsh-pcb-layout-sandbox) —— DSH 的 PCB 布局几何沙盘：在 EDA 中改器件位置或角度前，先只读推演焊盘、飞线交叉、ratsnest 与硬约束。
+- [gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff) —— 面向 DSH、VS Code、Cursor 与 Claude Code 的 AI 笔记、备忘与待办插件：随手记自动归类、问答逐句标出处、把 AI 讨论结论沉淀为可编辑方案文档、待办交给 Agent 执行，知识库存于本机。
+- [linanbuan/dsh-system-notify](https://github.com/linanbuan/dsh-system-notify) —— 用 Windows App SDK 为 DSH 弹系统通知：授权请求、电脑操控、任务完成、会话终止；检测点在 agent 运行时事件，不进 function calling，不改 system prompt。
+- [majia007/dsh-remote-web-ui](https://github.com/majia007/dsh-remote-web-ui) —— 通过独立反向代理给本地 DSH Web UI 提供带密码的入口：自带登录，无中继服务器与账号体系，可配合任意隧道或端口转发使用。
+- [QIU-KKKK/DeepSeek-Harness-BT](https://github.com/QIU-KKKK/DeepSeek-Harness-BT) —— DSH 侧边栏的 BT / 磁力资源搜索面板：多源聚合，附只读的 bt_search Agent 工具。
+- [sxie19300-create/dsh-prompt-enhance](https://github.com/sxie19300-create/dsh-prompt-enhance) —— DSH 的手动提示词增强插件：带版本化的模型理解档案与用户确认的结果校准。
+- [weiyudubai/dsh-podcast-notes](https://github.com/weiyudubai/dsh-podcast-notes) —— DSH 左侧栏播客插件：RSS 追更、一键取逐字稿、可编辑可高亮的专家访谈笔记。

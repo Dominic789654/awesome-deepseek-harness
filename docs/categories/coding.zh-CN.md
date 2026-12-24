@@ -580,3 +580,4 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [luzhenxing/dsh-git-card](https://github.com/luzhenxing/dsh-git-card) —— 在 DeepSeek Harness 对话中展示 Git 状态、分支、改动、最近提交与 stash。
 - [Daniel7703/dsh-openspec](https://github.com/Daniel7703/dsh-openspec) —— DeepSeek Harness 的 OpenSpec 规格驱动开发插件：内置工作流技能，并把 openspec CLI 作为模型工具提供。
 - [gifts1912/figma-to-code-design-qa-mockmend](https://github.com/gifts1912/figma-to-code-design-qa-mockmend) —— 面向 DeepSeek Harness、VS Code 与 Cursor 的 Figma 转代码与设计还原度检查插件：设计稿转代码、UI 走查、对比运行页面与设计稿并修正间距、尺寸、颜色与字体差异。
+- [Eric-huang799/deep](https://github.com/Eric-huang799/deep) —— Deep：面向 DeepSeek Harness 的可验证、低注入编程语言，关注 Agent 生成代码与模型安全。

@@ -360,3 +360,4 @@ _DSH's core composition mechanism: a **profile** stacks bundle patch layers, the
 - [gjj2828/dsh-chat-gpt](https://github.com/gjj2828/dsh-chat-gpt) — Cross-platform chat preset for DeepSeek Harness with illustrated answers, web research, interactive visuals and document analysis.
 - [hgx56583-source/dsh-offpeak-preset](https://github.com/hgx56583-source/dsh-offpeak-preset) — DeepSeek Harness agent preset and skill: peak-hour interview popups, off-peak automatic execution.
 - [yuwang/dsh-matt-flow](https://github.com/yuwang/dsh-matt-flow) — Gated development workflow preset for DeepSeek Harness: grill, spec, tickets, implement and wrap-up stages, built on the Matt Pocock skill suite, with a stage chip in the composer and decision cards.
+- [kevin93127/dsh-rule-context](https://github.com/kevin93127/dsh-rule-context) — L0/L1 tiered management of user-level and project-level rules for DeepSeek Harness, with on-demand loading and one-click read-only resolve.

@@ -1312,3 +1312,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [Turroise/dsh-longer-turn](https://github.com/Turroise/dsh-longer-turn) —— 为 DeepSeek Harness 提供事件驱动的常驻单轮执行与 Claude 风格的过程折叠。
 - [222Cube/dsh-brain-route](https://github.com/222Cube/dsh-brain-route) —— DSH 上下文预处理插件：本地闸门与路由、简单任务通道、双语别名、候选分类与夜间报告，可选接入 embedding / LLM 命名。
 - [yuhuzizai123651/dsh-longcat-pool](https://github.com/yuhuzizai123651/dsh-longcat-pool) —— LongCat 多 Key 轮换池：填入多个 API Key 后请求自动轮换，并在 429/402/401 时自动故障转移。
+- [unifilitence/dsh-light-guard](https://github.com/unifilitence/dsh-light-guard) —— DeepSeek Harness 的运行时护栏：零轮询性能保护、可逆的会话冷归档与按需存储体检。

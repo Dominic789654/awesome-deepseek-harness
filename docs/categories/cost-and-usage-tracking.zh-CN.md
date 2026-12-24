@@ -655,3 +655,5 @@ _token 用量、成本看板与预算告警插件。_
 - [ShenpingDD/dsh-arkcodingplan-usage](https://github.com/ShenpingDD/dsh-arkcodingplan-usage) —— DeepSeek Harness 的火山方舟 Coding Plan 用量条：在 Web 输入框右侧显示近 5 小时、每周、每月剩余额度与重置倒计时。
 - [WanderingEarth1/dsh-opendesign-usage](https://github.com/WanderingEarth1/dsh-opendesign-usage) —— DeepSeek Harness 的 OpenDesign 用量与额度插件：Coding Plan 的 5 小时/周/月剩余额度、本地 Token 统计、设备码授权与模型显示范围管理。
 - [STARsyx5/dsh-stepfun-quota](https://github.com/STARsyx5/dsh-stepfun-quota) —— DeepSeek Harness 侧边栏的 StepFun Step Plan 额度 / 用量挂件：剩余额度、峰谷时段、老套餐开关、本机账本与模型连接。
+- [Elmeis/dsh-plugin-deepseek-clock](https://github.com/Elmeis/dsh-plugin-deepseek-clock) —— DSH 输入框上的 DeepSeek 价格时钟与余额标签，仅在选中 DeepSeek 线路时显示：峰谷价格时段以及 API Key 或登录账户的余额。
+- [linanbuan/dsh-usage](https://github.com/linanbuan/dsh-usage) —— DSH 设置面板中的用量统计：当日与累计 token 用量（账本存在每用户数据目录，卸载插件或重装 DSH 后仍在）、缓存命中、历史热力图与第三方服务额度。
