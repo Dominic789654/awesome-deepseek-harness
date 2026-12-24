@@ -392,3 +392,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [hjyya/dsh-breath-show](https://github.com/hjyya/dsh-breath-show) —— 把第三方 DSH 插件、工具与技能的调用显示为「鬼灭之刃」风格的呼吸法招式。
 - [gifts1912/markdown-mindmap-inkmap](https://github.com/gifts1912/markdown-mindmap-inkmap) —— 适用于 DeepSeek Harness、VS Code、Cursor 与 Claude 的 Markdown 思维导图与 Mermaid 流程图插件：把 AI 生成的 Markdown 转为可编辑思维导图与逻辑图，支持画布编辑表格与图表、粘贴图片到 .assets。
 - [Jerryyyyy1/dsh-blocks](https://github.com/Jerryyyyy1/dsh-blocks) —— DSH 对话回复的主题自适应结构化块（YAML 围栏）：callout、指标、图表、对比、时间线、步骤、进度、事实、四象限与表格。
+- [pilot1992/dsh-plane-annot](https://github.com/pilot1992/dsh-plane-annot) —— 面向 DeepSeek Harness 的 AI 可读二维平面标注板：背景图底图、区域/线/点、可扩展 schema、时间轴区域、逐标注偏移、自由语义箭头连线、知识图谱页面，以及带内置 agent 阅读指南的可移植 .zip 包。

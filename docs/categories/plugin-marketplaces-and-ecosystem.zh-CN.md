@@ -352,3 +352,4 @@ _插件市场、安装管理器、索引与生态工具。_
 - [XTA007/dsh-ai-plugin-manager](https://github.com/XTA007/dsh-ai-plugin-manager) —— DSH 插件管理器：以卡片形式展示已安装插件，附 AI 生成的中文名称与一句话说明，并支持一键开关。
 - [1xjinfeng2/deep-seek](https://github.com/1xjinfeng2/deep-seek) —— DSH 插件市场插件：通过 agent 工具搜索、查看与安装 DSH 插件，并在插件管理器中提供发现/已安装面板。
 - [Lornatang/dsh-plugin](https://github.com/Lornatang/dsh-plugin) —— Lornatang 维护的一组可独立安装的 DeepSeek Harness 插件包，覆盖 Atlassian、GitHub、安全与工作流等方向。
+- [lizhijie429/dsh-plugin-runtime-gate](https://github.com/lizhijie429/dsh-plugin-runtime-gate) —— DSH 插件运行时验证闸门与兼容矩阵：在隔离的 headless profile 中用回环 mock LLM 验证打包后的插件，检查 hooks/工具/场景，输出哈希绑定的回执，并可在 DSH 设置页查看状态。

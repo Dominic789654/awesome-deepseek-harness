@@ -1304,3 +1304,4 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [zrrrrrrr77/dsh-destroyer](https://github.com/zrrrrrrr77/dsh-destroyer) —— DSH 会话管理插件。
 - [JinghaoW/dsh-session-recycle-bin](https://github.com/JinghaoW/dsh-session-recycle-bin) —— DeepSeek Harness 会话回收站：可恢复的删除、还原与永久移除。
 - [Lewis973/dsh-session-tidy-recovery](https://github.com/Lewis973/dsh-session-tidy-recovery) —— 安全、可恢复的 DSH 会话清理：处理会话残留、孤儿附件与回收站内容。
+- [zjdjk/dsh-memory-continuity](https://github.com/zjdjk/dsh-memory-continuity) —— DeepSeek Harness 的项目级持久记忆与任务接续插件。

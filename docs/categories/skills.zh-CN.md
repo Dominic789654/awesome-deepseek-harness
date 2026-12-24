@@ -672,3 +672,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [muyangplus/oi-workbench](https://github.com/muyangplus/oi-workbench) —— OI 出题工作台：知识点锁定、数据构造、本地评测，打包 Hydro/HOJ 原生题目包；DSH 的可选 skill-first 插件。
 - [15566lala-hub/git-task-history](https://github.com/15566lala-hub/git-task-history) —— 按任务记录 DeepSeek Harness 的 Git 工作区改动，支持预览和撤销单次任务，保留后续不冲突的修改。MIT 许可。
 - [Hamlinliao/dsh-creative-studio](https://github.com/Hamlinliao/dsh-creative-studio) —— 基于 skill 的插件：以 agent 化创作流程把想法做成完整的交互式数字作品。
+- [chen256843-arch/followshot](https://github.com/chen256843-arch/followshot) —— 面向 DeepSeek Harness 等 AI 编码 agent 的技能：一句话生成可直接嵌入 README 的短产品短片——小体积 SVG、明暗主题都清晰，镜头跟随鼠标。
+- [ticketstrychnine111/shorts-kit](https://github.com/ticketstrychnine111/shorts-kit) —— 配合编码 agent 与 Remotion 生成带旁白的竖屏短视频与产品宣传片，从脚本、配音到渲染。
+- [zycskylove520/weave](https://github.com/zycskylove520/weave) —— 一语织物（Weave）：分层代码工程规范与工程记忆，纯 Markdown、agent 无关的通用 skill。

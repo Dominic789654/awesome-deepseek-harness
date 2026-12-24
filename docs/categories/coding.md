@@ -581,3 +581,5 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [StarsExpress/Contour](https://github.com/StarsExpress/Contour) — Version control governance plugin and skill: one policy file defines branch, commit, pull request and merge rules, read by agents and checked by CI.
 - [0disoft/dsh-blindspot](https://github.com/0disoft/dsh-blindspot) — Context-aware coding reminders and opt-in verification for DeepSeek Flash in DeepSeek Harness.
 - [luzhenxing/dsh-git-card](https://github.com/luzhenxing/dsh-git-card) — Show Git status, branches, changes, recent commits and stashes inside DeepSeek Harness conversations.
+- [Daniel7703/dsh-openspec](https://github.com/Daniel7703/dsh-openspec) — OpenSpec spec-driven development plugin for DeepSeek Harness: bundled workflow skills and the openspec CLI exposed as a model tool.
+- [gifts1912/figma-to-code-design-qa-mockmend](https://github.com/gifts1912/figma-to-code-design-qa-mockmend) — DeepSeek Harness, VS Code and Cursor plugin for Figma to code and design QA: turn a Figma design into code, compare the running page with the design, and fix spacing, size, color and font differences.

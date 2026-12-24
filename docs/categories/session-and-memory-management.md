@@ -1306,3 +1306,4 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [zrrrrrrr77/dsh-destroyer](https://github.com/zrrrrrrr77/dsh-destroyer) — Session management plugin for DeepSeek Harness.
 - [JinghaoW/dsh-session-recycle-bin](https://github.com/JinghaoW/dsh-session-recycle-bin) — Recoverable session deletion, restoration and permanent removal for DeepSeek Harness.
 - [Lewis973/dsh-session-tidy-recovery](https://github.com/Lewis973/dsh-session-tidy-recovery) — Safe, recoverable cleanup of DSH session residue, orphan attachments and recycle bin contents.
+- [zjdjk/dsh-memory-continuity](https://github.com/zjdjk/dsh-memory-continuity) — Project-scoped persistent memory and task continuity for DeepSeek Harness.

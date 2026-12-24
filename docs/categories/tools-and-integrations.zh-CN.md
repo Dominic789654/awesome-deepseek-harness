@@ -1623,3 +1623,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Fishquito7/dsh-gitbash](https://github.com/Fishquito7/dsh-gitbash) —— 在 Windows 上给 DSH 真正的 bash 工具：直接调用 bash，无需 PowerShell 转义，也没有引号地狱。
 - [iimaguest/dsh-automated-instructions](https://github.com/iimaguest/dsh-automated-instructions) —— 确定性触发器：准备文本并将其送入 DeepSeek Harness 会话。
 - [ikeyuchen/dsh-motrix](https://github.com/ikeyuchen/dsh-motrix) —— 用本地 Motrix 引擎下载大文件：多线程、断点续传，支持 HTTP/FTP/磁力/.torrent。
+- [GeoDaoyu/dsh-schedule-send](https://github.com/GeoDaoyu/dsh-schedule-send) —— 在 DSH 输入框里选一个时间，让消息稍后触发——基于官方 @deepseek-ai/dsh-schedule 服务，登记时不消耗模型回合。
+- [Jinleichuangshi/dsh-normalization](https://github.com/Jinleichuangshi/dsh-normalization) —— DeepSeek Harness 的发送前改写与需求澄清插件：让草稿更容易被理解，确认规范稿后再执行。
+- [kanghelyu/dsh-onboard-sync](https://github.com/kanghelyu/dsh-onboard-sync) —— DeepSeek Harness 插件：把私有 GitHub 仓库中的团队工程规范同步进 agent 上下文，撰写与评审 PR，编译 DeepSeek Flow 工作流并检查交付健康度。
+- [kikokikoTHU/dsh-my-jira](https://github.com/kikokikoTHU/dsh-my-jira) —— DeepSeek Harness 插件：在会话侧边栏打开 Jira Server / Data Center 面板，可按项目、类型、状态、优先级、经办人与文本过滤 issue，查看详情与评论，并可评论或流转 issue。
+- [luocheng812/dsh-tracker](https://github.com/luocheng812/dsh-tracker) —— DeepSeek Harness 的项目追踪插件：本地 Git 状态、GitHub/Gitee issue、里程碑、PR、CI 检查与 M2 工单引擎。
+- [skillre/dsh-plugin-tavily-firecrawl](https://github.com/skillre/dsh-plugin-tavily-firecrawl) —— 为 DeepSeek Harness 的 web 接口提供 Tavily 搜索与 Firecrawl 抓取 provider，并带可轮换的多 key 凭据池。
+- [tataCrayon/dsh-rampart](https://github.com/tataCrayon/dsh-rampart) —— DeepSeek Harness 的动态并发闸门：读取真实可用内存与进程树 CPU 占用，按实测余量放行，且不阻塞读/写。

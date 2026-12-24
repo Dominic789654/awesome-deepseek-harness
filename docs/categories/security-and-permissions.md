@@ -504,3 +504,4 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [pugyy/dxkjailbreak-go](https://github.com/pugyy/dxkjailbreak-go) — dxkjailbreak plugin for the Android dsh-go build: injects armor prompts into the DSH system prompt, with fallback and conversation deletion.
 - [syuan326/dsh-data-masker](https://github.com/syuan326/dsh-data-masker) — Reversible data masker for DeepSeek Harness: deterministic pseudonymization of text and files backed by a local vault, with one-click unmasking.
 - [xlixseek/dsh-ops-preset](https://github.com/xlixseek/dsh-ops-preset) — Ops-mode preset and safety guardrails for DeepSeek Harness.
+- [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) — DSH plugin for decision governance in AI agents: policy gates, audit trails, drift detection, preview and verified revisions.

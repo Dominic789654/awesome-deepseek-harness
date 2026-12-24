@@ -607,3 +607,4 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [xyonium/dsh-subagent-agy-slots](https://github.com/xyonium/dsh-subagent-agy-slots) — DeepSeek Harness subagent for Google Antigravity CLI (agy): per-call model, effort, mode and multi-account slots.
 - [3xzn/dsh-inquiry](https://github.com/3xzn/dsh-inquiry) — 问学 · Inquiry: self-directed learning plugin — follow your own questions across disciplines, retrace how an idea took shape, and let the AI adapt its teaching.
 - [CMD128/dsh-super-assistant](https://github.com/CMD128/dsh-super-assistant) — Personal assistant plugin: cross-session delegation, task board, result callbacks and Markdown memory.
+- [endlass/dsh-subagent-remote](https://github.com/endlass/dsh-subagent-remote) — Cross-machine (remote) subagent provider for DeepSeek Harness: one-shot delegation to a DSH acp profile over SSH, with a Plugins-page configuration UI.

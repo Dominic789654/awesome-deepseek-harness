@@ -419,3 +419,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [qunzhi007/dsh-task-pilot](https://github.com/qunzhi007/dsh-task-pilot) —— 无人值守自动化完成项目的 DSH 插件：自动审批代答、危险脚本审查、方向纠偏、进度分析、上下文过大自动换新会话、按方案建计划、回收站防误删与双项目协同。
 - [zycskylove520/dsh-engineering-craft](https://github.com/zycskylove520/dsh-engineering-craft) —— DeepSeek Harness 插件套件：阶段闸门、交接产物、项目记忆与多角色子代理流水线，仅基于 DSH 内置插件构建。
 - [ingk888766-cloud/agent-teams-requirement-flow](https://github.com/ingk888766-cloud/agent-teams-requirement-flow) —— 面向多智能体团队的 SPEC 门禁、DAG 有序需求交付流程：已批准 SPEC → 门禁 DAG → 任务 → 证据 → 度量，并提供 DeepSeek Harness Agent Teams 适配器。
+- [BioAIEvolu/dsh-orca-hub](https://github.com/BioAIEvolu/dsh-orca-hub) —— DS Bot ⇄ Orca 多 Agent 编排中枢：一个 dsh_orca_hub 工具调用 Orca 的 Run、Task、Worker、Worktree、终端与浏览器/桌面自动化。
+- [zycskylove520/dsh-weave](https://github.com/zycskylove520/dsh-weave) —— 一语织物（Weave）· DSH 插件：多角色分工、阶段门拍板留痕、交接物与工程记忆、织造面板。
