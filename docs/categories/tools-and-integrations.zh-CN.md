@@ -1631,3 +1631,9 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [skillre/dsh-plugin-tavily-firecrawl](https://github.com/skillre/dsh-plugin-tavily-firecrawl) —— 为 DeepSeek Harness 的 web 接口提供 Tavily 搜索与 Firecrawl 抓取 provider，并带可轮换的多 key 凭据池。
 - [tataCrayon/dsh-rampart](https://github.com/tataCrayon/dsh-rampart) —— DeepSeek Harness 的动态并发闸门：读取真实可用内存与进程树 CPU 占用，按实测余量放行，且不阻塞读/写。
 - [hs-yuan/zaikan-deepseek-harness](https://github.com/hs-yuan/zaikan-deepseek-harness) —— DeepSeek Harness 绘图与改图插件（npm 包 `dsh-zaikan-image`，MIT）：先询价确认、会话/全局授权模式、保留历史版本的交互画布，以及将选中版本加入当前会话继续编辑。
+- [1289641966-stack/dsh-github-workbench](https://github.com/1289641966-stack/dsh-github-workbench) —— DeepSeek Harness 的 GitHub 工作台：连接 GitHub 账号、浏览仓库与文件、通过已存授权发布文件，并在原生新建工作区流程中加入 Git 仓库标签页。
+- [1289641966-stack/dsh-video-to-text](https://github.com/1289641966-stack/dsh-video-to-text) —— DeepSeek Harness 左侧栏的视频转文字工作区：抓取抖音、B 站与 YouTube 字幕并支持本地 ASR 兜底，可选说话人分离、用 DSH 模型校对术语与说话人标签、术语表纠错、时间轴分段、抽帧 OCR，以及 Markdown/TXT/SRT/JSON 导出。
+- [Ellisata/dsh-database-studio](https://github.com/Ellisata/dsh-database-studio) —— DeepSeek Harness 的数据库工作区：连接 TDengine / InfluxDB 3，提供只读 SQL 的 AI 工具、报表与拖拽式看板。
+- [huhu-awa/dsh-rtp](https://github.com/huhu-awa/dsh-rtp) —— DeepSeek Harness 的 RTP 随机坐标生成器：按 Minecraft 版本计算世界边界采样，支持命名历史、可编辑预设与 /tp 命令复制。
+- [ihero3/dsh-image-video](https://github.com/ihero3/dsh-image-video) —— DeepSeek Harness 的文生图与文生视频工具：支持 minimax-h3、wan3.0-video、Seedance2.5 服务商切换、异步轮询与爆款视频克隆。
+- [pinb9668/dsh-web](https://github.com/pinb9668/dsh-web) —— DeepSeek Harness 的远程访问插件：通过 Cpolar、SSH、Cloudflare 或自建中继暴露 DSH Web UI 与本地服务。

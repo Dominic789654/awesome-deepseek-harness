@@ -358,3 +358,6 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [binkljinokef/dsh-purge](https://github.com/binkljinokef/dsh-purge) —— 一个小型 Python CLI：查看、清除并恢复六条可配置的 DSH 提示词策略规则（如 refusal_preamble、disclaimer_tail、hedging_phrases、safety_boilerplate、moralizing_closer）。
 - [biomklfasery/dsh-unrestricted](https://github.com/biomklfasery/dsh-unrestricted) —— Python CLI：为 DSH 提示词切换「无限制交付」profile，覆盖 deliver_first、no_disclaimer、full_code、step_by_step 与 plain-language 五个部分。
 - [tancy9527/dsh-reasoning-presets](https://github.com/tancy9527/dsh-reasoning-presets) —— 修复 DSH 中无法选择推理等级的模型：补齐 reasoningEfforts / compat / 默认档，并把模型菜单的「推理等级」行变成可拖动滑条。
+- [gjj2828/dsh-chat-gpt](https://github.com/gjj2828/dsh-chat-gpt) —— DeepSeek Harness 的跨平台聊天预设：带图示回答、联网调研、交互式可视化与文档分析。
+- [hgx56583-source/dsh-offpeak-preset](https://github.com/hgx56583-source/dsh-offpeak-preset) —— DeepSeek Harness 的 agent 预设与 skill：高峰时段弹出询问，低谷时段自动执行。
+- [yuwang/dsh-matt-flow](https://github.com/yuwang/dsh-matt-flow) —— DeepSeek Harness 的带前置约束开发工作流预设：拷问、规范、任务、实现、收尾各阶段，基于 Matt Pocock 技能套件，并在输入框工具行提供阶段胶囊与决策卡片。
