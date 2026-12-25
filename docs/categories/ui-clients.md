@@ -3015,3 +3015,10 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [VaillerTeeter/dsh-wallpaper-sync](https://github.com/VaillerTeeter/dsh-wallpaper-sync) — Background image plugin for DSH: custom static images, following the Windows desktop wallpaper, and syncing Wallpaper Engine live wallpapers.
 - [yezhu05/dsh-paste-as-file](https://github.com/yezhu05/dsh-paste-as-file) — DeepSeek Web style paste-as-file: long text pasted into the DSH chat input becomes a .txt or .md attachment, with preview, editing and adjustable threshold.
 - [ME262SSER/dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio) — Full-canvas live video and image wallpaper theme for DeepSeek Harness Desktop with SVG Liquid Glass refraction, context/speed/balance dock, and 4-view token and cost monitor dashboard (MIT).
+
+- [554393109/dsh-capybara-pet](https://github.com/554393109/dsh-capybara-pet) — DeepSeek Harness capybara desktop pet.
+- [57ggfk/dsh-turn-status-phrases](https://github.com/57ggfk/dsh-turn-status-phrases) — Custom status phrases shown while waiting for the model to reply; replace the placeholder text per turn or scenario.
+- [LTX-753/dsh-plugin-helldivers](https://github.com/LTX-753/dsh-plugin-helldivers) — Helldivers 2 galactic-war HUD theme and live war room for DeepSeek Harness: canvas galaxy map, Major Order countdown, DSS effects and sector / planet dossiers.
+- [Ming-QWQ520/DCode](https://github.com/Ming-QWQ520/DCode) — DCode: a native desktop client for DeepSeek Harness.
+- [moortneli4-ops/dsh-superalloy-whale-girl](https://github.com/moortneli4-ops/dsh-superalloy-whale-girl) — Live2D desktop pet plugin for DeepSeek Harness: a superalloy helmet whale girl with a balance-reporting whale companion.
+- [wxnlP/dsh-work-narrator](https://github.com/wxnlP/dsh-work-narrator) — Work Narrator: native progress status, proactive updates and optional summaries for DeepSeek Harness.

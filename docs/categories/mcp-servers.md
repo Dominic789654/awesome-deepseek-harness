@@ -397,3 +397,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [Zmang-Tech/dsh-mcp-store](https://github.com/Zmang-Tech/dsh-mcp-store) — MCP Store for DeepSeek Harness: a sidebar console to manage MCP servers, test connections, browse tools, inspect plugins and install from the ModelScope MCP plaza with a local index and curated fallback.
 - [hs-yuan/zaikan-mcp](https://github.com/hs-yuan/zaikan-mcp) — Hosted remote Streamable HTTP MCP server for pay-as-you-go AI image generation, editing, cleanup and video generation, with upfront quotes and free test keys.
 - [yaoyi0427/guhang-mcp](https://github.com/yaoyi0427/guhang-mcp) — Guhang (股航123) free read-only A-share market data MCP for DeepSeek Harness, WorkBuddy, Doubao and Qwen, with an agent skill and JS SDK.
+
+- [Asukahimi/dsh-computer-use](https://github.com/Asukahimi/dsh-computer-use) — Windows MCP server for DeepSeek Harness: window capture, UI Automation and desktop input control.

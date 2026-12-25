@@ -1324,3 +1324,6 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [caticat/dsh-session-manager](https://github.com/caticat/dsh-session-manager) — Session manager for DeepSeek Harness: unified session finder, sidebar ordering, permanent deletion, and workspace archive hiding with workspace search.
 - [Octopustank/dsh-scratch-space](https://github.com/Octopustank/dsh-scratch-space) — Gives every DeepSeek Harness session its own scratch directory so intermediate files stay in one place and are auto-cleaned when idle.
 - [LigeLoveRosita/lizi-clean](https://github.com/LigeLoveRosita/lizi-clean) — Right-click to delete a session from the DSH Desktop sidebar, with per-session confirmation.
+
+- [zhishi7u7/dsh-session-delete-lead](https://github.com/zhishi7u7/dsh-session-delete-lead) — DSH sidebar plugin that permanently deletes a local session and its data (logs, projection cache and registry entry) instead of archiving it.
+- [zongxinpeng/dsh-kb-distill](https://github.com/zongxinpeng/dsh-kb-distill) — Knowledge distillation plugin for DeepSeek Harness: turns AI Q&A into a single knowledge document written to your personal knowledge base, with automatic retrieval-card splitting and vector sync; also supports batch organization of exported WorkBuddy / DSH / DeepSeek sessions and incremental continuation.

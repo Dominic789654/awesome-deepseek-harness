@@ -2986,3 +2986,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [VaillerTeeter/dsh-wallpaper-sync](https://github.com/VaillerTeeter/dsh-wallpaper-sync) —— DSH 背景图片插件：自定义静态图片、跟随 Windows 桌面壁纸，以及同步 Wallpaper Engine 实时壁纸。
 - [yezhu05/dsh-paste-as-file](https://github.com/yezhu05/dsh-paste-as-file) —— DeepSeek Web 风格粘贴为文件：在 DSH 输入框粘贴长文本自动变成 .txt 或 .md 附件，可预览编辑并调整阈值。
 - [ME262SSER/dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio) —— 面向 DeepSeek Harness 桌面端的全画布动态视频与图片壁纸主题，集成 SVG 液态玻璃折射、左下角上下文/速率/余额状态卡与 4 视图 Token 费用监控台（MIT）。
+
+- [554393109/dsh-capybara-pet](https://github.com/554393109/dsh-capybara-pet) —— DeepSeek Harness 卡皮巴拉桌宠。
+- [57ggfk/dsh-turn-status-phrases](https://github.com/57ggfk/dsh-turn-status-phrases) —— 自定义等待助手回复时的状态提示语，可按轮次或场景替换占位文案。
+- [LTX-753/dsh-plugin-helldivers](https://github.com/LTX-753/dsh-plugin-helldivers) —— 《绝地潜兵 2》银河战争 HUD 主题与实时作战室：Canvas 星系地图、Major Order 倒计时、DSS 效果与星区/星球档案。
+- [Ming-QWQ520/DCode](https://github.com/Ming-QWQ520/DCode) —— DCode：DeepSeek Harness 的原生桌面客户端。
+- [moortneli4-ops/dsh-superalloy-whale-girl](https://github.com/moortneli4-ops/dsh-superalloy-whale-girl) —— DeepSeek Harness 的 Live2D 桌宠插件：超合金钢盔鲸鱼娘与报余额小鲸鱼组合。
+- [wxnlP/dsh-work-narrator](https://github.com/wxnlP/dsh-work-narrator) —— Work Narrator：为 DeepSeek Harness 提供原生进度状态、主动更新与可选摘要。

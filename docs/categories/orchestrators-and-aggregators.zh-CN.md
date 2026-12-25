@@ -431,3 +431,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [kevin93127/dsh-multi-agent-preset-manager](https://github.com/kevin93127/dsh-multi-agent-preset-manager) —— DSH 的多智能体编排预设管理插件：模板化组织主代理与子代理角色，在设置面板中可视化配置并动态注册。
 - [Raysnows/dsh-agent-pro](https://github.com/Raysnows/dsh-agent-pro) —— DeepSeek Harness 的多智能体团队：编排、任务看板与聊天，附带经验记忆与 PTC 优化的预设。
 - [xp-dls/dsh-team-craft](https://github.com/xp-dls/dsh-team-craft) —— Team Craft：在 DeepSeek Harness 里组建、指挥并扩展 AI Agent 团队，处理编码与办公任务。
+
+- [tofu-zyc/dsh-agents-hub](https://github.com/tofu-zyc/dsh-agents-hub) —— DeepSeek Harness 的多 CLI Agent 中枢与编排插件，接入 Codex、Kimi、Pi、Antigravity、WorkBuddy、MiniMax、Qoder、ZCode、Claude Code 与 OpenCode。

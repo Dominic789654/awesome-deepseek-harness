@@ -357,3 +357,5 @@ _插件市场、安装管理器、索引与生态工具。_
 - [skrvlt/dsh-plugins](https://github.com/skrvlt/dsh-plugins) —— DeepSeek Harness 插件合集：逐轮上下文压缩、思考计量、agent CLI 委派、web 搜索 / 抓取 provider、研究预设与英语学习。
 - [setoya/dsh-panel-updater](https://github.com/setoya/dsh-panel-updater) —— DSH 侧栏更新器：检查插件与插件源、静默更新、依赖与扩展问题一键修复，并用同步码跨设备搬运配置。
 - [unseentinwill-lab/dsh-skillmaket](https://github.com/unseentinwill-lab/dsh-skillmaket) —— DeepSeek Harness 的技能市场插件：浏览、搜索、安装和解锁来自 SkillPie 与 Skillhub 的技能。
+
+- [meiyoubeiwanglu/dsh-skill-airlock](https://github.com/meiyoubeiwanglu/dsh-skill-airlock) —— 技能气闸：按需检索公开技能市场，隔离审计后临时试用，不安装到技能目录。

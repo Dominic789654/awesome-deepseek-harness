@@ -395,3 +395,5 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [pilot1992/dsh-plane-annot](https://github.com/pilot1992/dsh-plane-annot) —— 面向 DeepSeek Harness 的 AI 可读二维平面标注板：背景图底图、区域/线/点、可扩展 schema、时间轴区域、逐标注偏移、自由语义箭头连线、知识图谱页面，以及带内置 agent 阅读指南的可移植 .zip 包。
 - [GuangyuZhu04/agent-world](https://github.com/GuangyuZhu04/agent-world) —— 用像素办公室查看 Codex 与 DeepSeek Harness 的进度：一个会话或子智能体占一个工位，可看当前任务、工具活动、已报告的 token 用量与手动附加的快照。
 - [Cyrene-xl/dsh-go-super-cards](https://github.com/Cyrene-xl/dsh-go-super-cards) —— dsh-go 原生卡片：让助手用指标、图表、表格、时间线和饼图卡片作答，替代长篇 Markdown。
+
+- [mxchen-xyz/dsh-ym-mindmap](https://github.com/mxchen-xyz/dsh-ym-mindmap) —— DSH 工作区级思维导图插件：以 Markdown 为唯一真相来源，支持文档、会话与子图节点。

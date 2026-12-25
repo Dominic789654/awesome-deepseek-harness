@@ -660,3 +660,6 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [AKAPatience/dsh-token-thrift](https://github.com/AKAPatience/dsh-token-thrift) — Host-only DeepSeek Harness plugin that slims, deduplicates and recoverably trims tool results before they enter the session; deterministic and local-first.
 - [pinocaoai/dsh-molipark-tokens](https://github.com/pinocaoai/dsh-molipark-tokens) — Connects DeepSeek Harness to Molipark Tokens (tokens.pinocao.top): sign in to see balance and today's usage, and add the platform's chat models to the DSH model list; supports API-key or account-password login.
 - [fuleiwww-ctrl/dsh-agent-quota](https://github.com/fuleiwww-ctrl/dsh-agent-quota) — Standalone multi-provider balance and quota dock for DeepSeek Harness, with model-aware character portraits.
+
+- [TC-ai-max/dsh-model-quota](https://github.com/TC-ai-max/dsh-model-quota) — DSH sidebar widget: model balances, DeepSeek peak/off-peak pricing window, per-answer cost and cache-hit rate.
+- [WODE25500/dsh-token-diet](https://github.com/WODE25500/dsh-token-diet) — Token-saving toolkit that slims large text, JSON and CSV before they enter the context (diet_text / diet_json / diet_csv / diet_estimate); zero-dependency pure functions.

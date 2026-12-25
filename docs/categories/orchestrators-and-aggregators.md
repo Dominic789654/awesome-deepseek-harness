@@ -414,3 +414,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [kevin93127/dsh-multi-agent-preset-manager](https://github.com/kevin93127/dsh-multi-agent-preset-manager) — Multi-agent orchestration preset manager for DSH: templated main-agent and sub-agent roles, configured visually in the settings panel and registered dynamically.
 - [Raysnows/dsh-agent-pro](https://github.com/Raysnows/dsh-agent-pro) — Multi-agent teams for DeepSeek Harness — orchestration, task boards and chat — plus experience memory and PTC-optimized presets.
 - [xp-dls/dsh-team-craft](https://github.com/xp-dls/dsh-team-craft) — Team Craft: assemble, direct and scale a team of AI agents in DeepSeek Harness for coding and office work.
+
+- [tofu-zyc/dsh-agents-hub](https://github.com/tofu-zyc/dsh-agents-hub) — Multi-CLI agent hub and orchestration plugin for DeepSeek Harness, connecting Codex, Kimi, Pi, Antigravity, WorkBuddy, MiniMax, Qoder, ZCode, Claude Code and OpenCode.
