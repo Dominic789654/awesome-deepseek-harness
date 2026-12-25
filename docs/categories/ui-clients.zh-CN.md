@@ -2985,3 +2985,4 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [PonyDevAI/dsh-system-hud](https://github.com/PonyDevAI/dsh-system-hud) —— DSH Web 插件：把本机 CPU、内存、磁盘、网络、I/O 与温度显示在对话顶栏、输入框底部和侧边栏底部，点开右侧有系统详情。
 - [VaillerTeeter/dsh-wallpaper-sync](https://github.com/VaillerTeeter/dsh-wallpaper-sync) —— DSH 背景图片插件：自定义静态图片、跟随 Windows 桌面壁纸，以及同步 Wallpaper Engine 实时壁纸。
 - [yezhu05/dsh-paste-as-file](https://github.com/yezhu05/dsh-paste-as-file) —— DeepSeek Web 风格粘贴为文件：在 DSH 输入框粘贴长文本自动变成 .txt 或 .md 附件，可预览编辑并调整阈值。
+- [ME262SSER/dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio) —— 面向 DeepSeek Harness 桌面端的全画布动态视频与图片壁纸主题，集成 SVG 液态玻璃折射、左下角上下文/速率/余额状态卡与 4 视图 Token 费用监控台（MIT）。
