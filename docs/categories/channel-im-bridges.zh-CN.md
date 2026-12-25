@@ -391,3 +391,5 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [toddpan/dsh-crewmate-feishu](https://github.com/toddpan/dsh-crewmate-feishu) —— 面向 DeepSeek Harness 的 Crewmate（WorkBuddy）任务派发与飞书机器人插件：多 MCP 任务工作台。
 - [imysl0/DSH-DC-Bridge](https://github.com/imysl0/DSH-DC-Bridge) —— DeepSeek Harness 的 DeltaChat 机器人桥接（支持 webxdc 应用）。
 - [leeyuchen4073/dsh-lingyu-bot](https://github.com/leeyuchen4073/dsh-lingyu-bot) —— DeepSeek Harness 的 QQ 机器人插件（OneBot 11，兼容 NapCat / SnowLuma），支持安卓与 PC。
+- [yashua233/dsh-mail-command](https://github.com/yashua233/dsh-mail-command) —— 用邮件指挥 DeepSeek Harness：回复通知邮件即可让任务继续或停止。需搭配 dsh-qq-mail-notify（口令随其通知邮件发出），单独安装无效。
+- [yashua233/dsh-qq-mail-notify](https://github.com/yashua233/dsh-qq-mail-notify) —— 每轮工作真正停下后用 SMTP 把会话摘要发到 QQ 邮箱；长任务会先发进度通报。

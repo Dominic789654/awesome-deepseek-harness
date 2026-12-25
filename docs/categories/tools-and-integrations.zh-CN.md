@@ -1655,3 +1655,7 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [nikopeko/dsh-free-tts](https://github.com/nikopeko/dsh-free-tts) —— 为 DeepSeek Harness 提供本地 Qwen3-TTS 朗读：音色克隆、持续朗读、暂停继续、括号文本过滤与保音高倍速控制。
 - [shaot92-del/dsh-job-board](https://github.com/shaot92-del/dsh-job-board) —— 把「团队 · 作业板」接进 DSH 的插件：board 与 shell 工具、侧栏面板以及作业板 UI 路由。
 - [xiangpiaopiaoreye-coder/dsh-console](https://github.com/xiangpiaopiaoreye-coder/dsh-console) —— 单文件 Windows 控制台，用于维护 DeepSeek Harness：只读系统检查、zstd 会话解析、cordis.patch.yml 校验与 token 成本报告。
+- [dikt-dev/dsh-opendesign-netfix](https://github.com/dikt-dev/dsh-opendesign-netfix) —— DSH 插件：自动择优并固定 OpenDesign 网关 IP（Windows/Linux）。
+- [PluieM/dsh-ops-tool-reminder](https://github.com/PluieM/dsh-ops-tool-reminder) —— dsh-ops 的 `run_code` 因缺少工具绑定而失败时给出纠正提示的插件。
+- [norfish/ink-dsh-plugins](https://github.com/norfish/ink-dsh-plugins) —— 一组 DeepSeek Harness 强制约束（enforce）插件。
+- [ldblckrs-258/dsh-vieneu-tts](https://github.com/ldblckrs-258/dsh-vieneu-tts) —— 通过本地 VieNeu-TTS 服务为 DeepSeek Harness 提供越南语朗读音色。

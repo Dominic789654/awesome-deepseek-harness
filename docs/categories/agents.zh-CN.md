@@ -612,3 +612,7 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [brokenstring777/dsh-consult-advisor](https://github.com/brokenstring777/dsh-consult-advisor) —— DeepSeek Harness 与 DSH Go 的独立只读第二模型顾问：全量对话复核、交付前检查、脱敏与实时配置。
 - [SwordSifu/dsh-agy-assistant](https://github.com/SwordSifu/dsh-agy-assistant) —— 面向 Windows 上 DeepSeek Harness Desktop 的 Antigravity 工程助手：感知额度的代码评审、任务规划与可选的后台委派。
 - [YaoqiangMa/dsh-agent-mode-switch](https://github.com/YaoqiangMa/dsh-agent-mode-switch) —— 从输入框或用 /mode 切换 DeepSeek Harness 会话的 agent 模式（preset），对话开始后同样可用。
+- [bennett-dsh/dsh-plugin-novel](https://github.com/bennett-dsh/dsh-plugin-novel) —— DSH 多智能体长篇小说工作室：网页工作台、质量关卡、分支、拆解与节奏控制。
+- [mlw67/proactive-personal-assistant](https://github.com/mlw67/proactive-personal-assistant) —— 面向 DeepSeek Harness 的本地优先、主动式个人助理框架。
+- [LinXueyuanStdio/dsh-invest](https://github.com/LinXueyuanStdio/dsh-invest) —— 面向 DeepSeek Harness 的投资插件，覆盖股票分析、组合与交易策略模拟。
+- [y0unge2114514-bit/dsh-project-docs-and-discipline](https://github.com/y0unge2114514-bit/dsh-project-docs-and-discipline) —— DeepSeek Harness 多 Agent 协作文档中心：以代码强制纪律（先读文档、动手前认领、交付带证据），共享端口/磁盘/缓存只留一份带留痕的权威值（MIT）。

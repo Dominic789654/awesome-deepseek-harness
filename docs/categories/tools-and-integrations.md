@@ -1655,3 +1655,7 @@ _Plugins that give the agent tools for external services (container registries, 
 - [nikopeko/dsh-free-tts](https://github.com/nikopeko/dsh-free-tts) — Local Qwen3-TTS read-aloud for DeepSeek Harness: voice cloning, continuous reading, pause and resume, bracketed-text filtering and pitch-preserving speed control.
 - [shaot92-del/dsh-job-board](https://github.com/shaot92-del/dsh-job-board) — Team job-board plugin for DSH: board and shell tools, a sidebar panel and job-board UI routes.
 - [xiangpiaopiaoreye-coder/dsh-console](https://github.com/xiangpiaopiaoreye-coder/dsh-console) — Single-file Windows console for maintaining DeepSeek Harness: read-only system checks, a zstd session parser, cordis.patch.yml validation and a token cost report.
+- [dikt-dev/dsh-opendesign-netfix](https://github.com/dikt-dev/dsh-opendesign-netfix) — DSH plugin that automatically selects and pins the best OpenDesign gateway IP (Windows/Linux).
+- [PluieM/dsh-ops-tool-reminder](https://github.com/PluieM/dsh-ops-tool-reminder) — Plugin that shows a corrective hint when dsh-ops `run_code` fails for lack of a tool binding.
+- [norfish/ink-dsh-plugins](https://github.com/norfish/ink-dsh-plugins) — Collection of enforcement plugins for DeepSeek Harness.
+- [ldblckrs-258/dsh-vieneu-tts](https://github.com/ldblckrs-258/dsh-vieneu-tts) — Vietnamese read-aloud voices for DeepSeek Harness through a local VieNeu-TTS server.

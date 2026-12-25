@@ -2970,3 +2970,13 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [jackyu118719/dsh-split-sessions](https://github.com/jackyu118719/dsh-split-sessions) —— DeepSeek Harness 双栏会话插件：左右并排显示最近更新的两个会话，两栏各自可切换会话与对话 / 轨迹 / 技能视图。
 - [LuosuQWQ/dsh-ui-appearance](https://github.com/LuosuQWQ/dsh-ui-appearance) —— 为 DeepSeek Harness Web UI 提供壁纸、玻璃面板与聊天样式。
 - [xixu-me/dsh-linux](https://github.com/xixu-me/dsh-linux) —— DeepSeek Harness Desktop 的 Linux 构建与 APT / DNF / Pacman 仓库（.deb、.rpm、.pkg.tar.zst、.flatpak、.AppImage、.tar.gz；x64 与 arm64）。
+- [1327086518/inspiration-board](https://github.com/1327086518/inspiration-board) —— 灵感快线：在 DeepSeek Harness 会话旁实时显示任务卡片，可在任务进行中改写方向；另附 ChatGPT 浏览器扩展（MIT）。
+- [dreamsoul-lgtm/dsh-intel-mac-build](https://github.com/dreamsoul-lgtm/dsh-intel-mac-build) —— 非官方持续构建的 DeepSeek Harness Desktop macOS x64（Intel）版本：自动跟随上游发布，提供未签名 DMG。
+- [ikunops/dsh-sidebar-suite](https://github.com/ikunops/dsh-sidebar-suite) —— DeepSeek Harness Desktop 插件：带持久历史与新标签起始页的侧栏浏览器，并为文档标签提供可点击跳转的 Markdown 大纲。
+- [JianxiangChan/dsh-prompt-vault](https://github.com/JianxiangChan/dsh-prompt-vault) —— Prompt Vault：DSH 输入框的本地提示词模板库，支持分类、搜索、预览、光标处插入，并可用 AI 把网页复制的提示词整理入库。
+- [motleylight/dsh-subagent-sessions](https://github.com/motleylight/dsh-subagent-sessions) —— DSH Desktop 第三方插件：子智能体以子会话形式出现在侧栏，可查看执行过程、继续对话，并用消息泳道图追踪委派、消息与任务结果。
+- [MUKAPP/dsh-thinking-enhancer](https://github.com/MUKAPP/dsh-thinking-enhancer) —— DSH 思考增强插件：原生思考标题整理与折叠预览、多引擎批量翻译，以及按模型的流式 AI 阶段摘要。
+- [wonder-code/dsh-collapsed-session-switcher](https://github.com/wonder-code/dsh-collapsed-session-switcher) —— 侧栏收起时的会话切换器：在会话标题栏「新建会话」旁提供分组、按最近使用排序的会话下拉菜单。
+- [weiyu199173/KouWen](https://github.com/weiyu199173/KouWen) —— 虚空叩问：基于 DSH 的开源多模态桌面智能体，以桌宠形态融合实时语音、视觉电脑操作、自主任务与长期记忆（工程预览版）。
+- [feverZHONG/dsh-plugin-study-buddy](https://github.com/feverZHONG/dsh-plugin-study-buddy) —— Study Buddy：DSH WebUI 学习伴侣——读完合上书、写下自己的解释，再得到一条基于原文的追问；中英文界面。
+- [dsh-plugins/dsh-markdown-translation](https://github.com/dsh-plugins/dsh-markdown-translation) —— 在翻译 DSH 思考内容时保护 Markdown 结构，支持流式翻译与 dsh-auxiliary 模型选择；通过 `dsh plugin add @dsh-plugin/dsh-markdown-translation` 安装。

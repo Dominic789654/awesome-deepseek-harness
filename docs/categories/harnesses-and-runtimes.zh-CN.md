@@ -1314,3 +1314,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [yuhuzizai123651/dsh-longcat-pool](https://github.com/yuhuzizai123651/dsh-longcat-pool) —— LongCat 多 Key 轮换池：填入多个 API Key 后请求自动轮换，并在 429/402/401 时自动故障转移。
 - [unifilitence/dsh-light-guard](https://github.com/unifilitence/dsh-light-guard) —— DeepSeek Harness 的运行时护栏：零轮询性能保护、可逆的会话冷归档与按需存储体检。
 - [anyforge/deapth-agent](https://github.com/anyforge/deapth-agent) —— 本地优先的自改进 AI agent：单一网关同时服务 CLI、TUI 与桌面端。
+- [yashua233/dsh-restart-yashua](https://github.com/yashua233/dsh-restart-yashua) —— 一键重启 DeepSeek Harness：侧栏按钮、/restart 指令与 harness_restart 工具共用同一套重启实现。

@@ -658,3 +658,5 @@ _token 用量、成本看板与预算告警插件。_
 - [Elmeis/dsh-plugin-deepseek-clock](https://github.com/Elmeis/dsh-plugin-deepseek-clock) —— DSH 输入框上的 DeepSeek 价格时钟与余额标签，仅在选中 DeepSeek 线路时显示：峰谷价格时段以及 API Key 或登录账户的余额。
 - [linanbuan/dsh-usage](https://github.com/linanbuan/dsh-usage) —— DSH 设置面板中的用量统计：当日与累计 token 用量（账本存在每用户数据目录，卸载插件或重装 DSH 后仍在）、缓存命中、历史热力图与第三方服务额度。
 - [MorrisSun/dsh-ark-plan-usage](https://github.com/MorrisSun/dsh-ark-plan-usage) —— 火山方舟助手：DSH 非官方轻量插件，在输入框下方显示方舟套餐额度、余额与重置节奏（仅火山模型显示）。
+- [AKAPatience/dsh-token-thrift](https://github.com/AKAPatience/dsh-token-thrift) —— 仅主机侧的 DSH 插件：在工具结果进入会话前做精简、去重与可恢复的裁剪，确定性且本地优先。
+- [pinocaoai/dsh-molipark-tokens](https://github.com/pinocaoai/dsh-molipark-tokens) —— 在 DeepSeek Harness 中直连模力公园（Molipark Tokens，tokens.pinocao.top）：登录后查看余额与今日用量，并可一键把平台对话模型加入 DSH 模型列表；支持 API Key 或账号密码登录。

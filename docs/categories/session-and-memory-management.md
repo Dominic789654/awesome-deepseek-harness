@@ -1321,3 +1321,5 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [Pale-mist/dsh-carpool](https://github.com/Pale-mist/dsh-carpool) — DSH plugin that injects a one-line reminder of long-unmentioned local plugin capabilities when you speak, plus a controlled memo channel the agent can write to; no model calls at runtime.
 - [Qiuizi/ContextSaver](https://github.com/Qiuizi/ContextSaver) — Recoverable tool-output previews and local search for DeepSeek Harness.
 - [ScienceOE/dsh-recycle-bin](https://github.com/ScienceOE/dsh-recycle-bin) — Archive recycle bin for DSH: restores archived projects and lets archived session records be deleted permanently.
+- [caticat/dsh-session-manager](https://github.com/caticat/dsh-session-manager) — Session manager for DeepSeek Harness: unified session finder, sidebar ordering, permanent deletion, and workspace archive hiding with workspace search.
+- [Octopustank/dsh-scratch-space](https://github.com/Octopustank/dsh-scratch-space) — Gives every DeepSeek Harness session its own scratch directory so intermediate files stay in one place and are auto-cleaned when idle.
