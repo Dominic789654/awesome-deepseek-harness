@@ -390,3 +390,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [wagalicn/dsh-mcp-connector](https://github.com/wagalicn/dsh-mcp-connector) —— DeepSeek Harness 的 MCP Connector（内网分支）：通用 MCP 连接（探测、OAuth/PKCE、API key、HTTP/stdio），支持搜索工具与排查连接，并提供企业内网白名单、私有 CA 与 HTTP 代理支持。
 - [Zmang-Tech/dsh-mcp-store](https://github.com/Zmang-Tech/dsh-mcp-store) —— DeepSeek Harness 的 MCP Store：侧栏控制台，用于管理 MCP 服务器、测试连接、浏览工具、查看插件，并从 ModelScope MCP 广场安装（带本地索引与精选兜底）。
 - [hs-yuan/zaikan-mcp](https://github.com/hs-yuan/zaikan-mcp) —— 托管远程 Streamable HTTP MCP 服务器，提供按量付费的 AI 生图、改图、抠图清理与视频生成，支持调用前报价与免费测试密钥。
+- [yaoyi0427/guhang-mcp](https://github.com/yaoyi0427/guhang-mcp) —— 股航123 免费只读 A 股行情 MCP：提供接入配置、Agent Skill 与 JS SDK，支持 DeepSeek Harness 等客户端。

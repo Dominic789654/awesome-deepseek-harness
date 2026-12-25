@@ -1321,3 +1321,4 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [ScienceOE/dsh-recycle-bin](https://github.com/ScienceOE/dsh-recycle-bin) —— DSH 归档回收站插件：还原归档项目，安全永久删除会话记录。
 - [caticat/dsh-session-manager](https://github.com/caticat/dsh-session-manager) —— DSH 会话管理器：统一的会话查找、侧栏排序、永久删除，以及隐藏工作区归档并支持工作区搜索。
 - [Octopustank/dsh-scratch-space](https://github.com/Octopustank/dsh-scratch-space) —— 为每个 DeepSeek Harness 会话提供专属临时工作目录，中间文件集中存放，并在空闲时自动清理。
+- [LigeLoveRosita/lizi-clean](https://github.com/LigeLoveRosita/lizi-clean) —— DSH Desktop 侧栏右键删除会话，逐条确认。

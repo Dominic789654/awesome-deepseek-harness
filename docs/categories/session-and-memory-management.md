@@ -1323,3 +1323,4 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [ScienceOE/dsh-recycle-bin](https://github.com/ScienceOE/dsh-recycle-bin) — Archive recycle bin for DSH: restores archived projects and lets archived session records be deleted permanently.
 - [caticat/dsh-session-manager](https://github.com/caticat/dsh-session-manager) — Session manager for DeepSeek Harness: unified session finder, sidebar ordering, permanent deletion, and workspace archive hiding with workspace search.
 - [Octopustank/dsh-scratch-space](https://github.com/Octopustank/dsh-scratch-space) — Gives every DeepSeek Harness session its own scratch directory so intermediate files stay in one place and are auto-cleaned when idle.
+- [LigeLoveRosita/lizi-clean](https://github.com/LigeLoveRosita/lizi-clean) — Right-click to delete a session from the DSH Desktop sidebar, with per-session confirmation.

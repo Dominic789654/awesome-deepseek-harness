@@ -427,3 +427,7 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [shashanihumanth/shashani-factory](https://github.com/shashanihumanth/shashani-factory) —— 把 DeepSeek Harness 改造成软件工厂的插件。
 - [zhouzhaoming/dsh-omo](https://github.com/zhouzhaoming/dsh-omo) —— 移植自 oh-my-openagent（OmO）的 DSH 插件：按角色或分类选择模型与提示词，用 ULW 并行委派 DSH 原生子代理，结合 Plan 审批与 Goal 跟进执行。采用 Sustainable Use License 1.0。
 - [xingrui7878-crypto/LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop) —— 多智能体桌面工作区与插件框架：把 Claude Code、Codex 与 DeepSeek Harness 带入群聊，提供原生插件 UI、SOP 编排与企业级 FDE 方案。
+- [JY129279/dsh-generic-workflow](https://github.com/JY129279/dsh-generic-workflow) —— DeepSeek Harness 的本地 JSON 工作流：单行 Run/Cancel 控制台、隔离的原生 Agent 执行、实时进度、通知、命令护栏与热更新。
+- [kevin93127/dsh-multi-agent-preset-manager](https://github.com/kevin93127/dsh-multi-agent-preset-manager) —— DSH 的多智能体编排预设管理插件：模板化组织主代理与子代理角色，在设置面板中可视化配置并动态注册。
+- [Raysnows/dsh-agent-pro](https://github.com/Raysnows/dsh-agent-pro) —— DeepSeek Harness 的多智能体团队：编排、任务看板与聊天，附带经验记忆与 PTC 优化的预设。
+- [xp-dls/dsh-team-craft](https://github.com/xp-dls/dsh-team-craft) —— Team Craft：在 DeepSeek Harness 里组建、指挥并扩展 AI Agent 团队，处理编码与办公任务。

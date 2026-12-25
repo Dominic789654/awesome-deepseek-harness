@@ -2980,3 +2980,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [weiyu199173/KouWen](https://github.com/weiyu199173/KouWen) —— 虚空叩问：基于 DSH 的开源多模态桌面智能体，以桌宠形态融合实时语音、视觉电脑操作、自主任务与长期记忆（工程预览版）。
 - [feverZHONG/dsh-plugin-study-buddy](https://github.com/feverZHONG/dsh-plugin-study-buddy) —— Study Buddy：DSH WebUI 学习伴侣——读完合上书、写下自己的解释，再得到一条基于原文的追问；中英文界面。
 - [dsh-plugins/dsh-markdown-translation](https://github.com/dsh-plugins/dsh-markdown-translation) —— 在翻译 DSH 思考内容时保护 Markdown 结构，支持流式翻译与 dsh-auxiliary 模型选择；通过 `dsh plugin add @dsh-plugin/dsh-markdown-translation` 安装。
+- [Hthancder/dsh-ui-autotranslate](https://github.com/Hthancder/dsh-ui-autotranslate) —— DSH UI 自动翻译：把 DeepSeek Harness 界面与助手回复自动翻译成越南语。
+- [lizhen6361396as-hash/eva-agent](https://github.com/lizhen6361396as-hash/eva-agent) —— EVA Agent：基于 dsh-Go 改编的 DeepSeek Harness 移动端（Android / iOS / HarmonyOS）双 UI 变体。
+- [PonyDevAI/dsh-system-hud](https://github.com/PonyDevAI/dsh-system-hud) —— DSH Web 插件：把本机 CPU、内存、磁盘、网络、I/O 与温度显示在对话顶栏、输入框底部和侧边栏底部，点开右侧有系统详情。
+- [VaillerTeeter/dsh-wallpaper-sync](https://github.com/VaillerTeeter/dsh-wallpaper-sync) —— DSH 背景图片插件：自定义静态图片、跟随 Windows 桌面壁纸，以及同步 Wallpaper Engine 实时壁纸。
+- [yezhu05/dsh-paste-as-file](https://github.com/yezhu05/dsh-paste-as-file) —— DeepSeek Web 风格粘贴为文件：在 DSH 输入框粘贴长文本自动变成 .txt 或 .md 附件，可预览编辑并调整阈值。

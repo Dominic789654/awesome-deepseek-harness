@@ -1315,3 +1315,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [unifilitence/dsh-light-guard](https://github.com/unifilitence/dsh-light-guard) —— DeepSeek Harness 的运行时护栏：零轮询性能保护、可逆的会话冷归档与按需存储体检。
 - [anyforge/deapth-agent](https://github.com/anyforge/deapth-agent) —— 本地优先的自改进 AI agent：单一网关同时服务 CLI、TUI 与桌面端。
 - [yashua233/dsh-restart-yashua](https://github.com/yashua233/dsh-restart-yashua) —— 一键重启 DeepSeek Harness：侧栏按钮、/restart 指令与 harness_restart 工具共用同一套重启实现。
+- [289000bithubewwe/boundlss](https://github.com/289000bithubewwe/boundlss) —— 本地优先的 Rust 桌面 AI 工作台：BYOK 多模型、五档本地权限、DSH 兼容插件插槽与系统托盘后台运行。

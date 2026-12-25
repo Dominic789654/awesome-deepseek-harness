@@ -1659,3 +1659,10 @@ _Plugins that give the agent tools for external services (container registries, 
 - [PluieM/dsh-ops-tool-reminder](https://github.com/PluieM/dsh-ops-tool-reminder) — Plugin that shows a corrective hint when dsh-ops `run_code` fails for lack of a tool binding.
 - [norfish/ink-dsh-plugins](https://github.com/norfish/ink-dsh-plugins) — Collection of enforcement plugins for DeepSeek Harness.
 - [ldblckrs-258/dsh-vieneu-tts](https://github.com/ldblckrs-258/dsh-vieneu-tts) — Vietnamese read-aloud voices for DeepSeek Harness through a local VieNeu-TTS server.
+- [HAjmYA/dsh-shell-pool](https://github.com/HAjmYA/dsh-shell-pool) — Experimental pre-warmed confined PowerShell terminal pool for DeepSeek Harness: sentinel completion, session-bound reuse, spare pool and output-stream-EOF gating.
+- [hiwujie/dsh-rss-reader](https://github.com/hiwujie/dsh-rss-reader) — RSS/Atom reader for DeepSeek Harness: personal subscriptions, a reading panel, an AI companion and agent tools.
+- [JinlongLiao/dsh-viaim](https://github.com/JinlongLiao/dsh-viaim) — viaim plugin for DeepSeek Harness: connect viaim recordings through OAuth and the shared MCP manager.
+- [Kathris612/dsh-translateConveniently](https://github.com/Kathris612/dsh-translateConveniently) — Chinese-English translation page for DeepSeek Harness: side-by-side results, numbered senses, Enter to translate, history and read-aloud.
+- [Raysnows/dsh-ondemand-tools](https://github.com/Raysnows/dsh-ondemand-tools) — On-demand tool loading for DeepSeek Harness: core tools stay resident, others grouped by package behind tool_search and direct PTC calls.
+- [ShBxy/dsh-longrun-kit](https://github.com/ShBxy/dsh-longrun-kit) — Small self-tested DeepSeek Harness plugins for mailbox access and long-running context management.
+- [survive202001-lab/dsh-home-steward](https://github.com/survive202001-lab/dsh-home-steward) — Whale Home Steward: local offline DSH plugin for budgets, inventory, recipes and shopping, with a daily heatmap and home/work/hybrid modes.

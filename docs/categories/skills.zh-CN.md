@@ -681,3 +681,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [hutiy001/dsh-skill-spec-writing](https://github.com/hutiy001/dsh-skill-spec-writing) —— 把专利说明书撰写与定稿做成 DSH 全局技能：实施例组织法、三区段标号规则、docx 原位插入、标号审计与渲染复核。
 - [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) —— 面向 Claude Code、Codex、Cursor 等 agent 的 HTML-native 设计 skill：一句话产出网页、App 原型、App Store 宣传图、小红书图文、可编辑 PPTX、动画与信息图，带风格库，并在该配图的地方放真图。
 - [Ztqing4Agents/dsh-skill-panel](https://github.com/Ztqing4Agents/dsh-skill-panel) —— 适用于 DSH Web GUI 的原生风格技能管理面板插件：统一管理内置、本地与已安装技能，支持一键启停，内置 SkillHub 技能市场。
+- [cnhemiya/create-bbmodel](https://github.com/cnhemiya/create-bbmodel) —— 让 AI 读写、校验、迁移和重写 Blockbench（.bbmodel）工程的 Agent 技能与工具链，可渲染等距预览图。
+- [qiqi0126/wechat-miniprogram-skill](https://github.com/qiqi0126/wechat-miniprogram-skill) —— 微信小程序全链路 Agent 技能：从注册备案到审核上线，覆盖工程、组件与 API、云开发、微信支付、合规与性能。
+- [Taduret/watchit](https://github.com/Taduret/watchit) —— 本地 DSH 技能：离线查看 TikTok 转发内容，提供队列、画面、音频、逐字稿与摘要。

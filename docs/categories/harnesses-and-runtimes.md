@@ -1314,3 +1314,4 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [unifilitence/dsh-light-guard](https://github.com/unifilitence/dsh-light-guard) — Runtime guard for DeepSeek Harness: zero-polling performance guard, reversible session cold-archiver and on-demand storage doctor.
 - [anyforge/deapth-agent](https://github.com/anyforge/deapth-agent) — Local-first self-improving AI agent: one gateway serving CLI, TUI and desktop.
 - [yashua233/dsh-restart-yashua](https://github.com/yashua233/dsh-restart-yashua) — One-click restart for DeepSeek Harness: a sidebar button, a /restart command and a harness_restart tool share one implementation.
+- [289000bithubewwe/boundlss](https://github.com/289000bithubewwe/boundlss) — Local-first Rust desktop AI workbench with BYOK multi-model support, five local permission levels and DSH-compatible plugin slots.

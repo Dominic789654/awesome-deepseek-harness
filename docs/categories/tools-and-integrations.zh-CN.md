@@ -1659,3 +1659,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [PluieM/dsh-ops-tool-reminder](https://github.com/PluieM/dsh-ops-tool-reminder) —— dsh-ops 的 `run_code` 因缺少工具绑定而失败时给出纠正提示的插件。
 - [norfish/ink-dsh-plugins](https://github.com/norfish/ink-dsh-plugins) —— 一组 DeepSeek Harness 强制约束（enforce）插件。
 - [ldblckrs-258/dsh-vieneu-tts](https://github.com/ldblckrs-258/dsh-vieneu-tts) —— 通过本地 VieNeu-TTS 服务为 DeepSeek Harness 提供越南语朗读音色。
+- [HAjmYA/dsh-shell-pool](https://github.com/HAjmYA/dsh-shell-pool) —— 实验性的预热的受限 PowerShell 终端池：哨兵式完成判定、按会话绑定复用、备用池与输出流 EOF 门控。
+- [hiwujie/dsh-rss-reader](https://github.com/hiwujie/dsh-rss-reader) —— DeepSeek Harness 的 RSS/Atom 阅读器：个人订阅、阅读面板、AI 伴读与 Agent 工具。
+- [JinlongLiao/dsh-viaim](https://github.com/JinlongLiao/dsh-viaim) —— DeepSeek Harness 的 viaim 插件：通过 OAuth 与共享 MCP 管理器接入 viaim 录音。
+- [Kathris612/dsh-translateConveniently](https://github.com/Kathris612/dsh-translateConveniently) —— DeepSeek Harness 的中英翻译页面：左右对照结果、义项编号、回车即译、历史记录与朗读。
+- [Raysnows/dsh-ondemand-tools](https://github.com/Raysnows/dsh-ondemand-tools) —— DeepSeek Harness 的按需工具加载：核心工具常驻，其余按包分组，经 tool_search 与 PTC 直接调用。
+- [ShBxy/dsh-longrun-kit](https://github.com/ShBxy/dsh-longrun-kit) —— 一组自测过的 DeepSeek Harness 小插件：邮箱访问与长任务上下文管理。
+- [survive202001-lab/dsh-home-steward](https://github.com/survive202001-lab/dsh-home-steward) —— 鲸鱼小管家：本地离线的 DSH 预算、库存、菜谱与采购插件，带每日热力图和居家/工作/混合三种模式。

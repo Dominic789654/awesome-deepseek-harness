@@ -151,3 +151,5 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [azkbzxf/dsh-RetainPDF](https://github.com/azkbzxf/dsh-RetainPDF) —— 保留版式的 PDF 翻译：本地 PP-OCRv6 OCR、复用 DSH 模型、双语对照校对。
 - [boboand31/dsh-produced-files](https://github.com/boboand31/dsh-produced-files) —— 对话中的文件夹按钮：列出通过 DeepSeek Harness 产出的 Word/PDF/PPT/Excel 文档与输出文件夹，并可侧栏预览。
 - [the-syz/dsh-lit-hub](https://github.com/the-syz/dsh-lit-hub) —— DeepSeek Harness 文献库插件：本地 PDF 库、收件箱整理、内置阅读与伴读、Zotero / IMA / Obsidian 同步与引用导出。
+- [Crazyjosens/dsh-plugin-moxia](https://github.com/Crazyjosens/dsh-plugin-moxia) —— 墨匣：DeepSeek Harness 的右侧边栏小说创作工作台——拆书素材卡、设定/大纲/正文版本与长篇记忆，含审稿审计与 TXT/Markdown/DOCX/EPUB3 导出。
+- [Sylvaning/paper-review-desk](https://github.com/Sylvaning/paper-review-desk) —— 论文审稿台：在 Word / Markdown 稿件上写批注，AI 就地修改并对照检查每处改动；每版自动保存，可对照项目代码与数据。
