@@ -2994,3 +2994,8 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Lin-Liszt/dsh-lucia-theme](https://github.com/Lin-Liszt/dsh-lucia-theme) — Lucia theme for DSH: crimson-black and rose-gold UI, video backdrops, liquid-glass composer and cards, plus avatar and wallpaper management.
 - [YL404/eggsoup-dsh-themes](https://github.com/YL404/eggsoup-dsh-themes) — Theme manager for the DeepSeek Harness web UI: the Nyx dark series with preview cards on a Themes page in Settings.
 - [yuwenlong/dst-hud](https://github.com/yuwenlong/dst-hud) — Multi-line status HUD plugin for the DeepSeek Harness TUI: context, token, git and activity metrics plus multi-provider quota.
+- [1248331222/dsh-go-plugins](https://github.com/1248331222/dsh-go-plugins) — Native mini plugin collection for the dsh-go mobile app.
+- [DumiFlex/dsh-hwmon](https://github.com/DumiFlex/dsh-hwmon) — Live GPU, CPU and memory load in the DeepSeek Harness web GUI, for NVIDIA, AMD and Intel GPUs.
+- [jackyu118719/dsh-split-sessions](https://github.com/jackyu118719/dsh-split-sessions) — Two-pane session view for DeepSeek Harness: shows the two most recently updated sessions side by side, each pane able to switch sessions and conversation / trace / skills views.
+- [LuosuQWQ/dsh-ui-appearance](https://github.com/LuosuQWQ/dsh-ui-appearance) — Wallpapers, glass panels and chat styling for the DeepSeek Harness web UI.
+- [xixu-me/dsh-linux](https://github.com/xixu-me/dsh-linux) — Linux builds and APT / DNF / Pacman repositories for DeepSeek Harness Desktop (.deb, .rpm, .pkg.tar.zst, .flatpak, .AppImage, .tar.gz; x64 and arm64).

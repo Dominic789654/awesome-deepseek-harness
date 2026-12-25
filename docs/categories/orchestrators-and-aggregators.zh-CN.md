@@ -426,3 +426,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [Hayaweh/dsh-workstreams](https://github.com/Hayaweh/dsh-workstreams) —— DSH 的 AI Agent 团队：按角色设置模型与推理强度，在独立 Git worktree 中规划、实现与评审。
 - [shashanihumanth/shashani-factory](https://github.com/shashanihumanth/shashani-factory) —— 把 DeepSeek Harness 改造成软件工厂的插件。
 - [zhouzhaoming/dsh-omo](https://github.com/zhouzhaoming/dsh-omo) —— 移植自 oh-my-openagent（OmO）的 DSH 插件：按角色或分类选择模型与提示词，用 ULW 并行委派 DSH 原生子代理，结合 Plan 审批与 Goal 跟进执行。采用 Sustainable Use License 1.0。
+- [xingrui7878-crypto/LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop) —— 多智能体桌面工作区与插件框架：把 Claude Code、Codex 与 DeepSeek Harness 带入群聊，提供原生插件 UI、SOP 编排与企业级 FDE 方案。

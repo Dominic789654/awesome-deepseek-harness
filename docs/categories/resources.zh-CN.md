@@ -58,3 +58,4 @@
 - [alchaincyf/deepseek-harness-orange-book](https://github.com/alchaincyf/deepseek-harness-orange-book) —— DeepSeek Harness 橙皮书：完整系统提示词、启动清单与原始会话日志，提供 PDF/EPUB/HTML 免费下载。
 - [PerryLink/dsh-research-bench](https://github.com/PerryLink/dsh-research-bench) —— PerryLink 研究插件的确定性评测数据：引用、统计与论断。
 - [ktk-chaos/local_llm_chaos](https://github.com/ktk-chaos/local_llm_chaos) —— 在消费级硬件上运行本地 AI Agent 的研究日志与实验：基准测试、失败记录、插件与基础设施。
+- [ihuajiu/deepseek-harness-dsh-plugin-security-scan-report-daily](https://github.com/ihuajiu/deepseek-harness-dsh-plugin-security-scan-report-daily) —— DeepSeek Harness 插件生态的每日静态安全扫描日报。

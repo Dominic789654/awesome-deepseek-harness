@@ -679,3 +679,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [blmugknj/dsh-lazy-skills](https://github.com/blmugknj/dsh-lazy-skills) —— 面向 DeepSeek Harness 的省上下文技能目录：上下文中只留简短目录提示，按需调用 skill_search。
 - [BoWuGit/agent-skills-updater](https://github.com/BoWuGit/agent-skills-updater) —— 在 Claude Code、Codex、DeepSeek Harness、Pi、Amp、Cursor 与 Google Antigravity 中安装并自动更新一套 Agent Skills 组合。
 - [hutiy001/dsh-skill-spec-writing](https://github.com/hutiy001/dsh-skill-spec-writing) —— 把专利说明书撰写与定稿做成 DSH 全局技能：实施例组织法、三区段标号规则、docx 原位插入、标号审计与渲染复核。
+- [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) —— 面向 Claude Code、Codex、Cursor 等 agent 的 HTML-native 设计 skill：一句话产出网页、App 原型、App Store 宣传图、小红书图文、可编辑 PPTX、动画与信息图，带风格库，并在该配图的地方放真图。

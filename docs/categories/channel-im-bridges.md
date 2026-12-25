@@ -386,3 +386,4 @@ _Bridges DSH into chat platforms and messaging channels._
 - [Brickkkkkk/DeepChat](https://github.com/Brickkkkkk/DeepChat) — DeepSeek Harness plugin for lightweight one-to-one P2P text chat across Codex and WorkBuddy.
 - [toddpan/dsh-crewmate-feishu](https://github.com/toddpan/dsh-crewmate-feishu) — Crewmate (WorkBuddy) task dispatch plus a Feishu bot for DeepSeek Harness: multi-MCP task workbench and Feishu bot plugin.
 - [imysl0/DSH-DC-Bridge](https://github.com/imysl0/DSH-DC-Bridge) — DeltaChat bot bridge for DeepSeek Harness (webxdc app support).
+- [leeyuchen4073/dsh-lingyu-bot](https://github.com/leeyuchen4073/dsh-lingyu-bot) — QQ bot plugin for DeepSeek Harness (OneBot 11, compatible with NapCat / SnowLuma), supporting Android and PC.

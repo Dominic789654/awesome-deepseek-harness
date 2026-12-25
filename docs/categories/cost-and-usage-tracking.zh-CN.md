@@ -657,3 +657,4 @@ _token 用量、成本看板与预算告警插件。_
 - [STARsyx5/dsh-stepfun-quota](https://github.com/STARsyx5/dsh-stepfun-quota) —— DeepSeek Harness 侧边栏的 StepFun Step Plan 额度 / 用量挂件：剩余额度、峰谷时段、老套餐开关、本机账本与模型连接。
 - [Elmeis/dsh-plugin-deepseek-clock](https://github.com/Elmeis/dsh-plugin-deepseek-clock) —— DSH 输入框上的 DeepSeek 价格时钟与余额标签，仅在选中 DeepSeek 线路时显示：峰谷价格时段以及 API Key 或登录账户的余额。
 - [linanbuan/dsh-usage](https://github.com/linanbuan/dsh-usage) —— DSH 设置面板中的用量统计：当日与累计 token 用量（账本存在每用户数据目录，卸载插件或重装 DSH 后仍在）、缓存命中、历史热力图与第三方服务额度。
+- [MorrisSun/dsh-ark-plan-usage](https://github.com/MorrisSun/dsh-ark-plan-usage) —— 火山方舟助手：DSH 非官方轻量插件，在输入框下方显示方舟套餐额度、余额与重置节奏（仅火山模型显示）。
