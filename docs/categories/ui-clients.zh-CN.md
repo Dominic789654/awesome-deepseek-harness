@@ -2965,3 +2965,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Lin-Liszt/dsh-lucia-theme](https://github.com/Lin-Liszt/dsh-lucia-theme) —— DSH 的 Lucia 主题：绯黑与玫瑰金界面、视频背景、液态玻璃输入框与卡片，以及头像和壁纸管理。
 - [YL404/eggsoup-dsh-themes](https://github.com/YL404/eggsoup-dsh-themes) —— DSH Web UI 的主题管理器：Nyx 暗色系列，在设置的主题页提供预览卡片。
 - [yuwenlong/dst-hud](https://github.com/yuwenlong/dst-hud) —— DSH TUI 的多行状态 HUD 插件：上下文、token、git、活动指标与多服务商额度。
+- [1248331222/dsh-go-plugins](https://github.com/1248331222/dsh-go-plugins) —— 面向 dsh-go 手机 App 的原生小插件合集。
+- [DumiFlex/dsh-hwmon](https://github.com/DumiFlex/dsh-hwmon) —— 在 DeepSeek Harness Web GUI 中实时显示 GPU、CPU 与内存负载，支持 NVIDIA、AMD 与 Intel GPU。
+- [jackyu118719/dsh-split-sessions](https://github.com/jackyu118719/dsh-split-sessions) —— DeepSeek Harness 双栏会话插件：左右并排显示最近更新的两个会话，两栏各自可切换会话与对话 / 轨迹 / 技能视图。
+- [LuosuQWQ/dsh-ui-appearance](https://github.com/LuosuQWQ/dsh-ui-appearance) —— 为 DeepSeek Harness Web UI 提供壁纸、玻璃面板与聊天样式。
+- [xixu-me/dsh-linux](https://github.com/xixu-me/dsh-linux) —— DeepSeek Harness Desktop 的 Linux 构建与 APT / DNF / Pacman 仓库（.deb、.rpm、.pkg.tar.zst、.flatpak、.AppImage、.tar.gz；x64 与 arm64）。

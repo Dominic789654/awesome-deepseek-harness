@@ -1648,3 +1648,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [QIU-KKKK/DeepSeek-Harness-BT](https://github.com/QIU-KKKK/DeepSeek-Harness-BT) —— DSH 侧边栏的 BT / 磁力资源搜索面板：多源聚合，附只读的 bt_search Agent 工具。
 - [sxie19300-create/dsh-prompt-enhance](https://github.com/sxie19300-create/dsh-prompt-enhance) —— DSH 的手动提示词增强插件：带版本化的模型理解档案与用户确认的结果校准。
 - [weiyudubai/dsh-podcast-notes](https://github.com/weiyudubai/dsh-podcast-notes) —— DSH 左侧栏播客插件：RSS 追更、一键取逐字稿、可编辑可高亮的专家访谈笔记。
+- [6zev/dsh-ssh](https://github.com/6zev/dsh-ssh) —— DeepSeek Harness 的 SSH 插件：在设置中管理 SSH 主机，从添加工作区按钮进入远端工作区，给 agent 提供远端读取、编辑、搜索与构建工具，支持分离式重任务，并以 SSHFS 挂载作为备用路径。
+- [DSM93721/dsh-superop](https://github.com/DSM93721/dsh-superop) —— DeepSeek Harness 的确定性外部工具面：精确数学、逻辑、引用审计、代码执行、隐私受控抓取与台账操作，附双语文档。
+- [MarcoHoo/dsh-screenkit](https://github.com/MarcoHoo/dsh-screenkit) —— DeepSeek Harness 的 Windows 全能插件：划词翻译、截图标注、图片置顶桌面，以及录屏为 MP4 或 GIF。
+- [Miint-Sunny/dsh-media-look](https://github.com/Miint-Sunny/dsh-media-look) —— 让 DeepSeek Harness、Claude Code 与 Codex 中的模型观看视频、收听录音、阅读 PDF 与照片，并说出答案来自哪一秒或哪一页。
+- [nikopeko/dsh-free-tts](https://github.com/nikopeko/dsh-free-tts) —— 为 DeepSeek Harness 提供本地 Qwen3-TTS 朗读：音色克隆、持续朗读、暂停继续、括号文本过滤与保音高倍速控制。
+- [shaot92-del/dsh-job-board](https://github.com/shaot92-del/dsh-job-board) —— 把「团队 · 作业板」接进 DSH 的插件：board 与 shell 工具、侧栏面板以及作业板 UI 路由。
+- [xiangpiaopiaoreye-coder/dsh-console](https://github.com/xiangpiaopiaoreye-coder/dsh-console) —— 单文件 Windows 控制台，用于维护 DeepSeek Harness：只读系统检查、zstd 会话解析、cordis.patch.yml 校验与 token 成本报告。

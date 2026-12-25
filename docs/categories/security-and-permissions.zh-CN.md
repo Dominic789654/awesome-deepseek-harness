@@ -512,3 +512,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [hccccc01333/dsh-decision](https://github.com/hccccc01333/dsh-decision) —— DSH 插件：面向 AI agent 的决策治理，提供策略闸门、审计留痕、漂移检测、预览与可验证修订。
 - [abbaababa/dsh-plugin-ask](https://github.com/abbaababa/dsh-plugin-ask) —— DSH 插件：先问后做，Agent 执行前先与用户确认。
 - [Huziyang520/dsh-mission-control](https://github.com/Huziyang520/dsh-mission-control) —— DSH 任务指挥台：仅回答 / 仅 Plan 两种克制的会话模式，以及任务限时、提醒、定时结束、定时汇报与对话收件箱。
+- [xiaoyangren6514/dsh-authenticator](https://github.com/xiaoyangren6514/dsh-authenticator) —— DSH 本地 TOTP 验证器，支持 2FA / MFA 动态验证码：可扫码、粘贴二维码截图或输入设置密钥，提供账户分组、自定义排序、自动锁定与 AES-256 加密备份，无需云服务。

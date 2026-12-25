@@ -129,3 +129,4 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [TryWorld2026/dsh-astra-mode](https://github.com/TryWorld2026/dsh-astra-mode) —— 面向 DeepSeek Harness 的 Astra 风格无限持久模式：原生目标循环、机器验收关卡与实际耗时/停滞刹车。
 - [zuishengmengsi2026/dsh-task-watchdog](https://github.com/zuishengmengsi2026/dsh-task-watchdog) —— 为卡住的 AI 回合提供硬超时：阻断失控的工具调用并强制模型收尾；DeepSeek Harness 插件。
 - [RomanticMysteryLH/dsh-workday-schedule](https://github.com/RomanticMysteryLH/dsh-workday-schedule) —— 为 DSH 自动化任务加上节假日与调休规则：按真实工作日执行，支持「第几个工作日 / 休息日」等组合。
+- [6zev/dsh-self-evolve](https://github.com/6zev/dsh-self-evolve) —— DeepSeek Harness 的 Hermes 风格自学习插件：agent 主动保存技能与经验、自行决定何时反思，按不同节奏做后台复盘，并带台账与撤销。
