@@ -394,3 +394,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [Jerryyyyy1/dsh-blocks](https://github.com/Jerryyyyy1/dsh-blocks) —— DSH 对话回复的主题自适应结构化块（YAML 围栏）：callout、指标、图表、对比、时间线、步骤、进度、事实、四象限与表格。
 - [pilot1992/dsh-plane-annot](https://github.com/pilot1992/dsh-plane-annot) —— 面向 DeepSeek Harness 的 AI 可读二维平面标注板：背景图底图、区域/线/点、可扩展 schema、时间轴区域、逐标注偏移、自由语义箭头连线、知识图谱页面，以及带内置 agent 阅读指南的可移植 .zip 包。
 - [GuangyuZhu04/agent-world](https://github.com/GuangyuZhu04/agent-world) —— 用像素办公室查看 Codex 与 DeepSeek Harness 的进度：一个会话或子智能体占一个工位，可看当前任务、工具活动、已报告的 token 用量与手动附加的快照。
+- [Cyrene-xl/dsh-go-super-cards](https://github.com/Cyrene-xl/dsh-go-super-cards) —— dsh-go 原生卡片：让助手用指标、图表、表格、时间线和饼图卡片作答，替代长篇 Markdown。

@@ -362,3 +362,4 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [hgx56583-source/dsh-offpeak-preset](https://github.com/hgx56583-source/dsh-offpeak-preset) —— DeepSeek Harness 的 agent 预设与 skill：高峰时段弹出询问，低谷时段自动执行。
 - [yuwang/dsh-matt-flow](https://github.com/yuwang/dsh-matt-flow) —— DeepSeek Harness 的带前置约束开发工作流预设：拷问、规范、任务、实现、收尾各阶段，基于 Matt Pocock 技能套件，并在输入框工具行提供阶段胶囊与决策卡片。
 - [kevin93127/dsh-rule-context](https://github.com/kevin93127/dsh-rule-context) —— 为 DeepSeek Harness 提供用户级与项目级规则的 L0/L1 分级管理、按需加载与一键只读解析。
+- [BM-fs-WEB/profile-switcher](https://github.com/BM-fs-WEB/profile-switcher) —— DSH 多档案切换台：同一台机器上工作与生活空间互相隔离，删改前自动留快照可回滚。

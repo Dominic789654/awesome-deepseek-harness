@@ -514,3 +514,6 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [Huziyang520/dsh-mission-control](https://github.com/Huziyang520/dsh-mission-control) —— DSH 任务指挥台：仅回答 / 仅 Plan 两种克制的会话模式，以及任务限时、提醒、定时结束、定时汇报与对话收件箱。
 - [xiaoyangren6514/dsh-authenticator](https://github.com/xiaoyangren6514/dsh-authenticator) —— DSH 本地 TOTP 验证器，支持 2FA / MFA 动态验证码：可扫码、粘贴二维码截图或输入设置密钥，提供账户分组、自定义排序、自动锁定与 AES-256 加密备份，无需云服务。
 - [pugyy/dxkjailbreak-iOS](https://github.com/pugyy/dxkjailbreak-iOS) —— dxkjailbreak 的 dsh-go（iOS）专版：把破甲提示词注入 DSH 系统提示词，附回退与删除对话功能。
+- [NAMER80/dsh-access-manager](https://github.com/NAMER80/dsh-access-manager) —— 远程 DSH 的访问管理：登录、角色、IP ACL、审计日志与隧道。
+- [taoy3523-star/dsh-purge-full](https://github.com/taoy3523-star/dsh-purge-full) —— dsh-purge-community 插件 1.7.26 完整打包：含配套插件、运行时状态、profile 配置与提示词预设。
+- [wobuxcm/dsh-incognito](https://github.com/wobuxcm/dsh-incognito) —— DeepSeek Harness 按会话无痕模式：头部 UI、记忆读写开关、可见性隔离与实时阅后即焚。

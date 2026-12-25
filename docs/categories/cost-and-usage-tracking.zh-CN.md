@@ -660,3 +660,4 @@ _token 用量、成本看板与预算告警插件。_
 - [MorrisSun/dsh-ark-plan-usage](https://github.com/MorrisSun/dsh-ark-plan-usage) —— 火山方舟助手：DSH 非官方轻量插件，在输入框下方显示方舟套餐额度、余额与重置节奏（仅火山模型显示）。
 - [AKAPatience/dsh-token-thrift](https://github.com/AKAPatience/dsh-token-thrift) —— 仅主机侧的 DSH 插件：在工具结果进入会话前做精简、去重与可恢复的裁剪，确定性且本地优先。
 - [pinocaoai/dsh-molipark-tokens](https://github.com/pinocaoai/dsh-molipark-tokens) —— 在 DeepSeek Harness 中直连模力公园（Molipark Tokens，tokens.pinocao.top）：登录后查看余额与今日用量，并可一键把平台对话模型加入 DSH 模型列表；支持 API Key 或账号密码登录。
+- [fuleiwww-ctrl/dsh-agent-quota](https://github.com/fuleiwww-ctrl/dsh-agent-quota) —— DeepSeek Harness 的多提供商余额与额度独立停靠面板，附带随模型变化的角色头像。

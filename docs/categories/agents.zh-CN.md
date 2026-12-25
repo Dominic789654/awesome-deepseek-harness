@@ -616,3 +616,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [mlw67/proactive-personal-assistant](https://github.com/mlw67/proactive-personal-assistant) —— 面向 DeepSeek Harness 的本地优先、主动式个人助理框架。
 - [LinXueyuanStdio/dsh-invest](https://github.com/LinXueyuanStdio/dsh-invest) —— 面向 DeepSeek Harness 的投资插件，覆盖股票分析、组合与交易策略模拟。
 - [y0unge2114514-bit/dsh-project-docs-and-discipline](https://github.com/y0unge2114514-bit/dsh-project-docs-and-discipline) —— DeepSeek Harness 多 Agent 协作文档中心：以代码强制纪律（先读文档、动手前认领、交付带证据），共享端口/磁盘/缓存只留一份带留痕的权威值（MIT）。
+- [AlaIchhe/dsh-antigravity-acp](https://github.com/AlaIchhe/dsh-antigravity-acp) —— 面向 DeepSeek Harness 的 Google Antigravity ACP provider 包：按账号共享进程、MCP 工具桥接、多账号管理与额度查看。
+- [welsione/dsh-plugins](https://github.com/welsione/dsh-plugins) —— DeepSeek Harness 插件 monorepo，当前包含 dsh-subagent-antigravity：把 Google Antigravity CLI 作为一次性编码子 Agent 接入。
