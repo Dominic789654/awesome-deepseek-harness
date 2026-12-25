@@ -329,6 +329,7 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 
 - [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) —— 面向 agent 支付的 MCP 服务：虚拟卡、旅行 eSIM 与礼品卡。
 
+- [Magic Hour](https://magichour.ai/mcp) —— 托管 Streamable HTTP MCP 服务（`https://mcp.magichour.ai/`），用于创建和编辑视频、图片与音频：图生视频、换脸、口型同步、视频翻译、配音与音乐。支持 API key 或 OAuth；需要账号，生成会消耗账号积分。服务端代码：`magichourhq/magic-hour-mcp`，Apache-2.0。
 - [Mint MCP Server](https://mcp.mint.gg/) —— 托管远程 Streamable HTTP MCP 服务（`https://mcp.mint.gg/mcp`），支持从文本或参考图生成、检查、修改并下载静态 3D 模型（GLB）与 PBR 材质（proprietary；工具发现公开，生成需 Mint OAuth 与 Credits）。
 - [Scavenger Security Labs](https://api.leanupjs.org) —— 托管远程 Streamable HTTP MCP 服务（`https://api.leanupjs.org/mcp`），提供 6 个按次付费 Base USDC x402 安全审计工具：`package_supply_chain_check`（$0.01）、`url_safety_check`（$0.01）、`wallet_risk_check`（$0.02）、`evm_hook_check`（$0.02）、`evm_token_check`（$0.03）与 `solana_rug_check`（$0.05）。许可证：proprietary；按次通过 x402 付费。
 - [Korean Romanize](https://korean-romanize.pages.dev/) —— 托管远程 Streamable HTTP MCP 服务（`https://korean-romanize.pages.dev/mcp`），提供单个 `romanize` 工具，将韩文（地址、地名、菜单）转换为官方《国语罗马字表记法》（Revised Romanization）。免费，无需 key 或账号；已收录于官方 MCP Registry（`dev.pages.korean-romanize/korean-romanize`）。
