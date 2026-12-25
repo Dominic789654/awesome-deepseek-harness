@@ -401,3 +401,5 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [pilot1992/dsh-plane-annot](https://github.com/pilot1992/dsh-plane-annot) — AI-readable 2D plane annotation board for DeepSeek Harness: background image underlay, regions/lines/points, extensible schemas, timeline regions, per-annotation offsets, free-meaning arrow links, a knowledge-graph page and portable .zip bundles with a built-in agent reading guide.
 - [GuangyuZhu04/agent-world](https://github.com/GuangyuZhu04/agent-world) — Pixel office view of Codex and DeepSeek Harness work: one workstation per session or sub-agent, showing the current task, tool activity, reported token usage and attached snapshots.
 - [Cyrene-xl/dsh-go-super-cards](https://github.com/Cyrene-xl/dsh-go-super-cards) — dsh-go native cards: let the assistant answer with cards (metrics, charts, tables, timelines, pies) instead of long Markdown.
+
+- [mxchen-xyz/dsh-ym-mindmap](https://github.com/mxchen-xyz/dsh-ym-mindmap) — Workspace-level mind map plugin for DSH: Markdown as the single source of truth, with document, session and subgraph nodes.

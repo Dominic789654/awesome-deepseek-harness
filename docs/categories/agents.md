@@ -617,3 +617,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [y0unge2114514-bit/dsh-project-docs-and-discipline](https://github.com/y0unge2114514-bit/dsh-project-docs-and-discipline) — Multi-agent documentation hub for DeepSeek Harness with code-enforced discipline gates (read docs first, claim before acting, deliver with evidence) and a single versioned source of truth for shared ports, disk and cache (MIT).
 - [AlaIchhe/dsh-antigravity-acp](https://github.com/AlaIchhe/dsh-antigravity-acp) — Google Antigravity ACP provider bundle for DeepSeek Harness: shared per-account processes, an MCP tool bridge, multi-account management and quota views.
 - [welsione/dsh-plugins](https://github.com/welsione/dsh-plugins) — DeepSeek Harness plugin monorepo; currently ships dsh-subagent-antigravity, which runs the Google Antigravity CLI as a one-shot coding subagent.
+
+- [00wz/dsh-subagent-forge](https://github.com/00wz/dsh-subagent-forge) — Configurable subagents for DeepSeek Harness: per-child system prompt, model allowlist, reasoning effort and an explicit delegation grant.

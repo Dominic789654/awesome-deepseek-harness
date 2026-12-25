@@ -352,3 +352,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 - [skrvlt/dsh-plugins](https://github.com/skrvlt/dsh-plugins) — Collection of DeepSeek Harness plugins: per-turn context compression, thinking meter, agent CLI delegation, web search/fetch providers, a research preset and English learning.
 - [setoya/dsh-panel-updater](https://github.com/setoya/dsh-panel-updater) — Sidebar updater for DSH: lists plugins and plugin sources, installs updates quietly, repairs dependency and extension problems in one click, and moves config across devices with a sync code.
 - [unseentinwill-lab/dsh-skillmaket](https://github.com/unseentinwill-lab/dsh-skillmaket) — Skill marketplace plugin for DeepSeek Harness: browse, search, install and unlock skills from SkillPie and Skillhub.
+
+- [meiyoubeiwanglu/dsh-skill-airlock](https://github.com/meiyoubeiwanglu/dsh-skill-airlock) — Skill Airlock: searches public skill marketplaces on demand, audits skills in isolation for a temporary trial, and does not install them into the skills directory.

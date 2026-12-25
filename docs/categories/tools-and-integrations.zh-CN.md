@@ -1666,3 +1666,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Raysnows/dsh-ondemand-tools](https://github.com/Raysnows/dsh-ondemand-tools) —— DeepSeek Harness 的按需工具加载：核心工具常驻，其余按包分组，经 tool_search 与 PTC 直接调用。
 - [ShBxy/dsh-longrun-kit](https://github.com/ShBxy/dsh-longrun-kit) —— 一组自测过的 DeepSeek Harness 小插件：邮箱访问与长任务上下文管理。
 - [survive202001-lab/dsh-home-steward](https://github.com/survive202001-lab/dsh-home-steward) —— 鲸鱼小管家：本地离线的 DSH 预算、库存、菜谱与采购插件，带每日热力图和居家/工作/混合三种模式。
+
+- [ayst-z/dsh-multimodal-support](https://github.com/ayst-z/dsh-multimodal-support) —— DeepSeek Harness 的原生视频与音频输入桥接：为 OpenCode Go 与 Kimi Code 模型提供 view_video / listen_audio 工具，并支持按会话的 OpenCode 请求头。
+- [BeyondThePavilion/dsh-plugin-ssh](https://github.com/BeyondThePavilion/dsh-plugin-ssh) —— DeepSeek Harness SSH 插件：GPU 监控、远程工作区与训练任务队列。
+- [jusway/dsh-power-idle](https://github.com/jusway/dsh-power-idle) —— DeepSeek Harness 空闲时休眠本机；可在侧栏「更多」菜单中一次性启用（Windows）。
+- [swordYWQ/dsh-tool-lazy-hub](https://github.com/swordYWQ/dsh-tool-lazy-hub) —— DSH 手动按需加载插件：按工作区开关工具组，关闭的工具仍可搜索并按需激活。
+- [WuTong0103/dsh-ae-studio](https://github.com/WuTong0103/dsh-ae-studio) —— 专为 DeepSeek Harness 打造的 After Effects 插件：通过文件收件箱桥接提供 ae_* 工具，支持结构化合成/图层编辑、Illustrator 对象拆分、节拍对齐音频、预览与自包含交付。
+- [wxsimon2022/dsh-metaontic-media](https://github.com/wxsimon2022/dsh-metaontic-media) —— MetaOntic 为 DeepSeek Harness 与腾讯 WorkBuddy 提供自媒体助手、图片设计师与备课助手：支持图文排版、AI 生图与改图、短视频生成，以及从公开课资料制作教案、PPT 与分层作业；图片与视频能力也可通过 MCP 接入。
