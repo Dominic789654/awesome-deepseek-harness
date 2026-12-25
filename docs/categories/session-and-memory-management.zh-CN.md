@@ -1319,3 +1319,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [Pale-mist/dsh-carpool](https://github.com/Pale-mist/dsh-carpool) —— DSH 插件「顺风车」：用户开口时把久未提及的本地插件能力递一句给模型以防遗忘，并附带一个受控的 AI 备忘通道；运行时零模型调用。
 - [Qiuizi/ContextSaver](https://github.com/Qiuizi/ContextSaver) —— DeepSeek Harness 的工具输出可恢复预览与本地搜索。
 - [ScienceOE/dsh-recycle-bin](https://github.com/ScienceOE/dsh-recycle-bin) —— DSH 归档回收站插件：还原归档项目，安全永久删除会话记录。
+- [caticat/dsh-session-manager](https://github.com/caticat/dsh-session-manager) —— DSH 会话管理器：统一的会话查找、侧栏排序、永久删除，以及隐藏工作区归档并支持工作区搜索。
+- [Octopustank/dsh-scratch-space](https://github.com/Octopustank/dsh-scratch-space) —— 为每个 DeepSeek Harness 会话提供专属临时工作目录，中间文件集中存放，并在空闲时自动清理。

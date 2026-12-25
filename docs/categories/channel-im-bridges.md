@@ -387,3 +387,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [toddpan/dsh-crewmate-feishu](https://github.com/toddpan/dsh-crewmate-feishu) — Crewmate (WorkBuddy) task dispatch plus a Feishu bot for DeepSeek Harness: multi-MCP task workbench and Feishu bot plugin.
 - [imysl0/DSH-DC-Bridge](https://github.com/imysl0/DSH-DC-Bridge) — DeltaChat bot bridge for DeepSeek Harness (webxdc app support).
 - [leeyuchen4073/dsh-lingyu-bot](https://github.com/leeyuchen4073/dsh-lingyu-bot) — QQ bot plugin for DeepSeek Harness (OneBot 11, compatible with NapCat / SnowLuma), supporting Android and PC.
+- [yashua233/dsh-mail-command](https://github.com/yashua233/dsh-mail-command) — Control DeepSeek Harness by email: replying to notification mail continues or stops the task. Requires dsh-qq-mail-notify, which carries the commands; installing alone does nothing.
+- [yashua233/dsh-qq-mail-notify](https://github.com/yashua233/dsh-qq-mail-notify) — Sends a session summary to a QQ mailbox over SMTP when a turn truly stops, with progress notices for long-running tasks.

@@ -1313,3 +1313,4 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [yuhuzizai123651/dsh-longcat-pool](https://github.com/yuhuzizai123651/dsh-longcat-pool) — LongCat multi-key rotation pool: paste multiple API keys and requests rotate across them, with automatic 429/402/401 failover.
 - [unifilitence/dsh-light-guard](https://github.com/unifilitence/dsh-light-guard) — Runtime guard for DeepSeek Harness: zero-polling performance guard, reversible session cold-archiver and on-demand storage doctor.
 - [anyforge/deapth-agent](https://github.com/anyforge/deapth-agent) — Local-first self-improving AI agent: one gateway serving CLI, TUI and desktop.
+- [yashua233/dsh-restart-yashua](https://github.com/yashua233/dsh-restart-yashua) — One-click restart for DeepSeek Harness: a sidebar button, a /restart command and a harness_restart tool share one implementation.
