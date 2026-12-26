@@ -1327,3 +1327,9 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [zongxinpeng/dsh-kb-distill](https://github.com/zongxinpeng/dsh-kb-distill) —— DeepSeek Harness 知识沉淀插件：把 AI 问答整理成单一知识文档并写入个人知识库（自动切分检索卡片、同步向量），支持批量整理 WorkBuddy / DSH / DeepSeek 导出会话与增量续整理。
 - [CodeMody/dsh-compaction-tunable](https://github.com/CodeMody/dsh-compaction-tunable) —— DSH 插件包：在「插件」下的设置页选择自动上下文压缩的触发时机（token 阈值或上下文窗口比例）。
 - [Drloudx/dsh-session-manager](https://github.com/Drloudx/dsh-session-manager) —— DeepSeek Harness 会话管理面板插件：工作区分组、多选批量删除/归档（连带子代理）、自动清理策略与一键打开工作目录。
+- [ArbeiterKlassen/dsh-thread-image-cleaner](https://github.com/ArbeiterKlassen/dsh-thread-image-cleaner) —— 用 DSH 原生 image/offload 事件清理会话历史图片，缓解请求体膨胀与图片反复重发（Codex 版的 DSH 适配）。
+- [ArbeiterKlassen/dsh-thread-json-debugger](https://github.com/ArbeiterKlassen/dsh-thread-json-debugger) —— 诊断与修复 DSH 会话日志结构损坏，并审计上下文/缓存成本失控（Codex 版的 DSH 适配）。
+- [luo751/dsh-plugin-memory-cortex](https://github.com/luo751/dsh-plugin-memory-cortex) —— 零依赖的本地长期记忆插件：内置设置界面、CJK FTS5 混合召回、近期会话连续性、自然遗忘，以及带密钥脱敏的无损 v2 备份。
+- [RaneVale/dsh-smart-memory-plus](https://github.com/RaneVale/dsh-smart-memory-plus) —— 面向 DeepSeek Harness 的 Smart Memory 宿主插件：可成长的长期记忆与自我进化，含记忆轨道、技能演化、待办、会话广播/搜索/顾问、提示词、草稿便签、git 同步、无限画布与书签。
+- [Silent-Rain02/rememlife](https://github.com/Silent-Rain02/rememlife) —— RememLife：把日记、聊天记录与引导式回忆整理成可编辑的个人档案：人物卡片、关系图谱、重大事件时间线与自画像；提供 DSH 插件、Agent Skill 与 CLI。
+- [The-garden-of-sinner/token-trace](https://github.com/The-garden-of-sinner/token-trace) —— 跨会话、跨平台的本地 AI Agent 上下文传递器与详情索引，支持 WorkBuddy、Codex、ZCode、DeepSeek Harness 与 Antigravity；无需三方依赖、不写盘。

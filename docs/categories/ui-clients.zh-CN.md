@@ -2997,3 +2997,11 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [hamfreebird/dsh-columbina-theme](https://github.com/hamfreebird/dsh-columbina-theme) —— DeepSeek Harness Web 界面的月光下哥伦比娅（Columbina）主题。
 - [Sunshine334419520/dsh-trackpad-zoom](https://github.com/Sunshine334419520/dsh-trackpad-zoom) —— DSH 客户端插件：用触控板捏合缩放对话列与 Markdown 预览，以指针位置为锚点，并按区域分别记忆缩放比例。
 - [xidear/dsh-queue-reorder](https://github.com/xidear/dsh-queue-reorder) —— DSH 增强插件：任务队列拖拽排序、空输入框连按两次 Enter 提交队首、审批卡片、会话搜索、流程宏等。
+- [4staying/dsh-herdr-workbench](https://github.com/4staying/dsh-herdr-workbench) —— 面向 DeepSeek Harness 的 Herdr 终端与编码智能体工作台插件。
+- [camik86/dsh-astra-theme-pack](https://github.com/camik86/dsh-astra-theme-pack) —— DSH Web UI 主题包：十套配色皮肤（四套带壁纸、六套纯配色）与缓慢漂移的氛围光效，在 dsh-workbench 中切换并记住选择。
+- [camik86/dsh-astra-workbench](https://github.com/camik86/dsh-astra-workbench) —— DeepSeek Harness 整页个人工作台：会话与工作区概览、番茄钟、便签、每日一言、快捷提示词，以及可选的主题皮肤、账户余额与系统状态。
+- [Feather1118/dsh-quick-awake](https://github.com/Feather1118/dsh-quick-awake) —— Windows 上常驻的 DSH 悬浮快捷输入窗：侧边标签贴边停靠、短回复、回答模式、图片与上一轮 token 用量。
+- [towachan/oh-my-jing](https://github.com/towachan/oh-my-jing) —— Oh My Jing：面向 DeepSeek Harness（dsh）Web GUI 的鲸鱼主题皮肤。
+- [Xing3561/dsh-generated-files](https://github.com/Xing3561/dsh-generated-files) —— 在左侧栏按对话汇总显示 AI 新建或修改过的文件，含文件名、路径、新建/修改状态、时间与所用工具；支持展开/收起、搜索、自动刷新、在侧边栏或浮窗打开、在文件夹中显示、另存为、加入输入框，以及二次确认后删除。
+- [xxyloker/DSH-music-plus](https://github.com/xxyloker/DSH-music-plus) —— 嵌入左侧栏的复古经典音乐播放器，支持 MP3、WMA、WAV、AAC 与 FLAC。
+- [zlhehe/dsh-plugin-progress-heartbeat](https://github.com/zlhehe/dsh-plugin-progress-heartbeat) —— 独立的 DSH 进度面板，用通俗语言报告当前思考与工作，任务无变化时报告间隔在 1–2 分钟之间自适应。
