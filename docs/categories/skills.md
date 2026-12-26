@@ -691,3 +691,5 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [GMW001/pdsu-lab-report](https://github.com/GMW001/pdsu-lab-report) — Pingdingshan University data-structures lab-report assistant for DeepSeek Harness, covering experiments 1–4; a separate generic lab-report skill is also available.
 - [lungstrahv/R5I](https://github.com/lungstrahv/R5I) — Bilingual skill pack for research, writing and review: five skills share a Thread Map that links questions to sources and distinguishes source text from inference.
 - [YMB923/cucu-growth-universe-skill](https://github.com/YMB923/cucu-growth-universe-skill) — Growth-perspective skill distilled from the public works of "Cucu Growth Universe", with source links, evidence boundaries and reproducible checks.
+
+- [claude-code-deepseek-skills](https://github.com/yitanwang60-bot/claude-code-deepseek-skills) — MIT DeepSeek Reasoner (`deepseek-v4-pro`/`deepseek-v4.1-flash`) skill for Claude Code & zero-dependency `37.5x` API relay pricing trap auditor (`verify-relay.mjs`, live web tool at https://yuantouapi.com/check).
