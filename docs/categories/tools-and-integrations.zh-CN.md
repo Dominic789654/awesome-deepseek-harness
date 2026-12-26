@@ -1676,3 +1676,11 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [CodeMody/dsh-rea](https://github.com/CodeMody/dsh-rea) —— DeepSeek Harness 的 Reverse Engineer Anything（REA）插件包：通过工具过滤代理接入 rea MCP 服务器，并内置 reverse-engineer-anything 技能，一个开关启用。
 - [Sunshine334419520/smart-selection-translate](https://github.com/Sunshine334419520/smart-selection-translate) —— DeepSeek Harness 划词翻译插件：单词给出带 IPA 与发音的词典条目，句子走机器翻译。
 - [zetaloop/chappie](https://github.com/zetaloop/chappie) —— 从 ChatGPT、Gemini 或另一个智能体控制编码智能体（包括 DeepSeek Harness）：跟进对话、观察命令执行并在其自身界面查看文件变更。
+- [123stopreal-dev/dsh-home-mover](https://github.com/123stopreal-dev/dsh-home-mover) —— DeepSeek Harness 数据迁移与工作区搬家工具。
+- [catcatvar/dsh-fixed-gateway](https://github.com/catcatvar/dsh-fixed-gateway) —— 为 DSH Web GUI 提供固定入口的透明代理，可配置监听地址/端口与访问 token，支持 DSH GO SSH 与局域网直连。
+- [jimmypury/dsh-reasoning-effort-autodetect](https://github.com/jimmypury/dsh-reasoning-effort-autodetect) —— 用 provider API、models.dev 与离线规则按模型自动探测思考强度的 DSH 插件。
+- [kw12121212/writing-anything](https://github.com/kw12121212/writing-anything) —— 面向 DeepSeek Harness 与 ZCode 的写作工作区插件与 CLI：面向 Agent 的 AI 写作命令行（wa-cli）。
+- [locdown2311/dsh-voice-call](https://github.com/locdown2311/dsh-voice-call) —— DeepSeek Harness 的实时语音通话模式：支持本地 Piper 或 ElevenLabs、打断与实时转写。
+- [MyLegend2014/dsh-connect-loomy-next](https://github.com/MyLegend2014/dsh-connect-loomy-next) —— 把本地已登录的 Loomy 聊天模型接入 DeepSeek Harness，支持账号故障切换、额度概览与模型倍率。
+- [Phoeky/dsh-freecode-connect](https://github.com/Phoeky/dsh-freecode-connect) —— 把 FreeCode 桌面端模型作为原生 provider 接入 DeepSeek Harness，支持配额预览与普通代理。
+- [syswonder/dsh-robonix-plugin](https://github.com/syswonder/dsh-robonix-plugin) —— 在 DeepSeek Harness 中开发 Robonix 机器人：支持远程构建、部署控制与实时 GPU 仿真。

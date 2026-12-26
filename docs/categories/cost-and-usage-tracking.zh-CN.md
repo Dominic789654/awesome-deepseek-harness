@@ -665,3 +665,5 @@ _token 用量、成本看板与预算告警插件。_
 - [TC-ai-max/dsh-model-quota](https://github.com/TC-ai-max/dsh-model-quota) —— DSH 侧栏小组件：模型余额、DeepSeek 峰谷计价时段、单次回答成本与缓存命中率。
 - [WODE25500/dsh-token-diet](https://github.com/WODE25500/dsh-token-diet) —— 省 token 工具集：在进入上下文前精简大型文本、JSON 与 CSV（diet_text / diet_json / diet_csv / diet_estimate），零依赖纯函数。
 - [WowaBBS/dsh-peak-tariff](https://github.com/WowaBBS/dsh-peak-tariff) —— DeepSeek Harness 插件：在输入区显示高峰/低谷价格徽章，含倒计时、来自 DeepSeek 页面的实时价格、自定义提供商、货币与单会话费用。
+- [liubctju-boop/dsh-codex-usage-monitor](https://github.com/liubctju-boop/dsh-codex-usage-monitor) —— 在 DSH 输入框停靠区显示所连 OpenAI Codex 的配额、重置时间与额外额度余额。
+- [qxcool/dsh-usage-plus](https://github.com/qxcool/dsh-usage-plus) —— DSH Desktop 用量插件：用量统计、套餐配额、自定义 HTTPS 余额查询与 26 周热力图。

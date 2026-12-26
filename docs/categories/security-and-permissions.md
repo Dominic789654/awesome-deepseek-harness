@@ -512,3 +512,4 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [NAMER80/dsh-access-manager](https://github.com/NAMER80/dsh-access-manager) — Access manager for remote DSH: login, roles, IP ACL, audit logs and tunnels.
 - [taoy3523-star/dsh-purge-full](https://github.com/taoy3523-star/dsh-purge-full) — Full bundle of the dsh-purge-community plugin (1.7.26) with its companion plugins, runtime state, profile config and prompt presets.
 - [wobuxcm/dsh-incognito](https://github.com/wobuxcm/dsh-incognito) — Per-session incognito mode for DeepSeek Harness: header UI, memory in/out switches, visibility isolation and live burn-after-read.
+- [xuanyuanchumo/dsh-recency-guard](https://github.com/xuanyuanchumo/dsh-recency-guard) — Crash-recovery guard for DeepSeek Harness: records third-party/experimental plugin install and update recency, backs up config, auto-disables recently-updated suspects after a crash and restores them when stable.

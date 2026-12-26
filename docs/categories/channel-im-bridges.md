@@ -391,3 +391,5 @@ _Bridges DSH into chat platforms and messaging channels._
 - [yashua233/dsh-qq-mail-notify](https://github.com/yashua233/dsh-qq-mail-notify) — Sends a session summary to a QQ mailbox over SMTP when a turn truly stops, with progress notices for long-running tasks.
 
 - [yuedaochangmendian/dsh-telegram-bot](https://github.com/yuedaochangmendian/dsh-telegram-bot) — Telegram message console and conversation bridge for DeepSeek Harness.
+- [elanchou/dsh-personal-assistant](https://github.com/elanchou/dsh-personal-assistant) — Voice assistant plugin for DSH: call it on Telegram, or let it call you; built on LiveKit.
+- [PlutoKeating/lark-bot](https://github.com/PlutoKeating/lark-bot) — Feishu / Lark as the interface of coding and working agents: one-command install with QR sign-in, one group per project; supports Ultra Code, OpenCode 2 and DeepSeek Harness.

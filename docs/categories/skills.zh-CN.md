@@ -688,3 +688,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [dumb-rookie/taste-curator-dsh](https://github.com/dumb-rookie/taste-curator-dsh) —— 「我选我爱」Taste Curator（DSH 插件）：以技能形式做内容筛选，自定义领域，每天给出一小份内容清单，附一句话事实、推荐理由与直达链接，并支持一键归档到知识库。
 - [Fernweh2026/soup-manifest](https://github.com/Fernweh2026/soup-manifest) —— 海龟汤显影（soup-manifest）：通过海龟汤式逆向工程与多分支追问，把零散片段显化为完整情景图谱，兼容 Antigravity、TaroBird 与 DSH。
 - [yurfo/dsh-tidy-reply](https://github.com/yurfo/dsh-tidy-reply) —— Tidy Reply Pro：DeepSeek Harness 插件，提供双语回复整理 Agent Skills 与 Markdown 规则——结论先行、紧凑的选项对比表和可追溯来源。
+- [ArbeiterKlassen/dsh-Copturex-SKILL](https://github.com/ArbeiterKlassen/dsh-Copturex-SKILL) —— 抓取 Windows 窗口真实渲染画面并直接导出 PNG 的 DSH 技能（Codex copturex 的 DSH 适配版）。
