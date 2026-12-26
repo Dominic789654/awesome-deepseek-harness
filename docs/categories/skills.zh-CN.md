@@ -692,3 +692,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [GMW001/pdsu-lab-report](https://github.com/GMW001/pdsu-lab-report) —— 平顶山学院数据结构实验报告助手：面向实验 1–4 的领域专用版；另有通用实验报告生成助手。
 - [lungstrahv/R5I](https://github.com/lungstrahv/R5I) —— 面向研读、写作与复核的双语技能包：五项技能共用脉络图谱，把问题关联到出处，并区分原文与推断。
 - [YMB923/cucu-growth-universe-skill](https://github.com/YMB923/cucu-growth-universe-skill) —— 《醋醋成长宇宙》公开作品蒸馏的成长视角 Skill：附带真实出处链接、证据边界与可复现校验。
+
+- [claude-code-deepseek-skills](https://github.com/yitanwang60-bot/claude-code-deepseek-skills) — 开源 MIT 协议 Claude Code + DeepSeek 推理路由技能包与零依赖中转站 `37.5x` 暗坑体检脚本（配套在线免费工具：https://yuantouapi.com/check ）。
