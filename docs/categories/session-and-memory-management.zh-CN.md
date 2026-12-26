@@ -961,7 +961,7 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [flumpfox/dsh-knowledge-base](https://github.com/flumpfox/dsh-knowledge-base) — 为 DSH agent 构建本地知识库：支持 Confluence Server / Data Center（REST API 或 HTML 导出包）与 Jira Server / Data Center（REST API 2 + JQL 查询），计划支持 Obsidian 等更多来源。
 - [vkxkzsp769-cloud/dsh-layered-memory](https://github.com/vkxkzsp769-cloud/dsh-layered-memory) — 分层长期记忆插件：L0→L3 金字塔、可下钻溯源、从失败中自我改进，并支持导出/导入迁移。
 - [xyzOvO/dsh-selfnote](https://github.com/xyzOvO/dsh-selfnote) — 自我叙述库：模型写给自己看的话，跨会话保留并每回合注入。
-- [geyonder/dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) —— 受 DeepSeek 官方 Super Agent 启发，把 DSH 变成面向个人多项目的统一总控台（移动端友好）：待拍板与未读会话跨库一屏收拢，一句话直达目标工作区，按需 `@Bot` 跨项目借脑，纯 Markdown `.memory/` 与 Claude Code / Codex / Cursor 通用。
+- [geyonder/dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) —— 面向个人多工作线的总控台与跨工具纯 Markdown `.memory/` 记忆协议（支持 DSH 0.3.0）：一屏聚合会话动态与待办，一句话智能路由与模型档案选型，内置 4 层活记忆个人助理、后台静默整理、只读跨项目调研委托及 `@Bot` 按需借脑。
 - [china-cdw/dsh-soul-memory](https://github.com/china-cdw/dsh-soul-memory) —— DSH 分层记忆插件：核心记忆 + 归档笔记 + 踩坑记录 + 编码规范 + 会话图谱 + billion-context 桥接。
 - [elvisw/dsh-plugin-magic-context](https://github.com/elvisw/dsh-plugin-magic-context) —— 面向 DeepSeek Harness 的 Magic Context：可逆的上下文回收、带外历史记录器、m[0]/m[1] 记忆基线、项目记忆与压缩接缝。
 - [JameryW/dsh-hindsight-tuner](https://github.com/JameryW/dsh-hindsight-tuner) —— DSH 插件：为 Hindsight 项目记忆提供按 token 预算的调优与诊断。
