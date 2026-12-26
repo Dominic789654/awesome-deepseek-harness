@@ -667,3 +667,6 @@ _token 用量、成本看板与预算告警插件。_
 - [WowaBBS/dsh-peak-tariff](https://github.com/WowaBBS/dsh-peak-tariff) —— DeepSeek Harness 插件：在输入区显示高峰/低谷价格徽章，含倒计时、来自 DeepSeek 页面的实时价格、自定义提供商、货币与单会话费用。
 - [liubctju-boop/dsh-codex-usage-monitor](https://github.com/liubctju-boop/dsh-codex-usage-monitor) —— 在 DSH 输入框停靠区显示所连 OpenAI Codex 的配额、重置时间与额外额度余额。
 - [qxcool/dsh-usage-plus](https://github.com/qxcool/dsh-usage-plus) —— DSH Desktop 用量插件：用量统计、套餐配额、自定义 HTTPS 余额查询与 26 周热力图。
+- [crazy-L118/dsh-deepseek-balance-widget](https://github.com/crazy-L118/dsh-deepseek-balance-widget) —— DSH Web 侧边栏的 DeepSeek 余额挂件。
+- [H-ATK/dsh-usage](https://github.com/H-ATK/dsh-usage) —— DeepSeek Harness 使用量统计：按工作区、模型与渠道统计 token/费用，提供逐轮台账、价格表与 CSV/Excel 导出。
+- [wenxiuncle/dsh-offpeak-alert](https://github.com/wenxiuncle/dsh-offpeak-alert) —— DeepSeek Harness 的 API 峰谷时段角标：显示当前高峰/低谷与倒计时，适配桌面版。

@@ -435,3 +435,6 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [tofu-zyc/dsh-agents-hub](https://github.com/tofu-zyc/dsh-agents-hub) —— DeepSeek Harness 的多 CLI Agent 中枢与编排插件，接入 Codex、Kimi、Pi、Antigravity、WorkBuddy、MiniMax、Qoder、ZCode、Claude Code 与 OpenCode。
 - [asyuzual/Symposion](https://github.com/asyuzual/Symposion) —— 面向 Codex、Claude Code、Antigravity 与 DeepSeek Harness 的本地优先 AI 会饮：提供 CLI、MCP 服务器与 DSH 插件，组织独立的多智能体评审并记录分歧与决策。
 - [Moonweave-AI/orsus](https://github.com/Moonweave-AI/orsus) —— 面向智能体编排的通用语言与控制底座提案：用可检查的统一模型协调智能体、工具、人员、服务、权限、会话与稀缺资源。
+- [scrwzk2bzc-a11y/dsh-pjw](https://github.com/scrwzk2bzc-a11y/dsh-pjw) —— DeepSeek Harness 的项目推进自动化插件 PRW：红蓝规划、Lead/PM/Review/WH 流程、随包技能与 Agent 预设，并带看门狗与交接文档。
+- [Sunset-Shimmer-Devil/dsh-cheap-ag](https://github.com/Sunset-Shimmer-Devil/dsh-cheap-ag) —— cheap-ag 的 DSH 移植版：前沿模型负责规划，低成本工作模型在隔离的 git worktree 中写代码，由测试决定是否合入。
+- [WU079/whalebridge](https://github.com/WU079/whalebridge) —— 本地优先的多 Agent 工作台与 DSH 插件，支持 DeepSeek Harness、Codex 与 Antigravity：共享项目、任务、频道、工作流运行、同行评审、人工门禁与 MCP 工具。

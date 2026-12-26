@@ -3005,3 +3005,14 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Xing3561/dsh-generated-files](https://github.com/Xing3561/dsh-generated-files) —— 在左侧栏按对话汇总显示 AI 新建或修改过的文件，含文件名、路径、新建/修改状态、时间与所用工具；支持展开/收起、搜索、自动刷新、在侧边栏或浮窗打开、在文件夹中显示、另存为、加入输入框，以及二次确认后删除。
 - [xxyloker/DSH-music-plus](https://github.com/xxyloker/DSH-music-plus) —— 嵌入左侧栏的复古经典音乐播放器，支持 MP3、WMA、WAV、AAC 与 FLAC。
 - [zlhehe/dsh-plugin-progress-heartbeat](https://github.com/zlhehe/dsh-plugin-progress-heartbeat) —— 独立的 DSH 进度面板，用通俗语言报告当前思考与工作，任务无变化时报告间隔在 1–2 分钟之间自适应。
+- [CEsarABC/deepseek-harness-desktop](https://github.com/CEsarABC/deepseek-harness-desktop) —— 基于 GTK 与 WebKitGTK 的 DeepSeek Harness 原生 Linux 桌面外壳。
+- [chou109/dsh-archives](https://github.com/chou109/dsh-archives) —— DSH Web 侧边栏底部的归档会话抽屉：按工作区分组折叠，支持一键恢复并打开、复制为新会话或移回侧边栏。
+- [crazy-L118/dsh-desktop-notify](https://github.com/crazy-L118/dsh-desktop-notify) —— DSH 桌面通知插件：AI 回复完成时弹出系统原生通知；开关位于设置 → 通用。
+- [danniod/dsh-model-cascader](https://github.com/danniod/dsh-model-cascader) —— DSH 输入框模型菜单的级联模型选择器。
+- [Electra-Pleiades/crystal-ice-cursors](https://github.com/Electra-Pleiades/crystal-ice-cursors) —— 蓝白 Crystal Ice 光标皮肤（Windows）及 DSH 桌面客户端插件；拖尾动态与待机闪光仅在 DSH 页面内生效。
+- [huxiaolu2011/dsh-man-hua-wall](https://github.com/huxiaolu2011/dsh-man-hua-wall) —— DSH 侧栏漫画推荐墙插件：每日推荐、新刊 FOC 日历、中城折扣、近期热炒与个人收藏台账。
+- [LXD-8/dsh-phone-remote](https://github.com/LXD-8/dsh-phone-remote) —— 通过 6 位访问码，把 DeepSeek Harness Web UI 提供给同一 Wi-Fi 下的手机访问。
+- [mono-kit/dsh-enhancements](https://github.com/mono-kit/dsh-enhancements) —— 官方实验性 DSH 侧边对话插件的增强层：在右侧边栏起始页加入 Side chat 卡片。
+- [qiufengxixu/dsh-remote-alt](https://github.com/qiufengxixu/dsh-remote-alt) —— DSH Remote 的替代版本：用 Android 手机远程连接 DeepSeek Harness，包含 App 源码、Host 插件与文档；MIT 许可，基于 shanchuann/dsh-remote。
+- [ste1lifex/dsh-fam-pet](https://github.com/ste1lifex/dsh-fam-pet) —— DeepSeek Harness 桌宠插件：随会话上下文变化的透明动画桌宠（非官方同人作品）。
+- [xjunrao-ux/dsh-rhine-opening](https://github.com/xjunrao-ux/dsh-rhine-opening) —— 《明日方舟》特别映像《莱茵生命：访问》非官方二创复刻，DeepSeek Harness 开屏动画插件。

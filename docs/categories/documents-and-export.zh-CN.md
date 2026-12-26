@@ -154,3 +154,4 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [Crazyjosens/dsh-plugin-moxia](https://github.com/Crazyjosens/dsh-plugin-moxia) —— 墨匣：DeepSeek Harness 的右侧边栏小说创作工作台——拆书素材卡、设定/大纲/正文版本与长篇记忆，含审稿审计与 TXT/Markdown/DOCX/EPUB3 导出。
 - [Sylvaning/paper-review-desk](https://github.com/Sylvaning/paper-review-desk) —— 论文审稿台：在 Word / Markdown 稿件上写批注，AI 就地修改并对照检查每处改动；每版自动保存，可对照项目代码与数据。
 - [Jokii-Joy/novel-writer](https://github.com/Jokii-Joy/novel-writer) —— 精神空间（Mindspace）：运行在 DeepSeek Harness 中的沉浸式小说写作工作台，包含章节树、沉浸编辑、AI 建议、一键排版、导入导出、投稿向导与加密存档，数据留在本机。
+- [yumo0707/dsh-bio-library](https://github.com/yumo0707/dsh-bio-library) —— biolit：DeepSeek Harness 的个人研究论文库插件。

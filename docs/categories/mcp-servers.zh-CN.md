@@ -394,3 +394,5 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 
 - [Asukahimi/dsh-computer-use](https://github.com/Asukahimi/dsh-computer-use) —— 面向 DeepSeek Harness 的 Windows MCP 服务器：窗口截图、UI 自动化与桌面输入控制。
 - [DrXOps/pentool-mcp](https://github.com/DrXOps/pentool-mcp) —— Pentool 的 MCP 服务器：面向渗透测试的工具与技能并支持多种 harness，默认只读，提供 scope guard、审计日志与 Docker 封装。
+- [dwinidk/weibai-local](https://github.com/dwinidk/weibai-local) —— 未白：不内置大模型的本地待办与笔记工具，通过 MCP 把本机数据与工具能力提供给 Harness。
+- [MUKAPP/Retenixa](https://github.com/MUKAPP/Retenixa) —— 基于本地 SQLite 的 MCP 项目记忆服务，面向多客户端与多 Git worktree，提供任务接续、版本化知识检索与并发写入协调。

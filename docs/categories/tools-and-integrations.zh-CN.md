@@ -1684,3 +1684,12 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [MyLegend2014/dsh-connect-loomy-next](https://github.com/MyLegend2014/dsh-connect-loomy-next) —— 把本地已登录的 Loomy 聊天模型接入 DeepSeek Harness，支持账号故障切换、额度概览与模型倍率。
 - [Phoeky/dsh-freecode-connect](https://github.com/Phoeky/dsh-freecode-connect) —— 把 FreeCode 桌面端模型作为原生 provider 接入 DeepSeek Harness，支持配额预览与普通代理。
 - [syswonder/dsh-robonix-plugin](https://github.com/syswonder/dsh-robonix-plugin) —— 在 DeepSeek Harness 中开发 Robonix 机器人：支持远程构建、部署控制与实时 GPU 仿真。
+- [An0319/dsh-star-curator](https://github.com/An0319/dsh-star-curator) —— GitHub 星标与自有仓库治理的本地工作台：分类、多标签、价值雷达与数据体检；只读写本地库，不向 GitHub 写入。
+- [chou109/dsh-toolkit](https://github.com/chou109/dsh-toolkit) —— DeepSeek Harness 增强工具包：整合粘贴图片自动识图、工作区一键在资源管理器/VS Code/终端打开并复制路径、消息历史侧栏与已归档会话面板。
+- [chou109/dsh-workspace-launcher](https://github.com/chou109/dsh-workspace-launcher) —— 在 DSH 侧边栏工作区菜单里，一键用文件资源管理器、VS Code 或终端打开工作区文件夹，或复制其绝对/相对路径。
+- [khex7/dsh-animate-kit](https://github.com/khex7/dsh-animate-kit) —— 非官方 DSH 插件包，面向 Animate 2020 XFL 工作流：检查并旋转骨骼子树、生成带帧标签的抽帧总览，并逐像素对比参考帧与当前帧。
+- [linezuhaichao-debug/DSH-GitNote](https://github.com/linezuhaichao-debug/DSH-GitNote) —— 面向 DeepSeek Harness 的本地 Markdown 笔记工作区：提供阅读视图、源码编辑与自动 Git/GitHub 同步。
+- [miorin-chan/dsh-plugin-test-kit](https://github.com/miorin-chan/dsh-plugin-test-kit) —— 用于 DeepSeek Harness 插件开发的单元测试夹具、client.js 模块加载测试环境，以及 Cordis/slot/locale/form 替身。
+- [scientificmaniac/dsh-vm-control](https://github.com/scientificmaniac/dsh-vm-control) —— DeepSeek Harness 的 VMware 虚拟机管理插件：电源、快照、实时占用、网络配置与 VMX 参数。
+- [xiaoyudedouge/dsh-xiaoyu-plugin](https://github.com/xiaoyudedouge/dsh-xiaoyu-plugin) —— 小鱼 DSH 插件：把本机 DSH/DSHA/Ollama 暴露为 OpenAI 兼容服务，供桌宠自动发现。
+- [zyn3036501997-del/gtiit-moodle-Plugin](https://github.com/zyn3036501997-del/gtiit-moodle-Plugin) —— 面向 DeepSeek Harness 与 Codex 的 GTIIT Moodle 插件：跟踪 Moodle 与 WeBWorK 截止日期、查询考勤与 GPA、下载课程资料，并提供错题回顾与 Outlook 简报。

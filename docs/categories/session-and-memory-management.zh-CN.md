@@ -1333,3 +1333,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [RaneVale/dsh-smart-memory-plus](https://github.com/RaneVale/dsh-smart-memory-plus) —— 面向 DeepSeek Harness 的 Smart Memory 宿主插件：可成长的长期记忆与自我进化，含记忆轨道、技能演化、待办、会话广播/搜索/顾问、提示词、草稿便签、git 同步、无限画布与书签。
 - [Silent-Rain02/rememlife](https://github.com/Silent-Rain02/rememlife) —— RememLife：把日记、聊天记录与引导式回忆整理成可编辑的个人档案：人物卡片、关系图谱、重大事件时间线与自画像；提供 DSH 插件、Agent Skill 与 CLI。
 - [The-garden-of-sinner/token-trace](https://github.com/The-garden-of-sinner/token-trace) —— 跨会话、跨平台的本地 AI Agent 上下文传递器与详情索引，支持 WorkBuddy、Codex、ZCode、DeepSeek Harness 与 Antigravity；无需三方依赖、不写盘。
+- [hnaymyh123-henry/still-stands](https://github.com/hnaymyh123-henry/still-stands) —— 在 Claude Code、Pi 与 DeepSeek Harness 的上下文压缩之间保留你的指令与纠正，生成检查点时不额外调用模型。
+- [lishibin/dsh-session-router](https://github.com/lishibin/dsh-session-router) —— 一个会话管理所有 DeepSeek Harness 项目：在 DSH Web 中路由任务、恢复会话并查看审批。
