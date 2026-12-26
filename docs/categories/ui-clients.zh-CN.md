@@ -3016,3 +3016,11 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [qiufengxixu/dsh-remote-alt](https://github.com/qiufengxixu/dsh-remote-alt) —— DSH Remote 的替代版本：用 Android 手机远程连接 DeepSeek Harness，包含 App 源码、Host 插件与文档；MIT 许可，基于 shanchuann/dsh-remote。
 - [ste1lifex/dsh-fam-pet](https://github.com/ste1lifex/dsh-fam-pet) —— DeepSeek Harness 桌宠插件：随会话上下文变化的透明动画桌宠（非官方同人作品）。
 - [xjunrao-ux/dsh-rhine-opening](https://github.com/xjunrao-ux/dsh-rhine-opening) —— 《明日方舟》特别映像《莱茵生命：访问》非官方二创复刻，DeepSeek Harness 开屏动画插件。
+- [cslkkl/dsh-remote-access](https://github.com/cslkkl/dsh-remote-access) —— DeepSeek Harness 插件：用自有云服务器、反向 SSH 与 Caddy 密码门禁，把本机 DSH 带到手机浏览器；零运行时依赖。
+- [mlongm/dsh-sysmon-widget](https://github.com/mlongm/dsh-sysmon-widget) —— 面向 DeepSeek Harness 的 Windows 原生系统监视器悬浮窗：显示 CPU 与显卡温度及占用率、内存占用率、当前会话瞬时 Token 速度和 DeepSeek 账户余额；CPU 温度读取支持断流保持与自动恢复。
+- [nicoting888/dsh-sidebar-more-drawer](https://github.com/nicoting888/dsh-sidebar-more-drawer) —— 把固定的 DSH 插件入口收进内置「更多」抽屉，为工作区和会话列表腾出侧栏空间。
+- [Retr67/dsh-desk-pet-yami](https://github.com/Retr67/dsh-desk-pet-yami) —— DSH 桌面宠物插件——金色暗影 Yami（To Love-Ru）皮肤版。非营利，仅供学习交流。
+- [serg72u/dsh-desktop-linux](https://github.com/serg72u/dsh-desktop-linux) —— DeepSeek Harness Desktop for Linux：基于 GTK3 + WebKitGTK 的原生外壳，承载 DSH Web UI。
+- [superltmajor-pixel/dsh-smart-ui](https://github.com/superltmajor-pixel/dsh-smart-ui) —— 让 DeepSeek Harness 的 agent 以声明式方式在对话中渲染交互式计算器、图表、表格与表单。
+- [tangyixiao/dsh-sylvan-appearance](https://github.com/tangyixiao/dsh-sylvan-appearance) —— DeepSeek Harness 外观设置插件：切换、编辑和分享主题，内置 Sylvan · 松雨。
+- [tangyixiao/dsh-task-signal](https://github.com/tangyixiao/dsh-task-signal) —— DSH 任务完成提示音：内置 Codex/ZCode 风格，原生后台播放，并按事件持久化开关设置。

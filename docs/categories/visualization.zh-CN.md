@@ -399,3 +399,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [mxchen-xyz/dsh-ym-mindmap](https://github.com/mxchen-xyz/dsh-ym-mindmap) —— DSH 工作区级思维导图插件：以 Markdown 为唯一真相来源，支持文档、会话与子图节点。
 - [mortvyyded/dsh-visual-explainer](https://github.com/mortvyyded/dsh-visual-explainer) —— DeepSeek Harness 对话中的主动式 SVG 解释卡片，支持英文、俄文和中文，离线零依赖。
 - [rzakbrodalko/dsh-imaging-plugin](https://github.com/rzakbrodalko/dsh-imaging-plugin) —— DeepSeek Harness 图像生成与编辑插件：可插拔 QwenCloud 与 OpenAI Images 提供商，带历史清单与侧边栏图库。
+- [dengzhiheng666/dsh-data-studio](https://github.com/dengzhiheng666/dsh-data-studio) —— 面向 DeepSeek Harness 的原生 Data Studio：SQL、透视表、图表、看板、报表、自动化与 agent 工具，附带中英双语引导。

@@ -355,3 +355,5 @@ _Plugin marketplaces, install managers, indexes, and ecosystem tooling._
 
 - [meiyoubeiwanglu/dsh-skill-airlock](https://github.com/meiyoubeiwanglu/dsh-skill-airlock) — Skill Airlock: searches public skill marketplaces on demand, audits skills in isolation for a temporary trial, and does not install them into the skills directory.
 - [Feahter/dsh-plugins](https://github.com/Feahter/dsh-plugins) — Collection of open-source DeepSeek Harness plugins: offline voice input and speech output, a GitHub panel, session archive with PDCA, skills/agents audits, a mind map, a context library, a task ledger and a novel pipeline; bilingual EN/中文.
+- [Retr67/dsh-plugin-manager](https://github.com/Retr67/dsh-plugin-manager) — Enable or disable plugins from the DSH settings panel.
+- [tangyixiao/dsh-version-manager](https://github.com/tangyixiao/dsh-version-manager) — DSH plugin and Skill version management with verifiable snapshots.

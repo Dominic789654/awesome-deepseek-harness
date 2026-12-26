@@ -1693,3 +1693,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [scientificmaniac/dsh-vm-control](https://github.com/scientificmaniac/dsh-vm-control) —— DeepSeek Harness 的 VMware 虚拟机管理插件：电源、快照、实时占用、网络配置与 VMX 参数。
 - [xiaoyudedouge/dsh-xiaoyu-plugin](https://github.com/xiaoyudedouge/dsh-xiaoyu-plugin) —— 小鱼 DSH 插件：把本机 DSH/DSHA/Ollama 暴露为 OpenAI 兼容服务，供桌宠自动发现。
 - [zyn3036501997-del/gtiit-moodle-Plugin](https://github.com/zyn3036501997-del/gtiit-moodle-Plugin) —— 面向 DeepSeek Harness 与 Codex 的 GTIIT Moodle 插件：跟踪 Moodle 与 WeBWorK 截止日期、查询考勤与 GPA、下载课程资料，并提供错题回顾与 Outlook 简报。
+- [chosenecho/dsh-local-dictation](https://github.com/chosenecho/dsh-local-dictation) —— DeepSeek Harness 本地听写插件：Windows 上的实时中英文语音输入（本地 X-ASR），停止后由当前会话模型统一整理。
+- [Gumife/dsh-gumife-ops](https://github.com/Gumife/dsh-gumife-ops) —— dsh-ops 的自用 fork：为 DeepSeek Harness 提供 ops_* 本地文件与 Bash 工具。
+- [Linmuzi9156/dsh-hybrid-shell](https://github.com/Linmuzi9156/dsh-hybrid-shell) —— Windows 版 DeepSeek Harness 混合 Shell 插件：按权限选择 PowerShell 或 Git Bash，支持文件版本保护、日志脱敏与项目导航。
+- [siriustl/dsh-novelai-atelier](https://github.com/siriustl/dsh-novelai-atelier) —— 在 DeepSeek Harness 里用 NovelAI V5 和 V4.5 画图：生图、换装和局部重绘都能用中文对话完成，也可以在右侧工作台手动调整。
+- [superltmajor-pixel/dsh-structured-output](https://github.com/superltmajor-pixel/dsh-structured-output) —— DeepSeek Harness 的表达风格插件：设置全局默认回答风格，并可在模型菜单里为单个会话覆盖。
+- [VZqwq/dsh-magpie-tts-and-stt](https://github.com/VZqwq/dsh-magpie-tts-and-stt) —— 用本机 Magpie 网关驱动 DSH 语音输入与朗读按钮的自包含插件，沿用官方语音图标。
+- [yanhuojiyusheng/context-loom](https://github.com/yanhuojiyusheng/context-loom) —— 本地 HTTP 代理、实时上下文查看器与代理侧上下文编辑器，支持 Pi 与 DeepSeek Harness（DSH）。

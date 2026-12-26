@@ -438,3 +438,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [scrwzk2bzc-a11y/dsh-pjw](https://github.com/scrwzk2bzc-a11y/dsh-pjw) —— DeepSeek Harness 的项目推进自动化插件 PRW：红蓝规划、Lead/PM/Review/WH 流程、随包技能与 Agent 预设，并带看门狗与交接文档。
 - [Sunset-Shimmer-Devil/dsh-cheap-ag](https://github.com/Sunset-Shimmer-Devil/dsh-cheap-ag) —— cheap-ag 的 DSH 移植版：前沿模型负责规划，低成本工作模型在隔离的 git worktree 中写代码，由测试决定是否合入。
 - [WU079/whalebridge](https://github.com/WU079/whalebridge) —— 本地优先的多 Agent 工作台与 DSH 插件，支持 DeepSeek Harness、Codex 与 Antigravity：共享项目、任务、频道、工作流运行、同行评审、人工门禁与 MCP 工具。
+- [cslkkl/dsh-switchboard](https://github.com/cslkkl/dsh-switchboard) —— DeepSeek Harness 插件：给子智能体和队友逐个指定模型，点一下就换。零依赖、运行时生效、不用重启。
+- [dafantong01/dsh-whale-meeting](https://github.com/dafantong01/dsh-whale-meeting) —— 鲸鱼娘大会（dsh-whalemeeting）：DSH 多会话协作大会插件，宿主机与 Web 界面合一。
