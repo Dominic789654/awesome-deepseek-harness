@@ -360,3 +360,5 @@ _插件市场、安装管理器、索引与生态工具。_
 
 - [meiyoubeiwanglu/dsh-skill-airlock](https://github.com/meiyoubeiwanglu/dsh-skill-airlock) —— 技能气闸：按需检索公开技能市场，隔离审计后临时试用，不安装到技能目录。
 - [Feahter/dsh-plugins](https://github.com/Feahter/dsh-plugins) —— 开源 DeepSeek Harness 插件合集：离线语音输入与语音输出、GitHub 面板、会话归档与 PDCA、skills/agents 审计、思维导图、上下文库、任务台账与小说流水线，中英文双语。
+- [Retr67/dsh-plugin-manager](https://github.com/Retr67/dsh-plugin-manager) —— 在 DSH 设置里关闭与启用插件。
+- [tangyixiao/dsh-version-manager](https://github.com/tangyixiao/dsh-version-manager) —— DSH 插件与 Skill 版本管理，带可核验快照。

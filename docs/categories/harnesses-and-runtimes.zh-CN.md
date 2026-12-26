@@ -1318,3 +1318,12 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [289000bithubewwe/boundlss](https://github.com/289000bithubewwe/boundlss) —— 本地优先的 Rust 桌面 AI 工作台：BYOK 多模型、五档本地权限、DSH 兼容插件插槽与系统托盘后台运行。
 - [ethannortharc/ruyix](https://github.com/ethannortharc/ruyix) —— 基于 DeepSeek Harness 构建、可按需重塑的 agent OS。
 - [flatkey-ai/dsh-flatkey](https://github.com/flatkey-ai/dsh-flatkey) —— DeepSeek Harness 的 Flatkey 模型提供方插件：用一个 API Key 使用 DeepSeek、GLM、Kimi、Qwen、MiniMax 与 Gemini 模型。
+- [2350410920-bit/freein-client](https://github.com/2350410920-bit/freein-client) —— freein 客户端：一条命令让 opencode、DSH、Claude Code 与 Codex 指向免费模型，并在宿主支持的合适位置附一条带标注的赞助行。MIT；托管代理与 worker 不开源。
+- [Amer-CN/dsh-retry-panel](https://github.com/Amer-CN/dsh-retry-panel) —— DSH 插件：设置里的「断线重试」卡片，429 限流或断流时自动重试，四档耐心一键切换。
+- [LaaaaHaaaa/dsh-auto-router](https://github.com/LaaaaHaaaa/dsh-auto-router) —— DeepSeek Harness 插件：把多个渠道的同名模型合并成「Auto」分组，按手动排定的优先级自动挑选渠道；限额、鉴权失败或重试仍不通时自动切到下一个。
+- [nfeuism/dsh-version-control](https://github.com/nfeuism/dsh-version-control) —— DeepSeek Harness 桌面版版本控制插件（Windows x64）：鼠标点选升级或回退官方版本，自动保护历史会话索引与日志，并把不兼容插件升级/回退到兼容版本。
+- [phorcys/dsh-ssh-tunnel-provider](https://github.com/phorcys/dsh-ssh-tunnel-provider) —— 面向 DeepSeek Harness 的 SSH 隧道多协议模型提供商。
+- [Retr67/dsh-model-fix](https://github.com/Retr67/dsh-model-fix) —— DSH 修复插件：处理使用 OpenCode Go 时流式响应未带 finish_reason 即结束的问题。
+- [Retr67/dsh-opencode-models](https://github.com/Retr67/dsh-opencode-models) —— DSH 插件：在设置面板一键同步 OpenCode Go 模型，拉取服务端模型、探测可用性与视觉能力并写回 llm-pi-ai 配置。
+- [tangyixiao/dsh-provider-doctor](https://github.com/tangyixiao/dsh-provider-doctor) —— DeepSeek Harness 只读模型连接诊断：把宿主、插件、注册、凭据与模型目录的证据汇总到一份报告。
+- [tangyixiao/dsh-workbuddy-connect-community](https://github.com/tangyixiao/dsh-workbuddy-connect-community) —— 社区维护的 WorkBuddy / WorkBuddy AI 模型提供商，面向 DeepSeek Harness，派生自 corrinehu/dsh-workbuddy-connect（MIT）。

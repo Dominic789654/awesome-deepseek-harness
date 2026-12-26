@@ -1335,3 +1335,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [The-garden-of-sinner/token-trace](https://github.com/The-garden-of-sinner/token-trace) —— 跨会话、跨平台的本地 AI Agent 上下文传递器与详情索引，支持 WorkBuddy、Codex、ZCode、DeepSeek Harness 与 Antigravity；无需三方依赖、不写盘。
 - [hnaymyh123-henry/still-stands](https://github.com/hnaymyh123-henry/still-stands) —— 在 Claude Code、Pi 与 DeepSeek Harness 的上下文压缩之间保留你的指令与纠正，生成检查点时不额外调用模型。
 - [lishibin/dsh-session-router](https://github.com/lishibin/dsh-session-router) —— 一个会话管理所有 DeepSeek Harness 项目：在 DSH Web 中路由任务、恢复会话并查看审批。
+- [leeyl001221-blip/dsh-plugin-deepseek-sidechat](https://github.com/leeyl001221-blip/dsh-plugin-deepseek-sidechat) —— 在 DSH 右侧栏标签页中打开 DeepSeek 网页：选中聊天文字即可在旁边提问，不打断当前对话；可选自动发送开关。仅桌面版。
+- [CSSYJ-awa/dsh-plugin-iot-thinking](https://github.com/CSSYJ-awa/dsh-plugin-iot-thinking) —— 面向 DeepSeek Harness 0.3.x 的 IoT（Items of Thoughts）插件：在 thinking 块结束时改写它，提供多档压缩方式，可按会话或 agent preset 指定；Roninton/IoT-items-of-thoughts 的 Electron app.asar / DSH 0.3 fork。

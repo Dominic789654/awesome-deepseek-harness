@@ -396,3 +396,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [DrXOps/pentool-mcp](https://github.com/DrXOps/pentool-mcp) —— Pentool 的 MCP 服务器：面向渗透测试的工具与技能并支持多种 harness，默认只读，提供 scope guard、审计日志与 Docker 封装。
 - [dwinidk/weibai-local](https://github.com/dwinidk/weibai-local) —— 未白：不内置大模型的本地待办与笔记工具，通过 MCP 把本机数据与工具能力提供给 Harness。
 - [MUKAPP/Retenixa](https://github.com/MUKAPP/Retenixa) —— 基于本地 SQLite 的 MCP 项目记忆服务，面向多客户端与多 Git worktree，提供任务接续、版本化知识检索与并发写入协调。
+- [Leon144-art/ai-collab-mcp](https://github.com/Leon144-art/ai-collab-mcp) —— 本地 MCP server：用于跨 Codex、Claude Code 与 Antigravity（agy）CLI 的多 AI 协作与第二意见，支持可恢复的原生会话、MCP Apps 内联卡片与显式权限控制。

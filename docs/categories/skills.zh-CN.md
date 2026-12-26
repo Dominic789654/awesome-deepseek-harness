@@ -692,3 +692,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [GMW001/pdsu-lab-report](https://github.com/GMW001/pdsu-lab-report) —— 平顶山学院数据结构实验报告助手：面向实验 1–4 的领域专用版；另有通用实验报告生成助手。
 - [lungstrahv/R5I](https://github.com/lungstrahv/R5I) —— 面向研读、写作与复核的双语技能包：五项技能共用脉络图谱，把问题关联到出处，并区分原文与推断。
 - [YMB923/cucu-growth-universe-skill](https://github.com/YMB923/cucu-growth-universe-skill) —— 《醋醋成长宇宙》公开作品蒸馏的成长视角 Skill：附带真实出处链接、证据边界与可复现校验。
+- [liupengyang-1008/dsh-plugin-development](https://github.com/liupengyang-1008/dsh-plugin-development) —— 开发期 skill：端到端构建 DSH（DeepSeek Harness）/ Cordis 插件，涵盖插件形态、模板、API 手册、常见坑清单、打包与发布。
+- [ReFleXAzusa/exam-sprint-skill](https://github.com/ReFleXAzusa/exam-sprint-skill) —— 期末复习 Agent Skill：把课程幻灯片变成学习计划、可打印 PDF 模拟卷、分步给分与错题复测，并带离线复习看板。
+- [youyiMC/dsh-scp-clinical-tone](https://github.com/youyiMC/dsh-scp-clinical-tone) —— 面向 DeepSeek Harness 的 Host-only 插件：把已批准的 SCP 基金会临床腔规范做成只在应当使用时进入模型上下文的规则。

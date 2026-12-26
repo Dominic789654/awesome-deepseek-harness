@@ -520,3 +520,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [xuanyuanchumo/dsh-recency-guard](https://github.com/xuanyuanchumo/dsh-recency-guard) —— DeepSeek Harness 崩溃恢复守护插件：记录第三方/实验性插件的安装与更新时间，备份配置，崩溃后自动停用近期更新的可疑插件，稳定后恢复。
 - [huanweide/dsh-teach-gate](https://github.com/huanweide/dsh-teach-gate) —— DeepSeek Harness 教学门禁：模型先教学，用户用自己的话当轮复述并通过判定后，才解锁写工具。
 - [jiazhengyou/dsh-approval-popup](https://github.com/jiazhengyou/dsh-approval-popup) —— DeepSeek Harness 的 Windows 审批与确认弹窗：右下角置顶显示。
+- [shootyou/DSH-Smart-Audit](https://github.com/shootyou/DSH-Smart-Audit) —— DSH 智巡（DSH Smart Audit）：零代理的 Linux 安全巡检与审批后修复工作台，在 DSH 侧边栏复用本机 ~/.ssh/config，并由 AI 辅助研判。

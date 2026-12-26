@@ -405,3 +405,4 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [mxchen-xyz/dsh-ym-mindmap](https://github.com/mxchen-xyz/dsh-ym-mindmap) — Workspace-level mind map plugin for DSH: Markdown as the single source of truth, with document, session and subgraph nodes.
 - [mortvyyded/dsh-visual-explainer](https://github.com/mortvyyded/dsh-visual-explainer) — Proactive SVG explanation cards for DeepSeek Harness chat; English, Russian and Chinese, offline with zero dependencies.
 - [rzakbrodalko/dsh-imaging-plugin](https://github.com/rzakbrodalko/dsh-imaging-plugin) — Image generation and editing for DeepSeek Harness with pluggable QwenCloud and OpenAI Images providers, a history manifest and a sidebar gallery.
+- [dengzhiheng666/dsh-data-studio](https://github.com/dengzhiheng666/dsh-data-studio) — Native Data Studio for DeepSeek Harness: SQL, pivots, charts, dashboards, reports, automation, agent tools and a bilingual guided tour.
