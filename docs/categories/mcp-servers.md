@@ -400,3 +400,5 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 
 - [Asukahimi/dsh-computer-use](https://github.com/Asukahimi/dsh-computer-use) — Windows MCP server for DeepSeek Harness: window capture, UI Automation and desktop input control.
 - [DrXOps/pentool-mcp](https://github.com/DrXOps/pentool-mcp) — MCP server for Pentool: penetration-testing tools and skills with harness support, read-only by default, scope guard, audit log and Docker packaging.
+- [dwinidk/weibai-local](https://github.com/dwinidk/weibai-local) — Weibai: a local todo and notes tool without a built-in LLM; exposes local data and tools to Harness through MCP.
+- [MUKAPP/Retenixa](https://github.com/MUKAPP/Retenixa) — SQLite-based MCP project memory service for multiple clients and Git worktrees: task handoff, versioned knowledge retrieval and concurrent-write coordination.

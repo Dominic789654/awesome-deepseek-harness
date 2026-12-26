@@ -666,3 +666,6 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [WowaBBS/dsh-peak-tariff](https://github.com/WowaBBS/dsh-peak-tariff) — DeepSeek Harness plugin: peak/off-peak price badge in the composer with countdown, live pricing from the DeepSeek page, custom providers, currencies and session cost.
 - [liubctju-boop/dsh-codex-usage-monitor](https://github.com/liubctju-boop/dsh-codex-usage-monitor) — Shows the connected OpenAI Codex quota, reset time and extra credit balance in the DSH composer dock.
 - [qxcool/dsh-usage-plus](https://github.com/qxcool/dsh-usage-plus) — DSH Desktop plugin with usage statistics, plan quotas, custom HTTPS balance checks and a 26-week heatmap.
+- [crazy-L118/dsh-deepseek-balance-widget](https://github.com/crazy-L118/dsh-deepseek-balance-widget) — DeepSeek balance widget for the DSH web sidebar.
+- [H-ATK/dsh-usage](https://github.com/H-ATK/dsh-usage) — Usage statistics for DeepSeek Harness: workspace, model and channel token/cost accounting, per-turn ledger, price table and CSV/Excel export.
+- [wenxiuncle/dsh-offpeak-alert](https://github.com/wenxiuncle/dsh-offpeak-alert) — Peak/off-peak badge for DeepSeek Harness showing the current API pricing period and a countdown, with DSH desktop support.

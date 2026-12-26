@@ -689,3 +689,6 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Fernweh2026/soup-manifest](https://github.com/Fernweh2026/soup-manifest) —— 海龟汤显影（soup-manifest）：通过海龟汤式逆向工程与多分支追问，把零散片段显化为完整情景图谱，兼容 Antigravity、TaroBird 与 DSH。
 - [yurfo/dsh-tidy-reply](https://github.com/yurfo/dsh-tidy-reply) —— Tidy Reply Pro：DeepSeek Harness 插件，提供双语回复整理 Agent Skills 与 Markdown 规则——结论先行、紧凑的选项对比表和可追溯来源。
 - [ArbeiterKlassen/dsh-Copturex-SKILL](https://github.com/ArbeiterKlassen/dsh-Copturex-SKILL) —— 抓取 Windows 窗口真实渲染画面并直接导出 PNG 的 DSH 技能（Codex copturex 的 DSH 适配版）。
+- [GMW001/pdsu-lab-report](https://github.com/GMW001/pdsu-lab-report) —— 平顶山学院数据结构实验报告助手：面向实验 1–4 的领域专用版；另有通用实验报告生成助手。
+- [lungstrahv/R5I](https://github.com/lungstrahv/R5I) —— 面向研读、写作与复核的双语技能包：五项技能共用脉络图谱，把问题关联到出处，并区分原文与推断。
+- [YMB923/cucu-growth-universe-skill](https://github.com/YMB923/cucu-growth-universe-skill) —— 《醋醋成长宇宙》公开作品蒸馏的成长视角 Skill：附带真实出处链接、证据边界与可复现校验。
