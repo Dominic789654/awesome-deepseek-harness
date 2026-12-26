@@ -3022,3 +3022,7 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Ming-QWQ520/DCode](https://github.com/Ming-QWQ520/DCode) — DCode: a native desktop client for DeepSeek Harness.
 - [moortneli4-ops/dsh-superalloy-whale-girl](https://github.com/moortneli4-ops/dsh-superalloy-whale-girl) — Live2D desktop pet plugin for DeepSeek Harness: a superalloy helmet whale girl with a balance-reporting whale companion.
 - [wxnlP/dsh-work-narrator](https://github.com/wxnlP/dsh-work-narrator) — Work Narrator: native progress status, proactive updates and optional summaries for DeepSeek Harness.
+- [ExTetragon/dsh-illuminating-skin](https://github.com/ExTetragon/dsh-illuminating-skin) — Card-style minimalist frosted-glass skin theme for DeepSeek Harness, injected as pure CSS without calling host APIs.
+- [hamfreebird/dsh-columbina-theme](https://github.com/hamfreebird/dsh-columbina-theme) — A moonlit Columbina theme for the DeepSeek Harness web GUI.
+- [Sunshine334419520/dsh-trackpad-zoom](https://github.com/Sunshine334419520/dsh-trackpad-zoom) — DSH client plugin that zooms the conversation column and Markdown previews with a trackpad pinch, anchored at the pointer with per-surface zoom memory.
+- [xidear/dsh-queue-reorder](https://github.com/xidear/dsh-queue-reorder) — DSH enhancement plugin: drag-and-drop reordering for the task queue, double Enter on an empty input to submit the queue head, approval cards, session search, workflow macros and more.

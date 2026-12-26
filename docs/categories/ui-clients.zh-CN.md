@@ -2993,3 +2993,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Ming-QWQ520/DCode](https://github.com/Ming-QWQ520/DCode) —— DCode：DeepSeek Harness 的原生桌面客户端。
 - [moortneli4-ops/dsh-superalloy-whale-girl](https://github.com/moortneli4-ops/dsh-superalloy-whale-girl) —— DeepSeek Harness 的 Live2D 桌宠插件：超合金钢盔鲸鱼娘与报余额小鲸鱼组合。
 - [wxnlP/dsh-work-narrator](https://github.com/wxnlP/dsh-work-narrator) —— Work Narrator：为 DeepSeek Harness 提供原生进度状态、主动更新与可选摘要。
+- [ExTetragon/dsh-illuminating-skin](https://github.com/ExTetragon/dsh-illuminating-skin) —— 卡片风格的 DSH 简约毛玻璃皮肤主题，纯 CSS 注入，不调用宿主 API。
+- [hamfreebird/dsh-columbina-theme](https://github.com/hamfreebird/dsh-columbina-theme) —— DeepSeek Harness Web 界面的月光下哥伦比娅（Columbina）主题。
+- [Sunshine334419520/dsh-trackpad-zoom](https://github.com/Sunshine334419520/dsh-trackpad-zoom) —— DSH 客户端插件：用触控板捏合缩放对话列与 Markdown 预览，以指针位置为锚点，并按区域分别记忆缩放比例。
+- [xidear/dsh-queue-reorder](https://github.com/xidear/dsh-queue-reorder) —— DSH 增强插件：任务队列拖拽排序、空输入框连按两次 Enter 提交队首、审批卡片、会话搜索、流程宏等。

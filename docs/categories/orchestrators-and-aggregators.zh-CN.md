@@ -433,3 +433,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [xp-dls/dsh-team-craft](https://github.com/xp-dls/dsh-team-craft) —— Team Craft：在 DeepSeek Harness 里组建、指挥并扩展 AI Agent 团队，处理编码与办公任务。
 
 - [tofu-zyc/dsh-agents-hub](https://github.com/tofu-zyc/dsh-agents-hub) —— DeepSeek Harness 的多 CLI Agent 中枢与编排插件，接入 Codex、Kimi、Pi、Antigravity、WorkBuddy、MiniMax、Qoder、ZCode、Claude Code 与 OpenCode。
+- [asyuzual/Symposion](https://github.com/asyuzual/Symposion) —— 面向 Codex、Claude Code、Antigravity 与 DeepSeek Harness 的本地优先 AI 会饮：提供 CLI、MCP 服务器与 DSH 插件，组织独立的多智能体评审并记录分歧与决策。
+- [Moonweave-AI/orsus](https://github.com/Moonweave-AI/orsus) —— 面向智能体编排的通用语言与控制底座提案：用可检查的统一模型协调智能体、工具、人员、服务、权限、会话与稀缺资源。

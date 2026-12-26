@@ -619,3 +619,4 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [welsione/dsh-plugins](https://github.com/welsione/dsh-plugins) — DeepSeek Harness plugin monorepo; currently ships dsh-subagent-antigravity, which runs the Google Antigravity CLI as a one-shot coding subagent.
 
 - [00wz/dsh-subagent-forge](https://github.com/00wz/dsh-subagent-forge) — Configurable subagents for DeepSeek Harness: per-child system prompt, model allowlist, reasoning effort and an explicit delegation grant.
+- [xiaobu573040026/dsh-agency-agents](https://github.com/xiaobu573040026/dsh-agency-agents) — Agency-roster skill pack for DSH: multi-role, multi-department agent roster that loads by default for non-trivial tasks and picks roles automatically; tracks a pinned upstream agency-agents revision and includes gates and daily upstream checks.

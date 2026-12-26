@@ -663,3 +663,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 
 - [TC-ai-max/dsh-model-quota](https://github.com/TC-ai-max/dsh-model-quota) — DSH sidebar widget: model balances, DeepSeek peak/off-peak pricing window, per-answer cost and cache-hit rate.
 - [WODE25500/dsh-token-diet](https://github.com/WODE25500/dsh-token-diet) — Token-saving toolkit that slims large text, JSON and CSV before they enter the context (diet_text / diet_json / diet_csv / diet_estimate); zero-dependency pure functions.
+- [WowaBBS/dsh-peak-tariff](https://github.com/WowaBBS/dsh-peak-tariff) — DeepSeek Harness plugin: peak/off-peak price badge in the composer with countdown, live pricing from the DeepSeek page, custom providers, currencies and session cost.

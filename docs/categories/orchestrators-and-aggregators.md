@@ -416,3 +416,5 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [xp-dls/dsh-team-craft](https://github.com/xp-dls/dsh-team-craft) — Team Craft: assemble, direct and scale a team of AI agents in DeepSeek Harness for coding and office work.
 
 - [tofu-zyc/dsh-agents-hub](https://github.com/tofu-zyc/dsh-agents-hub) — Multi-CLI agent hub and orchestration plugin for DeepSeek Harness, connecting Codex, Kimi, Pi, Antigravity, WorkBuddy, MiniMax, Qoder, ZCode, Claude Code and OpenCode.
+- [asyuzual/Symposion](https://github.com/asyuzual/Symposion) — Local-first AI council for Codex, Claude Code, Antigravity and DeepSeek Harness: a CLI, MCP server and DSH plugin that runs independent multi-agent reviews and tracks disagreements and decisions.
+- [Moonweave-AI/orsus](https://github.com/Moonweave-AI/orsus) — A proposed general-purpose language and control substrate for agent orchestration: coordinates agents, tools, people, services, permissions, sessions and scarce resources in one inspectable model.

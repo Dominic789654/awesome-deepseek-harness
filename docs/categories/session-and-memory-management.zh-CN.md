@@ -1325,3 +1325,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 
 - [zhishi7u7/dsh-session-delete-lead](https://github.com/zhishi7u7/dsh-session-delete-lead) —— DSH 侧栏会话删除插件：真正删除本机会话及其数据（日志、投影缓存与登记项），而非归档。
 - [zongxinpeng/dsh-kb-distill](https://github.com/zongxinpeng/dsh-kb-distill) —— DeepSeek Harness 知识沉淀插件：把 AI 问答整理成单一知识文档并写入个人知识库（自动切分检索卡片、同步向量），支持批量整理 WorkBuddy / DSH / DeepSeek 导出会话与增量续整理。
+- [CodeMody/dsh-compaction-tunable](https://github.com/CodeMody/dsh-compaction-tunable) —— DSH 插件包：在「插件」下的设置页选择自动上下文压缩的触发时机（token 阈值或上下文窗口比例）。
+- [Drloudx/dsh-session-manager](https://github.com/Drloudx/dsh-session-manager) —— DeepSeek Harness 会话管理面板插件：工作区分组、多选批量删除/归档（连带子代理）、自动清理策略与一键打开工作目录。

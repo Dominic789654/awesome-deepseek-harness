@@ -684,3 +684,7 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [cnhemiya/create-bbmodel](https://github.com/cnhemiya/create-bbmodel) —— 让 AI 读写、校验、迁移和重写 Blockbench（.bbmodel）工程的 Agent 技能与工具链，可渲染等距预览图。
 - [qiqi0126/wechat-miniprogram-skill](https://github.com/qiqi0126/wechat-miniprogram-skill) —— 微信小程序全链路 Agent 技能：从注册备案到审核上线，覆盖工程、组件与 API、云开发、微信支付、合规与性能。
 - [Taduret/watchit](https://github.com/Taduret/watchit) —— 本地 DSH 技能：离线查看 TikTok 转发内容，提供队列、画面、音频、逐字稿与摘要。
+- [CodeMody/dsh-hyperframes](https://github.com/CodeMody/dsh-hyperframes) —— DSH 插件包：一个开关启用 HeyGen HyperFrames agent 技能（通过 hyperframes CLI 以 HTML 制作 MP4 视频）。
+- [dumb-rookie/taste-curator-dsh](https://github.com/dumb-rookie/taste-curator-dsh) —— 「我选我爱」Taste Curator（DSH 插件）：以技能形式做内容筛选，自定义领域，每天给出一小份内容清单，附一句话事实、推荐理由与直达链接，并支持一键归档到知识库。
+- [Fernweh2026/soup-manifest](https://github.com/Fernweh2026/soup-manifest) —— 海龟汤显影（soup-manifest）：通过海龟汤式逆向工程与多分支追问，把零散片段显化为完整情景图谱，兼容 Antigravity、TaroBird 与 DSH。
+- [yurfo/dsh-tidy-reply](https://github.com/yurfo/dsh-tidy-reply) —— Tidy Reply Pro：DeepSeek Harness 插件，提供双语回复整理 Agent Skills 与 Markdown 规则——结论先行、紧凑的选项对比表和可追溯来源。
