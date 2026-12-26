@@ -620,3 +620,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [welsione/dsh-plugins](https://github.com/welsione/dsh-plugins) —— DeepSeek Harness 插件 monorepo，当前包含 dsh-subagent-antigravity：把 Google Antigravity CLI 作为一次性编码子 Agent 接入。
 
 - [00wz/dsh-subagent-forge](https://github.com/00wz/dsh-subagent-forge) —— 可配置子代理插件：为每个子代理单独设定系统提示、模型白名单、推理强度与显式委派授权。
+- [xiaobu573040026/dsh-agency-agents](https://github.com/xiaobu573040026/dsh-agency-agents) —— DSH 专用 agency-roster 技能包：多角色、多部门的智能体名册，非琐碎任务默认自动加载并自动选角；锁定上游 agency-agents 版本，带门禁与每日上游巡检。

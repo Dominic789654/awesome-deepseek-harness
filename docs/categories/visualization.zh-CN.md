@@ -397,3 +397,5 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [Cyrene-xl/dsh-go-super-cards](https://github.com/Cyrene-xl/dsh-go-super-cards) —— dsh-go 原生卡片：让助手用指标、图表、表格、时间线和饼图卡片作答，替代长篇 Markdown。
 
 - [mxchen-xyz/dsh-ym-mindmap](https://github.com/mxchen-xyz/dsh-ym-mindmap) —— DSH 工作区级思维导图插件：以 Markdown 为唯一真相来源，支持文档、会话与子图节点。
+- [mortvyyded/dsh-visual-explainer](https://github.com/mortvyyded/dsh-visual-explainer) —— DeepSeek Harness 对话中的主动式 SVG 解释卡片，支持英文、俄文和中文，离线零依赖。
+- [rzakbrodalko/dsh-imaging-plugin](https://github.com/rzakbrodalko/dsh-imaging-plugin) —— DeepSeek Harness 图像生成与编辑插件：可插拔 QwenCloud 与 OpenAI Images 提供商，带历史清单与侧边栏图库。

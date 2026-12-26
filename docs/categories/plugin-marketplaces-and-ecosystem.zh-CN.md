@@ -359,3 +359,4 @@ _插件市场、安装管理器、索引与生态工具。_
 - [unseentinwill-lab/dsh-skillmaket](https://github.com/unseentinwill-lab/dsh-skillmaket) —— DeepSeek Harness 的技能市场插件：浏览、搜索、安装和解锁来自 SkillPie 与 Skillhub 的技能。
 
 - [meiyoubeiwanglu/dsh-skill-airlock](https://github.com/meiyoubeiwanglu/dsh-skill-airlock) —— 技能气闸：按需检索公开技能市场，隔离审计后临时试用，不安装到技能目录。
+- [Feahter/dsh-plugins](https://github.com/Feahter/dsh-plugins) —— 开源 DeepSeek Harness 插件合集：离线语音输入与语音输出、GitHub 面板、会话归档与 PDCA、skills/agents 审计、思维导图、上下文库、任务台账与小说流水线，中英文双语。

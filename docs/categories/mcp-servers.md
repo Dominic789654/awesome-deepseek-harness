@@ -399,3 +399,4 @@ _Model Context Protocol servers that contribute tools / prompts / resources to D
 - [yaoyi0427/guhang-mcp](https://github.com/yaoyi0427/guhang-mcp) — Guhang (股航123) free read-only A-share market data MCP for DeepSeek Harness, WorkBuddy, Doubao and Qwen, with an agent skill and JS SDK.
 
 - [Asukahimi/dsh-computer-use](https://github.com/Asukahimi/dsh-computer-use) — Windows MCP server for DeepSeek Harness: window capture, UI Automation and desktop input control.
+- [DrXOps/pentool-mcp](https://github.com/DrXOps/pentool-mcp) — MCP server for Pentool: penetration-testing tools and skills with harness support, read-only by default, scope guard, audit log and Docker packaging.

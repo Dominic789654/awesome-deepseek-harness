@@ -393,3 +393,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [yaoyi0427/guhang-mcp](https://github.com/yaoyi0427/guhang-mcp) —— 股航123 免费只读 A 股行情 MCP：提供接入配置、Agent Skill 与 JS SDK，支持 DeepSeek Harness 等客户端。
 
 - [Asukahimi/dsh-computer-use](https://github.com/Asukahimi/dsh-computer-use) —— 面向 DeepSeek Harness 的 Windows MCP 服务器：窗口截图、UI 自动化与桌面输入控制。
+- [DrXOps/pentool-mcp](https://github.com/DrXOps/pentool-mcp) —— Pentool 的 MCP 服务器：面向渗透测试的工具与技能并支持多种 harness，默认只读，提供 scope guard、审计日志与 Docker 封装。

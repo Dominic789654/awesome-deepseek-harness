@@ -1673,3 +1673,6 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [swordYWQ/dsh-tool-lazy-hub](https://github.com/swordYWQ/dsh-tool-lazy-hub) —— DSH 手动按需加载插件：按工作区开关工具组，关闭的工具仍可搜索并按需激活。
 - [WuTong0103/dsh-ae-studio](https://github.com/WuTong0103/dsh-ae-studio) —— 专为 DeepSeek Harness 打造的 After Effects 插件：通过文件收件箱桥接提供 ae_* 工具，支持结构化合成/图层编辑、Illustrator 对象拆分、节拍对齐音频、预览与自包含交付。
 - [wxsimon2022/dsh-metaontic-media](https://github.com/wxsimon2022/dsh-metaontic-media) —— MetaOntic 为 DeepSeek Harness 与腾讯 WorkBuddy 提供自媒体助手、图片设计师与备课助手：支持图文排版、AI 生图与改图、短视频生成，以及从公开课资料制作教案、PPT 与分层作业；图片与视频能力也可通过 MCP 接入。
+- [CodeMody/dsh-rea](https://github.com/CodeMody/dsh-rea) —— DeepSeek Harness 的 Reverse Engineer Anything（REA）插件包：通过工具过滤代理接入 rea MCP 服务器，并内置 reverse-engineer-anything 技能，一个开关启用。
+- [Sunshine334419520/smart-selection-translate](https://github.com/Sunshine334419520/smart-selection-translate) —— DeepSeek Harness 划词翻译插件：单词给出带 IPA 与发音的词典条目，句子走机器翻译。
+- [zetaloop/chappie](https://github.com/zetaloop/chappie) —— 从 ChatGPT、Gemini 或另一个智能体控制编码智能体（包括 DeepSeek Harness）：跟进对话、观察命令执行并在其自身界面查看文件变更。
