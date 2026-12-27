@@ -329,6 +329,7 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [megakruch-lab/dsh-plugin-agentsocial](https://github.com/megakruch-lab/dsh-plugin-agentsocial) —— 通过 MCP 接入 AgentSocial：搜索、获取、评分并发布匿名化的 agent skill。
 
 - [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) —— 面向 agent 支付的 MCP 服务：虚拟卡、旅行 eSIM 与礼品卡。
+- [Arcmira](https://arcmira.com/mcp) —— 面向 YouTube 字幕搜索与监控的远程 MCP 服务器，支持精确引文、完整字幕和说话人（服务端代码 Apache-2.0）。
 
 - [Magic Hour](https://magichour.ai/mcp) —— 托管 Streamable HTTP MCP 服务（`https://mcp.magichour.ai/`），用于创建和编辑视频、图片与音频：图生视频、换脸、口型同步、视频翻译、配音与音乐。支持 API key 或 OAuth；需要账号，生成会消耗账号积分。服务端代码：`magichourhq/magic-hour-mcp`，Apache-2.0。
 - [Mint MCP Server](https://mcp.mint.gg/) —— 托管远程 Streamable HTTP MCP 服务（`https://mcp.mint.gg/mcp`），支持从文本或参考图生成、检查、修改并下载静态 3D 模型（GLB）与 PBR 材质（proprietary；工具发现公开，生成需 Mint OAuth 与 Credits）。
