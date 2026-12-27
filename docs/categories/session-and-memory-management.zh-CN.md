@@ -1337,3 +1337,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [lishibin/dsh-session-router](https://github.com/lishibin/dsh-session-router) —— 一个会话管理所有 DeepSeek Harness 项目：在 DSH Web 中路由任务、恢复会话并查看审批。
 - [leeyl001221-blip/dsh-plugin-deepseek-sidechat](https://github.com/leeyl001221-blip/dsh-plugin-deepseek-sidechat) —— 在 DSH 右侧栏标签页中打开 DeepSeek 网页：选中聊天文字即可在旁边提问，不打断当前对话；可选自动发送开关。仅桌面版。
 - [CSSYJ-awa/dsh-plugin-iot-thinking](https://github.com/CSSYJ-awa/dsh-plugin-iot-thinking) —— 面向 DeepSeek Harness 0.3.x 的 IoT（Items of Thoughts）插件：在 thinking 块结束时改写它，提供多档压缩方式，可按会话或 agent preset 指定；Roninton/IoT-items-of-thoughts 的 Electron app.asar / DSH 0.3 fork。
+- [JY129279/dsh-dialogue-ledger](https://github.com/JY129279/dsh-dialogue-ledger) —— 逐语：DSH 内可拖拽的多数据库对话档案柜，完整保存轮次原文，按虚拟目录与读取层查找，并行 AI 整理并由 AI 筛选值得留存的轮次，写入前预览并逐项备份。
+- [Kuest10n/dsh-soul](https://github.com/Kuest10n/dsh-soul) —— Soul Memory：面向 DeepSeek Harness agent 的本地优先长期记忆插件——本地 SQLite 记忆、自动笔记、原文引用查找与管理界面。
+- [OnlyFlashEobard/dsh-llm-wiki](https://github.com/OnlyFlashEobard/dsh-llm-wiki) —— DeepSeek Harness 的本地 LLM Wiki 知识库：把 Markdown 来源编译成带链接、引用与版本记录的页面，支持立即或空闲批量处理；模型服务商与模型跟随 DSH 设置。

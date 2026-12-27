@@ -423,3 +423,4 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [WU079/whalebridge](https://github.com/WU079/whalebridge) — Local-first multi-agent workbench and DSH plugin for DeepSeek Harness, Codex and Antigravity: shared projects, tasks, channels, workflow runs, peer review, human gates and MCP tools.
 - [cslkkl/dsh-switchboard](https://github.com/cslkkl/dsh-switchboard) — DeepSeek Harness plugin for assigning a model to each subagent and teammate, switchable with one click; zero dependencies, effective at runtime without restart.
 - [dafantong01/dsh-whale-meeting](https://github.com/dafantong01/dsh-whale-meeting) — Whale Meeting (dsh-whalemeeting): a multi-session collaboration meeting plugin for DSH, combining host and Web UI.
+- [Prime-Y01/coord-bus](https://github.com/Prime-Y01/coord-bus) — DSH session coordination plugin: lets sessions under the same DSH configuration message each other, follow up on questions and hand off work.

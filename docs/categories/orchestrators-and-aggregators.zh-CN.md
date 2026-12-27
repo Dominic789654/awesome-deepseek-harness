@@ -440,3 +440,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [WU079/whalebridge](https://github.com/WU079/whalebridge) —— 本地优先的多 Agent 工作台与 DSH 插件，支持 DeepSeek Harness、Codex 与 Antigravity：共享项目、任务、频道、工作流运行、同行评审、人工门禁与 MCP 工具。
 - [cslkkl/dsh-switchboard](https://github.com/cslkkl/dsh-switchboard) —— DeepSeek Harness 插件：给子智能体和队友逐个指定模型，点一下就换。零依赖、运行时生效、不用重启。
 - [dafantong01/dsh-whale-meeting](https://github.com/dafantong01/dsh-whale-meeting) —— 鲸鱼娘大会（dsh-whalemeeting）：DSH 多会话协作大会插件，宿主机与 Web 界面合一。
+- [Prime-Y01/coord-bus](https://github.com/Prime-Y01/coord-bus) —— DSH 会话联合插件：让同一 DSH 配置下的会话互发消息、跟进提问和交接工作。

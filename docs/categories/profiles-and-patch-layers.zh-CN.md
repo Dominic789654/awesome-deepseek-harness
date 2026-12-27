@@ -363,3 +363,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [yuwang/dsh-matt-flow](https://github.com/yuwang/dsh-matt-flow) —— DeepSeek Harness 的带前置约束开发工作流预设：拷问、规范、任务、实现、收尾各阶段，基于 Matt Pocock 技能套件，并在输入框工具行提供阶段胶囊与决策卡片。
 - [kevin93127/dsh-rule-context](https://github.com/kevin93127/dsh-rule-context) —— 为 DeepSeek Harness 提供用户级与项目级规则的 L0/L1 分级管理、按需加载与一键只读解析。
 - [BM-fs-WEB/profile-switcher](https://github.com/BM-fs-WEB/profile-switcher) —— DSH 多档案切换台：同一台机器上工作与生活空间互相隔离，删改前自动留快照可回滚。
+- [Fictional-Historians/dsh-claude-bridge-theme](https://github.com/Fictional-Historians/dsh-claude-bridge-theme) —— 非官方 DeepSeek Harness 隔离工作台模板：Claude 风格主题、Claude Code CLI + DeepSeek 桥接、MCP / Skills 支持、静默启动与回滚。
+- [phoenixlucky/dsh-character-presets](https://github.com/phoenixlucky/dsh-character-presets) —— DeepSeek Harness Web profile 的角色预设包，配套金融、研究、策略、电商与日常协助图标。
