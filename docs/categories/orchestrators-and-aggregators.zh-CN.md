@@ -445,3 +445,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [gengwg/dsh-agent-router](https://github.com/gengwg/dsh-agent-router) —— 为 DeepSeek Harness 子代理在委派阶段做确定性、可检查的模型路由。
 - [LetheChen/AgentOps-DSH-plugins](https://github.com/LetheChen/AgentOps-DSH-plugins) —— AgentOps 社区插件包：为 DeepSeek Harness 提供多 agent 工作区，含知识库、DAG 工作流、任务、评估、凭据、部署与渠道网关。
 - [Senguk520/dsh-multitask](https://github.com/Senguk520/dsh-multitask) —— DSH 多任务插件与 agent 预设：主对话只负责规划、分派子代理与汇总结果，文件读取、命令、搜索和构建都在子代理上下文中执行；包含多种 worker 类型与审批门。
+- [Bowen-mantou/dsh-chatgpt-supervisor](https://github.com/Bowen-mantou/dsh-chatgpt-supervisor) —— DSH 桌面端插件 + 本地 MCP 桥接：GPT 在原 ChatGPT 会话中规划并独立评审，DSH 负责执行；带只读归档，可选飞书通知。
+- [nas200-timmy/HDSL-WEB](https://github.com/nas200-timmy/HDSL-WEB) —— HDSL 多 agent 启动器的浏览器版：单容器、单端口、单证书同时托管 DSH 及其他 agent CLI，自带终端、插件、版本迁移与聊天页。

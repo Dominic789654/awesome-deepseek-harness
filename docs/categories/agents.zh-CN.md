@@ -632,3 +632,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [azazo1/dsh-prompt-inject](https://github.com/azazo1/dsh-prompt-inject) —— 把用户维护的文字块注入 DSH 系统提示词：默认提供工具调用之间的进度汇报规范，以提高 agent 消息输出频率。
 - [jferryj/dsh-mocangli-brain](https://github.com/jferryj/dsh-mocangli-brain) —— 基于公开回答提炼的墨苍离认知模型 DSH agent 预设。
 - [reisen0327-sudo/dsh-teacher-mode](https://github.com/reisen0327-sudo/dsh-teacher-mode) —— DeepSeek Harness 教师模式：可选的 agent 预设，先了解学习者目标与材料，再授课、写课堂笔记并出题测验。
+- [cengcengcai-creator/dsh-ruleset](https://github.com/cengcengcai-creator/dsh-ruleset) —— DeepSeek Harness 行为规则合规插件：一份策略同时驱动提示词注入与带证据的三值校验。
+- [yuowenewouy-eng/MingC](https://github.com/yuowenewouy-eng/MingC) —— 纯提示词式 DSH agent 预设：把想法编译成精确、可验证、可直接粘贴的提示词与规格。

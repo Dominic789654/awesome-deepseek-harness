@@ -631,3 +631,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [azazo1/dsh-prompt-inject](https://github.com/azazo1/dsh-prompt-inject) — Injects user-maintained text blocks into the DSH system prompt; the default block gives progress-report rules between tool calls to raise agent message frequency.
 - [jferryj/dsh-mocangli-brain](https://github.com/jferryj/dsh-mocangli-brain) — DSH agent preset built from a cognition model distilled from Mocangli's public answers.
 - [reisen0327-sudo/dsh-teacher-mode](https://github.com/reisen0327-sudo/dsh-teacher-mode) — Teacher mode for DeepSeek Harness: a selectable agent preset that interviews the learner about goals and materials, then teaches, writes class notes and quizzes.
+- [cengcengcai-creator/dsh-ruleset](https://github.com/cengcengcai-creator/dsh-ruleset) — Behavioral rule compliance for DeepSeek Harness: one policy drives both prompt injection and evidence-backed three-value checks.
+- [yuowenewouy-eng/MingC](https://github.com/yuowenewouy-eng/MingC) — Prompt-only DSH agent preset that compiles ideas into precise, verifiable, paste-ready prompts and specs.

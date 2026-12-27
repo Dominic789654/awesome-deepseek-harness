@@ -400,3 +400,4 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [philweigeomatics/dsh-mochi-mail](https://github.com/philweigeomatics/dsh-mochi-mail) —— 通过邮件向 DeepSeek Harness 交付带签名的任务：一次性 Ed25519 签名、每个任务对应一个项目会话、结果带签名回传。
 - [spark-51766/dsh-wecom-addons](https://github.com/spark-51766/dsh-wecom-addons) —— DSH 企业微信 bot 增强插件：扫码接入换机即用、单卡流式正文、长回复分片、/push 文件队列、图片聚合与 /task 任务。
 - [Vesna-Strivozha-cn/dsh-bili-account-bridge](https://github.com/Vesna-Strivozha-cn/dsh-bili-account-bridge) —— 让养鱼（dsh-bili-whale）与大肥鱼（dsh-dafeiyu-life）共用同一份 B站登录态：每条消息先按共享词库定归属，再由两侧闸门决定谁回复或静默，同一句只回一次。
+- [gsskvn/dsh-qq](https://github.com/gsskvn/dsh-qq) —— 面向 DeepSeek Harness 的净室实现、零依赖、多实例 QQ 官方机器人插件。

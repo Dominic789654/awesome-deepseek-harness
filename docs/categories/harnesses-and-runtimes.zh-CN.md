@@ -1332,3 +1332,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [conankidmvp/dsh-chatgpt](https://github.com/conankidmvp/dsh-chatgpt) —— DeepSeek Harness Web 社区插件：ChatGPT 设备码登录、多账号手动切换与额度查询。
 - [tonylee2022/dsh-xai-oauth](https://github.com/tonylee2022/dsh-xai-oauth) —— DeepSeek Harness 的 xAI（Grok / X 订阅）OAuth 登录插件：设备码认证、token 刷新，无需 API Key。
 - [Frogjiangs/dsh-smart-flash](https://github.com/Frogjiangs/dsh-smart-flash) —— 面向 DeepSeek Harness（0.3 与 0.4）的多订阅 LLM 路由网关：自适应并发、首 token 前故障切换、默认关闭的官方计费保护与中英双语界面。
+- [mxsm/iEvolve](https://github.com/mxsm/iEvolve) —— 本地优先的 agent harness：持久记忆、自我反思、持续学习与自我进化；可把任务交给 DSH 或 Codex，并在你接受前验证结果。

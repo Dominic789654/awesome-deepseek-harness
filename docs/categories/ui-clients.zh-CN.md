@@ -3046,3 +3046,13 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [fyb0603-bit/dsh-oneclick-restart](https://github.com/fyb0603-bit/dsh-oneclick-restart) —— DSH 设置页的「重启」分区：检测运行中的对话、二次确认后一键重启 Host 或桌面应用。
 - [OceanWHO/dsh-sysmon-plus](https://github.com/OceanWHO/dsh-sysmon-plus) —— DSH 系统与项目监测：会话活动、模型 TPS 与 LibreHardwareMonitor 资源磁贴，会话标题栏带温度条；Windows 上支持一键安装 LHM。
 - [yeyeyeye32123/dsh-file-folders](https://github.com/yeyeyeye32123/dsh-file-folders) —— DSH 插件：在会话标题栏一键打开当前对话文件所在目录。
+- [daohang-sun/dsh-model-picker-plus](https://github.com/daohang-sun/dsh-model-picker-plus) —— DeepSeek Harness 输入框模型选择器增强：按 provider 分组、整理模型名，内联推理强度与上下文窗口控制。
+- [Dippppper/dsh-history-search](https://github.com/Dippppper/dsh-history-search) —— DSH 插件：右侧栏标签列出当前对话中你自己的消息，可按关键词筛选并跳转到对应消息。
+- [flyer103/dsh-kian](https://github.com/flyer103/dsh-kian) —— DSH Web 的 Kian 对话面板：主面板与右侧栏两个挂载点、按请求的 Run Card、轨迹视图与只读活动检查器。
+- [kun111-web/dsh-wuthering-waves-intro](https://github.com/kun111-web/dsh-wuthering-waves-intro) —— DSH 鸣潮入场动画：角色开场素材，提供完整与快速两种开场。
+- [Lumid0uce/dsh-obsidian-prism](https://github.com/Lumid0uce/dsh-obsidian-prism) —— 面向 DeepSeek Harness 的 Prism Optical UI 与动效套件：光学主题、推理强度滑杆、WebGL2 上下文瓶与工作室控制；社区 GPL-3.0 移植，灵感来自 Obsidian Prism。
+- [Mknecar/dsh-remote](https://github.com/Mknecar/dsh-remote) —— 给 DeepSeek Harness 的 iPhone 夜读模式：电脑开着、用 Safari 接着聊，旁白与对白分色，并记住上次读到哪儿。
+- [shuyanshengshao/dsh-wallpaper-motion-studio](https://github.com/shuyanshengshao/dsh-wallpaper-motion-studio) —— DeepSeek Harness 背景动效工作室：为循环聊天壁纸提供实时取景、微风与呼吸感控制。
+- [so1lab/dsh-pet-so1-interactions](https://github.com/so1lab/dsh-pet-so1-interactions) —— dsh-pet 的 SO1 交互扩展：桌宠可感知鼠标、文件、窗口与 QQ 消息，真正参与桌面上发生的事，保留原有角色与性格并可自由搭配动作和台词。
+- [xinyang20/dsh-campus-seu](https://github.com/xinyang20/dsh-campus-seu) —— 东南大学校园主题插件：校园配色、九龙湖与四牌楼风景，可选「叮东」，适配 DSH Web。
+- [yasaxiwind/dsh-focus-world](https://github.com/yasaxiwind/dsh-focus-world) —— DeepSeek Harness 的安静专注伴侣：专注时段、成长中的小岛、发现、统计、环境音与只读状态工具。
