@@ -1331,3 +1331,4 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [conankidmvp/dsh-chatgpt](https://github.com/conankidmvp/dsh-chatgpt) — DSH Web community plugin: ChatGPT device-code login, manual multi-account switching and quota display.
 - [tonylee2022/dsh-xai-oauth](https://github.com/tonylee2022/dsh-xai-oauth) — xAI (Grok / X subscription) OAuth login plugin for DeepSeek Harness: device-code auth and token refresh without an API key.
 - [Frogjiangs/dsh-smart-flash](https://github.com/Frogjiangs/dsh-smart-flash) — Multi-subscription LLM routing gateway for DeepSeek Harness (0.3 and 0.4): adaptive concurrency, pre-first-token failover, default-off official billing guardrails and an EN/ZH UI.
+- [mxsm/iEvolve](https://github.com/mxsm/iEvolve) — Local-first agent harness with persistent memory, self-reflection, continuous learning and self-evolution; can hand tasks to DSH or Codex and verifies results before you accept them.

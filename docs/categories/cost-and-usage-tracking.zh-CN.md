@@ -672,3 +672,8 @@ _token 用量、成本看板与预算告警插件。_
 - [wenxiuncle/dsh-offpeak-alert](https://github.com/wenxiuncle/dsh-offpeak-alert) —— DeepSeek Harness 的 API 峰谷时段角标：显示当前高峰/低谷与倒计时，适配桌面版。
 - [hansomgar/dsh-recent-usage-metrics](https://github.com/hansomgar/dsh-recent-usage-metrics) —— DeepSeek Harness 的极客模式请求指标：在输入框状态栏实时显示首字延迟、token 速度与 token 读数，并提供最近请求的毛玻璃历史抽屉。
 - [kongyuna/dsh-token-plan-usage](https://github.com/kongyuna/dsh-token-plan-usage) —— DSH 只读 token 套餐用量查看插件，支持 OpenCode Go、小米 MiMo 与 DeepSeek；提取自 dsh-opencode-go-plus 的用量面板。
+- [dougen/dsh-deepseek-usage](https://github.com/dougen/dsh-deepseek-usage) —— DeepSeek Harness 侧边栏插件：显示账号余额、当前模型单价与峰谷时段指示灯。
+- [Duskriver/dsh-opencode-go](https://github.com/Duskriver/dsh-opencode-go) —— 在 DeepSeek Harness 中使用 OpenCode Go 模型：聊天时查看额度、切换账号，并按模型查看用量与花费。
+- [Flem83/dsh-opencode-quota-panel](https://github.com/Flem83/dsh-opencode-quota-panel) —— DSH 插件：在 DSH 网页界面显示 OpenCode Go 订阅额度（会话、每周、每月）。
+- [kun111-web/dsh-youhua](https://github.com/kun111-web/dsh-youhua) —— DeepSeek Harness 使用统计与归档管理插件：Token 总量与明细、活动热力图、模型趋势，以及归档筛选与清理。
+- [rommanssur-dot/dsh-chat-spend](https://github.com/rommanssur-dot/dsh-chat-spend) —— 在 DSH 会话标题栏显示估算的 DeepSeek 对话花费（人民币或卢布），含 token 与模型明细。

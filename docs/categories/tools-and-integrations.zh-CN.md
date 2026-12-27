@@ -1726,3 +1726,11 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Ydgintm/dsh-voice-to-text](https://github.com/Ydgintm/dsh-voice-to-text) —— DeepSeek Harness 语音转文字插件：按住空格说话、短按空格仍为空格，内置多个本地 ASR 模型，可选云端 ASR 与润色。
 - [YOMXXX/dsh-output-budget](https://github.com/YOMXXX/dsh-output-budget) —— DeepSeek Harness 的形状感知工具输出预算：把嘈杂命令输出摘要后再交给模型，完整文本一次读取可取，且不截断错误信息。
 - [YV3507/dsh-Lampminder](https://github.com/YV3507/dsh-Lampminder) —— 只读 DSH 插件：发现关注度低但仍在维护的 GitHub 项目，便于提供帮助。
+- [Cyril-10/dsh-prelude](https://github.com/Cyril-10/dsh-prelude) —— DSH Web 浏览器环境增强：双持久化 Chromium 配置、接管/保护控制、systemd 单元与统一 diff。
+- [daohang-sun/dsh-tray-restart](https://github.com/daohang-sun/dsh-tray-restart) —— DeepSeek Harness 桌面端 Windows 托盘重启入口：新增「重启 DeepSeek Harness」，并在更新后重新应用其 shell patch。
+- [GIYN-S/dsh-mcloud](https://github.com/GIYN-S/dsh-mcloud) —— 中国移动云盘接入 DSH：容量查询、列目录、上传下载、转存，并在会话页提供可操作的标签面板。
+- [Lniosy/dsh-realtime-voice](https://github.com/Lniosy/dsh-realtime-voice) —— DeepSeek Harness 实时语音操控插件：常开麦克风、说完即执行、可随时打断，可控制浏览器与桌面应用。
+- [LovelySimon/dsh-local-bridge](https://github.com/LovelySimon/dsh-local-bridge) —— DeepSeek Harness 的带令牌保护 localhost HTTP 桥接插件：把任务发进已打开的桌面会话，并在同一对话中查看每一步。
+- [ralphtc/dsh-browser](https://github.com/ralphtc/dsh-browser) —— DeepSeek Harness 浏览器自动化：观看 Chrome 操作、接管标签页、审批敏感动作，并按桌面与手机尺寸测试网页应用。
+- [rgdsgz/eda-gateway](https://github.com/rgdsgz/eda-gateway) —— 面向 JLCEDA / EasyEDA Pro Run API Gateway 的 DeepSeek Harness 插件：自动配置 MCP、内置网关桥接、DSH skill 与连接诊断。
+- [zl2860/dsh-sample-code-ocr](https://github.com/zl2860/dsh-sample-code-ocr) —— DSH 插件：读取样本管标签，提供持久化复核库与按盒导出 CSV。

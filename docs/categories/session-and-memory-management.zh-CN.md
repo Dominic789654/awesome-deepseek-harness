@@ -1344,3 +1344,9 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [YIYuNCU/dsh-rewind](https://github.com/YIYuNCU/dsh-rewind) —— DeepSeek Harness 的按轮回退插件：把工作区文件恢复到某一轮开始时的内容，并另开会话，原会话记录保持不变。
 - [zyd232/dsh-compaction-policy](https://github.com/zyd232/dsh-compaction-policy) —— 可按服务商/模型设置 DeepSeek Harness 何时压缩（摘要）对话，避免过早压缩；摘要保留什么仍由 DSH 决定。
 - [azazo1/dsh-fork-inbox-guard](https://github.com/azazo1/dsh-fork-inbox-guard) —— DSH 宿主插件：丢弃 fork 继承的待处理提示，让 fork 子会话回答你新发的提示而非源会话的队列。
+- [Adkid-Zephyr/Liltloom](https://github.com/Adkid-Zephyr/Liltloom) —— 语织：中文优先、用户可控的 AI 写作风格记忆层，让 AI 学会你的表达并在需要时调用；附 DeepSeek Harness 适配器。
+- [AkeFun/dsh-handoff-note](https://github.com/AkeFun/dsh-handoff-note) —— 便签纸：DeepSeek Harness 长任务记忆插件，把任务状态写成结构化便签随每次请求携带，上下文满时按便签重建窗口，不调用模型。
+- [Hungry-M/dsh-deepseek-import](https://github.com/Hungry-M/dsh-deepseek-import) —— 把 DeepSeek 网页版对话导入 DeepSeek Harness 为可续聊会话：Edge 扩展、官方 deepseek_data ZIP 选择、DSH 插件与 CLI，以及会话维护。
+- [jojoman2024/dsh-memj](https://github.com/jojoman2024/dsh-memj) —— 基于项目逻辑的 DSH 记忆系统：交接文档与项目知识沉淀，按人实际工作的方式聚合与交接；支持前端编辑书写规范与插件提示词并热加载。
+- [minranzhong/dsh-jiajia-hippocampus](https://github.com/minranzhong/dsh-jiajia-hippocampus) —— 给 AI 的长期记忆坐标：本地优先、可追溯、带原文出处；提供记忆子命令、可配置的联合推理执行器与研究预览的视觉记忆工具链。
+- [xiu35909-arch/errata](https://github.com/xiu35909-arch/errata) —— 知错 · Errata：DSH 会话地图与人工质检插件，让 Agent 的错误可见、可改、可复查，并形成防错规则与记忆。
