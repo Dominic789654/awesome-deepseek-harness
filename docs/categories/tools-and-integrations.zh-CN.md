@@ -1718,3 +1718,11 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [yc-yyds/dsh-work-artifact-organizer](https://github.com/yc-yyds/dsh-work-artifact-organizer) —— DeepSeek Harness 插件：注册 work-artifact-organizer 技能、只读工作区审计工具与分类定义工作台。
 - [Zhishulo/dsh-rea-powerpack](https://github.com/Zhishulo/dsh-rea-powerpack) —— DeepSeek Harness 逆向工程 agent 增强包：包含受管分析引擎、锁定版本的 MCP 工具服务、能力自检与设置界面。
 - [zyd232/dsh-tool-drawer](https://github.com/zyd232/dsh-tool-drawer) —— 为 DeepSeek Harness 提供工具抽屉：常用工具留在桌面，其余工具按需取用。
+- [azazo1/dsh-limit-timeout](https://github.com/azazo1/dsh-limit-timeout) —— 限制单次 DSH 工具调用的等待时长：设置页提供全局默认上限，模型还可向用户申请对当前会话临时提高。
+- [azazo1/dsh-open-dir](https://github.com/azazo1/dsh-open-dir) —— 通过 dsh-open CLI 在 DSH Desktop 或 Web 中把指定目录作为工作区打开。
+- [feverZHONG/dsh-plugin-persona-call](https://github.com/feverZHONG/dsh-plugin-persona-call) —— DSH 角色语音通话插件：可选角色开场白、电话语境、快捷确认键、T9 拨号、实时语音与本地记录。
+- [reisen0327-sudo/dsh-matlab-control](https://github.com/reisen0327-sudo/dsh-matlab-control) —— 面向 DeepSeek Harness 的 MATLAB/Simulink 控制工程助手：MCP 桥接、Simulink 检查、App Designer 支持与控制设计 skill。
+- [reisen0327-sudo/dsh-temperature-anchor](https://github.com/reisen0327-sudo/dsh-temperature-anchor) —— DSH 插件：在会话首轮用户输入时固定采样温度，并在对话标题旁显示该值。
+- [Ydgintm/dsh-voice-to-text](https://github.com/Ydgintm/dsh-voice-to-text) —— DeepSeek Harness 语音转文字插件：按住空格说话、短按空格仍为空格，内置多个本地 ASR 模型，可选云端 ASR 与润色。
+- [YOMXXX/dsh-output-budget](https://github.com/YOMXXX/dsh-output-budget) —— DeepSeek Harness 的形状感知工具输出预算：把嘈杂命令输出摘要后再交给模型，完整文本一次读取可取，且不截断错误信息。
+- [YV3507/dsh-Lampminder](https://github.com/YV3507/dsh-Lampminder) —— 只读 DSH 插件：发现关注度低但仍在维护的 GitHub 项目，便于提供帮助。

@@ -584,3 +584,5 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [Chenqiaofou/dsh-crossover](https://github.com/Chenqiaofou/dsh-crossover) —— 在改动文件的卡片上加撤销按钮：只退回这条回答改的文件，可以再恢复，之后又改过的不动。另有自定长度的自动压缩、长任务做完发通知、/cost 估算花费，并能读取为 Claude Code、Codex、Cursor 等工具写的命令、规则和技能。MIT 许可。
 - [hongxin/tim-3d-studio](https://github.com/hongxin/tim-3d-studio) —— 面向 DeepSeek Harness 的 AI 原生 3D 工作台：精确 NURBS、语义化 C–C/Loop 细分与 Sculta 水密实体，同一份实时文档与对话 agent 共享。
 - [GYC-TT/dsh-engineering-manager](https://github.com/GYC-TT/dsh-engineering-manager) —— DeepSeek Harness 的工程管理插件：按会话组织项目文件夹、本地项目注册表、Git/GitHub 评估、受保护的 Git 操作与校验过的 GitHub 下载。
+- [drypeek/dsh-git-multirepo](https://github.com/drypeek/dsh-git-multirepo) —— 把 DSH 工作区内所有 Git 仓库的提交与未提交改动汇总到一条时间线。
+- [YOMXXX/dsh-walkthrough](https://github.com/YOMXXX/dsh-walkthrough) —— 把编码任务转成可评审的验收走查：先列清单、提供确定性证据、每个版本生成自包含 HTML 回执，并把评审意见回传给 agent。

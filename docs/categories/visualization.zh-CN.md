@@ -400,3 +400,4 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [mortvyyded/dsh-visual-explainer](https://github.com/mortvyyded/dsh-visual-explainer) —— DeepSeek Harness 对话中的主动式 SVG 解释卡片，支持英文、俄文和中文，离线零依赖。
 - [rzakbrodalko/dsh-imaging-plugin](https://github.com/rzakbrodalko/dsh-imaging-plugin) —— DeepSeek Harness 图像生成与编辑插件：可插拔 QwenCloud 与 OpenAI Images 提供商，带历史清单与侧边栏图库。
 - [dengzhiheng666/dsh-data-studio](https://github.com/dengzhiheng666/dsh-data-studio) —— 面向 DeepSeek Harness 的原生 Data Studio：SQL、透视表、图表、看板、报表、自动化与 agent 工具，附带中英双语引导。
+- [Hankai233/dsh-mermaid-studio](https://github.com/Hankai233/dsh-mermaid-studio) —— 把 mermaid 代码围栏渲染成图，并把结果缓存到内存与 IndexedDB，同一张图再次出现时不再重新渲染。

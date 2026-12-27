@@ -1343,3 +1343,4 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [ThereWasAYang/dsh-project-automemory](https://github.com/ThereWasAYang/dsh-project-automemory) —— 为 DeepSeek Harness 提供按项目的自动记忆：记忆目录位于 DSH home 下的私有目录，每次对话自动加载，并通过记忆工具维护（MIT）。
 - [YIYuNCU/dsh-rewind](https://github.com/YIYuNCU/dsh-rewind) —— DeepSeek Harness 的按轮回退插件：把工作区文件恢复到某一轮开始时的内容，并另开会话，原会话记录保持不变。
 - [zyd232/dsh-compaction-policy](https://github.com/zyd232/dsh-compaction-policy) —— 可按服务商/模型设置 DeepSeek Harness 何时压缩（摘要）对话，避免过早压缩；摘要保留什么仍由 DSH 决定。
+- [azazo1/dsh-fork-inbox-guard](https://github.com/azazo1/dsh-fork-inbox-guard) —— DSH 宿主插件：丢弃 fork 继承的待处理提示，让 fork 子会话回答你新发的提示而非源会话的队列。

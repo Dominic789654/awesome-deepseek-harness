@@ -42,3 +42,4 @@ _生成演示文稿、幻灯片、导出 PPT。_
 - [Lewis973/better-design](https://github.com/Lewis973/better-design) —— 设计工坊：把 dsh-ppt 与 dsh-guizang-design 融合为一个轻量 DSH 插件，支持可编辑 PPTX/网页放映、网页 PPT、图文卡片、网页排版、去 AI 味、个人语气档案与作品库；工具合并为 design 与 design_library，带轻量页面。
 - [mdharps/dsh-marp-live-preview](https://github.com/mdharps/dsh-marp-live-preview) —— DeepSeek Harness 的 Marp 实时预览：首次运行留白，选择存放幻灯片的目录，在原生编码对话旁编辑，可选引导式演示，支持导出 HTML/PDF/PPTX 并将幻灯片仓库与 Git 同步。
 - [YueQiandesedianzi/Group-meeting-ppt](https://github.com/YueQiandesedianzi/Group-meeting-ppt) —— 证据优先的 AI 辅助组会报告：审阅 Word/PDF 来源、确认结论，并导出带来源注释的可编辑 PowerPoint 幻灯片。
+- [lingRx-97/dsh-ppt-review](https://github.com/lingRx-97/dsh-ppt-review) —— PPT 复习助手：DSH 本地插件，把课件与复习资料转成自测问答与复习卡。

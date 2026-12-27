@@ -406,3 +406,4 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [mortvyyded/dsh-visual-explainer](https://github.com/mortvyyded/dsh-visual-explainer) — Proactive SVG explanation cards for DeepSeek Harness chat; English, Russian and Chinese, offline with zero dependencies.
 - [rzakbrodalko/dsh-imaging-plugin](https://github.com/rzakbrodalko/dsh-imaging-plugin) — Image generation and editing for DeepSeek Harness with pluggable QwenCloud and OpenAI Images providers, a history manifest and a sidebar gallery.
 - [dengzhiheng666/dsh-data-studio](https://github.com/dengzhiheng666/dsh-data-studio) — Native Data Studio for DeepSeek Harness: SQL, pivots, charts, dashboards, reports, automation, agent tools and a bilingual guided tour.
+- [Hankai233/dsh-mermaid-studio](https://github.com/Hankai233/dsh-mermaid-studio) — Renders mermaid code fences to diagrams and caches results in memory and IndexedDB, so a repeated diagram skips re-rendering.

@@ -629,3 +629,6 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [bigfatdsh/dsh-ds-learn](https://github.com/bigfatdsh/dsh-ds-learn) —— DS Learn：DeepSeek Harness 原生学习工作台插件，提供 AI 辅导会话、题库、测验、知识树、掌握度追踪与导入。
 - [dongasai/dsh-workspace-mode](https://github.com/dongasai/dsh-workspace-mode) —— DSH Web 插件：新会话按所在工作区最近会话继承 Agent 预设（模式）与权限，并带 3 秒自动选择提示。
 - [MJ-CJM/DSH-Bot](https://github.com/MJ-CJM/DSH-Bot) —— 面向 DeepSeek Harness 的个人 agent：支持记忆与工作区群聊。
+- [azazo1/dsh-prompt-inject](https://github.com/azazo1/dsh-prompt-inject) —— 把用户维护的文字块注入 DSH 系统提示词：默认提供工具调用之间的进度汇报规范，以提高 agent 消息输出频率。
+- [jferryj/dsh-mocangli-brain](https://github.com/jferryj/dsh-mocangli-brain) —— 基于公开回答提炼的墨苍离认知模型 DSH agent 预设。
+- [reisen0327-sudo/dsh-teacher-mode](https://github.com/reisen0327-sudo/dsh-teacher-mode) —— DeepSeek Harness 教师模式：可选的 agent 预设，先了解学习者目标与材料，再授课、写课堂笔记并出题测验。

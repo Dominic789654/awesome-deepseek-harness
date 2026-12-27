@@ -365,3 +365,4 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [BM-fs-WEB/profile-switcher](https://github.com/BM-fs-WEB/profile-switcher) —— DSH 多档案切换台：同一台机器上工作与生活空间互相隔离，删改前自动留快照可回滚。
 - [Fictional-Historians/dsh-claude-bridge-theme](https://github.com/Fictional-Historians/dsh-claude-bridge-theme) —— 非官方 DeepSeek Harness 隔离工作台模板：Claude 风格主题、Claude Code CLI + DeepSeek 桥接、MCP / Skills 支持、静默启动与回滚。
 - [phoenixlucky/dsh-character-presets](https://github.com/phoenixlucky/dsh-character-presets) —— DeepSeek Harness Web profile 的角色预设包，配套金融、研究、策略、电商与日常协助图标。
+- [cningan/dsh-preset-builder](https://github.com/cningan/dsh-preset-builder) —— 构建自定义 DSH Agent 预设的 GUI 工作区：收集包条目、编辑分组与配置，保存为普通预设声明。

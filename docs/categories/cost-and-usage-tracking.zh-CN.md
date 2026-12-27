@@ -671,3 +671,4 @@ _token 用量、成本看板与预算告警插件。_
 - [H-ATK/dsh-usage](https://github.com/H-ATK/dsh-usage) —— DeepSeek Harness 使用量统计：按工作区、模型与渠道统计 token/费用，提供逐轮台账、价格表与 CSV/Excel 导出。
 - [wenxiuncle/dsh-offpeak-alert](https://github.com/wenxiuncle/dsh-offpeak-alert) —— DeepSeek Harness 的 API 峰谷时段角标：显示当前高峰/低谷与倒计时，适配桌面版。
 - [hansomgar/dsh-recent-usage-metrics](https://github.com/hansomgar/dsh-recent-usage-metrics) —— DeepSeek Harness 的极客模式请求指标：在输入框状态栏实时显示首字延迟、token 速度与 token 读数，并提供最近请求的毛玻璃历史抽屉。
+- [kongyuna/dsh-token-plan-usage](https://github.com/kongyuna/dsh-token-plan-usage) —— DSH 只读 token 套餐用量查看插件，支持 OpenCode Go、小米 MiMo 与 DeepSeek；提取自 dsh-opencode-go-plus 的用量面板。

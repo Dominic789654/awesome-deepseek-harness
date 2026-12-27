@@ -1328,3 +1328,6 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [tangyixiao/dsh-workbuddy-connect-community](https://github.com/tangyixiao/dsh-workbuddy-connect-community) — Community-maintained WorkBuddy / WorkBuddy AI model provider for DeepSeek Harness, derived from corrinehu/dsh-workbuddy-connect (MIT).
 - [tianshanghong/miuagent](https://github.com/tianshanghong/miuagent) — Run DeepSeek Harness online directly in the browser — zero install, OPFS persistence, Python sandbox, BYOK key vault and remote MCP.
 - [danniod/dsh-connect-dumate](https://github.com/danniod/dsh-connect-dumate) — Lets DeepSeek Harness (DSH) use DuMate (Baidu Dazi) cloud models.
+- [conankidmvp/dsh-chatgpt](https://github.com/conankidmvp/dsh-chatgpt) — DSH Web community plugin: ChatGPT device-code login, manual multi-account switching and quota display.
+- [tonylee2022/dsh-xai-oauth](https://github.com/tonylee2022/dsh-xai-oauth) — xAI (Grok / X subscription) OAuth login plugin for DeepSeek Harness: device-code auth and token refresh without an API key.
+- [Frogjiangs/dsh-smart-flash](https://github.com/Frogjiangs/dsh-smart-flash) — Multi-subscription LLM routing gateway for DeepSeek Harness (0.3 and 0.4): adaptive concurrency, pre-first-token failover, default-off official billing guardrails and an EN/ZH UI.

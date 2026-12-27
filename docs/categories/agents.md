@@ -628,3 +628,6 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [bigfatdsh/dsh-ds-learn](https://github.com/bigfatdsh/dsh-ds-learn) — DS Learn: a native learning workbench plugin for DeepSeek Harness (DSH) with AI tutor sessions, question bank, quizzes, knowledge tree, mastery tracking and imports.
 - [dongasai/dsh-workspace-mode](https://github.com/dongasai/dsh-workspace-mode) — DSH Web plugin: new sessions inherit the Agent preset (mode) and permissions from the workspace's most recent session, with a 3-second auto-select countdown.
 - [MJ-CJM/DSH-Bot](https://github.com/MJ-CJM/DSH-Bot) — Personal agents with memory and workspace group chats for DeepSeek Harness.
+- [azazo1/dsh-prompt-inject](https://github.com/azazo1/dsh-prompt-inject) — Injects user-maintained text blocks into the DSH system prompt; the default block gives progress-report rules between tool calls to raise agent message frequency.
+- [jferryj/dsh-mocangli-brain](https://github.com/jferryj/dsh-mocangli-brain) — DSH agent preset built from a cognition model distilled from Mocangli's public answers.
+- [reisen0327-sudo/dsh-teacher-mode](https://github.com/reisen0327-sudo/dsh-teacher-mode) — Teacher mode for DeepSeek Harness: a selectable agent preset that interviews the learner about goals and materials, then teaches, writes class notes and quizzes.
