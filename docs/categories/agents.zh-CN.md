@@ -626,3 +626,6 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [Lumo-Suite/AI-Assistant](https://github.com/Lumo-Suite/AI-Assistant) —— 面向 macOS、iOS 与 Android 的本地优先个人 AI 助手，基于 DeepSeek DSH、MCP、Electron 与 Flutter 构建；支持邮件与日历自动化、现金流预测、行程规划和手机远程编程。
 - [sozercaniekosmosa/dsh-pi-agent](https://github.com/sozercaniekosmosa/dsh-pi-agent) —— 在 DeepSeek Harness（DSH 0.3.x）中以 Pi 编码代理作为代理循环：支持模式感知预设、持久会话与 Windows。
 - [WUSHEN-HUA/dsh-persona-composer](https://github.com/WUSHEN-HUA/dsh-persona-composer) —— DeepSeek Harness 人设组合插件：可复用的人设块与子句按全局、项目、会话层级叠加，支持模式、预设绑定与实时提示词预览。
+- [bigfatdsh/dsh-ds-learn](https://github.com/bigfatdsh/dsh-ds-learn) —— DS Learn：DeepSeek Harness 原生学习工作台插件，提供 AI 辅导会话、题库、测验、知识树、掌握度追踪与导入。
+- [dongasai/dsh-workspace-mode](https://github.com/dongasai/dsh-workspace-mode) —— DSH Web 插件：新会话按所在工作区最近会话继承 Agent 预设（模式）与权限，并带 3 秒自动选择提示。
+- [MJ-CJM/DSH-Bot](https://github.com/MJ-CJM/DSH-Bot) —— 面向 DeepSeek Harness 的个人 agent：支持记忆与工作区群聊。

@@ -397,3 +397,4 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [yuedaochangmendian/dsh-telegram-bot](https://github.com/yuedaochangmendian/dsh-telegram-bot) —— DeepSeek Harness 的 Telegram 消息控制台与会话桥接。
 - [elanchou/dsh-personal-assistant](https://github.com/elanchou/dsh-personal-assistant) —— DSH 语音助手插件：可在 Telegram 上呼叫它，也可由它主动呼叫你；基于 LiveKit。
 - [PlutoKeating/lark-bot](https://github.com/PlutoKeating/lark-bot) —— 把飞书 / Lark 作为编程与工作智能体的界面：一条命令安装、扫码即用，一个项目一个群；支持 Ultra Code、OpenCode 2 与 DeepSeek Harness。
+- [philweigeomatics/dsh-mochi-mail](https://github.com/philweigeomatics/dsh-mochi-mail) —— 通过邮件向 DeepSeek Harness 交付带签名的任务：一次性 Ed25519 签名、每个任务对应一个项目会话、结果带签名回传。

@@ -441,3 +441,7 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [cslkkl/dsh-switchboard](https://github.com/cslkkl/dsh-switchboard) —— DeepSeek Harness 插件：给子智能体和队友逐个指定模型，点一下就换。零依赖、运行时生效、不用重启。
 - [dafantong01/dsh-whale-meeting](https://github.com/dafantong01/dsh-whale-meeting) —— 鲸鱼娘大会（dsh-whalemeeting）：DSH 多会话协作大会插件，宿主机与 Web 界面合一。
 - [Prime-Y01/coord-bus](https://github.com/Prime-Y01/coord-bus) —— DSH 会话联合插件：让同一 DSH 配置下的会话互发消息、跟进提问和交接工作。
+- [fengxiao868/dsh-plan-divergence](https://github.com/fengxiao868/dsh-plan-divergence) —— PlanDivergence 设计实验室与规划引擎：多模式设计工作台，可选 AI 评审，并在人工确认后产生方案分支。
+- [gengwg/dsh-agent-router](https://github.com/gengwg/dsh-agent-router) —— 为 DeepSeek Harness 子代理在委派阶段做确定性、可检查的模型路由。
+- [LetheChen/AgentOps-DSH-plugins](https://github.com/LetheChen/AgentOps-DSH-plugins) —— AgentOps 社区插件包：为 DeepSeek Harness 提供多 agent 工作区，含知识库、DAG 工作流、任务、评估、凭据、部署与渠道网关。
+- [Senguk520/dsh-multitask](https://github.com/Senguk520/dsh-multitask) —— DSH 多任务插件与 agent 预设：主对话只负责规划、分派子代理与汇总结果，文件读取、命令、搜索和构建都在子代理上下文中执行；包含多种 worker 类型与审批门。

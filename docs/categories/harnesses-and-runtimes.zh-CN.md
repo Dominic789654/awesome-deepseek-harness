@@ -1328,3 +1328,4 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [tangyixiao/dsh-provider-doctor](https://github.com/tangyixiao/dsh-provider-doctor) —— DeepSeek Harness 只读模型连接诊断：把宿主、插件、注册、凭据与模型目录的证据汇总到一份报告。
 - [tangyixiao/dsh-workbuddy-connect-community](https://github.com/tangyixiao/dsh-workbuddy-connect-community) —— 社区维护的 WorkBuddy / WorkBuddy AI 模型提供商，面向 DeepSeek Harness，派生自 corrinehu/dsh-workbuddy-connect（MIT）。
 - [tianshanghong/miuagent](https://github.com/tianshanghong/miuagent) —— 直接在浏览器中在线运行 DeepSeek Harness——零安装、OPFS 持久化、Python 沙箱、BYOK 密钥库与远程 MCP。
+- [danniod/dsh-connect-dumate](https://github.com/danniod/dsh-connect-dumate) —— 让 DeepSeek Harness（DSH）使用 DuMate（百度搭子）云端模型。

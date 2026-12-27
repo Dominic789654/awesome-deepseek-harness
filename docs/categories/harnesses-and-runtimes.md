@@ -1327,3 +1327,4 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [tangyixiao/dsh-provider-doctor](https://github.com/tangyixiao/dsh-provider-doctor) — Read-only model connection diagnostics for DeepSeek Harness, reporting host, plugin, registration, credential and catalog evidence in one report.
 - [tangyixiao/dsh-workbuddy-connect-community](https://github.com/tangyixiao/dsh-workbuddy-connect-community) — Community-maintained WorkBuddy / WorkBuddy AI model provider for DeepSeek Harness, derived from corrinehu/dsh-workbuddy-connect (MIT).
 - [tianshanghong/miuagent](https://github.com/tianshanghong/miuagent) — Run DeepSeek Harness online directly in the browser — zero install, OPFS persistence, Python sandbox, BYOK key vault and remote MCP.
+- [danniod/dsh-connect-dumate](https://github.com/danniod/dsh-connect-dumate) — Lets DeepSeek Harness (DSH) use DuMate (Baidu Dazi) cloud models.

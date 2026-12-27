@@ -669,3 +669,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [crazy-L118/dsh-deepseek-balance-widget](https://github.com/crazy-L118/dsh-deepseek-balance-widget) — DeepSeek balance widget for the DSH web sidebar.
 - [H-ATK/dsh-usage](https://github.com/H-ATK/dsh-usage) — Usage statistics for DeepSeek Harness: workspace, model and channel token/cost accounting, per-turn ledger, price table and CSV/Excel export.
 - [wenxiuncle/dsh-offpeak-alert](https://github.com/wenxiuncle/dsh-offpeak-alert) — Peak/off-peak badge for DeepSeek Harness showing the current API pricing period and a countdown, with DSH desktop support.
+- [hansomgar/dsh-recent-usage-metrics](https://github.com/hansomgar/dsh-recent-usage-metrics) — Geek-mode request metrics for DeepSeek Harness: live TTFT, token-speed and token readout in the composer status row, plus a frosted-glass history drawer of recent requests.

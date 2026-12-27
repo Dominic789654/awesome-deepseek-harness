@@ -1340,3 +1340,6 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [JY129279/dsh-dialogue-ledger](https://github.com/JY129279/dsh-dialogue-ledger) —— 逐语：DSH 内可拖拽的多数据库对话档案柜，完整保存轮次原文，按虚拟目录与读取层查找，并行 AI 整理并由 AI 筛选值得留存的轮次，写入前预览并逐项备份。
 - [Kuest10n/dsh-soul](https://github.com/Kuest10n/dsh-soul) —— Soul Memory：面向 DeepSeek Harness agent 的本地优先长期记忆插件——本地 SQLite 记忆、自动笔记、原文引用查找与管理界面。
 - [OnlyFlashEobard/dsh-llm-wiki](https://github.com/OnlyFlashEobard/dsh-llm-wiki) —— DeepSeek Harness 的本地 LLM Wiki 知识库：把 Markdown 来源编译成带链接、引用与版本记录的页面，支持立即或空闲批量处理；模型服务商与模型跟随 DSH 设置。
+- [ThereWasAYang/dsh-project-automemory](https://github.com/ThereWasAYang/dsh-project-automemory) —— 为 DeepSeek Harness 提供按项目的自动记忆：记忆目录位于 DSH home 下的私有目录，每次对话自动加载，并通过记忆工具维护（MIT）。
+- [YIYuNCU/dsh-rewind](https://github.com/YIYuNCU/dsh-rewind) —— DeepSeek Harness 的按轮回退插件：把工作区文件恢复到某一轮开始时的内容，并另开会话，原会话记录保持不变。
+- [zyd232/dsh-compaction-policy](https://github.com/zyd232/dsh-compaction-policy) —— 可按服务商/模型设置 DeepSeek Harness 何时压缩（摘要）对话，避免过早压缩；摘要保留什么仍由 DSH 决定。
