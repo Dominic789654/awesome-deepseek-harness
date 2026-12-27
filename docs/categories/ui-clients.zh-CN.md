@@ -3029,3 +3029,4 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Nidhogg-odin/dsh-frostbloom-theme](https://github.com/Nidhogg-odin/dsh-frostbloom-theme) —— 霜华（Frostbloom）—— DeepSeek Harness 的中国风玻璃主题：明暗配色、互动积雪、推理强度弹窗与紧凑数据台。
 - [phoenixlucky/dsh-session-norms](https://github.com/phoenixlucky/dsh-session-norms) —— DeepSeek Harness 插件：规范化会话视图，把每一轮对话、消息与工具调用渲染成统一、可复制的格式。
 - [phoenixlucky/dsh-theme](https://github.com/phoenixlucky/dsh-theme) —— 可选的 DSH Web profile 主题包：提供多套壁纸主题、配色、预览、金色点缀、玻璃质感与授权展示字体。
+- [no-Lord/dsh-update-changelog](https://github.com/no-Lord/dsh-update-changelog) —— 在 DeepSeek Harness 桌面版更新按钮上添加可滚动的更新日志悬浮面板，按需从 GitHub Release 拉取并支持中英文切换。
