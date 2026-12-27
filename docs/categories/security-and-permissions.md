@@ -516,3 +516,4 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [huanweide/dsh-teach-gate](https://github.com/huanweide/dsh-teach-gate) — Teaching gate for DeepSeek Harness: the model teaches first and write tools stay locked until the user recites the material in their own words and passes review.
 - [jiazhengyou/dsh-approval-popup](https://github.com/jiazhengyou/dsh-approval-popup) — Always-on-top approval and confirmation popups in the bottom-right corner on Windows for DeepSeek Harness.
 - [shootyou/DSH-Smart-Audit](https://github.com/shootyou/DSH-Smart-Audit) — DSH Smart Audit: agentless Linux security inspection and approved remediation workbench in the DSH sidebar, reusing the local ~/.ssh/config with AI-assisted triage.
+- [NimRTC/dsh-observed](https://github.com/NimRTC/dsh-observed) — Declaration vs behavior evidence layer for DeepSeek Harness plugins — sandbox runtime evidence, not a safety verdict.

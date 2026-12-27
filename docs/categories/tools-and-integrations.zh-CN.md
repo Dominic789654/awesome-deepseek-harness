@@ -1700,3 +1700,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [superltmajor-pixel/dsh-structured-output](https://github.com/superltmajor-pixel/dsh-structured-output) —— DeepSeek Harness 的表达风格插件：设置全局默认回答风格，并可在模型菜单里为单个会话覆盖。
 - [VZqwq/dsh-magpie-tts-and-stt](https://github.com/VZqwq/dsh-magpie-tts-and-stt) —— 用本机 Magpie 网关驱动 DSH 语音输入与朗读按钮的自包含插件，沿用官方语音图标。
 - [yanhuojiyusheng/context-loom](https://github.com/yanhuojiyusheng/context-loom) —— 本地 HTTP 代理、实时上下文查看器与代理侧上下文编辑器，支持 Pi 与 DeepSeek Harness（DSH）。
+- [BlueGene89/dsh-awake-for-macos](https://github.com/BlueGene89/dsh-awake-for-macos) —— 为 DeepSeek Harness 保持 Mac 唤醒：可常亮或仅在任务运行时唤醒，可选允许显示器休眠。仅支持 macOS 桌面端。
+- [detongz/llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench) —— 零依赖 CLI，用于验证 LLM 网关的 TTFT、SSE 流式输出、429 故障切换行为与多模型 agent 配置（OpenAI / Anthropic / DeepSeek / Kling）。
+- [hulibuld/dsh-sort-out-the-thoughts](https://github.com/hulibuld/dsh-sort-out-the-thoughts) —— DSH 插件：对话框开关进入「梳理 → 批判 → 调研」三段模式，把模糊想法推成成稿并存进 Thoughts Center；另带悬浮随想记录本。
+- [ScienceOE/dafeiyu-cinema](https://github.com/ScienceOE/dafeiyu-cinema) —— 独立开源 DSH 影院插件：支持多个视频站点与多语言、优先使用 Edge 播放。个人项目，不接受外部维护与 PR。
+- [SuperAlways/dsh-opengame](https://github.com/SuperAlways/dsh-opengame) —— OpenGame —— 基于 DSH 与 DSH Go 构建的开源 HTML 游戏平台：随时游玩、自由二创、导演剧情，创造属于你的游戏版本。
+- [urlien/fm-agent](https://github.com/urlien/fm-agent) —— 轻量便携的 AI 编程助手 FM 电台插件（Antigravity / DSH / Codex / Electron）：电台列表、本地多格式循环播放、Bilibili 迷你播放器与实时主题配色。
+- [xiray-xia/dsh-remote-vs](https://github.com/xiray-xia/dsh-remote-vs) —— 为 DSH 提供 VSCode 风格的远程 SSH 开发：主机管理、helper 部署流水线、远程文件 / 终端 / git 与透明远程执行。
+- [yan9690/dsh-whale-glance](https://github.com/yan9690/dsh-whale-glance) —— 给 DSH 做的陪看插件：画面变了在旁边说一句，字幕挂屏；能识别游戏并使用黑话，追剧不漏字幕还能记集数。
+- [YueQiandesedianzi/-cholar-Lineage-Studio](https://github.com/YueQiandesedianzi/-cholar-Lineage-Studio) —— Σcholar Lineage Studio（ReviewGit / 溯文）：可追溯、可审核、可合并的协作综述工作台，让论断回链 PDF 原句，完整记录证据核验与版本演进。
+- [YueQiandesedianzi/ml-workbench-readonly-preview](https://github.com/YueQiandesedianzi/ml-workbench-readonly-preview) —— 可追溯的机器学习研究工作台：回放方案、实验、结论与决策，展示指标趋势、项目门禁与契约化复现；提供本地只读 Web UI 与 DeepSeek Harness 插件。

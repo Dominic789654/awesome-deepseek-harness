@@ -3025,3 +3025,7 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [tangyixiao/dsh-sylvan-appearance](https://github.com/tangyixiao/dsh-sylvan-appearance) —— DeepSeek Harness 外观设置插件：切换、编辑和分享主题，内置 Sylvan · 松雨。
 - [tangyixiao/dsh-task-signal](https://github.com/tangyixiao/dsh-task-signal) —— DSH 任务完成提示音：内置 Codex/ZCode 风格，原生后台播放，并按事件持久化开关设置。
 - [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) —— DSH 右侧栏的产出画廊：Agent 写入磁盘的图片、文件与音视频即时可见，当天产出置顶；附框选批注（攒进反馈篮由人审核）、视频截帧、前后对比与 ComfyUI 可直接使用的 RGBA 遮罩导出，全程本地、不自动发送。
+- [3wz/dsh-workspace-filter](https://github.com/3wz/dsh-workspace-filter) —— DSH 侧边栏工作区筛选插件：单列表按工作区多选过滤，工作区列表可拖动排序并同步到按工作区分组。
+- [Nidhogg-odin/dsh-frostbloom-theme](https://github.com/Nidhogg-odin/dsh-frostbloom-theme) —— 霜华（Frostbloom）—— DeepSeek Harness 的中国风玻璃主题：明暗配色、互动积雪、推理强度弹窗与紧凑数据台。
+- [phoenixlucky/dsh-session-norms](https://github.com/phoenixlucky/dsh-session-norms) —— DeepSeek Harness 插件：规范化会话视图，把每一轮对话、消息与工具调用渲染成统一、可复制的格式。
+- [phoenixlucky/dsh-theme](https://github.com/phoenixlucky/dsh-theme) —— 可选的 DSH Web profile 主题包：提供多套壁纸主题、配色、预览、金色点缀、玻璃质感与授权展示字体。
