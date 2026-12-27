@@ -3039,3 +3039,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Jasoniscoming/dsh-plugin-appearance-studio](https://github.com/Jasoniscoming/dsh-plugin-appearance-studio) —— DeepSeek Harness 外观工作室：提供与演示文稿匹配的配色、字体选择与封面纹理背景，中文界面、即时预览、本地保存。
 - [scpdr/dsh-trace](https://github.com/scpdr/dsh-trace) —— Trace：受 JetBrains 启发的实时编辑器、多 agent 总览与操作时间线，面向 DeepSeek Harness。
 - [williamjinq/cetus](https://github.com/williamjinq/cetus) —— macOS 桌面客户端：统一查看和管理 Claude Code、Codex、DeepSeek Harness 等 agent 运行，支持定时运行、全局快捷键启动、每次运行独立 git worktree 与统一审阅板。
+- [and1lou/dsh-basalt-monitor](https://github.com/and1lou/dsh-basalt-monitor) —— DeepSeek Harness 右侧栏的 Basalt LLM 运行时监视插件。
+- [azazo1/dsh-node-accent](https://github.com/azazo1/dsh-node-accent) —— DSH Web 插件：按工具或事件类别为会话行的图标与标题文字重新着色。
+- [baifagg/dsh-workspace-manager](https://github.com/baifagg/dsh-workspace-manager) —— 在侧边栏管理与筛选 DeepSeek Harness 工作区，可选隐藏空闲工作区。
+- [crispy-A/dsh-megastructure-theme](https://github.com/crispy-A/dsh-megastructure-theme) —— DeepSeek Harness 的 Megastructure 艺术主题：苔藓覆盖的月球环、钴蓝山脊与地衣绿山谷。
+- [fyb0603-bit/dsh-oneclick-restart](https://github.com/fyb0603-bit/dsh-oneclick-restart) —— DSH 设置页的「重启」分区：检测运行中的对话、二次确认后一键重启 Host 或桌面应用。
+- [OceanWHO/dsh-sysmon-plus](https://github.com/OceanWHO/dsh-sysmon-plus) —— DSH 系统与项目监测：会话活动、模型 TPS 与 LibreHardwareMonitor 资源磁贴，会话标题栏带温度条；Windows 上支持一键安装 LHM。
+- [yeyeyeye32123/dsh-file-folders](https://github.com/yeyeyeye32123/dsh-file-folders) —— DSH 插件：在会话标题栏一键打开当前对话文件所在目录。
