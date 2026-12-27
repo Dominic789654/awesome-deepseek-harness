@@ -3024,3 +3024,4 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [superltmajor-pixel/dsh-smart-ui](https://github.com/superltmajor-pixel/dsh-smart-ui) —— 让 DeepSeek Harness 的 agent 以声明式方式在对话中渲染交互式计算器、图表、表格与表单。
 - [tangyixiao/dsh-sylvan-appearance](https://github.com/tangyixiao/dsh-sylvan-appearance) —— DeepSeek Harness 外观设置插件：切换、编辑和分享主题，内置 Sylvan · 松雨。
 - [tangyixiao/dsh-task-signal](https://github.com/tangyixiao/dsh-task-signal) —— DSH 任务完成提示音：内置 Codex/ZCode 风格，原生后台播放，并按事件持久化开关设置。
+- [Hope2023Dcr/dsh-gallery](https://github.com/Hope2023Dcr/dsh-gallery) —— DSH 右侧栏的产出画廊：Agent 写入磁盘的图片、文件与音视频即时可见，当天产出置顶；附框选批注（攒进反馈篮由人审核）、视频截帧、前后对比与 ComfyUI 可直接使用的 RGBA 遮罩导出，全程本地、不自动发送。
