@@ -670,3 +670,4 @@ _token 用量、成本看板与预算告警插件。_
 - [crazy-L118/dsh-deepseek-balance-widget](https://github.com/crazy-L118/dsh-deepseek-balance-widget) —— DSH Web 侧边栏的 DeepSeek 余额挂件。
 - [H-ATK/dsh-usage](https://github.com/H-ATK/dsh-usage) —— DeepSeek Harness 使用量统计：按工作区、模型与渠道统计 token/费用，提供逐轮台账、价格表与 CSV/Excel 导出。
 - [wenxiuncle/dsh-offpeak-alert](https://github.com/wenxiuncle/dsh-offpeak-alert) —— DeepSeek Harness 的 API 峰谷时段角标：显示当前高峰/低谷与倒计时，适配桌面版。
+- [99plug FinOps & LLM Inference TCO MCP](https://99plug.com/mcp) —— 免费的公共远程 MCP 服务器（`https://99plug.com/api/mcp`）与 60+ FinOps 计算器，用于审计 SaaS 支出、基准测试大模型推理成本并推荐开源自托管架构。

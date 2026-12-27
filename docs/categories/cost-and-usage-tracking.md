@@ -669,3 +669,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [crazy-L118/dsh-deepseek-balance-widget](https://github.com/crazy-L118/dsh-deepseek-balance-widget) — DeepSeek balance widget for the DSH web sidebar.
 - [H-ATK/dsh-usage](https://github.com/H-ATK/dsh-usage) — Usage statistics for DeepSeek Harness: workspace, model and channel token/cost accounting, per-turn ledger, price table and CSV/Excel export.
 - [wenxiuncle/dsh-offpeak-alert](https://github.com/wenxiuncle/dsh-offpeak-alert) — Peak/off-peak badge for DeepSeek Harness showing the current API pricing period and a countdown, with DSH desktop support.
+- [99plug FinOps & LLM Inference TCO MCP](https://99plug.com/mcp) — Free public remote MCP server (`https://99plug.com/api/mcp`) and 60+ calculators to audit SaaS sprawl, benchmark LLM token and GPU inference costs, and discover self-hosted open-source stacks.
