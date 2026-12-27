@@ -403,3 +403,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [zzc-2004/dsh-origin-handsoff](https://github.com/zzc-2004/dsh-origin-handsoff) —— 通过 MCP 驱动本机 OriginLab Origin：支持科研图组、统计分析、导出核验与可编辑 OPJU，为 Windows 上的 Origin 与 OriginPro 提供 125 个 MCP 工具。
 - [H20Zhang/pixel-glance](https://github.com/H20Zhang/pixel-glance) —— 面向视觉 PDF 与本地 AI agent 的检索与 MCP 记忆：GPU PLAID 多向量检索、BM25 混合检索、300 DPI 裁剪高亮与本地 VLM 重排。
 - [Tianjian/dsh-tencentcloud-mcp](https://github.com/Tianjian/dsh-tencentcloud-mcp) —— 接入腾讯云官方 MCP 服务（CVM、TAT、Lighthouse、COS、AS）的 DeepSeek Harness 插件，提供凭据界面、侧栏状态面板与按需工具。
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector): 免费托管的 Streamable HTTP 机械专利检索 MCP 服务（`https://iptorch.com/mcp/open`，无需 API Key），覆盖 720 万+ 美国实用专利（1976+）与欧洲 EP 公开文献（1978 年 12 月起，A1/A2/B1/B2），支持现有技术检索、全文查看与同族查询。
