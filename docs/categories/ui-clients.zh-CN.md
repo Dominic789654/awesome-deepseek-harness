@@ -3030,3 +3030,12 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [phoenixlucky/dsh-session-norms](https://github.com/phoenixlucky/dsh-session-norms) —— DeepSeek Harness 插件：规范化会话视图，把每一轮对话、消息与工具调用渲染成统一、可复制的格式。
 - [phoenixlucky/dsh-theme](https://github.com/phoenixlucky/dsh-theme) —— 可选的 DSH Web profile 主题包：提供多套壁纸主题、配色、预览、金色点缀、玻璃质感与授权展示字体。
 - [no-Lord/dsh-update-changelog](https://github.com/no-Lord/dsh-update-changelog) —— 在 DeepSeek Harness 桌面版更新按钮上添加可滚动的更新日志悬浮面板，按需从 GitHub Release 拉取并支持中英文切换。
+- [AAAlpha2128/dsh-sidebar-scratchpad](https://github.com/AAAlpha2128/dsh-sidebar-scratchpad) —— DSH 侧边栏便签插件：每个会话一张便签，可复制或插入输入框，方便记灵感和网页调试。
+- [dongasai/dsh_setting_pro](https://github.com/dongasai/dsh_setting_pro) —— DSH Web 设置增强：放大设置弹窗，并在「设置 → 高级设置」中加入重启 DSH、空闲后重启、最后启动时间、版本提示与机器名；侧边栏工作区会话树另有一键收起/展开分组与定位当前会话。
+- [EasyGuo114514/dsh-clawd](https://github.com/EasyGuo114514/dsh-clawd) —— DeepSeek Harness 的像素小伙伴：用动作表现 agent 当前在做什么，并为他和小伙伴准备换装衣柜。
+- [Frog755/dsh-tether](https://github.com/Frog755/dsh-tether) —— 开源 Android 伴侣应用与 DSH Tether Web 桥接插件，用于在手机上配合 DeepSeek Harness 使用。
+- [Ginorva/EasyGroup](https://github.com/Ginorva/EasyGroup) —— DeepSeek Harness 侧边栏可折叠工作区分组：支持联动配色与拖拽排序，不侵入宿主。
+- [HelloWorldNock/dsh-image-reference](https://github.com/HelloWorldNock/dsh-image-reference) —— DSH 客户端插件：粘贴的图片以行内引用标签留在输入框中，发送时转成「图片N」标记。
+- [Jasoniscoming/dsh-plugin-appearance-studio](https://github.com/Jasoniscoming/dsh-plugin-appearance-studio) —— DeepSeek Harness 外观工作室：提供与演示文稿匹配的配色、字体选择与封面纹理背景，中文界面、即时预览、本地保存。
+- [scpdr/dsh-trace](https://github.com/scpdr/dsh-trace) —— Trace：受 JetBrains 启发的实时编辑器、多 agent 总览与操作时间线，面向 DeepSeek Harness。
+- [williamjinq/cetus](https://github.com/williamjinq/cetus) —— macOS 桌面客户端：统一查看和管理 Claude Code、Codex、DeepSeek Harness 等 agent 运行，支持定时运行、全局快捷键启动、每次运行独立 git worktree 与统一审阅板。

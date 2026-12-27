@@ -1710,3 +1710,11 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [yan9690/dsh-whale-glance](https://github.com/yan9690/dsh-whale-glance) —— 给 DSH 做的陪看插件：画面变了在旁边说一句，字幕挂屏；能识别游戏并使用黑话，追剧不漏字幕还能记集数。
 - [YueQiandesedianzi/-cholar-Lineage-Studio](https://github.com/YueQiandesedianzi/-cholar-Lineage-Studio) —— Σcholar Lineage Studio（ReviewGit / 溯文）：可追溯、可审核、可合并的协作综述工作台，让论断回链 PDF 原句，完整记录证据核验与版本演进。
 - [YueQiandesedianzi/ml-workbench-readonly-preview](https://github.com/YueQiandesedianzi/ml-workbench-readonly-preview) —— 可追溯的机器学习研究工作台：回放方案、实验、结论与决策，展示指标趋势、项目门禁与契约化复现；提供本地只读 Web UI 与 DeepSeek Harness 插件。
+- [dongasai/dsh_debug_web](https://github.com/dongasai/dsh_debug_web) —— DSH 模型工具：让 agent 在活动页面中执行 JS 并读取控制台，复用现有的 Cordis Host→Client Inspect 通道。
+- [chengyayu/dsh-cutroom](https://github.com/chengyayu/dsh-cutroom) —— 成片间 Cutroom：DeepSeek Harness 里的 AI 视频工作台，支持可编辑镜头、参考视频拆解、首尾帧、多版生成与本机导出。
+- [Songsong13667288759/six-way-reconcile](https://github.com/Songsong13667288759/six-way-reconcile) —— AllWays Reconcile Board（T0 数据洞察）：离线六方差对账、T0 清分/结算六账洞察、差异归因与有界预测、发布就绪证据包；提供 DeepSeek Harness、Claude Code、Gemini CLI、WorkBuddy/CodeBuddy 插件与 MCP server。
+- [YangAeronautics/Werden-Science](https://github.com/YangAeronautics/Werden-Science) —— Werden-Science：面向 DeepSeek Harness 的科研工作台插件。
+- [wdfdsyhb/dsh-reverse-lens](https://github.com/wdfdsyhb/dsh-reverse-lens) —— 逆光 · Reverse Lens：把 reverse-api-engineer 作为 DeepSeek Harness 的原生工具提供。
+- [yc-yyds/dsh-work-artifact-organizer](https://github.com/yc-yyds/dsh-work-artifact-organizer) —— DeepSeek Harness 插件：注册 work-artifact-organizer 技能、只读工作区审计工具与分类定义工作台。
+- [Zhishulo/dsh-rea-powerpack](https://github.com/Zhishulo/dsh-rea-powerpack) —— DeepSeek Harness 逆向工程 agent 增强包：包含受管分析引擎、锁定版本的 MCP 工具服务、能力自检与设置界面。
+- [zyd232/dsh-tool-drawer](https://github.com/zyd232/dsh-tool-drawer) —— 为 DeepSeek Harness 提供工具抽屉：常用工具留在桌面，其余工具按需取用。

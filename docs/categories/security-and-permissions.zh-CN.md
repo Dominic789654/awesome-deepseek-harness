@@ -522,3 +522,5 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [jiazhengyou/dsh-approval-popup](https://github.com/jiazhengyou/dsh-approval-popup) —— DeepSeek Harness 的 Windows 审批与确认弹窗：右下角置顶显示。
 - [shootyou/DSH-Smart-Audit](https://github.com/shootyou/DSH-Smart-Audit) —— DSH 智巡（DSH Smart Audit）：零代理的 Linux 安全巡检与审批后修复工作台，在 DSH 侧边栏复用本机 ~/.ssh/config，并由 AI 辅助研判。
 - [NimRTC/dsh-observed](https://github.com/NimRTC/dsh-observed) —— 面向 DeepSeek Harness 插件的声明与行为对照取证层——提供沙箱运行时证据，不构成安全结论。
+- [HelloWorldNock/dsh-readonly-mode](https://github.com/HelloWorldNock/dsh-readonly-mode) —— DSH 输入框的按会话只读开关：开启后该会话只能读取，写入、shell、委派与生成在运行前即被拒绝。
+- [NumerousOne0615/dsh-approval-sound](https://github.com/NumerousOne0615/dsh-approval-sound) —— 当 DeepSeek Harness 需要你审批、选择或回答时播放一段提示音。

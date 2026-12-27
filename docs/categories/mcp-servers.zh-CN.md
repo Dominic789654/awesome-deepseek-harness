@@ -399,3 +399,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [MUKAPP/Retenixa](https://github.com/MUKAPP/Retenixa) —— 基于本地 SQLite 的 MCP 项目记忆服务，面向多客户端与多 Git worktree，提供任务接续、版本化知识检索与并发写入协调。
 - [Leon144-art/ai-collab-mcp](https://github.com/Leon144-art/ai-collab-mcp) —— 本地 MCP server：用于跨 Codex、Claude Code 与 Antigravity（agy）CLI 的多 AI 协作与第二意见，支持可恢复的原生会话、MCP Apps 内联卡片与显式权限控制。
 - [Weizhangwangli/real-hand-mcp](https://github.com/Weizhangwangli/real-hand-mcp) —— REAL HAND 现实之手——面向 DeepSeek Harness 及兼容 AI 客户端的公开只读 MCP 连接器，提供洛杉矶机场接送服务信息与起步价。
+- [zzc-2004/dsh-origin-handsoff](https://github.com/zzc-2004/dsh-origin-handsoff) —— 通过 MCP 驱动本机 OriginLab Origin：支持科研图组、统计分析、导出核验与可编辑 OPJU，为 Windows 上的 Origin 与 OriginPro 提供 125 个 MCP 工具。

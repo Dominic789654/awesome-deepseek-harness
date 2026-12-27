@@ -517,3 +517,5 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [jiazhengyou/dsh-approval-popup](https://github.com/jiazhengyou/dsh-approval-popup) — Always-on-top approval and confirmation popups in the bottom-right corner on Windows for DeepSeek Harness.
 - [shootyou/DSH-Smart-Audit](https://github.com/shootyou/DSH-Smart-Audit) — DSH Smart Audit: agentless Linux security inspection and approved remediation workbench in the DSH sidebar, reusing the local ~/.ssh/config with AI-assisted triage.
 - [NimRTC/dsh-observed](https://github.com/NimRTC/dsh-observed) — Declaration vs behavior evidence layer for DeepSeek Harness plugins — sandbox runtime evidence, not a safety verdict.
+- [HelloWorldNock/dsh-readonly-mode](https://github.com/HelloWorldNock/dsh-readonly-mode) — Per-session read-only switch for the DSH chat composer: while on, the session may only read and writes, shell, delegation and generation are denied before they run.
+- [NumerousOne0615/dsh-approval-sound](https://github.com/NumerousOne0615/dsh-approval-sound) — Plays a short chime whenever DeepSeek Harness asks you to approve, choose or answer.
