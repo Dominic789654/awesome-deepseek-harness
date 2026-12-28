@@ -130,3 +130,4 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [zuishengmengsi2026/dsh-task-watchdog](https://github.com/zuishengmengsi2026/dsh-task-watchdog) —— 为卡住的 AI 回合提供硬超时：阻断失控的工具调用并强制模型收尾；DeepSeek Harness 插件。
 - [RomanticMysteryLH/dsh-workday-schedule](https://github.com/RomanticMysteryLH/dsh-workday-schedule) —— 为 DSH 自动化任务加上节假日与调休规则：按真实工作日执行，支持「第几个工作日 / 休息日」等组合。
 - [6zev/dsh-self-evolve](https://github.com/6zev/dsh-self-evolve) —— DeepSeek Harness 的 Hermes 风格自学习插件：agent 主动保存技能与经验、自行决定何时反思，按不同节奏做后台复盘，并带台账与撤销。
+- [dataelement/mimico](https://github.com/dataelement/mimico) —— 自托管自治 agent：探索递归自我改进，自己编写工具与插件、创建其他 agent 来推进长期目标，其 agent、插件与会话运行在 DeepSeek Harness 上。

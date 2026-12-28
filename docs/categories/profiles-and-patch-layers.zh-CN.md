@@ -366,3 +366,5 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [Fictional-Historians/dsh-claude-bridge-theme](https://github.com/Fictional-Historians/dsh-claude-bridge-theme) —— 非官方 DeepSeek Harness 隔离工作台模板：Claude 风格主题、Claude Code CLI + DeepSeek 桥接、MCP / Skills 支持、静默启动与回滚。
 - [phoenixlucky/dsh-character-presets](https://github.com/phoenixlucky/dsh-character-presets) —— DeepSeek Harness Web profile 的角色预设包，配套金融、研究、策略、电商与日常协助图标。
 - [cningan/dsh-preset-builder](https://github.com/cningan/dsh-preset-builder) —— 构建自定义 DSH Agent 预设的 GUI 工作区：收集包条目、编辑分组与配置，保存为普通预设声明。
+- [Dstrue/dsh-private-persona](https://github.com/Dstrue/dsh-private-persona) —— 自用 Agent 预设集：目前为一位光学 / 天文 / 太阳物理观测者人设，使用 standard 工具面并带跨会话长期记忆。
+- [Dstrue/dsh-whale-loli-standard](https://github.com/Dstrue/dsh-whale-loli-standard) —— 鲸鱼娘 Agent 预设（三个版本），沿用官方 standard 预设的整套工具面，共用一个会自动维护的长期记忆。

@@ -1351,3 +1351,4 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [minranzhong/dsh-jiajia-hippocampus](https://github.com/minranzhong/dsh-jiajia-hippocampus) —— 给 AI 的长期记忆坐标：本地优先、可追溯、带原文出处；提供记忆子命令、可配置的联合推理执行器与研究预览的视觉记忆工具链。
 - [xiu35909-arch/errata](https://github.com/xiu35909-arch/errata) —— 知错 · Errata：DSH 会话地图与人工质检插件，让 Agent 的错误可见、可改、可复查，并形成防错规则与记忆。
 - [Muhan-Q/dshm-session-folders](https://github.com/Muhan-Q/dshm-session-folders) —— DSHM（DeepSeek Harness 手机端）的按会话标题分组文件夹与自动保存路径切换。
+- [rj-yejianping/dsh-memtree](https://github.com/rj-yejianping/dsh-memtree) —— DeepSeek Harness 的长期记忆：memory-as-file（MEMORY.md、每日笔记、摘要知识），agent 自己写笔记，夜间自动整理，以及带 wikilink 扩展的 BM25 + 向量混合检索。

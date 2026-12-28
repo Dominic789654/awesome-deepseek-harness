@@ -3062,3 +3062,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [stilla-maris/dsh-quote-ask](https://github.com/stilla-maris/dsh-quote-ask) —— 引用即提问：可在主对话或独立的侧边对话中提问，适用于 DeepSeek Harness Desktop。
 - [wphhyan/dsh-autocomplete-desktop](https://github.com/wphhyan/dsh-autocomplete-desktop) —— DeepSeek Harness 的 Codex 风格输入框自动补全：灰色文字提示下一条消息，Tab 采纳为草稿，Esc 关闭（fork 自 xKahnx/dsh-codex-like-composer-autocomplete）。
 - [a-big-fish/dsh-vice-timeline](https://github.com/a-big-fish/dsh-vice-timeline) —— DSH 侧栏插件：跨工作区最近对话时间线、今日对话/所有对话、始终保留未读会话的未读收件箱、带二次确认的今日控制和原生右键会话菜单。
+- [aczure-ops/pingtodo](https://github.com/aczure-ops/pingtodo) —— 给多开 AI 编程工具的 macOS 实时待办工作台：Antigravity / Claude Code / Codex / Cursor / DSH / OpenCode 交付验收、一键回原会话、纯本地 Markdown 真源与多 Worktree 状态感知（Rust + Tauri，免登录零上传）。
+- [FelixJiashengFu/light-qwen-cloud](https://github.com/FelixJiashengFu/light-qwen-cloud) —— Rust 原生 QwenCloud 个人 Token Plan 编程客户端：macOS 通用版、Windows 桌面版与 DeepSeek Harness 侧栏，按模型调节推理强度、逐项确认与可选 YOLO 模式，带本地会话历史。
+- [mikeoborotov/dsh-tinker](https://github.com/mikeoborotov/dsh-tinker) —— DeepSeek Harness 的日常易用性增强：工作区图标、模型 logo、对话标记、profile 样式与更清爽的侧栏。
+- [princeheng778/dsh-hw-hud](https://github.com/princeheng778/dsh-hw-hud) —— 面向 Windows 的 DeepSeek Harness 标题栏硬件 HUD：CPU、内存、GPU、功耗与系统分类，带实时直方图。
+- [shkey/dsh-web-cli](https://github.com/shkey/dsh-web-cli) —— 官方 DeepSeek Harness npm CLI 的轻量回环 Web UI 守护器。
+- [yinhangfeng/dsh-lab](https://github.com/yinhangfeng/dsh-lab) —— DSH 的 out-of-tree 插件集：Dev Kit 提供会话目录、归类与任务状态、会话转交、多设备节点网络与移动端手势，另有可从 Git 仓库同步 DSH 预设的预设管理器。

@@ -1740,3 +1740,12 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [Study0915/dsh-scholar-board](https://github.com/Study0915/dsh-scholar-board) —— 面向 DeepSeek Harness（DSH）的个人学术工作台与可拖拽小组件看板插件：四标签布局、520px 记录抽屉、智能 DOI/arXiv/BibTeX 抓取、隐私安全的 .ics 导出与需确认的 agent 工具。
 - [wxsimon2022/dsh-metaontic-cgi](https://github.com/wxsimon2022/dsh-metaontic-cgi) —— MetaOntic Film｜面向 DeepSeek Harness（DSH）的 Seedance AI 影视导演插件：单个 agent 完成专业镜头语言、创意剧本、分镜、文生视频、图生视频与审核式制作流程。
 - [x1aomuchong/dsh-wsl-terminal](https://github.com/x1aomuchong/dsh-wsl-terminal) —— 为 Windows 侧 DeepSeek Harness（DSH）提供 WSL 终端、Linux 工具链与工作区同步的插件。
+- [chb2060/dsh-qwen-search](https://github.com/chb2060/dsh-qwen-search) —— DeepSeek Harness 的 Qwen Token Plan 网页搜索，额度耗尽时自动回退到官方 DeepSeek Search API。
+- [dd-luka/dsh-pwsh-file](https://github.com/dd-luka/dsh-pwsh-file) —— DSH 插件：pwsh_file 工具把脚本正文写入真实 .ps1 文件后按文件执行，没有命令行转义层、不受约 32KB 限制，param()/using 保持在第一行。
+- [drsxdhy1/dsh-av-watch](https://github.com/drsxdhy1/dsh-av-watch) —— DeepSeek Harness 的视听录带机：同一时钟录制主屏与系统输出，再按大纲扫描并回放带时间码的小窗口（Windows，Python 3.13 x64）。
+- [EncoTime/Model_Scheduler_DSH](https://github.com/EncoTime/Model_Scheduler_DSH) —— DeepSeek Harness 的模型调度器：本地多模型优先级路由、自动故障切换、额度监控与可视化控制台插件。
+- [funny-dog/agent-cleaner](https://github.com/funny-dog/agent-cleaner) —— 面向 AI 编程 agent 的磁盘清理、孤儿 MCP 进程审计与保留注释的配置修复，以 DSH 插件形式提供。
+- [intelfabs/dsh-scheduled-message](https://github.com/intelfabs/dsh-scheduled-message) —— 把正在输入的消息预约稍后发送，或将其转为重复执行的自动化任务。
+- [ityinp/dsh-plugin-customize](https://github.com/ityinp/dsh-plugin-customize) —— DeepSeek Harness 自定义整合包：Git 工作区工具箱（本地分支切换与「提交代码并推送」按钮）和会话项目路径（侧栏显示工作目录）；两个子插件也可独立安装。
+- [ST-Kdream/dsh-better-task](https://github.com/ST-Kdream/dsh-better-task) —— DeepSeek Harness 的可选任务执行补丁：快速输入草稿、环境手册、上下文使用提醒、多工作区任务中心与分离式后台任务。
+- [SuiNa233/petit-planet-flower-layout](https://github.com/SuiNa233/petit-planet-flower-layout) —— DeepSeek Harness 的 Petit Planet 花卉杂交布局计算器：期望产量优化、手动布局对比与蒙特卡洛模拟。

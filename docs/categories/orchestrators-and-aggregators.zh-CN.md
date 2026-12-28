@@ -448,3 +448,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [Bowen-mantou/dsh-chatgpt-supervisor](https://github.com/Bowen-mantou/dsh-chatgpt-supervisor) —— DSH 桌面端插件 + 本地 MCP 桥接：GPT 在原 ChatGPT 会话中规划并独立评审，DSH 负责执行；带只读归档，可选飞书通知。
 - [nas200-timmy/HDSL-WEB](https://github.com/nas200-timmy/HDSL-WEB) —— HDSL 多 agent 启动器的浏览器版：单容器、单端口、单证书同时托管 DSH 及其他 agent CLI，自带终端、插件、版本迁移与聊天页。
 - [HiSeax/dsh-windows-superagent](https://github.com/HiSeax/dsh-windows-superagent) —— 面向 Windows 的多 agent 编排：微信通道、任务票据板、策略驱动的验收与评测工具链。
+- [SMPcosy/dsh-member-manager](https://github.com/SMPcosy/dsh-member-manager) —— DSH 插件：可运行的公司组织架构——部门、工号、M/P 双通道、DAG 任务图派单、审计与成本归因，并带花名册覆盖（显示名、角色、技能与模型）。

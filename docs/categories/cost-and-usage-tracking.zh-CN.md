@@ -678,3 +678,5 @@ _token 用量、成本看板与预算告警插件。_
 - [kun111-web/dsh-youhua](https://github.com/kun111-web/dsh-youhua) —— DeepSeek Harness 使用统计与归档管理插件：Token 总量与明细、活动热力图、模型趋势，以及归档筛选与清理。
 - [rommanssur-dot/dsh-chat-spend](https://github.com/rommanssur-dot/dsh-chat-spend) —— 在 DSH 会话标题栏显示估算的 DeepSeek 对话花费（人民币或卢布），含 token 与模型明细。
 - [seventqiyan/dsh-opencode-cache-router](https://github.com/seventqiyan/dsh-opencode-cache-router) —— 面向 DeepSeek Harness 的 OpenCode Go 账号池、额度失败切换与缓存感知路由。
+- [cyhano/ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) —— DeepSeek Harness 的 token 用量看板：从会话日志生成小时账本，实时计量、堆叠趋势、模型排行与下钻。
+- [lizepeng/dsh-opencode-go-pool](https://github.com/lizepeng/dsh-opencode-go-pool) —— DSH 插件：管理一组 OpenCode Go API key，跟踪 5 小时 / 周 / 月度额度与时间进度，查看 DeepSeek 余额并一键切换 key。
