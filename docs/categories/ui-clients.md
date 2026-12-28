@@ -3090,3 +3090,4 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Spacedust9016/dsh-stillwall](https://github.com/Spacedust9016/dsh-stillwall) — Choose a local photo for DeepSeek Harness conversations; adjust tint, crop and blur while keeping the sidebar solid.
 - [stilla-maris/dsh-quote-ask](https://github.com/stilla-maris/dsh-quote-ask) — Quote it, ask it — in the main chat or a clean side chat. For DeepSeek Harness Desktop.
 - [wphhyan/dsh-autocomplete-desktop](https://github.com/wphhyan/dsh-autocomplete-desktop) — Codex-like composer autocomplete for DeepSeek Harness: gray-text next-message suggestion, Tab to draft, Esc to dismiss (fork of xKahnx/dsh-codex-like-composer-autocomplete).
+- [a-big-fish/dsh-vice-timeline](https://github.com/a-big-fish/dsh-vice-timeline) — DSH sidebar plugin: cross-workspace recent conversations, Today and All chats views, an always-present Unread inbox, confirmed Today controls, and native right-click session actions.

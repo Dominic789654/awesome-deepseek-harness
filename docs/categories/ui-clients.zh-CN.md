@@ -3061,3 +3061,4 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Spacedust9016/dsh-stillwall](https://github.com/Spacedust9016/dsh-stillwall) —— 为 DeepSeek Harness 对话界面选择本地照片作背景，可调色调、裁剪与模糊，同时保持侧栏不透明。
 - [stilla-maris/dsh-quote-ask](https://github.com/stilla-maris/dsh-quote-ask) —— 引用即提问：可在主对话或独立的侧边对话中提问，适用于 DeepSeek Harness Desktop。
 - [wphhyan/dsh-autocomplete-desktop](https://github.com/wphhyan/dsh-autocomplete-desktop) —— DeepSeek Harness 的 Codex 风格输入框自动补全：灰色文字提示下一条消息，Tab 采纳为草稿，Esc 关闭（fork 自 xKahnx/dsh-codex-like-composer-autocomplete）。
+- [a-big-fish/dsh-vice-timeline](https://github.com/a-big-fish/dsh-vice-timeline) —— DSH 侧栏插件：跨工作区最近对话时间线、今日对话/所有对话、始终保留未读会话的未读收件箱、带二次确认的今日控制和原生右键会话菜单。
