@@ -404,4 +404,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [H20Zhang/pixel-glance](https://github.com/H20Zhang/pixel-glance) —— 面向视觉 PDF 与本地 AI agent 的检索与 MCP 记忆：GPU PLAID 多向量检索、BM25 混合检索、300 DPI 裁剪高亮与本地 VLM 重排。
 - [Tianjian/dsh-tencentcloud-mcp](https://github.com/Tianjian/dsh-tencentcloud-mcp) —— 接入腾讯云官方 MCP 服务（CVM、TAT、Lighthouse、COS、AS）的 DeepSeek Harness 插件，提供凭据界面、侧栏状态面板与按需工具。
 - [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) —— 免费免鉴权托管 Streamable HTTP MCP 服务器（`https://iptorch.com/mcp/open`，2 个工具），面向机械类 CPC 领域的美国授权专利（1976 年起，约 720 万条）与 EP 公开文献（1978 年 12 月起）全文检索并返回引用段落。免费版有每日限额；付费专利权利要求图表可选；专有托管服务。
-- [lamg-Chen/omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) —— MIT 许可的本地 stdio MCP 启动器（文档列出 44 个核心工具，最新桌面运行时共 56 个），支持读写、编辑、渲染与翻译 DOCX、XLSX、PPTX、PDF、`.udoc` 以及 Zotero 文献操作。需配合免费 OmniDoc 桌面版（`https://download.omnidoc.top/`）；本地操作无需 API Key，云端整篇翻译与分享需登录账号。
+- [lamg-Chen/omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) —— MIT 许可的本地 stdio MCP 启动器（文档列出 44 个核心工具，最新桌面运行时共 56 个），支持读写、编辑、渲染与翻译 DOCX、XLSX、PPTX、PDF、`.udoc` 以及 Zotero 文献操作。需配合免费专有 OmniDoc 桌面端（`https://download.omnidoc.top/`）；本地操作无需 API Key，云端整篇翻译与分享需登录账号。
