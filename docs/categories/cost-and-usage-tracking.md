@@ -679,3 +679,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [seventqiyan/dsh-opencode-cache-router](https://github.com/seventqiyan/dsh-opencode-cache-router) — OpenCode Go account pool, quota failover and cache-aware routing for DeepSeek Harness.
 - [cyhano/ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) — Token usage dashboard for DeepSeek Harness: hourly ledger from session logs, live metering, stacked trends, model rankings and drilldowns.
 - [lizepeng/dsh-opencode-go-pool](https://github.com/lizepeng/dsh-opencode-go-pool) — DSH plugin that manages a pool of OpenCode Go API keys: 5-hour / weekly / monthly quota tracking with time-progress pace, DeepSeek balance checks and one-click key switching.
+- [d1sable-pc/dsh_balance_CNY_RUB](https://github.com/d1sable-pc/dsh_balance_CNY_RUB) — Balance widget in the chat header showing the account balance in rubles at the Central Bank of Russia rate, plus an estimate of the current session's cost.

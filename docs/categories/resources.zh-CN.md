@@ -59,3 +59,5 @@
 - [PerryLink/dsh-research-bench](https://github.com/PerryLink/dsh-research-bench) —— PerryLink 研究插件的确定性评测数据：引用、统计与论断。
 - [ktk-chaos/local_llm_chaos](https://github.com/ktk-chaos/local_llm_chaos) —— 在消费级硬件上运行本地 AI Agent 的研究日志与实验：基准测试、失败记录、插件与基础设施。
 - [ihuajiu/deepseek-harness-dsh-plugin-security-scan-report-daily](https://github.com/ihuajiu/deepseek-harness-dsh-plugin-security-scan-report-daily) —— DeepSeek Harness 插件生态的每日静态安全扫描日报。
+- [java2coffee/deepseek-harness-101](https://github.com/java2coffee/deepseek-harness-101) —— DeepSeek Harness 中文图文实战教程，从入门使用到源码架构解析。
+- [PPY9991/dsh-data-coach](https://github.com/PPY9991/dsh-data-coach) —— 数据实验室：在 DeepSeek Harness 中从零学习数据分析的互动插件。

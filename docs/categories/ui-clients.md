@@ -3097,3 +3097,18 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [princeheng778/dsh-hw-hud](https://github.com/princeheng778/dsh-hw-hud) — Windows-focused hardware HUD for the DeepSeek Harness title bar: CPU, memory, GPU, power and system categories with live histograms.
 - [shkey/dsh-web-cli](https://github.com/shkey/dsh-web-cli) — Lightweight loopback Web UI supervisor for the official DeepSeek Harness npm CLI.
 - [yinhangfeng/dsh-lab](https://github.com/yinhangfeng/dsh-lab) — Out-of-tree DSH plugin collection: a Dev Kit covering session directory, grouping and task status, session handoff, multi-device node network and mobile gestures, plus a preset manager that syncs DSH presets from Git repositories.
+- [51909058-cpu/ai-state-dock](https://github.com/51909058-cpu/ai-state-dock) — 2.5D desktop companion for Windows that shows live local coding-agent status (Codex, Claude Code, Gemini CLI, DSH), a usage dashboard and ESP32-P4 room-display casting.
+- [Ck-epsilon/aura-folio](https://github.com/Ck-epsilon/aura-folio) — AuraFolio: unofficial Windows desktop shell for DSH with project stacks, turn folding, tool cards and themes, plus an Electron launcher.
+- [jiuchen2026/dsh-pipeline-panel](https://github.com/jiuchen2026/dsh-pipeline-panel) — Sidebar pipeline kanban for DSH: task cards move through stations with acceptance checklists, and a JSON snapshot keeps the AI in the loop.
+- [lijie-gh/dsh-fatfish-toes](https://github.com/lijie-gh/dsh-fatfish-toes) — Whale-girl random pinky-toe stub chat plugin with adjustable probability and a slurred-speech debuff; bilingual.
+- [LINNoot/dsh-pet-bridge](https://github.com/LINNoot/dsh-pet-bridge) — Desktop pet bridge plugin for DSH: local TCP event-driven, with a sidebar toggle and auto-start.
+- [MuratovMikhail/dsh-widget](https://github.com/MuratovMikhail/dsh-widget) — Unofficial Windows desktop status widget for DSH: live agent activity, approvals, subagents and balance, in English, Russian and Chinese, local-only.
+- [QIXIANG-258/dsh-theme-flandre](https://github.com/QIXIANG-258/dsh-theme-flandre) — Flandre Scarlet theme plugin for DSH, compatible with the Web and Desktop clients.
+- [Red1ling/dsh--wardrobe](https://github.com/Red1ling/dsh--wardrobe) — Wardrobe plugin for the DSH whale: add and store your own generated outfits.
+- [riesbri/dshrs](https://github.com/riesbri/dshrs) — Native terminal UI for DeepSeek Harness, written in Rust.
+- [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) — DSH-Grind: a whiteboard tutor for DeepSeek Harness — circle what you did not understand to ask, then explain it back.
+- [sogeisetsu/dsh-openchamber-plugins](https://github.com/sogeisetsu/dsh-openchamber-plugins) — DSH plugins ported from OpenChamber: long-message folding, a model picker with favorites, Mermaid diagrams, selection tools, prompt refinement and a style switcher.
+- [SulerPociato/dsh-interaction-delights](https://github.com/SulerPociato/dsh-interaction-delights) — Local-first interaction extras for DSH: composer triggers, reply-aware stamps, session fortune, runtime receipts, confetti and a settings panel.
+- [Suxeca/dsh-client-ui-session-switcher](https://github.com/Suxeca/dsh-client-ui-session-switcher) — Session switcher for DSH: a Ctrl+K command palette to create, archive, rename and search sessions, plus Ctrl+[ / ] cycling and a VSCode-style shortcut layout.
+- [Unders7/ChatDSH](https://github.com/Unders7/ChatDSH) — Unofficial Chat mode plugin for DSH: a plain DeepSeek-web-style chat with no tools, skills or agent context.
+- [Zaljun/dsh-side-chat](https://github.com/Zaljun/dsh-side-chat) — A hidden, saveable side chat beside any DSH session: inherits the full conversation, read-only by default, and hands results back on confirm.

@@ -158,3 +158,6 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [flyer103/dsh-writing-workbench](https://github.com/flyer103/dsh-writing-workbench) — Writing workbench for DeepSeek Harness: long-form technical writing, review, evolving rules and a WeChat publication handoff.
 - [fuqiang-lab/dsh-markitdown](https://github.com/fuqiang-lab/dsh-markitdown) — Local Microsoft MarkItDown document-to-Markdown conversion for DeepSeek Harness.
 - [LCQixing/dsh-chat-picker](https://github.com/LCQixing/dsh-chat-picker) — Pick chat turns in DeepSeek Harness, then copy, export, forward or share them through LAN or public links.
+- [chosenecho/draw-together](https://github.com/chosenecho/draw-together) — Draw Together: draw on a shared canvas with the AI in DeepSeek Harness, move text boxes, undo edits and save SVG.
+- [chosenecho/write-together](https://github.com/chosenecho/write-together) — Write Together: take turns editing Markdown and TXT with the AI in DeepSeek Harness, rewrite selected passages and undo the AI's edits separately.
+- [sysusicily/dsh-cloudoc](https://github.com/sysusicily/dsh-cloudoc) — Type # in DeepSeek Harness to browse, cite and read Tencent Docs, WPS KDocs and Feishu Docs on demand.

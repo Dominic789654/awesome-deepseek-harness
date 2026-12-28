@@ -403,3 +403,5 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [Hankai233/dsh-mermaid-studio](https://github.com/Hankai233/dsh-mermaid-studio) —— 把 mermaid 代码围栏渲染成图，并把结果缓存到内存与 IndexedDB，同一张图再次出现时不再重新渲染。
 - [ybniaobu/dsh-3d-viewer](https://github.com/ybniaobu/dsh-3d-viewer) —— DSH 侧边栏 3D 模型查看器：支持 FBX、OBJ、glTF/GLB、DAE 与 STL 文件预览。
 - [MagnoStud10/magpie-routing](https://github.com/MagnoStud10/magpie-routing) —— 实时的 Magpie 网关路由可视化，用于 DeepSeek Harness 会话。
+- [lion231226/dsh-graphify-workbench](https://github.com/lion231226/dsh-graphify-workbench) —— 为 DSH 打造的 Graphify 知识图谱工作台：含配套工具、/graphify 命令、网页、守卫、自动索引与 Skill。
+- [Suxeca/dsh-science-map](https://github.com/Suxeca/dsh-science-map) —— DSH 的 Science Map：把研究推理流程编译为可演进、带关卡约束的进化地图的编译器与工具包。

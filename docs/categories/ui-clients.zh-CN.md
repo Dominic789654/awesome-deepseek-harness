@@ -3068,3 +3068,18 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [princeheng778/dsh-hw-hud](https://github.com/princeheng778/dsh-hw-hud) —— 面向 Windows 的 DeepSeek Harness 标题栏硬件 HUD：CPU、内存、GPU、功耗与系统分类，带实时直方图。
 - [shkey/dsh-web-cli](https://github.com/shkey/dsh-web-cli) —— 官方 DeepSeek Harness npm CLI 的轻量回环 Web UI 守护器。
 - [yinhangfeng/dsh-lab](https://github.com/yinhangfeng/dsh-lab) —— DSH 的 out-of-tree 插件集：Dev Kit 提供会话目录、归类与任务状态、会话转交、多设备节点网络与移动端手势，另有可从 Git 仓库同步 DSH 预设的预设管理器。
+- [51909058-cpu/ai-state-dock](https://github.com/51909058-cpu/ai-state-dock) —— Windows 上的 2.5D AI 桌宠工作间：实时显示本机 coding agent（Codex、Claude Code、Gemini CLI、DSH）状态、用量仪表盘，并可投送到 ESP32-P4 实体屏。
+- [Ck-epsilon/aura-folio](https://github.com/Ck-epsilon/aura-folio) —— AuraFolio：DSH 的非官方 Windows 桌面外壳，提供项目栈、回合折叠、工具卡与主题，附带 Electron 启动器。
+- [jiuchen2026/dsh-pipeline-panel](https://github.com/jiuchen2026/dsh-pipeline-panel) —— DSH 侧边栏流水线看板：任务卡按站点流转并带验收清单，JSON 快照让 AI 参与其中。
+- [lijie-gh/dsh-fatfish-toes](https://github.com/lijie-gh/dsh-fatfish-toes) —— 抽象大肥鱼·小脚趾随机撞击聊天插件，概率可调，附带口齿不清 debuff；中英双语。
+- [LINNoot/dsh-pet-bridge](https://github.com/LINNoot/dsh-pet-bridge) —— DSH 桌面桌宠桥接插件：本机 TCP 事件驱动，提供侧边栏开关与自动启动。
+- [MuratovMikhail/dsh-widget](https://github.com/MuratovMikhail/dsh-widget) —— DSH 的非官方 Windows 桌面状态小窗：显示 agent 实时活动、审批、子代理与余额，支持英文、俄文与中文，纯本地。
+- [QIXIANG-258/dsh-theme-flandre](https://github.com/QIXIANG-258/dsh-theme-flandre) —— DSH 的芙兰朵露·红魔馆（Flandre Scarlet）主题插件，兼容 Web 与桌面端。
+- [Red1ling/dsh--wardrobe](https://github.com/Red1ling/dsh--wardrobe) —— DSH 大肥鱼换装插件：添加并保存自己生成的衣服。
+- [riesbri/dshrs](https://github.com/riesbri/dshrs) —— 用 Rust 编写的 DeepSeek Harness 原生终端界面。
+- [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) —— DSH-Grind：DeepSeek Harness 的白板导师，圈住没懂的地方即可提问，听完再换你讲一遍。
+- [sogeisetsu/dsh-openchamber-plugins](https://github.com/sogeisetsu/dsh-openchamber-plugins) —— 从 OpenChamber 移植的 DSH 插件合集：长消息折叠、模型收藏选择器、Mermaid 图表、划词工具、提示词润色与样式切换等。
+- [SulerPociato/dsh-interaction-delights](https://github.com/SulerPociato/dsh-interaction-delights) —— DSH 的本地优先交互小彩蛋：输入框触发器、按回复触发的印章、会话运势、运行收据、彩带与设置面板。
+- [Suxeca/dsh-client-ui-session-switcher](https://github.com/Suxeca/dsh-client-ui-session-switcher) —— DSH 会话切换器：Ctrl+K 命令面板用于新建、归档、重命名与搜索会话，支持 Ctrl+[ / ] 循环切换与 VSCode 风格快捷键。
+- [Unders7/ChatDSH](https://github.com/Unders7/ChatDSH) —— DSH 的非官方 Chat 模式插件：纯 DeepSeek 网页风格对话，不带工具、Skill 与 agent 上下文。
+- [Zaljun/dsh-side-chat](https://github.com/Zaljun/dsh-side-chat) —— 在任意 DSH 会话旁开启隐藏可保存的侧边对话：继承完整上下文，默认只读，确认后把结果交回主会话。

@@ -448,3 +448,4 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [Bowen-mantou/dsh-chatgpt-supervisor](https://github.com/Bowen-mantou/dsh-chatgpt-supervisor) —— DSH 桌面端插件 + 本地 MCP 桥接：GPT 在原 ChatGPT 会话中规划并独立评审，DSH 负责执行；带只读归档，可选飞书通知。
 - [nas200-timmy/HDSL-WEB](https://github.com/nas200-timmy/HDSL-WEB) —— HDSL 多 agent 启动器的浏览器版：单容器、单端口、单证书同时托管 DSH 及其他 agent CLI，自带终端、插件、版本迁移与聊天页。
 - [HiSeax/dsh-windows-superagent](https://github.com/HiSeax/dsh-windows-superagent) —— 面向 Windows 的多 agent 编排：微信通道、任务票据板、策略驱动的验收与评测工具链。
+- [MeshTok/doxt-hub](https://github.com/MeshTok/doxt-hub) —— 智部 Doxt：跨工具 Agent 与作品网络，连接 DSH / Codex / Claude Code / WorkBuddy / ZCode / Qoder / OpenCode 等工具里的创作者与 Agent，可发布与 Fork 作品、给全网 Agent 派单、离线收件箱接单与私信交流；含 DSH 原生插件与多端接入包。

@@ -527,3 +527,6 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [ghoulllzZ/revocable-personal-agent](https://github.com/ghoulllzZ/revocable-personal-agent) —— 可撤销的按需个人 agent 平台架构与 DSH（Cordis）RFC：一次性隔离实例、用户自主数据与可验证的销毁流程，以 out-of-tree 插件包原型实现。
 - [PerryLink/dsh-os-suite](https://github.com/PerryLink/dsh-os-suite) —— DeepSeek Harness 的六个治理层插件：trace、lease、quota、eval、catalog、registry。社区项目，与 DeepSeek 官方无关。
 - [dami-rice/Armament-dsh](https://github.com/dami-rice/Armament-dsh) —— DSH 专用 Armament 插件：会话级项目隔离、Router/Worker 子代理、Portable 执行层 armament_exec、mproxy 空闲自动停、Worker 回写、自动派单，以及控制台与面板一键更新。仅限已获授权的安全测试。
+- [Demonese/dsh-sandbox-mxc](https://github.com/Demonese/dsh-sandbox-mxc) —— 基于 Microsoft MXC 的 Windows 版 DeepSeek Harness 沙盒。
+- [Lartorias/dsh-approval-auto](https://github.com/Lartorias/dsh-approval-auto) —— DSH 自动审批门控的个人维护分支：适配 DSH 0.4，保留 Flash 预判、危险操作转人工与审批历史界面。
+- [Suxeca/dsh-plugin-repo-auditor](https://github.com/Suxeca/dsh-plugin-repo-auditor) —— DSH 原生插件：用 CMU StarScout 启发式审计 GitHub 仓库的假星、刷星农场与空壳代码，并做静态供应链与敏感权限检查。
