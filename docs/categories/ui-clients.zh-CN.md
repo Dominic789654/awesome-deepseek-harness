@@ -3068,7 +3068,6 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [princeheng778/dsh-hw-hud](https://github.com/princeheng778/dsh-hw-hud) —— 面向 Windows 的 DeepSeek Harness 标题栏硬件 HUD：CPU、内存、GPU、功耗与系统分类，带实时直方图。
 - [shkey/dsh-web-cli](https://github.com/shkey/dsh-web-cli) —— 官方 DeepSeek Harness npm CLI 的轻量回环 Web UI 守护器。
 - [yinhangfeng/dsh-lab](https://github.com/yinhangfeng/dsh-lab) —— DSH 的 out-of-tree 插件集：Dev Kit 提供会话目录、归类与任务状态、会话转交、多设备节点网络与移动端手势，另有可从 Git 仓库同步 DSH 预设的预设管理器。
-- [51909058-cpu/ai-state-dock](https://github.com/51909058-cpu/ai-state-dock) —— Windows 上的 2.5D AI 桌宠工作间：实时显示本机 coding agent（Codex、Claude Code、Gemini CLI、DSH）状态、用量仪表盘，并可投送到 ESP32-P4 实体屏。
 - [Ck-epsilon/aura-folio](https://github.com/Ck-epsilon/aura-folio) —— AuraFolio：DSH 的非官方 Windows 桌面外壳，提供项目栈、回合折叠、工具卡与主题，附带 Electron 启动器。
 - [jiuchen2026/dsh-pipeline-panel](https://github.com/jiuchen2026/dsh-pipeline-panel) —— DSH 侧边栏流水线看板：任务卡按站点流转并带验收清单，JSON 快照让 AI 参与其中。
 - [lijie-gh/dsh-fatfish-toes](https://github.com/lijie-gh/dsh-fatfish-toes) —— 抽象大肥鱼·小脚趾随机撞击聊天插件，概率可调，附带口齿不清 debuff；中英双语。
