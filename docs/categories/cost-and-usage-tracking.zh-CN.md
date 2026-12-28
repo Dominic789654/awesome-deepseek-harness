@@ -6,6 +6,7 @@ _token 用量、成本看板与预算告警插件。_
 
 - [CY-W-2000/dsh-phonebox](https://github.com/CY-W-2000/dsh-phonebox) —— PhoneBox 只读看板：余额、今日花费与 token 用量、实时会话状态，提供平板页面、小组件与原生卡片。
 - [qcy-good/turn-cost-footer](https://github.com/qcy-good/turn-cost-footer) —— 在 DSH 完成回合的页脚显示真实单轮人民币成本，由会话日志结合本地价格表折算。
+- [Darvinini-Xray/dsh-burnmap](https://github.com/Darvinini-Xray/dsh-burnmap) —— 在本机按任务拆分 DSH 会话用时与估算费用，定位重复读取、失败重试、频繁压缩和重复测试的具体事件。
 
 - [Sylva1027/waifu-usage](https://github.com/Sylva1027/waifu-usage) — 本地 AI 编程用量看板，汇总多种 Agent 的 Token、模型与使用趋势；提供 Waifu Usage 完整版与 Agent Usage 轻量版。
 - [music875/dsh-model-pulse](https://github.com/music875/dsh-model-pulse) — 通用模型状态条 for dsh-go：峰谷 / 拥堵 / 积分 / 余额，适配 WorkBuddy 及 8 家官方 API。
