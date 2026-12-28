@@ -700,3 +700,4 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [wuqiuwangtian/dsh-tui-skill-mcp-panel](https://github.com/wuqiuwangtian/dsh-tui-skill-mcp-panel) — Visual skill and MCP manager for dsh-TUI: a full-screen scene behind /skill-mcp (M0 probe / M1 skeleton).
 - [Ray-7456/dsh-design-and-film](https://github.com/Ray-7456/dsh-design-and-film) — Two Chinese-first DSH Skills: on-demand lookup in a UI resource library, and conversational product promo films built with Remotion.
 - [rj-yejianping/dsh-skill-pool](https://github.com/rj-yejianping/dsh-skill-pool) — Skill pool for DeepSeek Harness: import skills from files, ZIP, GitHub or GitLab, group them by repo, and choose from a GUI which Agent modes and workspaces load each one.
+- [camik86/dsh-astra-skill-manager](https://github.com/camik86/dsh-astra-skill-manager) — Visual skill manager for DSH: browse global skills by layer and path, then enable, disable or edit them.

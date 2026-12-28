@@ -1352,3 +1352,10 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [xiu35909-arch/errata](https://github.com/xiu35909-arch/errata) —— 知错 · Errata：DSH 会话地图与人工质检插件，让 Agent 的错误可见、可改、可复查，并形成防错规则与记忆。
 - [Muhan-Q/dshm-session-folders](https://github.com/Muhan-Q/dshm-session-folders) —— DSHM（DeepSeek Harness 手机端）的按会话标题分组文件夹与自动保存路径切换。
 - [rj-yejianping/dsh-memtree](https://github.com/rj-yejianping/dsh-memtree) —— DeepSeek Harness 的长期记忆：memory-as-file（MEMORY.md、每日笔记、摘要知识），agent 自己写笔记，夜间自动整理，以及带 wikilink 扩展的 BM25 + 向量混合检索。
+- [2016012036liuyun/dsh-context-safety-kit](https://github.com/2016012036liuyun/dsh-context-safety-kit) —— DSH 插件：上下文快照与回滚，以及增量无压缩上下文归档。
+- [caosu2016/dsh-pc-sync](https://github.com/caosu2016/dsh-pc-sync) —— 通过私有 Git 仓库在多台电脑之间同步 DeepSeek Harness 会话、附件与工作区文件。
+- [chosenecho/memory-together](https://github.com/chosenecho/memory-together) —— 一起记忆 · Memory Together：在 DSH 中跨会话记住写作习惯与项目背景，可随时搜索、核对或暂停长期记忆。
+- [KUKU-0/moon-memory](https://github.com/KUKU-0/moon-memory) —— Moon Memory：DSH 记忆插件，用纯文本文件跨会话、跨设备记录身份、进度与未完成事项；向量检索使用内置本地 ONNX 模型。
+- [Lyagren/dsh-lessons](https://github.com/Lyagren/dsh-lessons) —— 捕获工具失败并召回已确认的经验，提供独立的 Lessons 页面用于复核、事故记录与清理。
+- [QwQBiG/dsh-archive-delete](https://github.com/QwQBiG/dsh-archive-delete) —— DSH 归档会话回收站：批量清理、恢复与存储概览。
+- [yinxingxuwu/dsh-tide-compact](https://github.com/yinxingxuwu/dsh-tide-compact) —— 面向 DeepSeek Harness 的窗口感知、失败即回退的上下文压缩，带工作记忆锚点与原生回退。

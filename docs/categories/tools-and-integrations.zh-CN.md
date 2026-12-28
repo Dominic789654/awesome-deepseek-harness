@@ -1749,3 +1749,6 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [ityinp/dsh-plugin-customize](https://github.com/ityinp/dsh-plugin-customize) —— DeepSeek Harness 自定义整合包：Git 工作区工具箱（本地分支切换与「提交代码并推送」按钮）和会话项目路径（侧栏显示工作目录）；两个子插件也可独立安装。
 - [ST-Kdream/dsh-better-task](https://github.com/ST-Kdream/dsh-better-task) —— DeepSeek Harness 的可选任务执行补丁：快速输入草稿、环境手册、上下文使用提醒、多工作区任务中心与分离式后台任务。
 - [SuiNa233/petit-planet-flower-layout](https://github.com/SuiNa233/petit-planet-flower-layout) —— DeepSeek Harness 的 Petit Planet 花卉杂交布局计算器：期望产量优化、手动布局对比与蒙特卡洛模拟。
+- [jimmypury/dsh-input-modalities-autodetect](https://github.com/jimmypury/dsh-input-modalities-autodetect) —— 依据 provider 元数据探测 DSH 模型的文本与图片输入能力，自动补全第三方模型的输入模态。
+- [LuarAssassin/dsh-miaotu](https://github.com/LuarAssassin/dsh-miaotu) —— DeepSeek Harness 的离线 DWG/DXF CAD 插件，由 Miaotu Rust CLI 驱动。
+- [Suxeca/dsh-literature-library](https://github.com/Suxeca/dsh-literature-library) —— 为 DSH 的学术综述流程提供持久、带鉴权的文献收藏与本地研究知识库。

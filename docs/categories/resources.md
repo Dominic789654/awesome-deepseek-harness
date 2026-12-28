@@ -59,3 +59,5 @@
 - [PerryLink/dsh-research-bench](https://github.com/PerryLink/dsh-research-bench) — Deterministic evaluation data for the PerryLink research plugins: citations, statistics and claims.
 - [ktk-chaos/local_llm_chaos](https://github.com/ktk-chaos/local_llm_chaos) — Research log and experiments on running local AI agents on consumer hardware: benchmarks, failure notes, plugins, and infrastructure.
 - [ihuajiu/deepseek-harness-dsh-plugin-security-scan-report-daily](https://github.com/ihuajiu/deepseek-harness-dsh-plugin-security-scan-report-daily) — Daily static security scan report of the DeepSeek Harness plugin ecosystem.
+- [java2coffee/deepseek-harness-101](https://github.com/java2coffee/deepseek-harness-101) — Chinese illustrated hands-on tutorial for DeepSeek Harness, from first use to source-code architecture.
+- [PPY9991/dsh-data-coach](https://github.com/PPY9991/dsh-data-coach) — Data Lab: an interactive plugin for learning data analysis from scratch inside DeepSeek Harness.

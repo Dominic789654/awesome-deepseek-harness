@@ -158,3 +158,6 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [flyer103/dsh-writing-workbench](https://github.com/flyer103/dsh-writing-workbench) —— DeepSeek Harness 写作工作台：长文技术写作、评审、可演进的规则与微信公众号发布衔接。
 - [fuqiang-lab/dsh-markitdown](https://github.com/fuqiang-lab/dsh-markitdown) —— DeepSeek Harness 的本地 Microsoft MarkItDown 文档转 Markdown 插件。
 - [LCQixing/dsh-chat-picker](https://github.com/LCQixing/dsh-chat-picker) —— 在 DeepSeek Harness 中挑选对话轮次，随后复制、导出、转发或通过局域网 / 公网链接分享。
+- [chosenecho/draw-together](https://github.com/chosenecho/draw-together) —— 一起画画 · Draw Together：在 DeepSeek Harness 的同一张画布上与 AI 接着画，可拖动文本框、撤销修改并保存 SVG。
+- [chosenecho/write-together](https://github.com/chosenecho/write-together) —— 一起写作 · Write Together：在 DeepSeek Harness 中与 AI 轮流编辑 Markdown 与 TXT，可选取段落改写并单独撤销 AI 的修改。
+- [sysusicily/dsh-cloudoc](https://github.com/sysusicily/dsh-cloudoc) —— 在 DeepSeek Harness 中输入 # 按需浏览、引用与阅读腾讯文档、WPS 金山文档及飞书文档。
