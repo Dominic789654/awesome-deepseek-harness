@@ -19,7 +19,7 @@
 - [mirere-ts/dsh-dom-optimizer](https://github.com/mirere-ts/dsh-dom-optimizer) —— 让长对话更轻：浏览器跳过视口外的对话行（DSH Web UI bundle）。
 
 - [axhani/dsh-gpt-sidebar](https://github.com/axhani/dsh-gpt-sidebar) — 在 DSH 右侧栏打开官方 ChatGPT 网页，与当前会话并排；无需 API Key，也不自动同步对话。
-- [DanMo661/DSH-Zui](https://github.com/DanMo661/DSH-Zui) — ZCode 风格 UI 包：双栏模型选择器与思考强度滑杆、Agent 团队切换、带实时子代理卡片的状态胶囊。
+- [DanMo661/dsh-visor](https://github.com/DanMo661/dsh-visor) —— DeepSeek Harness 极光驾驶舱与 ZCode 风格工作流工作台：极光 TPS/多厂商花费/缓存/上下文实时状态条与 Visor 设置、已保存工作流中心与运行卡（`/workflow` 与 SSE 时间线抽屉）、双栏模型与思考滑杆、GLM 额度双环、子智能体状态胶囊及权限配色。
 - [devwangxiaogang/dsh-ink-landscape](https://github.com/devwangxiaogang/dsh-ink-landscape) — DSH 沉浸式皮肤：宣纸水墨山水（溪山书斋）与真实银河照片的星空皮肤（星河渡）。
 - [liufeicc/dsh-split-workspaces](https://github.com/liufeicc/dsh-split-workspaces) — 在 Harness Web UI 里把多个工作区并排平铺，每格一个会话。
 - [snow-palace/dsh-snowpalacetheme](https://github.com/snow-palace/dsh-snowpalacetheme) — 冰雪宫殿主题与字体插件。
