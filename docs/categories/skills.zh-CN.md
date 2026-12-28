@@ -699,3 +699,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Aragami0917/dsh-skill-butler](https://github.com/Aragami0917/dsh-skill-butler) —— 本地优先的 DSH 技能管理器：自动发现、校验式增量更新与依赖安全同步，不保留备份。
 - [luffysolution-svg/sanmu-skills](https://github.com/luffysolution-svg/sanmu-skills) —— 三木科研工作台：Agent Skill 与 MCP 工具，支持检索论文、追溯引用、PDF/PPTX 转 Markdown 以及带出处的图表解读；可用于 DeepSeek Harness、Codex 与 Claude Code。
 - [wuqiuwangtian/dsh-tui-skill-mcp-panel](https://github.com/wuqiuwangtian/dsh-tui-skill-mcp-panel) —— dsh-TUI 的可视化 skill 与 MCP 管理器：/skill-mcp 后的全屏场景（M0 探针 / M1 骨架）。
+- [Ray-7456/dsh-design-and-film](https://github.com/Ray-7456/dsh-design-and-film) —— 两个中文优先的 DSH Skill：按需检索 UI 资源库，以及用 Remotion 制作对话式产品宣传片。
+- [rj-yejianping/dsh-skill-pool](https://github.com/rj-yejianping/dsh-skill-pool) —— DeepSeek Harness 的 Skill 池：从文件、ZIP、GitHub 或 GitLab 导入 skill，按仓库分组，并在图形界面中指定每个 skill 在哪些 Agent 模式与工作区加载。

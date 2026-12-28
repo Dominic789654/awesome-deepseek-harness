@@ -636,3 +636,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [yuowenewouy-eng/MingC](https://github.com/yuowenewouy-eng/MingC) —— 纯提示词式 DSH agent 预设：把想法编译成精确、可验证、可直接粘贴的提示词与规格。
 - [Congxiang1994/dsh-qa-mode](https://github.com/Congxiang1994/dsh-qa-mode) —— DeepSeek Harness 问答模式预设：问答模式下以联网搜索作答，而不启用编码工具链。
 - [ws1234567891011/dsh-interim-narration](https://github.com/ws1234567891011/dsh-interim-narration) —— 让 DeepSeek Harness agent 边工作边叙述：开场说明它如何理解请求，工具批次之间给出简短说明，可在插件页编辑。
+- [A1311981684/dsh-pi-subagent](https://github.com/A1311981684/dsh-pi-subagent) —— 把 Pi 作为 DeepSeek Harness 的进程外子代理后端。
+- [pka666666/dsh-xiaoman-life-kit](https://github.com/pka666666/dsh-xiaoman-life-kit) —— 非官方 DSH 扩展包：单一共享人设、保守记忆守卫与 QQ 生活伴侣桥接。

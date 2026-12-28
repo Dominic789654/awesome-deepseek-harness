@@ -526,3 +526,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [NumerousOne0615/dsh-approval-sound](https://github.com/NumerousOne0615/dsh-approval-sound) —— 当 DeepSeek Harness 需要你审批、选择或回答时播放一段提示音。
 - [ghoulllzZ/revocable-personal-agent](https://github.com/ghoulllzZ/revocable-personal-agent) —— 可撤销的按需个人 agent 平台架构与 DSH（Cordis）RFC：一次性隔离实例、用户自主数据与可验证的销毁流程，以 out-of-tree 插件包原型实现。
 - [PerryLink/dsh-os-suite](https://github.com/PerryLink/dsh-os-suite) —— DeepSeek Harness 的六个治理层插件：trace、lease、quota、eval、catalog、registry。社区项目，与 DeepSeek 官方无关。
+- [dami-rice/Armament-dsh](https://github.com/dami-rice/Armament-dsh) —— DSH 专用 Armament 插件：会话级项目隔离、Router/Worker 子代理、Portable 执行层 armament_exec、mproxy 空闲自动停、Worker 回写、自动派单，以及控制台与面板一键更新。仅限已获授权的安全测试。

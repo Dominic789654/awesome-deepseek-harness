@@ -157,3 +157,4 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [yumo0707/dsh-bio-library](https://github.com/yumo0707/dsh-bio-library) —— biolit：DeepSeek Harness 的个人研究论文库插件。
 - [flyer103/dsh-writing-workbench](https://github.com/flyer103/dsh-writing-workbench) —— DeepSeek Harness 写作工作台：长文技术写作、评审、可演进的规则与微信公众号发布衔接。
 - [fuqiang-lab/dsh-markitdown](https://github.com/fuqiang-lab/dsh-markitdown) —— DeepSeek Harness 的本地 Microsoft MarkItDown 文档转 Markdown 插件。
+- [LCQixing/dsh-chat-picker](https://github.com/LCQixing/dsh-chat-picker) —— 在 DeepSeek Harness 中挑选对话轮次，随后复制、导出、转发或通过局域网 / 公网链接分享。
