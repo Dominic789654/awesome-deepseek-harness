@@ -156,3 +156,4 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [Jokii-Joy/novel-writer](https://github.com/Jokii-Joy/novel-writer) — Mindspace (精神空间): an immersive novel-writing workbench for DeepSeek Harness with chapter trees, immersive editing, AI suggestions, typesetting, import/export, submission wizards and encrypted local storage.
 - [yumo0707/dsh-bio-library](https://github.com/yumo0707/dsh-bio-library) — biolit: personal research paper library plugin for DeepSeek Harness.
 - [flyer103/dsh-writing-workbench](https://github.com/flyer103/dsh-writing-workbench) — Writing workbench for DeepSeek Harness: long-form technical writing, review, evolving rules and a WeChat publication handoff.
+- [fuqiang-lab/dsh-markitdown](https://github.com/fuqiang-lab/dsh-markitdown) — Local Microsoft MarkItDown document-to-Markdown conversion for DeepSeek Harness.

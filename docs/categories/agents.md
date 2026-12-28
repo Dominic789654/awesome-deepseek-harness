@@ -633,3 +633,5 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [reisen0327-sudo/dsh-teacher-mode](https://github.com/reisen0327-sudo/dsh-teacher-mode) — Teacher mode for DeepSeek Harness: a selectable agent preset that interviews the learner about goals and materials, then teaches, writes class notes and quizzes.
 - [cengcengcai-creator/dsh-ruleset](https://github.com/cengcengcai-creator/dsh-ruleset) — Behavioral rule compliance for DeepSeek Harness: one policy drives both prompt injection and evidence-backed three-value checks.
 - [yuowenewouy-eng/MingC](https://github.com/yuowenewouy-eng/MingC) — Prompt-only DSH agent preset that compiles ideas into precise, verifiable, paste-ready prompts and specs.
+- [Congxiang1994/dsh-qa-mode](https://github.com/Congxiang1994/dsh-qa-mode) — Q&A agent preset for DeepSeek Harness: the Q&A mode answers with web search instead of a coding toolchain.
+- [ws1234567891011/dsh-interim-narration](https://github.com/ws1234567891011/dsh-interim-narration) — Makes the DeepSeek Harness agent narrate while it works: an opening about how it reads the request, short notes between tool batches, editable from the plugin page.

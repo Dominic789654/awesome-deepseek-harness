@@ -156,3 +156,4 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [Jokii-Joy/novel-writer](https://github.com/Jokii-Joy/novel-writer) —— 精神空间（Mindspace）：运行在 DeepSeek Harness 中的沉浸式小说写作工作台，包含章节树、沉浸编辑、AI 建议、一键排版、导入导出、投稿向导与加密存档，数据留在本机。
 - [yumo0707/dsh-bio-library](https://github.com/yumo0707/dsh-bio-library) —— biolit：DeepSeek Harness 的个人研究论文库插件。
 - [flyer103/dsh-writing-workbench](https://github.com/flyer103/dsh-writing-workbench) —— DeepSeek Harness 写作工作台：长文技术写作、评审、可演进的规则与微信公众号发布衔接。
+- [fuqiang-lab/dsh-markitdown](https://github.com/fuqiang-lab/dsh-markitdown) —— DeepSeek Harness 的本地 Microsoft MarkItDown 文档转 Markdown 插件。

@@ -402,3 +402,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [Weizhangwangli/real-hand-mcp](https://github.com/Weizhangwangli/real-hand-mcp) —— REAL HAND 现实之手——面向 DeepSeek Harness 及兼容 AI 客户端的公开只读 MCP 连接器，提供洛杉矶机场接送服务信息与起步价。
 - [zzc-2004/dsh-origin-handsoff](https://github.com/zzc-2004/dsh-origin-handsoff) —— 通过 MCP 驱动本机 OriginLab Origin：支持科研图组、统计分析、导出核验与可编辑 OPJU，为 Windows 上的 Origin 与 OriginPro 提供 125 个 MCP 工具。
 - [H20Zhang/pixel-glance](https://github.com/H20Zhang/pixel-glance) —— 面向视觉 PDF 与本地 AI agent 的检索与 MCP 记忆：GPU PLAID 多向量检索、BM25 混合检索、300 DPI 裁剪高亮与本地 VLM 重排。
+- [Tianjian/dsh-tencentcloud-mcp](https://github.com/Tianjian/dsh-tencentcloud-mcp) —— 接入腾讯云官方 MCP 服务（CVM、TAT、Lighthouse、COS、AS）的 DeepSeek Harness 插件，提供凭据界面、侧栏状态面板与按需工具。
