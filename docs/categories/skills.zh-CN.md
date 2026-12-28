@@ -698,3 +698,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Arid-G1FT/anti-derailment-engineering](https://github.com/Arid-G1FT/anti-derailment-engineering) —— 帮助 AI 编程助手在长对话、压缩和交接后核对用户约束、文件版本与交付证据；支持 Codex、DeepSeek Harness 及通用技能。
 - [Aragami0917/dsh-skill-butler](https://github.com/Aragami0917/dsh-skill-butler) —— 本地优先的 DSH 技能管理器：自动发现、校验式增量更新与依赖安全同步，不保留备份。
 - [luffysolution-svg/sanmu-skills](https://github.com/luffysolution-svg/sanmu-skills) —— 三木科研工作台：Agent Skill 与 MCP 工具，支持检索论文、追溯引用、PDF/PPTX 转 Markdown 以及带出处的图表解读；可用于 DeepSeek Harness、Codex 与 Claude Code。
+- [wuqiuwangtian/dsh-tui-skill-mcp-panel](https://github.com/wuqiuwangtian/dsh-tui-skill-mcp-panel) —— dsh-TUI 的可视化 skill 与 MCP 管理器：/skill-mcp 后的全屏场景（M0 探针 / M1 骨架）。

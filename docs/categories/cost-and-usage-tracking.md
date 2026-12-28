@@ -676,3 +676,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [Flem83/dsh-opencode-quota-panel](https://github.com/Flem83/dsh-opencode-quota-panel) — DSH plugin showing OpenCode Go subscription quota (session, weekly, monthly) in the DSH Web UI.
 - [kun111-web/dsh-youhua](https://github.com/kun111-web/dsh-youhua) — Usage statistics and archive management plugins for DeepSeek Harness: token totals and breakdowns, activity heatmap, model trends, plus archive filtering and cleanup.
 - [rommanssur-dot/dsh-chat-spend](https://github.com/rommanssur-dot/dsh-chat-spend) — Estimated DeepSeek chat spending in Chinese yuan or Russian rubles in the DSH session header, with a token and model breakdown.
+- [seventqiyan/dsh-opencode-cache-router](https://github.com/seventqiyan/dsh-opencode-cache-router) — OpenCode Go account pool, quota failover and cache-aware routing for DeepSeek Harness.

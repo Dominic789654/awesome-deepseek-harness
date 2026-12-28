@@ -634,3 +634,5 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [reisen0327-sudo/dsh-teacher-mode](https://github.com/reisen0327-sudo/dsh-teacher-mode) —— DeepSeek Harness 教师模式：可选的 agent 预设，先了解学习者目标与材料，再授课、写课堂笔记并出题测验。
 - [cengcengcai-creator/dsh-ruleset](https://github.com/cengcengcai-creator/dsh-ruleset) —— DeepSeek Harness 行为规则合规插件：一份策略同时驱动提示词注入与带证据的三值校验。
 - [yuowenewouy-eng/MingC](https://github.com/yuowenewouy-eng/MingC) —— 纯提示词式 DSH agent 预设：把想法编译成精确、可验证、可直接粘贴的提示词与规格。
+- [Congxiang1994/dsh-qa-mode](https://github.com/Congxiang1994/dsh-qa-mode) —— DeepSeek Harness 问答模式预设：问答模式下以联网搜索作答，而不启用编码工具链。
+- [ws1234567891011/dsh-interim-narration](https://github.com/ws1234567891011/dsh-interim-narration) —— 让 DeepSeek Harness agent 边工作边叙述：开场说明它如何理解请求，工具批次之间给出简短说明，可在插件页编辑。

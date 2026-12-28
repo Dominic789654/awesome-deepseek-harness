@@ -1734,3 +1734,9 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [ralphtc/dsh-browser](https://github.com/ralphtc/dsh-browser) —— DeepSeek Harness 浏览器自动化：观看 Chrome 操作、接管标签页、审批敏感动作，并按桌面与手机尺寸测试网页应用。
 - [rgdsgz/eda-gateway](https://github.com/rgdsgz/eda-gateway) —— 面向 JLCEDA / EasyEDA Pro Run API Gateway 的 DeepSeek Harness 插件：自动配置 MCP、内置网关桥接、DSH skill 与连接诊断。
 - [zl2860/dsh-sample-code-ocr](https://github.com/zl2860/dsh-sample-code-ocr) —— DSH 插件：读取样本管标签，提供持久化复核库与按盒导出 CSV。
+- [MokoKing666/dsh-davinci-qing](https://github.com/MokoKing666/dsh-davinci-qing) —— 面向 DaVinci Resolve Studio 21.2.2 的 Tri-Mode + Color Node Lab 插件（76 个工具）：逐节点 SetCDL、DRX 骨架库、实时更新的 DCTL 节点、可选的 GUI 节点快捷键、ImageBlock 预览与四重安全校验；兼容 DSH 0.4.0-rc.1。
+- [olegedly/dsh-plugin-brave-cdp](https://github.com/olegedly/dsh-plugin-brave-cdp) —— 通过 Chrome DevTools Protocol 驱动本机正在运行的 Brave 浏览器的 DSH 工具。
+- [rzakbrodalko/dsh-mail-plugin](https://github.com/rzakbrodalko/dsh-mail-plugin) —— DeepSeek Harness 的 agent 辅助邮件插件：通过 IMAP 读取并监视邮箱、在绑定账号的会话中起草 multipart HTML 回复，发送前需人工审核。
+- [Study0915/dsh-scholar-board](https://github.com/Study0915/dsh-scholar-board) —— 面向 DeepSeek Harness（DSH）的个人学术工作台与可拖拽小组件看板插件：四标签布局、520px 记录抽屉、智能 DOI/arXiv/BibTeX 抓取、隐私安全的 .ics 导出与需确认的 agent 工具。
+- [wxsimon2022/dsh-metaontic-cgi](https://github.com/wxsimon2022/dsh-metaontic-cgi) —— MetaOntic Film｜面向 DeepSeek Harness（DSH）的 Seedance AI 影视导演插件：单个 agent 完成专业镜头语言、创意剧本、分镜、文生视频、图生视频与审核式制作流程。
+- [x1aomuchong/dsh-wsl-terminal](https://github.com/x1aomuchong/dsh-wsl-terminal) —— 为 Windows 侧 DeepSeek Harness（DSH）提供 WSL 终端、Linux 工具链与工作区同步的插件。

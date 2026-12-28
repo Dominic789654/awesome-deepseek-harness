@@ -3056,3 +3056,8 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [so1lab/dsh-pet-so1-interactions](https://github.com/so1lab/dsh-pet-so1-interactions) —— dsh-pet 的 SO1 交互扩展：桌宠可感知鼠标、文件、窗口与 QQ 消息，真正参与桌面上发生的事，保留原有角色与性格并可自由搭配动作和台词。
 - [xinyang20/dsh-campus-seu](https://github.com/xinyang20/dsh-campus-seu) —— 东南大学校园主题插件：校园配色、九龙湖与四牌楼风景，可选「叮东」，适配 DSH Web。
 - [yasaxiwind/dsh-focus-world](https://github.com/yasaxiwind/dsh-focus-world) —— DeepSeek Harness 的安静专注伴侣：专注时段、成长中的小岛、发现、统计、环境音与只读状态工具。
+- [LaBravel/DSH4Pixel11](https://github.com/LaBravel/DSH4Pixel11) —— 为 Pixel 11 定制的 DeepSeek Harness 手机客户端：基于开源 dsh-go 改写并精简，接入本地 Gemini Nano，提供定制任务、私有数据采集与选择性记忆库。
+- [sisishiliumiao/dsh-placeholder-roast](https://github.com/sisishiliumiao/dsh-placeholder-roast) —— DSH 输入框吐槽插件：用上一轮回复生成一句欠欠的占位提示，带可编辑的人设入口。
+- [Spacedust9016/dsh-stillwall](https://github.com/Spacedust9016/dsh-stillwall) —— 为 DeepSeek Harness 对话界面选择本地照片作背景，可调色调、裁剪与模糊，同时保持侧栏不透明。
+- [stilla-maris/dsh-quote-ask](https://github.com/stilla-maris/dsh-quote-ask) —— 引用即提问：可在主对话或独立的侧边对话中提问，适用于 DeepSeek Harness Desktop。
+- [wphhyan/dsh-autocomplete-desktop](https://github.com/wphhyan/dsh-autocomplete-desktop) —— DeepSeek Harness 的 Codex 风格输入框自动补全：灰色文字提示下一条消息，Tab 采纳为草稿，Esc 关闭（fork 自 xKahnx/dsh-codex-like-composer-autocomplete）。

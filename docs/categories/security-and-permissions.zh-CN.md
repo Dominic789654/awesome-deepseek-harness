@@ -525,3 +525,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [HelloWorldNock/dsh-readonly-mode](https://github.com/HelloWorldNock/dsh-readonly-mode) —— DSH 输入框的按会话只读开关：开启后该会话只能读取，写入、shell、委派与生成在运行前即被拒绝。
 - [NumerousOne0615/dsh-approval-sound](https://github.com/NumerousOne0615/dsh-approval-sound) —— 当 DeepSeek Harness 需要你审批、选择或回答时播放一段提示音。
 - [ghoulllzZ/revocable-personal-agent](https://github.com/ghoulllzZ/revocable-personal-agent) —— 可撤销的按需个人 agent 平台架构与 DSH（Cordis）RFC：一次性隔离实例、用户自主数据与可验证的销毁流程，以 out-of-tree 插件包原型实现。
+- [PerryLink/dsh-os-suite](https://github.com/PerryLink/dsh-os-suite) —— DeepSeek Harness 的六个治理层插件：trace、lease、quota、eval、catalog、registry。社区项目，与 DeepSeek 官方无关。

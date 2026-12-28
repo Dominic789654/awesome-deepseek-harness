@@ -408,3 +408,4 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [dengzhiheng666/dsh-data-studio](https://github.com/dengzhiheng666/dsh-data-studio) — Native Data Studio for DeepSeek Harness: SQL, pivots, charts, dashboards, reports, automation, agent tools and a bilingual guided tour.
 - [Hankai233/dsh-mermaid-studio](https://github.com/Hankai233/dsh-mermaid-studio) — Renders mermaid code fences to diagrams and caches results in memory and IndexedDB, so a repeated diagram skips re-rendering.
 - [ybniaobu/dsh-3d-viewer](https://github.com/ybniaobu/dsh-3d-viewer) — DSH sidebar plugin for previewing 3D models: FBX, OBJ, glTF/GLB, DAE and STL.
+- [MagnoStud10/magpie-routing](https://github.com/MagnoStud10/magpie-routing) — Live Magpie gateway routing visualizer for DeepSeek Harness sessions.
