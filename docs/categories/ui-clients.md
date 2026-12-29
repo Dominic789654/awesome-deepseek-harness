@@ -3129,3 +3129,10 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [schvinkk/KK-GO-DSH-Desktop](https://github.com/schvinkk/KK-GO-DSH-Desktop) — Windows desktop client packaging project for the DSH kernel, with a bundled Node.js runtime and dependencies.
 - [XuHeng912/dsh-workspace-session-categories](https://github.com/XuHeng912/dsh-workspace-session-categories) — DSH plugin: collapsible category folders for conversations inside each workspace sidebar, with a local category management panel.
 - [zyfgood/dsh-mobile](https://github.com/zyfgood/dsh-mobile) — DSH mobile web UI: browse all sessions and continue conversations from a phone on the same LAN.
+- [abcd0707/DSH-Lite](https://github.com/abcd0707/DSH-Lite) — Experimental Android client for DeepSeek Harness running a headless Ubuntu environment with Husk and device GPU support; unrelated to DSH Go.
+- [Administrator-Y/dsh-workbench-plus](https://github.com/Administrator-Y/dsh-workbench-plus) — DSH plugin adding shell auto-detection to the New terminal menu, bottom docking for the right sidebar, left-click handling for local file links, and a session status bar.
+- [HelloQingTao/dsh-image-lightbox-plus](https://github.com/HelloQingTao/dsh-image-lightbox-plus) — Enhances the DSH conversation image viewer with zoom, pan, copy, download and pin-to-chat.
+- [laurence8023/dsh-infinite-genx-ui-hider](https://github.com/laurence8023/dsh-infinite-genx-ui-hider) — Hides UI contributed by Infinite Gen series plugins in DSH: badge, sidebar panel entry and View tabs.
+- [LiangshouX/dsh-ide-workbench](https://github.com/LiangshouX/dsh-ide-workbench) — JetBrains-style IDE workbench for DSH with Project, Commit, Git and Terminal tool windows, an embedded editor, chat file links and send-to-chat.
+- [yuan-xin-9997/dsh-ai-suggestion](https://github.com/yuan-xin-9997/dsh-ai-suggestion) — Predicts the next message as gray ghost text in the empty DSH composer; Tab accepts, Esc dismisses, nothing is sent automatically.
+- [zzxxchen/WhiteSur-Titlebar-for-DSH](https://github.com/zzxxchen/WhiteSur-Titlebar-for-DSH) — WhiteSur-style titlebar window buttons for DSH Desktop on Linux.

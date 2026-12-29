@@ -525,3 +525,4 @@ _Permission rules, approval review, security audits, and policy-check plugins._
 - [Demonese/dsh-sandbox-mxc](https://github.com/Demonese/dsh-sandbox-mxc) — Windows sandbox for DeepSeek Harness based on Microsoft MXC.
 - [Lartorias/dsh-approval-auto](https://github.com/Lartorias/dsh-approval-auto) — Personally maintained fork of a DSH auto-approval gate: adapted to DSH 0.4, keeps Flash pre-screening, risky-step escalation to a human and an approval-history UI.
 - [Suxeca/dsh-plugin-repo-auditor](https://github.com/Suxeca/dsh-plugin-repo-auditor) — DSH native plugin that audits GitHub repositories for fake stars, stargazer bot farms and hollow codebases using CMU StarScout heuristics, plus static supply-chain and sensitive-permission inspection.
+- [Raynon/dsh-plan-guard](https://github.com/Raynon/dsh-plan-guard) — Host-side DSH guard that blocks confirmation cards when the workspace has no visible plan text.

@@ -530,3 +530,4 @@ _权限规则、审批复核、安全审计与调用前 policy-check 插件。_
 - [Demonese/dsh-sandbox-mxc](https://github.com/Demonese/dsh-sandbox-mxc) —— 基于 Microsoft MXC 的 Windows 版 DeepSeek Harness 沙盒。
 - [Lartorias/dsh-approval-auto](https://github.com/Lartorias/dsh-approval-auto) —— DSH 自动审批门控的个人维护分支：适配 DSH 0.4，保留 Flash 预判、危险操作转人工与审批历史界面。
 - [Suxeca/dsh-plugin-repo-auditor](https://github.com/Suxeca/dsh-plugin-repo-auditor) —— DSH 原生插件：用 CMU StarScout 启发式审计 GitHub 仓库的假星、刷星农场与空壳代码，并做静态供应链与敏感权限检查。
+- [Raynon/dsh-plan-guard](https://github.com/Raynon/dsh-plan-guard) —— DSH 的 Host 端守卫：工作区没有可见方案文本时阻止确认卡片。

@@ -412,3 +412,4 @@ _Plugins that turn data / results into charts, diagrams, dashboards._
 - [MagnoStud10/magpie-routing](https://github.com/MagnoStud10/magpie-routing) — Live Magpie gateway routing visualizer for DeepSeek Harness sessions.
 - [lion231226/dsh-graphify-workbench](https://github.com/lion231226/dsh-graphify-workbench) — Graphify knowledge-graph workbench built for DSH: its tools, /graphify command, web page, guard, auto-index and skill.
 - [Suxeca/dsh-science-map](https://github.com/Suxeca/dsh-science-map) — Science Map for DSH: a compiler and toolkit that turns a research reasoning flow into an evolving, gated evolution map.
+- [ryzn0518/dsh-shareboard](https://github.com/ryzn0518/dsh-shareboard) — DSH plugin for interactive HTML dashboards with private drafts, version history and invite-only sharing.

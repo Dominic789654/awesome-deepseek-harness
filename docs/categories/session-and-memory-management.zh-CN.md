@@ -1363,3 +1363,8 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [liudiw/ez-dsh-memo](https://github.com/liudiw/ez-dsh-memo) —— DeepSeek Harness 的便签墙：markdown 笔记、分类、提醒、wiki 链接与 fast-note-sync 镜像。
 - [bingwenwen05-lab/dsh-session-delete-ng](https://github.com/bingwenwen05-lab/dsh-session-delete-ng) —— 为 DSH 0.4 重做的侧栏会话删除插件：经宿主 deleteSession 删除会话及其子代理会话，并清理投影缓存与 spill 残留。
 - [fzx261213/dsh-context-compressor](https://github.com/fzx261213/dsh-context-compressor) —— DSH Go 原生与 Web/桌面端上下文压缩插件：Host 级工具结果瘦身、PTC 折叠、前缀缓存稳定与提前压缩，共享设置与统计。
+- [aivu501/dsh-session-archive](https://github.com/aivu501/dsh-session-archive) —— DSH 会话归档管理插件。
+- [hsr0719/dsh-plugin-memory-bridge](https://github.com/hsr0719/dsh-plugin-memory-bridge) —— 零依赖的 DSH 插件：虚拟内存压缩、跨会话项目记忆与上下文概要编译，不调用模型。
+- [xiaobaga281/dsh-silky](https://github.com/xiaobaga281/dsh-silky) —— 轻量性能插件，让 DSH 的长会话与长时间运行保持顺滑：离屏消息跳过排版、空闲时回收缓冲、后台暂停装饰动效与启动预热会话。
+- [yuan-xin-9997/dsh-global-session-search](https://github.com/yuan-xin-9997/dsh-global-session-search) —— 搜索全部 DSH 会话内容：兼容中文的精确匹配、分组摘要与跳转到会话，仅在本地 Web UI 运行。
+- [ztan4706/dsh-handoff-torch](https://github.com/ztan4706/dsh-handoff-torch) —— DSH 插件：会话到线时自动交接、起下一棒，并保留可回看的链路。

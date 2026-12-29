@@ -707,3 +707,5 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [ai-magpie/agent-skills-template](https://github.com/ai-magpie/agent-skills-template) —— skill 优先的 Agent Skills 模板：在 skills/ 下加一个目录、跑一条校验命令即可用 npx skills 安装；兼容 Claude Code、Codex、DSH 等 SKILL.md 宿主。
 - [sevastopol36/dsh-skill-conversation-mirror](https://github.com/sevastopol36/dsh-skill-conversation-mirror) —— DSH 用户 skill：为 DSH 会话、profile、skill 与附件提供实时异地镜像、定时备份、删除守卫与恢复流程。
 - [sevastopol36/dsh-skill-eye-tracking-analysis](https://github.com/sevastopol36/dsh-skill-eye-tracking-analysis) —— DSH 用户 skill：视频眼动（VOG）分析——时间基准诊断、x-t / y-t / x-y 视图、跨缺口扫视检测与检测审计。
+- [wushenjiaotu-ui/autocad-master](https://github.com/wushenjiaotu-ui/autocad-master) —— 面向 DeepSeek / DSH 的 Skill：AutoCAD/DXF 国标工程制图、GB 50017 结构验算、STRtree 碰撞审计与 Word OMML 计算书。
+- [ZZR-rui-997/dsh-project-dept](https://github.com/ZZR-rui-997/dsh-project-dept) —— project-dept skill 及注册它的 bundle：开场闸门、带独立盲审的三层验收、基线自查与交付台账。

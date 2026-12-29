@@ -640,3 +640,7 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [pka666666/dsh-xiaoman-life-kit](https://github.com/pka666666/dsh-xiaoman-life-kit) —— 非官方 DSH 扩展包：单一共享人设、保守记忆守卫与 QQ 生活伴侣桥接。
 - [ZzimaR/cete](https://github.com/ZzimaR/cete) —— DeepSeek Harness 的原生多 agent 工作台与团队房间。
 - [xlennart/dsh-goal-mode-enhance](https://github.com/xlennart/dsh-goal-mode-enhance) —— 为 DSH 提供可视化 goal 模式：Goal 栏、头部入口、设置页（历史与多会话总览）以及 goal_overview 模型工具。
+- [arsenyajurist-sudo/legal-department-ru](https://github.com/arsenyajurist-sudo/legal-department-ru) —— 面向俄罗斯法律的 AI 员工法务部门：多个部门与角色、流水线、演示与测试；非法律意见。
+- [SYSUCY/dsh-agent-hub](https://github.com/SYSUCY/dsh-agent-hub) —— DSH 右侧栏插件：自动发现本机 AI agent，按需勾选，只读探测官方额度，展示本地用量统计、每日免费权益与任务路由。
+- [tanson515/dsh-dazongguan](https://github.com/tanson515/dsh-dazongguan) —— 大总管：把 DSH 变成贾维斯式自主代理，统一管理本机多个 agent 与任务，学习习惯与分工，自动巡检、派活、跟进与验收。
+- [yuan-xin-9997/dsh-side-reviewer](https://github.com/yuan-xin-9997/dsh-side-reviewer) —— 把对话中的一条消息交给独立审查会话检查产物：同模型、同推理强度，但独立上下文、共享工作区。
