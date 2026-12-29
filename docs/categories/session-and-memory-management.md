@@ -1361,3 +1361,5 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [Lyagren/dsh-lessons](https://github.com/Lyagren/dsh-lessons) — Captures tool failures, recalls approved lessons and opens a dedicated Lessons page for review, incidents and cleanup.
 - [QwQBiG/dsh-archive-delete](https://github.com/QwQBiG/dsh-archive-delete) — Archived-session trash for DSH: batch cleanup, restore and a storage overview.
 - [yinxingxuwu/dsh-tide-compact](https://github.com/yinxingxuwu/dsh-tide-compact) — Window-aware, fail-closed context compaction for DeepSeek Harness with working-memory anchors and a native fallback.
+- [dicksontsang/dsh-session-holders](https://github.com/dicksontsang/dsh-session-holders) — DSH plugin that shows which DSH instance (desktop app or dsh web) currently holds each session.
+- [liudiw/ez-dsh-memo](https://github.com/liudiw/ez-dsh-memo) — Sticky-note wall for DeepSeek Harness: markdown notes, categories, reminders, wiki links and fast-note-sync mirroring.

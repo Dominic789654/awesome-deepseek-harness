@@ -702,3 +702,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [Ray-7456/dsh-design-and-film](https://github.com/Ray-7456/dsh-design-and-film) —— 两个中文优先的 DSH Skill：按需检索 UI 资源库，以及用 Remotion 制作对话式产品宣传片。
 - [rj-yejianping/dsh-skill-pool](https://github.com/rj-yejianping/dsh-skill-pool) —— DeepSeek Harness 的 Skill 池：从文件、ZIP、GitHub 或 GitLab 导入 skill，按仓库分组，并在图形界面中指定每个 skill 在哪些 Agent 模式与工作区加载。
 - [camik86/dsh-astra-skill-manager](https://github.com/camik86/dsh-astra-skill-manager) —— DSH 可视化 Skill 管理：按层级与路径浏览全局 Skill，并可启停、编辑。
+- [baozi-skills/video-compliance-skill](https://github.com/baozi-skills/video-compliance-skill) —— 多模态电商短视频合规预审的 Agent Skill，附本地交互式复核工作站（MIT）。

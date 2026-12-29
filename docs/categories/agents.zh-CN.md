@@ -638,3 +638,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [ws1234567891011/dsh-interim-narration](https://github.com/ws1234567891011/dsh-interim-narration) —— 让 DeepSeek Harness agent 边工作边叙述：开场说明它如何理解请求，工具批次之间给出简短说明，可在插件页编辑。
 - [A1311981684/dsh-pi-subagent](https://github.com/A1311981684/dsh-pi-subagent) —— 把 Pi 作为 DeepSeek Harness 的进程外子代理后端。
 - [pka666666/dsh-xiaoman-life-kit](https://github.com/pka666666/dsh-xiaoman-life-kit) —— 非官方 DSH 扩展包：单一共享人设、保守记忆守卫与 QQ 生活伴侣桥接。
+- [ZzimaR/cete](https://github.com/ZzimaR/cete) —— DeepSeek Harness 的原生多 agent 工作台与团队房间。

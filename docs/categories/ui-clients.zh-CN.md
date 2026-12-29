@@ -3082,3 +3082,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Suxeca/dsh-client-ui-session-switcher](https://github.com/Suxeca/dsh-client-ui-session-switcher) —— DSH 会话切换器：Ctrl+K 命令面板用于新建、归档、重命名与搜索会话，支持 Ctrl+[ / ] 循环切换与 VSCode 风格快捷键。
 - [Unders7/ChatDSH](https://github.com/Unders7/ChatDSH) —— DSH 的非官方 Chat 模式插件：纯 DeepSeek 网页风格对话，不带工具、Skill 与 agent 上下文。
 - [Zaljun/dsh-side-chat](https://github.com/Zaljun/dsh-side-chat) —— 在任意 DSH 会话旁开启隐藏可保存的侧边对话：继承完整上下文，默认只读，确认后把结果交回主会话。
+- [Miguel156/dsh-blupy](https://github.com/Miguel156/dsh-blupy) —— Blupy：DeepSeek Harness 的小蓝鲸桌面伙伴。
+- [RohanAwhad/dsh-inline-comments](https://github.com/RohanAwhad/dsh-inline-comments) —— 面向 DeepSeek Harness 原生输入框的引用式行内评论。
+- [SunkDiagram1865/dsh-plugin-codex-slider](https://github.com/SunkDiagram1865/dsh-plugin-codex-slider) —— Codex 风格的 DeepSeek Harness 模型与推理强度滑条插件：支持拖动交互，长按 ∞ 可锁定 Persistent 最高档。
+- [westanke/dsh-Chat](https://github.com/westanke/dsh-Chat) —— 手机远程操控 DeepSeek Harness 的原生客户端（Android / iOS / 鸿蒙）：查看会话、继续对话、处理审批、管理文件，无需公网 IP。
+- [ZhaoBody/dsh-terminal-workbench](https://github.com/ZhaoBody/dsh-terminal-workbench) —— DeepSeek Harness 的终端工作台：单插件实现三栏布局与自绘 xterm 渲染，替代 ui-layout 与 ui-sidebar-terminal。
+- [ZTOLH/dsh-effort-slider-pro](https://github.com/ZTOLH/dsh-effort-slider-pro) —— DSH 推理等级滑条，附五档速度模式与 Ultra 小组讨论模式。

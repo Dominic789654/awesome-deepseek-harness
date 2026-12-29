@@ -1359,3 +1359,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [Lyagren/dsh-lessons](https://github.com/Lyagren/dsh-lessons) —— 捕获工具失败并召回已确认的经验，提供独立的 Lessons 页面用于复核、事故记录与清理。
 - [QwQBiG/dsh-archive-delete](https://github.com/QwQBiG/dsh-archive-delete) —— DSH 归档会话回收站：批量清理、恢复与存储概览。
 - [yinxingxuwu/dsh-tide-compact](https://github.com/yinxingxuwu/dsh-tide-compact) —— 面向 DeepSeek Harness 的窗口感知、失败即回退的上下文压缩，带工作记忆锚点与原生回退。
+- [dicksontsang/dsh-session-holders](https://github.com/dicksontsang/dsh-session-holders) —— DSH 插件：显示每个会话当前由哪个 DSH 实例持有（桌面应用或 dsh web）。
+- [liudiw/ez-dsh-memo](https://github.com/liudiw/ez-dsh-memo) —— DeepSeek Harness 的便签墙：markdown 笔记、分类、提醒、wiki 链接与 fast-note-sync 镜像。
