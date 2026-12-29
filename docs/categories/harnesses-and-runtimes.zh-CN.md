@@ -1336,3 +1336,5 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [379385796-sys/dsh-environment-packer](https://github.com/379385796-sys/dsh-environment-packer) —— DSH 离线全环境备份：保存为结构化文件夹，由 agent 读取并用自然语言恢复。仅做打包：无恢复 CLI、不打 ZIP 包、不保存 API key；备份内含 agent 可读索引与校验契约。
 - [whit3rabbit/oh-my-bundsh](https://github.com/whit3rabbit/oh-my-bundsh) —— 默认私密的编码 agent，预先启用常用插件，基于 DeepSeek Harness 与 Bun 构建。
 - [ruyi-do/ruyi](https://github.com/ruyi-do/ruyi) —— DeepSeek 原生、效果驱动的编码 agent 运行时：仅追加的 SQLite 事件日志、确定性内核，以及负责执行、权限仲裁、快照回滚、崩溃恢复与 OS 沙箱的 Go 宿主。
+- [XiaoleC05/dsh-harness-engines](https://github.com/XiaoleC05/dsh-harness-engines) —— DSH 插件：把每个会话绑定到单一引擎，如 Kimi Code、Claude Code、Codex、ZCode、MiniMax Code、Antigravity、Grok Build、OpenCode、Oh My Pi 或原生 DeepSeek。
+- [yoookas/dsh-docker](https://github.com/yoookas/dsh-docker) —— 跟踪上游 deepseek-harness 的 devtools 标签，自动构建带 OpenSSH 与 gh 的镜像并发布到 Release。

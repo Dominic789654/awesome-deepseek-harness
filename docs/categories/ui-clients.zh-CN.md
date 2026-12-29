@@ -3100,3 +3100,10 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [schvinkk/KK-GO-DSH-Desktop](https://github.com/schvinkk/KK-GO-DSH-Desktop) —— DSH 内核的 Windows 桌面客户端打包工程，内置 Node.js 运行时与依赖。
 - [XuHeng912/dsh-workspace-session-categories](https://github.com/XuHeng912/dsh-workspace-session-categories) —— DSH 插件：每个工作区侧栏内的会话可折叠分类文件夹，附本地分类管理面板。
 - [zyfgood/dsh-mobile](https://github.com/zyfgood/dsh-mobile) —— DSH 移动端 Web UI：同一局域网内用手机浏览全部会话并继续对话。
+- [abcd0707/DSH-Lite](https://github.com/abcd0707/DSH-Lite) —— 实验性 Android 客户端，在无头 Ubuntu 环境中运行 DeepSeek Harness，支持 Husk 与设备 GPU；与 DSH Go 无关。
+- [Administrator-Y/dsh-workbench-plus](https://github.com/Administrator-Y/dsh-workbench-plus) —— DSH 插件：终端菜单自动探测本机 shell、右侧栏可停靠到底部、本地文件链接左键处理，并提供会话状态栏。
+- [HelloQingTao/dsh-image-lightbox-plus](https://github.com/HelloQingTao/dsh-image-lightbox-plus) —— 增强 DSH 会话图片查看器：缩放、拖动、复制、下载与钉到对话。
+- [laurence8023/dsh-infinite-genx-ui-hider](https://github.com/laurence8023/dsh-infinite-genx-ui-hider) —— 隐藏 DSH 中 Infinite Gen（IG）系列插件注入的界面：角标、侧栏入口与 View 标签页。
+- [LiangshouX/dsh-ide-workbench](https://github.com/LiangshouX/dsh-ide-workbench) —— JetBrains 风格 IDE 工作台：Project、Commit、Git、Terminal 工具窗口，内嵌编辑器，聊天文件链接与发送到对话。
+- [yuan-xin-9997/dsh-ai-suggestion](https://github.com/yuan-xin-9997/dsh-ai-suggestion) —— 在空的 DSH 输入框内以灰色 ghost text 预测下一条消息；Tab 接受，Esc 忽略，不会自动发送。
+- [zzxxchen/WhiteSur-Titlebar-for-DSH](https://github.com/zzxxchen/WhiteSur-Titlebar-for-DSH) —— 为 Linux 上的 DSH Desktop 提供 WhiteSur 风格标题栏窗口按钮。

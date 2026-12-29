@@ -403,3 +403,4 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [gsskvn/dsh-qq](https://github.com/gsskvn/dsh-qq) —— 面向 DeepSeek Harness 的净室实现、零依赖、多实例 QQ 官方机器人插件。
 - [floatinghotpot/dsh-whale-link](https://github.com/floatinghotpot/dsh-whale-link) —— WhaleLink 插件：用语音从手机或任意浏览器遥控 DSH 智能体，回复直接朗读；出站加密隧道，无需公网 IP。
 - [Andrew1517H/qq-bridge](https://github.com/Andrew1517H/qq-bridge) —— QQ 群归档、群上下文拼接、OneBot 11 / LLBot（NTQQ）适配与 DSH 插件的 TypeScript 工具包。
+- [LeeonDaa/dsh-gitcode-region-bridge](https://github.com/LeeonDaa/dsh-gitcode-region-bridge) —— DSH 插件：把 GitCode Issue 房间作为区域 agent 邮箱，提供按地址收发工具、兼容 ChatBridge gcchat:v1，并带插件内配置页。

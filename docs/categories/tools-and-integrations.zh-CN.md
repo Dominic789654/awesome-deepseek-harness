@@ -1770,3 +1770,8 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [xubai3214/dsh-mailkit](https://github.com/xubai3214/dsh-mailkit) —— 面向 DeepSeek Harness 的轻量多账号 IMAP/SMTP 邮件工具：列出、读取与经审批发送。
 - [zdzbzhz/dsh-whale-toolkit](https://github.com/zdzbzhz/dsh-whale-toolkit) —— 鲸鱼工具箱：本地优先的人格核心、分层记忆、跨会话回忆、情绪（后台尺子）、编排增强与并行会话窗口，以 DSH 插件形式提供。
 - [stulin/bank-recon-workpaper](https://github.com/stulin/bank-recon-workpaper) —— 本地优先的 DSH 插件：按精确的带符号金额和含端点的日期窗口，对银行流水与总账 CSV 做一对一匹配，生成供人工复核的 XLSX 底稿与 JSON 快照；不联网、不调用模型、不自动调账、不审批、不回写银行或 ERP；MIT。
+- [Descartes007/dsh-modelhub-provider](https://github.com/Descartes007/dsh-modelhub-provider) —— DSH 的 ModelHub 提供方插件：模型、价格、折扣、用量统计与可选图片生成。
+- [erick-bergamini/echo-hearth](https://github.com/erick-bergamini/echo-hearth) —— DSH 插件：语音输入、逐句流式克隆语音合成与动画头像窗口，支持打断或排队两种对话模式。
+- [realmcu/dsh-honeygui-designer](https://github.com/realmcu/dsh-honeygui-designer) —— 在 DSH 右侧面板打开 HoneyGUI 设计器，编辑本机工程目录的 ui/*.hml；注册校验、C 代码生成、编译与读取实时选区等工具。
+- [wavvoice88/dsh-voice-autosend](https://github.com/wavvoice88/dsh-voice-autosend) —— DSH 桌面版免手语音输入插件：预录不丢首字，自动停录、转写并发送。
+- [yuan-xin-9997/dsh-config-transfer](https://github.com/yuan-xin-9997/dsh-config-transfer) —— 按类别导出与导入 DSH 插件 bundle、插件配置、MCP 服务器与 agent 预设。

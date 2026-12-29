@@ -453,3 +453,5 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [YanuarArif/dsh-orchestrator-presets](https://github.com/YanuarArif/dsh-orchestrator-presets) —— Orchestrator + 8 个专家 agent 的开箱即用预设与印尼语使用指南（面向 DSH）。
 - [yaduecho/dsh-claude-projects](https://github.com/yaduecho/dsh-claude-projects) —— DSH 的 Projects 式 bundle：一个项目 = 协调者会话 + 并行线程 + 项目规则与记忆 + 总览面板。
 - [TekkenSteve/GoAgent](https://github.com/TekkenSteve/GoAgent) —— 基于 Temporal 与 PostgreSQL 的长跑 agent 工作负载控制面，可把 DeepSeek Harness 作为其 agent 后端之一运行。
+- [cf1875/openspec-delivery](https://github.com/cf1875/openspec-delivery) —— 面向 DSH 的 OpenSpec 交付插件：子代理分别承担方案、开发与独立审查，在隔离功能分支上提交，支持返工轮次、任务门禁与推送前确认。
+- [Demon4999/naiwa-crew](https://github.com/Demon4999/naiwa-crew) —— DSH bundle：新增可选的编码智能体模式，并附带兼容 OpenAI / DeepSeek 接口的独立 Python 编码智能体核心包。
