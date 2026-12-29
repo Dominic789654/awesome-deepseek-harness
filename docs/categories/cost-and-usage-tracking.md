@@ -6,6 +6,7 @@ _Token usage, cost dashboards, and budget-alert plugins._
 
 - [CY-W-2000/dsh-phonebox](https://github.com/CY-W-2000/dsh-phonebox) — Read-only DeepSeek Harness dashboard for PhoneBox: balance, today's spend and token usage, and live session status as a tablet page, small widget and native cards.
 - [qcy-good/turn-cost-footer](https://github.com/qcy-good/turn-cost-footer) — Real per-turn CNY cost in the DSH completed-turn footer, computed from the session log with a local price table.
+- [Darvinini-Xray/dsh-burnmap](https://github.com/Darvinini-Xray/dsh-burnmap) — Analyzes DSH sessions offline to show time and estimated costs by task and trace repeated reads, retries, compactions and tests to individual events.
 
 - [Sylva1027/waifu-usage](https://github.com/Sylva1027/waifu-usage) — Local AI coding usage dashboard aggregating tokens, models and trends across multiple agents; full Waifu Usage and lightweight Agent Usage editions.
 - [music875/dsh-model-pulse](https://github.com/music875/dsh-model-pulse) — Universal model status bar for dsh-go: peak / off-peak, congestion, credits and balance, covering WorkBuddy and 8 official APIs.
