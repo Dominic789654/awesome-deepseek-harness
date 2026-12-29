@@ -1361,3 +1361,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [yinxingxuwu/dsh-tide-compact](https://github.com/yinxingxuwu/dsh-tide-compact) —— 面向 DeepSeek Harness 的窗口感知、失败即回退的上下文压缩，带工作记忆锚点与原生回退。
 - [dicksontsang/dsh-session-holders](https://github.com/dicksontsang/dsh-session-holders) —— DSH 插件：显示每个会话当前由哪个 DSH 实例持有（桌面应用或 dsh web）。
 - [liudiw/ez-dsh-memo](https://github.com/liudiw/ez-dsh-memo) —— DeepSeek Harness 的便签墙：markdown 笔记、分类、提醒、wiki 链接与 fast-note-sync 镜像。
+- [bingwenwen05-lab/dsh-session-delete-ng](https://github.com/bingwenwen05-lab/dsh-session-delete-ng) —— 为 DSH 0.4 重做的侧栏会话删除插件：经宿主 deleteSession 删除会话及其子代理会话，并清理投影缓存与 spill 残留。
+- [fzx261213/dsh-context-compressor](https://github.com/fzx261213/dsh-context-compressor) —— DSH Go 原生与 Web/桌面端上下文压缩插件：Host 级工具结果瘦身、PTC 折叠、前缀缓存稳定与提前压缩，共享设置与统计。

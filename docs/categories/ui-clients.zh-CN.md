@@ -3088,3 +3088,15 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [westanke/dsh-Chat](https://github.com/westanke/dsh-Chat) —— 手机远程操控 DeepSeek Harness 的原生客户端（Android / iOS / 鸿蒙）：查看会话、继续对话、处理审批、管理文件，无需公网 IP。
 - [ZhaoBody/dsh-terminal-workbench](https://github.com/ZhaoBody/dsh-terminal-workbench) —— DeepSeek Harness 的终端工作台：单插件实现三栏布局与自绘 xterm 渲染，替代 ui-layout 与 ui-sidebar-terminal。
 - [ZTOLH/dsh-effort-slider-pro](https://github.com/ZTOLH/dsh-effort-slider-pro) —— DSH 推理等级滑条，附五档速度模式与 Ultra 小组讨论模式。
+- [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) —— DeepSeek Harness 的 agent 项目工作台：侧栏应用抽屉、可停靠分屏工作区，以及监控所有项目的控制室视图。
+- [alflow-team/dsh-workbench-alflow](https://github.com/alflow-team/dsh-workbench-alflow) —— AlFlow DSH 工作台插件开源版：派生自其私有主干的镜像，不含登录与跨设备同步。
+- [chosenecho/dsh-clarify](https://github.com/chosenecho/dsh-clarify) —— 一起说清 · Clarify Together：在 DSH 输入框里逐题补充需求，检查改好的草稿，再决定是否发送。
+- [dc165015/dsh-plugins](https://github.com/dc165015/dsh-plugins) —— DSH 界面插件集：会话队列徽标、消息引用与 A 股盘中 HUD 条。
+- [jcstrong/dsh-hearth](https://github.com/jcstrong/dsh-hearth) —— DSH 的 Hearth 首页插件：横向 Bento 仪表盘、多尺寸 agent 小组件、Agent Watch 与 Bark 通知。
+- [luo-jacky/dsh-conv-enhance](https://github.com/luo-jacky/dsh-conv-enhance) —— DSH 插件：轮次结束后的追问建议条，以及输入框里的一键 prompt 润色。
+- [luo-jacky/dsh-model-hover-card](https://github.com/luo-jacky/dsh-model-hover-card) —— DSH 插件：在模型选择器的悬浮卡里显示每个模型的推理档位与上下文窗口分级，点击即可切换。
+- [ppppp77/dsh-right-ctrl-send](https://github.com/ppppp77/dsh-right-ctrl-send) —— DSH 输入框插件：右 Ctrl+Enter 立即发送，Enter 插入换行。
+- [Qubit-Fernand/dsh-add-to-conversation](https://github.com/Qubit-Fernand/dsh-add-to-conversation) —— 选中 DSH 回复里的文字，引用进输入框继续追问。
+- [schvinkk/KK-GO-DSH-Desktop](https://github.com/schvinkk/KK-GO-DSH-Desktop) —— DSH 内核的 Windows 桌面客户端打包工程，内置 Node.js 运行时与依赖。
+- [XuHeng912/dsh-workspace-session-categories](https://github.com/XuHeng912/dsh-workspace-session-categories) —— DSH 插件：每个工作区侧栏内的会话可折叠分类文件夹，附本地分类管理面板。
+- [zyfgood/dsh-mobile](https://github.com/zyfgood/dsh-mobile) —— DSH 移动端 Web UI：同一局域网内用手机浏览全部会话并继续对话。

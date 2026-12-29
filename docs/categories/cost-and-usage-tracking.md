@@ -682,3 +682,5 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [lizepeng/dsh-opencode-go-pool](https://github.com/lizepeng/dsh-opencode-go-pool) — DSH plugin that manages a pool of OpenCode Go API keys: 5-hour / weekly / monthly quota tracking with time-progress pace, DeepSeek balance checks and one-click key switching.
 - [d1sable-pc/dsh_balance_CNY_RUB](https://github.com/d1sable-pc/dsh_balance_CNY_RUB) — Balance widget in the chat header showing the account balance in rubles at the Central Bank of Russia rate, plus an estimate of the current session's cost.
 - [victor10035445/dsh-v-token-insight](https://github.com/victor10035445/dsh-v-token-insight) — Token usage insight plugin for DeepSeek Harness.
+- [Qian-CH/DSH_Meter](https://github.com/Qian-CH/DSH_Meter) — Compact dual-ring balance and token usage meter for the DSH sidebar.
+- [smalltat/dsh-openkodo-quota](https://github.com/smalltat/dsh-openkodo-quota) — Show OpenKodo plan credits and usage in DSH: per-API-key quota cards, optional console-sourced spend, team usage and live model catalog sync.

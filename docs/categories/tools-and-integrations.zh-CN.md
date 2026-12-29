@@ -1759,3 +1759,13 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [miaoyuanxyz/dsh-myxyz](https://github.com/miaoyuanxyz/dsh-myxyz) —— DeepSeek Harness 易用性整合包：提示音、头像菜单中的一键重启入口、起始记忆里的无头浏览器习惯、首次运行信件，以及 Windows 上的 GitHub 专用代理选项。
 - [tema2637/dsh-opencode-mobile-bridge](https://github.com/tema2637/dsh-opencode-mobile-bridge) —— DeepSeek Harness 宿主插件：通过 OpenCode V2 HTTP/SSE 协议暴露 DSH 会话，供 OpenCode Mobile 使用。
 - [XiangyuYue/boardwise](https://github.com/XiangyuYue/boardwise) —— 面向 EasyEDA Pro 与 KiCad 的原理图/PCB 评审与受控编辑的本地 AI 助手 harness，可在 DeepSeek Harness 等编程 agent 中使用。
+- [ai-acexy/dsh-workspace-config-plugin](https://github.com/ai-acexy/dsh-workspace-config-plugin) —— DSH Web 插件：让每个工作区单独覆盖默认模型与 MCP server，而不改全局设置。
+- [chd44/dsh-gpt-image-studio](https://github.com/chd44/dsh-gpt-image-studio) —— 面向 DeepSeek Harness 的轻量、注重隐私的 GPT Image 出图工作台插件。
+- [desmond111/dsh-fl-bash](https://github.com/desmond111/dsh-fl-bash) —— DSH 标准 bundle：从 GitHub URL 安装 fl_bash，并让它在 Windows x64 的各个 agent 模式（standard、chat、PTC、minimal、Cordis、Claude Code）下可用。
+- [Fahaoxi/dsh-win-autostart](https://github.com/Fahaoxi/dsh-win-autostart) —— DSH 插件：在 Windows 设置里加一个原生开关，登录时自动启动 DeepSeek Harness Desktop。
+- [hesanqing/dsh-plugins](https://github.com/hesanqing/dsh-plugins) —— 禾三青 hesanqing 的原创 DSH 插件合集：Token 账本（用量、估算费用、小时曲线、每轮回复费用）、GitHub 双星榜、桌宠与 Skill 雷达、峰谷省流提醒；MIT，本地优先。
+- [huahai0202/dsh-plugin](https://github.com/huahai0202/dsh-plugin) —— DSH 插件合集：归档会话管理、Exa 与 Firecrawl 网页抓取、dsh-go 渠道余额。
+- [Jokersama2021/MyNur-DSH](https://github.com/Jokersama2021/MyNur-DSH) —— DSH 插件：用 MyNur 构建离线信号游戏与本地脑电（EEG）应用，附 Python 示例与可选 LSL 输入。
+- [chuymxxr/dsh-trae-cai](https://github.com/chuymxxr/dsh-trae-cai) —— DSH 的 TRAE 企业版 / 个人版多账号插件：每账号独立模型路由分组、PAT 或浏览器 OAuth 登录、席位余额与个人积分卡片、模型勾选管理。
+- [xubai3214/dsh-mailkit](https://github.com/xubai3214/dsh-mailkit) —— 面向 DeepSeek Harness 的轻量多账号 IMAP/SMTP 邮件工具：列出、读取与经审批发送。
+- [zdzbzhz/dsh-whale-toolkit](https://github.com/zdzbzhz/dsh-whale-toolkit) —— 鲸鱼工具箱：本地优先的人格核心、分层记忆、跨会话回忆、情绪（后台尺子）、编排增强与并行会话窗口，以 DSH 插件形式提供。

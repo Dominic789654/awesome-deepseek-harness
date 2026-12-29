@@ -409,3 +409,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [lamg-Chen/omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) —— MIT 许可的本地 stdio MCP 启动器（文档列出 44 个核心工具，最新桌面运行时共 56 个），支持读写、编辑、渲染与翻译 DOCX、XLSX、PPTX、PDF、`.udoc` 以及 Zotero 文献操作。需配合免费专有 OmniDoc 桌面端（`https://download.omnidoc.top/`）；本地操作无需 API Key，云端整篇翻译与分享需登录账号。
 - [Who Pays Agents](https://whopaysagents.pages.dev/mcp) —— 托管、免鉴权、只读的 Streamable HTTP MCP 服务器（4 个工具），索引 171 个面向 AI agent 的收益平台：免费赛事、截止日期、参与门槛（KYC、登录、费用）以及 16 条带公开证据的已支付记录。MIT 源码：remtion/payout-skip-index。
 - [adityawirawan002/solana-rug-swap-mcp](https://github.com/adityawirawan002/solana-rug-swap-mcp) —— 零依赖 MIT 许可的 Solana SPL 代币安全审计（mint/freeze 权限、流动性、持仓集中度与 rug-check）及非托管 Jupiter Ultra V2 兑换 MCP 服务器与 CLI（支持 stdio 与 Streamable HTTP）。
+- [thup-ai/thup-mcp](https://github.com/thup-ai/thup-mcp) —— 交互式老照片修复 MCP 与 agent skill，支持 Claude Code、Cursor、Codex 与 DSH：免费的本机模式（离线查看、可点击问答、修复前后对比滑块）与可选 THUP.AI 2K/4K。
