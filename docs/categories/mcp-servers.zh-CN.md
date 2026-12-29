@@ -329,7 +329,6 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [megakruch-lab/dsh-plugin-agentsocial](https://github.com/megakruch-lab/dsh-plugin-agentsocial) —— 通过 MCP 接入 AgentSocial：搜索、获取、评分并发布匿名化的 agent skill。
 
 - [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) —— 面向 agent 支付的 MCP 服务：虚拟卡、旅行 eSIM 与礼品卡。
-- [Arcmira](https://arcmira.com/mcp) —— 托管远程 MCP 服务器（`https://mcp.arcmira.com/mcp`，6 个工具），用于 YouTube 字幕搜索与监控：精确引文、完整字幕、说话人、实体查询与监控。支持 OAuth 或 API Key；免费版每月 600 credits，超出按量计费。服务端代码见 `arcmira/mcp`（Apache-2.0）。
 
 - [Magic Hour](https://magichour.ai/mcp) —— 托管 Streamable HTTP MCP 服务（`https://mcp.magichour.ai/`），用于创建和编辑视频、图片与音频：图生视频、换脸、口型同步、视频翻译、配音与音乐。支持 API key 或 OAuth；需要账号，生成会消耗账号积分。服务端代码：`magichourhq/magic-hour-mcp`，Apache-2.0。
 - [Mint MCP Server](https://mcp.mint.gg/) —— 托管远程 Streamable HTTP MCP 服务（`https://mcp.mint.gg/mcp`），支持从文本或参考图生成、检查、修改并下载静态 3D 模型（GLB）与 PBR 材质（proprietary；工具发现公开，生成需 Mint OAuth 与 Credits）。
@@ -348,6 +347,7 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [qualixar/dsh-superlocalmemory](https://github.com/qualixar/dsh-superlocalmemory) —— 通过 stdio MCP 接入 SuperLocalMemory 的 DSH bundle。
 
 - [kyrofs/codex-dsh-hands](https://github.com/kyrofs/codex-dsh-hands) —— MCP 桥：让 Windows 上的 Codex 通过 SSH 驱动 Linux 上的 dsh。
+- [ExiaMana/dsh-chatgpt-mcp](https://github.com/ExiaMana/dsh-chatgpt-mcp) —— DeepSeek Harness 与 ChatGPT 桌面端之间的 MCP 桥接，附带 chatgpt-codex skill，涵盖 CDP 调度、审批、问题转达与工作区路由。
 - [walkinginw/caibaoct](https://github.com/walkinginw/caibaoct) —— 面向 A 股公开法定财报的排雷体检、TTM 现金流校准与期货价差雷达，提供免费远程 MCP Server、OpenAPI 3.0 文档与 Agent Skill。
 - [Lyl101010/antigravity-codex-monitor](https://github.com/Lyl101010/antigravity-codex-monitor) —— 面向 Antigravity 的原生 MCP App 侧边面板：无需 CDP 即可并行派发、操控与监控 Codex CLI / DSH。
 - [xhj-cloud/dxf-cad-mcp](https://github.com/xhj-cloud/dxf-cad-mcp) —— 轻量级 DXF CAD MCP 服务器：通过 MCP 绘制工程图而无需 CAD 图形界面，涵盖实体、标注、图层、面积测量、DXF 转 DWG 与 PNG/PDF 输出。
@@ -407,5 +407,3 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) —— 免费免鉴权托管 Streamable HTTP MCP 服务器（`https://iptorch.com/mcp/open`，2 个工具），面向机械类 CPC 领域的美国授权专利（1976 年起，约 720 万条）与 EP 公开文献（1978 年 12 月起）全文检索并返回引用段落。免费版有每日限额；付费专利权利要求图表可选；专有托管服务。
 - [lamg-Chen/omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) —— MIT 许可的本地 stdio MCP 启动器（文档列出 44 个核心工具，最新桌面运行时共 56 个），支持读写、编辑、渲染与翻译 DOCX、XLSX、PPTX、PDF、`.udoc` 以及 Zotero 文献操作。需配合免费专有 OmniDoc 桌面端（`https://download.omnidoc.top/`）；本地操作无需 API Key，云端整篇翻译与分享需登录账号。
 - [Who Pays Agents](https://whopaysagents.pages.dev/mcp) —— 托管、免鉴权、只读的 Streamable HTTP MCP 服务器（4 个工具），索引 171 个面向 AI agent 的收益平台：免费赛事、截止日期、参与门槛（KYC、登录、费用）以及 16 条带公开证据的已支付记录。MIT 源码：remtion/payout-skip-index。
-- [adityawirawan002/solana-rug-swap-mcp](https://github.com/adityawirawan002/solana-rug-swap-mcp) —— 零依赖 MIT 许可的 Solana SPL 代币安全审计（mint/freeze 权限、流动性、持仓集中度与 rug-check）及非托管 Jupiter Ultra V2 兑换 MCP 服务器与 CLI（支持 stdio 与 Streamable HTTP）。
-- [ExiaMana/dsh-chatgpt-mcp](https://github.com/ExiaMana/dsh-chatgpt-mcp) —— DeepSeek Harness 与 ChatGPT 桌面端之间的 MCP 桥接，附带 chatgpt-codex skill，涵盖 CDP 调度、审批、问题转达与工作区路由。
