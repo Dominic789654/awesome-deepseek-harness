@@ -43,3 +43,5 @@ _生成演示文稿、幻灯片、导出 PPT。_
 - [mdharps/dsh-marp-live-preview](https://github.com/mdharps/dsh-marp-live-preview) —— DeepSeek Harness 的 Marp 实时预览：首次运行留白，选择存放幻灯片的目录，在原生编码对话旁编辑，可选引导式演示，支持导出 HTML/PDF/PPTX 并将幻灯片仓库与 Git 同步。
 - [YueQiandesedianzi/Group-meeting-ppt](https://github.com/YueQiandesedianzi/Group-meeting-ppt) —— 证据优先的 AI 辅助组会报告：审阅 Word/PDF 来源、确认结论，并导出带来源注释的可编辑 PowerPoint 幻灯片。
 - [lingRx-97/dsh-ppt-review](https://github.com/lingRx-97/dsh-ppt-review) —— PPT 复习助手：DSH 本地插件，把课件与复习资料转成自测问答与复习卡。
+- [sedifcbsawhjfegh/deck-craft](https://github.com/sedifcbsawhjfegh/deck-craft) —— DeckCraft 精演工坊：给 DSH 用的可复用 PPT skill——版式纪律、中英文字体契约、Morph 连续场景动效与三重验收；需另装 dsh-ppt-maker。
+- [sedifcbsawhjfegh/deck-craft-studio](https://github.com/sedifcbsawhjfegh/deck-craft-studio) —— DeckCraft Studio · 精演工坊：DSH 的 PPT 插件（fork 自 dsh-ppt-maker）——PPTD 工程、一组工具与右侧栏工作台；与 skill 形态的 deck-craft 为姊妹项目。

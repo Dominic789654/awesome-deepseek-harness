@@ -398,3 +398,4 @@ _Bridges DSH into chat platforms and messaging channels._
 - [Vesna-Strivozha-cn/dsh-bili-account-bridge](https://github.com/Vesna-Strivozha-cn/dsh-bili-account-bridge) — Shares one Bilibili login between dsh-bili-whale and dsh-dafeiyu-life: a shared vocabulary decides each message's owner, then both sides' gates decide who replies or stays quiet, so a sentence is answered once.
 - [gsskvn/dsh-qq](https://github.com/gsskvn/dsh-qq) — Clean-room, zero-dependency, multi-instance QQ Official Bot plugin for DeepSeek Harness.
 - [floatinghotpot/dsh-whale-link](https://github.com/floatinghotpot/dsh-whale-link) — WhaleLink plugin: reach your DSH agent from any phone or browser with voice input and spoken replies, over an encrypted outbound tunnel that needs no public IP.
+- [Andrew1517H/qq-bridge](https://github.com/Andrew1517H/qq-bridge) — TypeScript toolkit for QQ group archiving, group context stitching, OneBot 11 / LLBot (NTQQ) adapters and a DeepSeek Harness plugin.

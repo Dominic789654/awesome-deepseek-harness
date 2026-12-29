@@ -683,3 +683,5 @@ _token 用量、成本看板与预算告警插件。_
 - [lizepeng/dsh-opencode-go-pool](https://github.com/lizepeng/dsh-opencode-go-pool) —— DSH 插件：管理一组 OpenCode Go API key，跟踪 5 小时 / 周 / 月度额度与时间进度，查看 DeepSeek 余额并一键切换 key。
 - [d1sable-pc/dsh_balance_CNY_RUB](https://github.com/d1sable-pc/dsh_balance_CNY_RUB) —— 聊天顶栏的余额小部件：按俄罗斯央行汇率以卢布显示账户余额，并估算当前会话花费。
 - [victor10035445/dsh-v-token-insight](https://github.com/victor10035445/dsh-v-token-insight) —— DeepSeek Harness 的 token 用量洞察插件。
+- [Qian-CH/DSH_Meter](https://github.com/Qian-CH/DSH_Meter) —— DSH 侧栏里的紧凑双环余额与 token 用量仪表。
+- [smalltat/dsh-openkodo-quota](https://github.com/smalltat/dsh-openkodo-quota) —— 在 DSH 里显示 OpenKodo 订阅额度与用量：按 API key 的额度卡片、可选的控制台侧花费、团队用量与模型目录实时同步。

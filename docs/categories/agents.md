@@ -638,3 +638,4 @@ _Reusable sub-agents / specialized agent packs runnable inside DSH._
 - [A1311981684/dsh-pi-subagent](https://github.com/A1311981684/dsh-pi-subagent) — Pi as an out-of-process DSH subagent backend.
 - [pka666666/dsh-xiaoman-life-kit](https://github.com/pka666666/dsh-xiaoman-life-kit) — Unofficial DSH extension kit: a single shared persona, a conservative memory guard and a QQ-life companion bridge.
 - [ZzimaR/cete](https://github.com/ZzimaR/cete) — Native multi-agent workbench and team rooms for DeepSeek Harness.
+- [xlennart/dsh-goal-mode-enhance](https://github.com/xlennart/dsh-goal-mode-enhance) — Visual goal mode for DSH: goal bar, header entry, settings page with history and multi-session overview, and a goal_overview model tool.

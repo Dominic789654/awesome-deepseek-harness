@@ -703,3 +703,7 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [rj-yejianping/dsh-skill-pool](https://github.com/rj-yejianping/dsh-skill-pool) —— DeepSeek Harness 的 Skill 池：从文件、ZIP、GitHub 或 GitLab 导入 skill，按仓库分组，并在图形界面中指定每个 skill 在哪些 Agent 模式与工作区加载。
 - [camik86/dsh-astra-skill-manager](https://github.com/camik86/dsh-astra-skill-manager) —— DSH 可视化 Skill 管理：按层级与路径浏览全局 Skill，并可启停、编辑。
 - [baozi-skills/video-compliance-skill](https://github.com/baozi-skills/video-compliance-skill) —— 多模态电商短视频合规预审的 Agent Skill，附本地交互式复核工作站（MIT）。
+- [adsorgcn/WorkBuddy](https://github.com/adsorgcn/WorkBuddy) —— iLang 专家与技能的 GitHub 安装源：iLang DSH 工具包（记忆体）、公众号爆文专家、X 运营专家；可装进 WorkBuddy 或任何能读 SKILL.md 的 agent。
+- [ai-magpie/agent-skills-template](https://github.com/ai-magpie/agent-skills-template) —— skill 优先的 Agent Skills 模板：在 skills/ 下加一个目录、跑一条校验命令即可用 npx skills 安装；兼容 Claude Code、Codex、DSH 等 SKILL.md 宿主。
+- [sevastopol36/dsh-skill-conversation-mirror](https://github.com/sevastopol36/dsh-skill-conversation-mirror) —— DSH 用户 skill：为 DSH 会话、profile、skill 与附件提供实时异地镜像、定时备份、删除守卫与恢复流程。
+- [sevastopol36/dsh-skill-eye-tracking-analysis](https://github.com/sevastopol36/dsh-skill-eye-tracking-analysis) —— DSH 用户 skill：视频眼动（VOG）分析——时间基准诊断、x-t / y-t / x-y 视图、跨缺口扫视检测与检测审计。

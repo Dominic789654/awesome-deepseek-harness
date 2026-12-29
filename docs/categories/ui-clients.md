@@ -3117,3 +3117,15 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [westanke/dsh-Chat](https://github.com/westanke/dsh-Chat) — Native Android, iOS and HarmonyOS client for remotely operating DeepSeek Harness from a phone: view sessions, continue chats, answer approvals and manage files without a public IP.
 - [ZhaoBody/dsh-terminal-workbench](https://github.com/ZhaoBody/dsh-terminal-workbench) — Terminal workbench for DeepSeek Harness: a three-column layout with a custom xterm renderer in a single plugin, replacing ui-layout and ui-sidebar-terminal.
 - [ZTOLH/dsh-effort-slider-pro](https://github.com/ZTOLH/dsh-effort-slider-pro) — Reasoning-effort slider for DSH with five speed modes and an Ultra group-discussion mode.
+- [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) — Agent-project workbench for DeepSeek Harness: sidebar app drawer, dockable split workspace and a control room view watching every project.
+- [alflow-team/dsh-workbench-alflow](https://github.com/alflow-team/dsh-workbench-alflow) — AlFlow DSH workbench plugin (open-source edition), a derived mirror of a private main with no login and no cross-device sync.
+- [chosenecho/dsh-clarify](https://github.com/chosenecho/dsh-clarify) — Clarify Together for DSH: fill in requirements question by question in the composer, review the revised draft, then decide whether to send.
+- [dc165015/dsh-plugins](https://github.com/dc165015/dsh-plugins) — DSH UI plugins: session queue badge, message quote and A-share intraday HUD strips.
+- [jcstrong/dsh-hearth](https://github.com/jcstrong/dsh-hearth) — Hearth home screen plugin for DSH: horizontal Bento dashboard, resizable agent widgets, Agent Watch and Bark notifications.
+- [luo-jacky/dsh-conv-enhance](https://github.com/luo-jacky/dsh-conv-enhance) — DSH plugin: turn-end follow-up suggestion chips and one-click prompt polish for the composer.
+- [luo-jacky/dsh-model-hover-card](https://github.com/luo-jacky/dsh-model-hover-card) — DSH plugin: per-model reasoning-effort and context-window tiers in the model selector hover card, click to switch.
+- [ppppp77/dsh-right-ctrl-send](https://github.com/ppppp77/dsh-right-ctrl-send) — DSH composer plugin: Right Ctrl+Enter sends immediately, Enter inserts a newline.
+- [Qubit-Fernand/dsh-add-to-conversation](https://github.com/Qubit-Fernand/dsh-add-to-conversation) — Select text in a DSH reply to quote it into the composer and follow up.
+- [schvinkk/KK-GO-DSH-Desktop](https://github.com/schvinkk/KK-GO-DSH-Desktop) — Windows desktop client packaging project for the DSH kernel, with a bundled Node.js runtime and dependencies.
+- [XuHeng912/dsh-workspace-session-categories](https://github.com/XuHeng912/dsh-workspace-session-categories) — DSH plugin: collapsible category folders for conversations inside each workspace sidebar, with a local category management panel.
+- [zyfgood/dsh-mobile](https://github.com/zyfgood/dsh-mobile) — DSH mobile web UI: browse all sessions and continue conversations from a phone on the same LAN.

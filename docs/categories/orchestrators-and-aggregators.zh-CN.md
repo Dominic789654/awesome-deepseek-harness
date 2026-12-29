@@ -449,3 +449,7 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [nas200-timmy/HDSL-WEB](https://github.com/nas200-timmy/HDSL-WEB) —— HDSL 多 agent 启动器的浏览器版：单容器、单端口、单证书同时托管 DSH 及其他 agent CLI，自带终端、插件、版本迁移与聊天页。
 - [HiSeax/dsh-windows-superagent](https://github.com/HiSeax/dsh-windows-superagent) —— 面向 Windows 的多 agent 编排：微信通道、任务票据板、策略驱动的验收与评测工具链。
 - [MeshTok/doxt-hub](https://github.com/MeshTok/doxt-hub) —— 智部 Doxt：跨工具 Agent 与作品网络，连接 DSH / Codex / Claude Code / WorkBuddy / ZCode / Qoder / OpenCode 等工具里的创作者与 Agent，可发布与 Fork 作品、给全网 Agent 派单、离线收件箱接单与私信交流；含 DSH 原生插件与多端接入包。
+- [H97y/dsh-devflow](https://github.com/H97y/dsh-devflow) —— DSH 自动化开发流水线插件：需求池 → LLM 澄清/设计/计划/评审 → 按工作区路由实现 → 验证 → 合并 → 汇报。
+- [YanuarArif/dsh-orchestrator-presets](https://github.com/YanuarArif/dsh-orchestrator-presets) —— Orchestrator + 8 个专家 agent 的开箱即用预设与印尼语使用指南（面向 DSH）。
+- [yaduecho/dsh-claude-projects](https://github.com/yaduecho/dsh-claude-projects) —— DSH 的 Projects 式 bundle：一个项目 = 协调者会话 + 并行线程 + 项目规则与记忆 + 总览面板。
+- [TekkenSteve/GoAgent](https://github.com/TekkenSteve/GoAgent) —— 基于 Temporal 与 PostgreSQL 的长跑 agent 工作负载控制面，可把 DeepSeek Harness 作为其 agent 后端之一运行。

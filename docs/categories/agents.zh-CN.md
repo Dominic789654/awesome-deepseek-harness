@@ -639,3 +639,4 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [A1311981684/dsh-pi-subagent](https://github.com/A1311981684/dsh-pi-subagent) —— 把 Pi 作为 DeepSeek Harness 的进程外子代理后端。
 - [pka666666/dsh-xiaoman-life-kit](https://github.com/pka666666/dsh-xiaoman-life-kit) —— 非官方 DSH 扩展包：单一共享人设、保守记忆守卫与 QQ 生活伴侣桥接。
 - [ZzimaR/cete](https://github.com/ZzimaR/cete) —— DeepSeek Harness 的原生多 agent 工作台与团队房间。
+- [xlennart/dsh-goal-mode-enhance](https://github.com/xlennart/dsh-goal-mode-enhance) —— 为 DSH 提供可视化 goal 模式：Goal 栏、头部入口、设置页（历史与多会话总览）以及 goal_overview 模型工具。
