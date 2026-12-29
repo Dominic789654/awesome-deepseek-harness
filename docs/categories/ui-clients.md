@@ -3111,3 +3111,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Suxeca/dsh-client-ui-session-switcher](https://github.com/Suxeca/dsh-client-ui-session-switcher) — Session switcher for DSH: a Ctrl+K command palette to create, archive, rename and search sessions, plus Ctrl+[ / ] cycling and a VSCode-style shortcut layout.
 - [Unders7/ChatDSH](https://github.com/Unders7/ChatDSH) — Unofficial Chat mode plugin for DSH: a plain DeepSeek-web-style chat with no tools, skills or agent context.
 - [Zaljun/dsh-side-chat](https://github.com/Zaljun/dsh-side-chat) — A hidden, saveable side chat beside any DSH session: inherits the full conversation, read-only by default, and hands results back on confirm.
+- [Miguel156/dsh-blupy](https://github.com/Miguel156/dsh-blupy) — Blupy: a little blue whale buddy for DeepSeek Harness.
+- [RohanAwhad/dsh-inline-comments](https://github.com/RohanAwhad/dsh-inline-comments) — Quote-linked inline comments for the native DeepSeek Harness chat composer.
+- [SunkDiagram1865/dsh-plugin-codex-slider](https://github.com/SunkDiagram1865/dsh-plugin-codex-slider) — Codex-style model and reasoning-effort slider plugin for DeepSeek Harness, with drag interaction and a long-press ∞ toggle for the Persistent top setting.
+- [westanke/dsh-Chat](https://github.com/westanke/dsh-Chat) — Native Android, iOS and HarmonyOS client for remotely operating DeepSeek Harness from a phone: view sessions, continue chats, answer approvals and manage files without a public IP.
+- [ZhaoBody/dsh-terminal-workbench](https://github.com/ZhaoBody/dsh-terminal-workbench) — Terminal workbench for DeepSeek Harness: a three-column layout with a custom xterm renderer in a single plugin, replacing ui-layout and ui-sidebar-terminal.
+- [ZTOLH/dsh-effort-slider-pro](https://github.com/ZTOLH/dsh-effort-slider-pro) — Reasoning-effort slider for DSH with five speed modes and an Ultra group-discussion mode.

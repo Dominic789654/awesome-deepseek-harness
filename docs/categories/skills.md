@@ -701,3 +701,4 @@ _Packaged task capabilities (markdown-based skills, tool packs)._
 - [Ray-7456/dsh-design-and-film](https://github.com/Ray-7456/dsh-design-and-film) — Two Chinese-first DSH Skills: on-demand lookup in a UI resource library, and conversational product promo films built with Remotion.
 - [rj-yejianping/dsh-skill-pool](https://github.com/rj-yejianping/dsh-skill-pool) — Skill pool for DeepSeek Harness: import skills from files, ZIP, GitHub or GitLab, group them by repo, and choose from a GUI which Agent modes and workspaces load each one.
 - [camik86/dsh-astra-skill-manager](https://github.com/camik86/dsh-astra-skill-manager) — Visual skill manager for DSH: browse global skills by layer and path, then enable, disable or edit them.
+- [baozi-skills/video-compliance-skill](https://github.com/baozi-skills/video-compliance-skill) — Agent Skill for multimodal pre-publish compliance review of e-commerce short videos, plus a local interactive review station (MIT).

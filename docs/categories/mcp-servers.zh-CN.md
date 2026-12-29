@@ -406,3 +406,4 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) —— 免费免鉴权托管 Streamable HTTP MCP 服务器（`https://iptorch.com/mcp/open`，2 个工具），面向机械类 CPC 领域的美国授权专利（1976 年起，约 720 万条）与 EP 公开文献（1978 年 12 月起）全文检索并返回引用段落。免费版有每日限额；付费专利权利要求图表可选；专有托管服务。
 - [lamg-Chen/omnidoc-mcp](https://github.com/lamg-Chen/omnidoc-mcp) —— MIT 许可的本地 stdio MCP 启动器（文档列出 44 个核心工具，最新桌面运行时共 56 个），支持读写、编辑、渲染与翻译 DOCX、XLSX、PPTX、PDF、`.udoc` 以及 Zotero 文献操作。需配合免费专有 OmniDoc 桌面端（`https://download.omnidoc.top/`）；本地操作无需 API Key，云端整篇翻译与分享需登录账号。
 - [Who Pays Agents](https://whopaysagents.pages.dev/mcp) —— 托管、免鉴权、只读的 Streamable HTTP MCP 服务器（4 个工具），索引 171 个面向 AI agent 的收益平台：免费赛事、截止日期、参与门槛（KYC、登录、费用）以及 16 条带公开证据的已支付记录。MIT 源码：remtion/payout-skip-index。
+- [ExiaMana/dsh-chatgpt-mcp](https://github.com/ExiaMana/dsh-chatgpt-mcp) —— DeepSeek Harness 与 ChatGPT 桌面端之间的 MCP 桥接，附带 chatgpt-codex skill，涵盖 CDP 调度、审批、问题转达与工作区路由。

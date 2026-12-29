@@ -1752,3 +1752,10 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [jimmypury/dsh-input-modalities-autodetect](https://github.com/jimmypury/dsh-input-modalities-autodetect) —— 依据 provider 元数据探测 DSH 模型的文本与图片输入能力，自动补全第三方模型的输入模态。
 - [LuarAssassin/dsh-miaotu](https://github.com/LuarAssassin/dsh-miaotu) —— DeepSeek Harness 的离线 DWG/DXF CAD 插件，由 Miaotu Rust CLI 驱动。
 - [Suxeca/dsh-literature-library](https://github.com/Suxeca/dsh-literature-library) —— 为 DSH 的学术综述流程提供持久、带鉴权的文献收藏与本地研究知识库。
+- [chenxuexiao/dsh-logic0](https://github.com/chenxuexiao/dsh-logic0) —— DeepSeek Harness（Cordis）的推理逻辑 0 插件：用六种定标状态标记每条事实性断言，按阶梯跟踪未决的未知项，记录网页搜索分歧并提供评估回路。
+- [jiesou/dsh-stream-rules](https://github.com/jiesou/dsh-stream-rules) —— DeepSeek Harness 的模式匹配 steering rules 按需注入插件：规则只在需要时加载，不占用系统上下文。
+- [L1254102805/dsh-hf-model-browser](https://github.com/L1254102805/dsh-hf-model-browser) —— DeepSeek Harness 插件：浏览公开的 Hugging Face 模型，并用可续传的分块传输下载文件。
+- [mdwsk88/dsh-search-mix](https://github.com/mdwsk88/dsh-search-mix) —— DeepSeek Harness 的混合网页搜索 provider：每次搜索调用两个及以上搜索 API，并对结果交错合并去重。
+- [miaoyuanxyz/dsh-myxyz](https://github.com/miaoyuanxyz/dsh-myxyz) —— DeepSeek Harness 易用性整合包：提示音、头像菜单中的一键重启入口、起始记忆里的无头浏览器习惯、首次运行信件，以及 Windows 上的 GitHub 专用代理选项。
+- [tema2637/dsh-opencode-mobile-bridge](https://github.com/tema2637/dsh-opencode-mobile-bridge) —— DeepSeek Harness 宿主插件：通过 OpenCode V2 HTTP/SSE 协议暴露 DSH 会话，供 OpenCode Mobile 使用。
+- [XiangyuYue/boardwise](https://github.com/XiangyuYue/boardwise) —— 面向 EasyEDA Pro 与 KiCad 的原理图/PCB 评审与受控编辑的本地 AI 助手 harness，可在 DeepSeek Harness 等编程 agent 中使用。
