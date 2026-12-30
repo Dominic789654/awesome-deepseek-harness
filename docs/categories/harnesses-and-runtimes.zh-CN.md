@@ -1317,7 +1317,7 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [yashua233/dsh-restart-yashua](https://github.com/yashua233/dsh-restart-yashua) —— 一键重启 DeepSeek Harness：侧栏按钮、/restart 指令与 harness_restart 工具共用同一套重启实现。
 - [289000bithubewwe/boundlss](https://github.com/289000bithubewwe/boundlss) —— 本地优先的 Rust 桌面 AI 工作台：BYOK 多模型、五档本地权限、DSH 兼容插件插槽与系统托盘后台运行。
 - [ethannortharc/ruyix](https://github.com/ethannortharc/ruyix) —— 基于 DeepSeek Harness 构建、可按需重塑的 agent OS。
-- [flatkey-ai/dsh-flatkey](https://github.com/flatkey-ai/dsh-flatkey) —— DeepSeek Harness 的 Flatkey 模型提供方插件：用一个 API Key 使用 DeepSeek、GLM、Kimi、Qwen、MiniMax 与 Gemini 模型。
+- [flatkey-ai/dsh-flatkey](https://github.com/flatkey-ai/dsh-flatkey) —— Flatkey 的模型提供方插件。Flatkey 是 AI 基础设施平台，用一个 API Key 即可调用图像（Nano Banana 3、GPT Image）、视频（Seedance、Kling、Wan）和文本模型；本插件把其中的文本模型接入 DeepSeek Harness。MIT；服务按量付费。
 - [2350410920-bit/freein-client](https://github.com/2350410920-bit/freein-client) —— freein 客户端：一条命令让 opencode、DSH、Claude Code 与 Codex 指向免费模型，并在宿主支持的合适位置附一条带标注的赞助行。MIT；托管代理与 worker 不开源。
 - [Amer-CN/dsh-retry-panel](https://github.com/Amer-CN/dsh-retry-panel) —— DSH 插件：设置里的「断线重试」卡片，429 限流或断流时自动重试，四档耐心一键切换。
 - [LaaaaHaaaa/dsh-auto-router](https://github.com/LaaaaHaaaa/dsh-auto-router) —— DeepSeek Harness 插件：把多个渠道的同名模型合并成「Auto」分组，按手动排定的优先级自动挑选渠道；限额、鉴权失败或重试仍不通时自动切到下一个。
