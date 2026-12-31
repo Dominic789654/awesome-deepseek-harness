@@ -3136,3 +3136,4 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [LiangshouX/dsh-ide-workbench](https://github.com/LiangshouX/dsh-ide-workbench) — JetBrains-style IDE workbench for DSH with Project, Commit, Git and Terminal tool windows, an embedded editor, chat file links and send-to-chat.
 - [yuan-xin-9997/dsh-ai-suggestion](https://github.com/yuan-xin-9997/dsh-ai-suggestion) — Predicts the next message as gray ghost text in the empty DSH composer; Tab accepts, Esc dismisses, nothing is sent automatically.
 - [zzxxchen/WhiteSur-Titlebar-for-DSH](https://github.com/zzxxchen/WhiteSur-Titlebar-for-DSH) — WhiteSur-style titlebar window buttons for DSH Desktop on Linux.
+- [xuhao1/gemini-chan-theme](https://github.com/xuhao1/gemini-chan-theme) — Four anime characters that follow the model of the session, with animated portraits, chat busts and bubbles in dark and light. Unofficial fan work; code MIT, artwork non-commercial with credit.
