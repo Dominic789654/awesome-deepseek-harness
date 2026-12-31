@@ -3136,3 +3136,4 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [LiangshouX/dsh-ide-workbench](https://github.com/LiangshouX/dsh-ide-workbench) — JetBrains-style IDE workbench for DSH with Project, Commit, Git and Terminal tool windows, an embedded editor, chat file links and send-to-chat.
 - [yuan-xin-9997/dsh-ai-suggestion](https://github.com/yuan-xin-9997/dsh-ai-suggestion) — Predicts the next message as gray ghost text in the empty DSH composer; Tab accepts, Esc dismisses, nothing is sent automatically.
 - [zzxxchen/WhiteSur-Titlebar-for-DSH](https://github.com/zzxxchen/WhiteSur-Titlebar-for-DSH) — WhiteSur-style titlebar window buttons for DSH Desktop on Linux.
+- [zexuanl070-del/dsh-intent-interpreter](https://github.com/zexuanl070-del/dsh-intent-interpreter) — Adds a prompt optimizer to the DSH composer (five modes, streamed, undoable, never auto-sent) and appends a structured, advisory intent brief after each human message without changing the original.
