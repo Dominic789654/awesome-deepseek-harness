@@ -685,3 +685,4 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [Qian-CH/DSH_Meter](https://github.com/Qian-CH/DSH_Meter) — Compact dual-ring balance and token usage meter for the DSH sidebar.
 - [smalltat/dsh-openkodo-quota](https://github.com/smalltat/dsh-openkodo-quota) — Show OpenKodo plan credits and usage in DSH: per-API-key quota cards, optional console-sourced spend, team usage and live model catalog sync.
 - [imeepos/gopulse](https://github.com/imeepos/gopulse) — Local-first usage monitor and multi-account router for DeepSeek Harness and other OpenAI-compatible clients.
+- [ochprince/model-route](https://github.com/ochprince/model-route) — Per-turn model routing and a right-sidebar cost dashboard for DeepSeek Harness: map Haiku/Sonnet/Opus to existing provider routes and compare actual spend against an all-Opus baseline (Apache-2.0).
