@@ -161,3 +161,4 @@ _Convert documents in and out of the workspace — Markdown, Word and other form
 - [chosenecho/draw-together](https://github.com/chosenecho/draw-together) — Draw Together: draw on a shared canvas with the AI in DeepSeek Harness, move text boxes, undo edits and save SVG.
 - [chosenecho/write-together](https://github.com/chosenecho/write-together) — Write Together: take turns editing Markdown and TXT with the AI in DeepSeek Harness, rewrite selected passages and undo the AI's edits separately.
 - [sysusicily/dsh-cloudoc](https://github.com/sysusicily/dsh-cloudoc) — Type # in DeepSeek Harness to browse, cite and read Tencent Docs, WPS KDocs and Feishu Docs on demand.
+- [dsh-agent-replay](https://github.com/forrestsweet/dsh-agent-replay) — Replay DeepSeek Harness sessions as standalone HTML or Markdown, with local-path and credential redaction before sharing. MIT.

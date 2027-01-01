@@ -161,3 +161,4 @@ _在工作区内外转换文档——Markdown、Word 等格式。_
 - [chosenecho/draw-together](https://github.com/chosenecho/draw-together) —— 一起画画 · Draw Together：在 DeepSeek Harness 的同一张画布上与 AI 接着画，可拖动文本框、撤销修改并保存 SVG。
 - [chosenecho/write-together](https://github.com/chosenecho/write-together) —— 一起写作 · Write Together：在 DeepSeek Harness 中与 AI 轮流编辑 Markdown 与 TXT，可选取段落改写并单独撤销 AI 的修改。
 - [sysusicily/dsh-cloudoc](https://github.com/sysusicily/dsh-cloudoc) —— 在 DeepSeek Harness 中输入 # 按需浏览、引用与阅读腾讯文档、WPS 金山文档及飞书文档。
+- [dsh-agent-replay](https://github.com/forrestsweet/dsh-agent-replay) —— 将 DeepSeek Harness 会话回放并导出为独立 HTML 或 Markdown，分享前对本地路径和凭据进行脱敏。MIT。
