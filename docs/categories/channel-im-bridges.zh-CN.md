@@ -404,3 +404,4 @@ _把 DSH 桥接到各种聊天平台与消息通道。_
 - [floatinghotpot/dsh-whale-link](https://github.com/floatinghotpot/dsh-whale-link) —— WhaleLink 插件：用语音从手机或任意浏览器遥控 DSH 智能体，回复直接朗读；出站加密隧道，无需公网 IP。
 - [Andrew1517H/qq-bridge](https://github.com/Andrew1517H/qq-bridge) —— QQ 群归档、群上下文拼接、OneBot 11 / LLBot（NTQQ）适配与 DSH 插件的 TypeScript 工具包。
 - [LeeonDaa/dsh-gitcode-region-bridge](https://github.com/LeeonDaa/dsh-gitcode-region-bridge) —— DSH 插件：把 GitCode Issue 房间作为区域 agent 邮箱，提供按地址收发工具、兼容 ChatBridge gcchat:v1，并带插件内配置页。
+- [lxwxy62-design/dsh-line-bot](https://github.com/lxwxy62-design/dsh-line-bot) —— 面向 DeepSeek Harness 的微信（iLink）与 QQ 私聊双通道插件，含 Web 设置面板、定时提醒、免打扰通知、SQLite 回执存储、脱敏备份恢复与 Windows 安装器。
