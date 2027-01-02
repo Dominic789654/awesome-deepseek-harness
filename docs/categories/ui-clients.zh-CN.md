@@ -3107,3 +3107,4 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [LiangshouX/dsh-ide-workbench](https://github.com/LiangshouX/dsh-ide-workbench) —— JetBrains 风格 IDE 工作台：Project、Commit、Git、Terminal 工具窗口，内嵌编辑器，聊天文件链接与发送到对话。
 - [yuan-xin-9997/dsh-ai-suggestion](https://github.com/yuan-xin-9997/dsh-ai-suggestion) —— 在空的 DSH 输入框内以灰色 ghost text 预测下一条消息；Tab 接受，Esc 忽略，不会自动发送。
 - [zzxxchen/WhiteSur-Titlebar-for-DSH](https://github.com/zzxxchen/WhiteSur-Titlebar-for-DSH) —— 为 Linux 上的 DSH Desktop 提供 WhiteSur 风格标题栏窗口按钮。
+- [zexuanl070-del/dsh-intent-interpreter](https://github.com/zexuanl070-del/dsh-intent-interpreter) —— 在 DSH 输入框提供提示词优化（五种模式、流式输出、可撤销、绝不自动发送），并在每条人类消息后追加结构化「意图理解单」，原话不改。
