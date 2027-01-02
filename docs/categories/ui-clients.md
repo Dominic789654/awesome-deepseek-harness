@@ -3143,3 +3143,4 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [Fishes-Releaser/dsh-fyy-current](https://github.com/Fishes-Releaser/dsh-fyy-current) — Current: a product-roadmap panel for DSH desktop that shows the product's current stage, mainline direction and next steps beside the conversation.
 - [samozihu/dsh-plugin-fanren-wallpapers](https://github.com/samozihu/dsh-plugin-fanren-wallpapers) — A Record of a Mortal's Journey to Immortality wallpaper library for DSH: gallery, backdrop replacement and local wallpaper import.
 - [y-Adrian/better-green](https://github.com/y-Adrian/better-green) — Better Green (bean-paste green): an eye-friendly light/dark theme for DSH with a bilingual settings console.
+- [flymysql/Habitat](https://github.com/flymysql/Habitat) — Interactive 3D studio for DSH Web and multi-agent coding (Codex, Claude Code, Pi, OpenCode) with dual monitors, live Git diffs, 3D bookshelf handoffs, and DIY themes.

@@ -3114,3 +3114,4 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [Fishes-Releaser/dsh-fyy-current](https://github.com/Fishes-Releaser/dsh-fyy-current) —— 洋流 Current：DSH 桌面端的侧栏产品航线，展示产品所处阶段、主线方向与下一步。
 - [samozihu/dsh-plugin-fanren-wallpapers](https://github.com/samozihu/dsh-plugin-fanren-wallpapers) —— 《凡人修仙传》洞天壁纸：DSH 壁纸库、图库浏览与背景替换，支持本地上传/导入。
 - [y-Adrian/better-green](https://github.com/y-Adrian/better-green) —— 豆沙绿 / Better Green：DSH 护眼主题，提供浅色/深色主题与双语设置面板。
+- [flymysql/Habitat](https://github.com/flymysql/Habitat) —— 面向 DSH Web 与多 Agent 协同编码（Codex / Claude Code / Pi / OpenCode）的可交互 3D 工作室插件，内置双屏会话与 Git 差异、书架双手递书与 DIY 装扮。
