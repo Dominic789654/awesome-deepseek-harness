@@ -15,6 +15,7 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [G0aT-Shen/dsh-godot-mcp](https://github.com/G0aT-Shen/dsh-godot-mcp) —— 在 DSH（及任何 MCP 客户端）里全盘控制 Godot 引擎：L1 无头操作层 + L2 编辑器实时桥 + L3 运行中游戏控制；一条命令安装（node scripts/setup.mjs）。
 
 <!-- 在此添加条目。 -->
+- [talyami/n8n-invoice-extractor](https://github.com/talyami/n8n-invoice-extractor) —— 零依赖 Node.js 本地 stdio MCP 服务器（4 个工具，v1.6.0）：按 14 条规则静态检查导出的 n8n 2.x/3.0 工作流 JSON、自动迁移 n8n 3.0 已移除的旧节点、切换 OpenAI/OpenRouter/Groq/本地 Ollama 端点，并提供原生节点 Gmail 发票提取模板。MIT。
 - [Archify MCP](https://github.com/tt-a1i/archify/blob/main/docs/mcp.md) —— 零运行时依赖的 Node.js（`>=18`）本地 stdio MCP 服务器（`node archify/bin/archify.mjs mcp`），提供 6 个工具用于图表校验、交互式 HTML 渲染、`.excalidraw` / `.pptx` 导出、快照对比与 8 语言本地静态代码分析。Apache-2.0。
 - [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) —— 轻量纯 Rust MCP 服务器，支持后台桌面自动化、浏览器控制、Shell 执行与文件工具（不抢焦点，支持 macOS、Windows、Linux）。MIT/Apache-2.0。
 - [fumingyang2004/Tulpa](https://github.com/fumingyang2004/Tulpa) —— 通过 MCP 让几乎所有桌面 Agent 都能访问 QQ / 微信的本地数据与功能，甚至直接加入 QQ 群聊、成为你的 AI 群友（Windows 10/11）。
