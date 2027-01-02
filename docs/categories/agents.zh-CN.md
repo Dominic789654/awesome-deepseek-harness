@@ -644,3 +644,8 @@ _可在 DSH 内运行的可复用子 agent / 专用 agent 包。_
 - [SYSUCY/dsh-agent-hub](https://github.com/SYSUCY/dsh-agent-hub) —— DSH 右侧栏插件：自动发现本机 AI agent，按需勾选，只读探测官方额度，展示本地用量统计、每日免费权益与任务路由。
 - [tanson515/dsh-dazongguan](https://github.com/tanson515/dsh-dazongguan) —— 大总管：把 DSH 变成贾维斯式自主代理，统一管理本机多个 agent 与任务，学习习惯与分工，自动巡检、派活、跟进与验收。
 - [yuan-xin-9997/dsh-side-reviewer](https://github.com/yuan-xin-9997/dsh-side-reviewer) —— 把对话中的一条消息交给独立审查会话检查产物：同模型、同推理强度，但独立上下文、共享工作区。
+
+- [dixieWithHeart/dsh-conditional-rules](https://github.com/dixieWithHeart/dsh-conditional-rules) —— DSH 条件规则插件：上下文占用、关键词、回合或工具调用条件满足时向对话注入自定义提醒（上游已不再维护，功能并入 dsh-comfort）。
+- [fly206/dsh-session-rules](https://github.com/fly206/dsh-session-rules) —— Git-only DSH 插件：可收起的会话规则面板，支持每条规则单独注入系统提示词，以及按子代理预设的继承策略。
+- [ivy-lyy/dsh-unfinished-inbox](https://github.com/ivy-lyy/dsh-unfinished-inbox) —— 未竟待办 / Unfinished Inbox：DSH 待办收件箱插件，从历史对话找回尚未拍板或落实的事，并支持回到原对话继续。
+- [ssuper1/dsh-model-behavior](https://github.com/ssuper1/dsh-model-behavior) —— DSH 模型感知行为提示注入：按 provider 分组、逐模型勾选，并支持按模型覆盖提示词。

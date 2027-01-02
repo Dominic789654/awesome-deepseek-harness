@@ -1776,3 +1776,14 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [realmcu/dsh-honeygui-designer](https://github.com/realmcu/dsh-honeygui-designer) —— 在 DSH 右侧面板打开 HoneyGUI 设计器，编辑本机工程目录的 ui/*.hml；注册校验、C 代码生成、编译与读取实时选区等工具。
 - [wavvoice88/dsh-voice-autosend](https://github.com/wavvoice88/dsh-voice-autosend) —— DSH 桌面版免手语音输入插件：预录不丢首字，自动停录、转写并发送。
 - [yuan-xin-9997/dsh-config-transfer](https://github.com/yuan-xin-9997/dsh-config-transfer) —— 按类别导出与导入 DSH 插件 bundle、插件配置、MCP 服务器与 agent 预设。
+
+- [LJK0890/dsh-image](https://github.com/LJK0890/dsh-image) —— DSH 图片生成插件（包名 dsh-imagegen）：通过模型路由调用 GPT/Gemini 等生图模型，支持 generate_image 工具与直接对话生图。
+- [muyangplus/algotrace](https://github.com/muyangplus/algotrace) —— 算迹 AlgoTrace：信息学竞赛全流程跟踪教学平台，支持讲评代码、成绩跟踪与弱点分析，并提供把页面嵌入 DSH 的插件。
+- [strange2000/koe-tts-panel](https://github.com/strange2000/koe-tts-panel) —— Koe TTS Panel：纯 Rust 单文件离线多语种语音面板与本地 TTS 服务，提供 OpenAI/MiMo 双协议，可供 DSH 等客户端使用。
+- [ThreeBody6666/dshm-magpie](https://github.com/ThreeBody6666/dshm-magpie) —— 华为平板 DSHM 的本地 Magpie 网关与控制台插件（实验版）。
+- [windowsaeronoglass/adaption-rate-limiter](https://github.com/windowsaeronoglass/adaption-rate-limiter) —— DSH 插件：按 API key 的 RPM/TPM 限额排队 Adaption 自定义模型请求，附中文配置说明。
+- [xiedingan315-svg/dsh-imagegen-community](https://github.com/xiedingan315-svg/dsh-imagegen-community) —— DSH 生图插件社区版：对话生图、参考图编辑、Skill 与无限画布；基于 dickpy/dsh-imagegen 独立维护。
+- [xxg666131/dph-plugin](https://github.com/xxg666131/dph-plugin) —— 通过 Canva 可画 MCP 把 Canva 账号接入 DSH：查找并读取最近的设计、创建和编辑可编辑设计，并按需导出成品。
+- [y1297053372/magpie-capy-bridge](https://github.com/y1297053372/magpie-capy-bridge) —— Magpie 的 Capy AI 供应商插件：设备隧道、原生工具协议与占位 MCP 桥接，兼容 DSH、Claude Code、Codex、OpenCode、Cline 等客户端，支持 SQLite 持久化。
+- [Darren-Tseng/dsh-arc-hub](https://github.com/Darren-Tseng/dsh-arc-hub) —— DSH 的 Arc Hub：Architect Inference 模型路由与供应商选择、实时报价与费用对比、本地用量与花费、prompt 缓存保活与 TTL 探测。
+- [Z-Puyu/dsh-discussion-and-plan](https://github.com/Z-Puyu/dsh-discussion-and-plan) —— DSH 插件：按工作区维护讨论草稿与文本批注，并附带 discuss-and-plan skill。

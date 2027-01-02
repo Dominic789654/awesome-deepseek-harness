@@ -1338,3 +1338,5 @@ _DeepSeek 原生 / DeepSeek 优先的 agent harness、coding agent，以及运�
 - [ruyi-do/ruyi](https://github.com/ruyi-do/ruyi) —— DeepSeek 原生、效果驱动的编码 agent 运行时：仅追加的 SQLite 事件日志、确定性内核，以及负责执行、权限仲裁、快照回滚、崩溃恢复与 OS 沙箱的 Go 宿主。
 - [XiaoleC05/dsh-harness-engines](https://github.com/XiaoleC05/dsh-harness-engines) —— DSH 插件：把每个会话绑定到单一引擎，如 Kimi Code、Claude Code、Codex、ZCode、MiniMax Code、Antigravity、Grok Build、OpenCode、Oh My Pi 或原生 DeepSeek。
 - [yoookas/dsh-docker](https://github.com/yoookas/dsh-docker) —— 跟踪上游 deepseek-harness 的 devtools 标签，自动构建带 OpenSSH 与 gh 的镜像并发布到 Release。
+
+- [dixieWithHeart/dsh-notify-chime](https://github.com/dixieWithHeart/dsh-notify-chime) —— DSH 插件：工作完成、中断、出错或 Agent 提问时播放提示音，可选 Windows Toast。

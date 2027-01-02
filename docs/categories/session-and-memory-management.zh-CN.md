@@ -1369,3 +1369,5 @@ _跨会话记忆、checkpoint、会话置顶与导航插件。_
 - [yuan-xin-9997/dsh-global-session-search](https://github.com/yuan-xin-9997/dsh-global-session-search) —— 搜索全部 DSH 会话内容：兼容中文的精确匹配、分组摘要与跳转到会话，仅在本地 Web UI 运行。
 - [ztan4706/dsh-handoff-torch](https://github.com/ztan4706/dsh-handoff-torch) —— DSH 插件：会话到线时自动交接、起下一棒，并保留可回看的链路。
 - [ywsldxk/dsh-cerebellum](https://github.com/ywsldxk/dsh-cerebellum) —— 面向 DSH 长上下文会话的可选记忆与增量上下文压缩插件：通过 tail-handoff 与 cache-fork 做缓存友好的后台整理、压缩前注入备忘，并按需回源历史证据。MIT。
+
+- [byjameson/SuperAgent-DSH](https://github.com/byjameson/SuperAgent-DSH) —— 面向 DSH 的 SuperAgent：本地优先的结构化记忆、无损归档与记忆/历史工具（Cordis 插件）。

@@ -710,3 +710,8 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [wushenjiaotu-ui/autocad-master](https://github.com/wushenjiaotu-ui/autocad-master) —— 面向 DeepSeek / DSH 的 Skill：AutoCAD/DXF 国标工程制图、GB 50017 结构验算、STRtree 碰撞审计与 Word OMML 计算书。
 - [ZZR-rui-997/dsh-project-dept](https://github.com/ZZR-rui-997/dsh-project-dept) —— project-dept skill 及注册它的 bundle：开场闸门、带独立盲审的三层验收、基线自查与交付台账。
 - [ctsien-neuro/lab-ops](https://github.com/ctsien-neuro/lab-ops) — 面向科研课题组的纯 Markdown 五套记录（人·事·思·器·规）：零依赖 Python 只读体检、写前权限守卫、组内标准 Protocol 版本与系列管理、完整中英双语，支持 DSH 侧边栏离线看板插件（dsh-plugin 分支，MIT）。
+
+- [jjackbauer/subtitle-translation-skills](https://github.com/jjackbauer/subtitle-translation-skills) —— DSH 字幕翻译 skills：独立审校、确定性检查、原声恢复与音频驱动的说话人识别。
+- [zxh1685305783-design/dsh-skills](https://github.com/zxh1685305783-design/dsh-skills) —— 两个项目级 DSH skill：期末复习习题册生成器与多语种阅读助手。
+- [zxh1685305783-design/multilingual-reading-assistant](https://github.com/zxh1685305783-design/multilingual-reading-assistant) —— DSH skill：把外语书整理成可复用的 A4 精读资料，含生词首现排序、地道表达与练习。
+- [zxh1685305783-design/university-final-exam-preparation](https://github.com/zxh1685305783-design/university-final-exam-preparation) —— DSH skill：根据课程材料生成题源可追溯、答案可核验的 A4 期末复习习题册。

@@ -61,3 +61,5 @@
 - [ihuajiu/deepseek-harness-dsh-plugin-security-scan-report-daily](https://github.com/ihuajiu/deepseek-harness-dsh-plugin-security-scan-report-daily) —— DeepSeek Harness 插件生态的每日静态安全扫描日报。
 - [java2coffee/deepseek-harness-101](https://github.com/java2coffee/deepseek-harness-101) —— DeepSeek Harness 中文图文实战教程，从入门使用到源码架构解析。
 - [PPY9991/dsh-data-coach](https://github.com/PPY9991/dsh-data-coach) —— 数据实验室：在 DeepSeek Harness 中从零学习数据分析的互动插件。
+
+- [Blizzard685/dsh-cua-research](https://github.com/Blizzard685/dsh-cua-research) —— DSH CUA 改进调研：现状分析、开源方案对标与按优先级排列的改进建议。

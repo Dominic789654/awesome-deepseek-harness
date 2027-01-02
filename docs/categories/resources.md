@@ -61,3 +61,5 @@
 - [ihuajiu/deepseek-harness-dsh-plugin-security-scan-report-daily](https://github.com/ihuajiu/deepseek-harness-dsh-plugin-security-scan-report-daily) — Daily static security scan report of the DeepSeek Harness plugin ecosystem.
 - [java2coffee/deepseek-harness-101](https://github.com/java2coffee/deepseek-harness-101) — Chinese illustrated hands-on tutorial for DeepSeek Harness, from first use to source-code architecture.
 - [PPY9991/dsh-data-coach](https://github.com/PPY9991/dsh-data-coach) — Data Lab: an interactive plugin for learning data analysis from scratch inside DeepSeek Harness.
+
+- [Blizzard685/dsh-cua-research](https://github.com/Blizzard685/dsh-cua-research) — Research notes on DSH CUA improvements: current-state analysis, comparison with open-source options, and prioritized improvement proposals.

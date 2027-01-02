@@ -128,3 +128,5 @@ _Long-running loop workflows: auto-research, deep-research, self-refine, iterati
 - [6zev/dsh-self-evolve](https://github.com/6zev/dsh-self-evolve) — Hermes-style self-learning plugin for DeepSeek Harness: the agent proactively saves skills and lessons, decides when to reflect, runs a split-cadence background review, and keeps a ledger with undo.
 - [dataelement/mimico](https://github.com/dataelement/mimico) — Self-hosted autonomous agent that builds itself: explores recursive self-improvement, writes its own tools and plugins, and creates other agents for long-term goals; its agents, plugins and sessions run on DeepSeek Harness.
 - [Zaljun/dsh-ralph](https://github.com/Zaljun/dsh-ralph) — Foreground fresh-agent Ralph loop plugin for DeepSeek Harness.
+
+- [dixieWithHeart/dsh-doom-loop-guard](https://github.com/dixieWithHeart/dsh-doom-loop-guard) — DSH plugin that detects repetitive reasoning loops (doom loop) and responds with a nudge, a cut, or a chime; logs each hit. Upstream notes it is no longer maintained; features are merged into dsh-comfort.
