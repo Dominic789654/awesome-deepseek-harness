@@ -230,6 +230,7 @@ _为 agent 提供外部服务（镜像仓库、故障响应、客服工单）能
 - [1015677515/dsh-prompt-ErrorNotes-desk](https://github.com/1015677515/dsh-prompt-ErrorNotes-desk) — DSH 插件：全局提示词/对话提示词，附错误记录功能。
 - [chenyifawan-cell/dsh-litellm-extra-headers](https://github.com/chenyifawan-cell/dsh-litellm-extra-headers) — DSH 插件：为指定 provider 与上游 host 的 OpenAI 兼容 chat/completions 请求注入 body 级 extra_headers（能穿过 LiteLLM 中继的唯一注入点）。
 - [GaoHu1997/dsh-model-think-level](https://github.com/GaoHu1997/dsh-model-think-level) — DSH 插件：按模型设置思考等级（think level）。
+- [getfigala/dsh-figala](https://github.com/getfigala/dsh-figala) —— 把本地文件夹或 GitHub 仓库部署到 Figala（位于欧盟的应用平台），可同时创建 PostgreSQL 数据库。包含七个技能和托管的 MCP 服务器；首次部署无需账号，之后可通过认领链接保留应用。MIT。
 - [Shuai-S/dsh-sub2api-sync](https://github.com/Shuai-S/dsh-sub2api-sync) — DSH 插件：把一个 sub2api 实例的 groups、keys 与 models 同步进 dsh-llm-pi-ai 的 provider routes——一个中继 key 对应一个 provider。
 - [xt765/dsh-milestone-guard](https://github.com/xt765/dsh-milestone-guard) — 阶段性结论软强制守卫插件（milestone progress soft-enforcement guard）。
 - [Arlenman/dsh-backup-sync](https://github.com/Arlenman/dsh-backup-sync) —— DSH 备份 / 换机同步插件：把技能、插件、配置、记忆、待办打成一个包，换机时按模块做带基线的三方合并导入。
