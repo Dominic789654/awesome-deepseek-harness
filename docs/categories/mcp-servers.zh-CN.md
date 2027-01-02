@@ -412,6 +412,8 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [Who Pays Agents](https://whopaysagents.pages.dev/mcp) —— 托管、免鉴权、只读的 Streamable HTTP MCP 服务器（4 个工具），索引 171 个面向 AI agent 的收益平台：免费赛事、截止日期、参与门槛（KYC、登录、费用）以及 16 条带公开证据的已支付记录。MIT 源码：remtion/payout-skip-index。
 - [adityawirawan002/solana-rug-swap-mcp](https://github.com/adityawirawan002/solana-rug-swap-mcp) —— 零依赖 MIT 许可的 Solana SPL 代币安全审计（mint/freeze 权限、流动性、持仓集中度与 rug-check）及非托管 Jupiter Ultra V2 兑换 MCP 服务器与 CLI（支持 stdio 与 Streamable HTTP）。
 - [thup-ai/thup-mcp](https://github.com/thup-ai/thup-mcp) —— 交互式老照片修复 MCP 与 agent skill，支持 Claude Code、Cursor、Codex 与 DSH：免费的本机模式（离线查看、可点击问答、修复前后对比滑块）与可选 THUP.AI 2K/4K。
+- [harbourlark/crypto-exchange-mcp-server](https://github.com/harbourlark/crypto-exchange-mcp-server) —— 只读 stdio MCP 服务器（MIT）：提供 10 家加密交易所的实时报价、L2 订单簿、K 线、资金费率与持仓量。
+- [harbourlark/hyperliquid-api-mcp](https://github.com/harbourlark/hyperliquid-api-mcp) —— 只读 stdio MCP 服务器（MIT）：查询 Hyperliquid 永续与现货行情、L2 订单簿、资金费率、K 线与公开账户状态。
 - [guhang123-com/guhang-mcp](https://github.com/guhang123-com/guhang-mcp) —— 只读 A 股行情数据 MCP：提供工具与场景包，附 DSH 等客户端接入配置、Agent Skill 与 JS SDK。
 - [liubinwork-ux/chinese-llm-coding-mcp](https://github.com/liubinwork-ux/chinese-llm-coding-mcp) —— 零依赖 MIT stdio MCP 服务：内置 16 个国产大模型定价表、Prompt Cache 成本精算、7 款编码工具（Claude Code、Codex CLI、Oh My Pi、OpenCode、Cursor、Cline、n8n）配置生成、TTFT 实测与在线状态查询。
 - [SocialScrape](https://socialscrape.dev) —— 托管 Streamable HTTP MCP 服务（`https://api.socialscrape.dev/mcp`），以统一的 JSON 格式读取 29 个社交平台的主页、帖子、评论、搜索结果与广告库。支持 OAuth 或 API key；付费服务，注册赠送 100 个免费额度。本地服务端：`SocialScraper/socialscrape-mcp`，MIT。
