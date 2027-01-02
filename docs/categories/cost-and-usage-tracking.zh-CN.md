@@ -686,4 +686,5 @@ _token 用量、成本看板与预算告警插件。_
 - [Qian-CH/DSH_Meter](https://github.com/Qian-CH/DSH_Meter) —— DSH 侧栏里的紧凑双环余额与 token 用量仪表。
 - [smalltat/dsh-openkodo-quota](https://github.com/smalltat/dsh-openkodo-quota) —— 在 DSH 里显示 OpenKodo 订阅额度与用量：按 API key 的额度卡片、可选的控制台侧花费、团队用量与模型目录实时同步。
 - [imeepos/gopulse](https://github.com/imeepos/gopulse) —— 本地优先的用量监控与多账号路由，支持 DSH 及其他 OpenAI 兼容客户端。
+- [liubinwork-ux/chinese-llm-coding-kit](https://github.com/liubinwork-ux/chinese-llm-coding-kit) —— 零依赖 MIT 命令行工具与 Agent Skill：测算 16 个国产大模型 Prompt Cache 编码成本、实测 TTFT 并一键生成双层路由配置（`npx chinese-llm-coding-kit`）。
 - [ochprince/model-route](https://github.com/ochprince/model-route) —— 面向 DeepSeek Harness 的按轮模型路由与右栏成本看板：把 Haiku/Sonnet/Opus 映射到已有 provider 路由，并将实际花费与全 Opus 基准对比（Apache-2.0）。
