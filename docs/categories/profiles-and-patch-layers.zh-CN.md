@@ -369,3 +369,4 @@ _DSH 的核心组合机制：一个 **profile** 叠加各 bundle 的 patch 层�
 - [cningan/dsh-preset-builder](https://github.com/cningan/dsh-preset-builder) —— 构建自定义 DSH Agent 预设的 GUI 工作区：收集包条目、编辑分组与配置，保存为普通预设声明。
 - [Dstrue/dsh-private-persona](https://github.com/Dstrue/dsh-private-persona) —— 自用 Agent 预设集：目前为一位光学 / 天文 / 太阳物理观测者人设，使用 standard 工具面并带跨会话长期记忆。
 - [Dstrue/dsh-whale-loli-standard](https://github.com/Dstrue/dsh-whale-loli-standard) —— 鲸鱼娘 Agent 预设（三个版本），沿用官方 standard 预设的整套工具面，共用一个会自动维护的长期记忆。
+- [forrestsweet/dsh-profile-medic](https://github.com/forrestsweet/dsh-profile-medic) —— 离线 CLI：检查 DSH profile 的 bundle 选择、依赖、pnpm lockfile、包 manifest、bundle patch 与插件操作锁是否一致，并仅对显式指定的健康本地 bundle 执行带备份的原子写入恢复（MIT）。
