@@ -3137,3 +3137,9 @@ _Desktop, web, terminal, or editor front-ends for DSH._
 - [yuan-xin-9997/dsh-ai-suggestion](https://github.com/yuan-xin-9997/dsh-ai-suggestion) — Predicts the next message as gray ghost text in the empty DSH composer; Tab accepts, Esc dismisses, nothing is sent automatically.
 - [zzxxchen/WhiteSur-Titlebar-for-DSH](https://github.com/zzxxchen/WhiteSur-Titlebar-for-DSH) — WhiteSur-style titlebar window buttons for DSH Desktop on Linux.
 - [xuhao1/gemini-chan-theme](https://github.com/xuhao1/gemini-chan-theme) — Four anime characters that follow the model of the session, with animated portraits, chat busts and bubbles in dark and light. Unofficial fan work; code MIT, artwork non-commercial with credit.
+
+- [0x2fovo/DSH-Codinput](https://github.com/0x2fovo/DSH-Codinput) — Editor-style input panel that replaces the DSH chat composer with a code-editor-like input surface.
+- [c-ling/dsh-plugin-pet](https://github.com/c-ling/dsh-plugin-pet) — Desktop pet plugin for DSH Web and desktop: live mood overlay, standalone pet page reached from the avatar menu, built-in/custom sprites and local progression.
+- [Fishes-Releaser/dsh-fyy-current](https://github.com/Fishes-Releaser/dsh-fyy-current) — Current: a product-roadmap panel for DSH desktop that shows the product's current stage, mainline direction and next steps beside the conversation.
+- [samozihu/dsh-plugin-fanren-wallpapers](https://github.com/samozihu/dsh-plugin-fanren-wallpapers) — A Record of a Mortal's Journey to Immortality wallpaper library for DSH: gallery, backdrop replacement and local wallpaper import.
+- [y-Adrian/better-green](https://github.com/y-Adrian/better-green) — Better Green (bean-paste green): an eye-friendly light/dark theme for DSH with a bilingual settings console.

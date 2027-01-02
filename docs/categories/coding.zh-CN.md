@@ -587,3 +587,5 @@ _代码生成、重构、审查、仓库级工程插件。_
 - [drypeek/dsh-git-multirepo](https://github.com/drypeek/dsh-git-multirepo) —— 把 DSH 工作区内所有 Git 仓库的提交与未提交改动汇总到一条时间线。
 - [YOMXXX/dsh-walkthrough](https://github.com/YOMXXX/dsh-walkthrough) —— 把编码任务转成可评审的验收走查：先列清单、提供确定性证据、每个版本生成自包含 HTML 回执，并把评审意见回传给 agent。
 - [miorin-chan/dsh-repo-atelier](https://github.com/miorin-chan/dsh-repo-atelier) —— DeepSeek Harness 右侧栏的 Repo Atelier：展示 Git 与 Jujutsu 仓库的工作区改动、逐项 diff 和带泳道图的历史，并提供分支、远程分支、标签与提交操作以及一键同步上游。
+
+- [btboys/dsh-project-run](https://github.com/btboys/dsh-project-run) —— DSH 插件：类似 IDEA Run Configuration 的项目启动工具栏，支持 Spring Boot、IDEA 导入与前端脚本。

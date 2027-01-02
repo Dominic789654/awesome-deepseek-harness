@@ -687,3 +687,5 @@ _Token usage, cost dashboards, and budget-alert plugins._
 - [imeepos/gopulse](https://github.com/imeepos/gopulse) — Local-first usage monitor and multi-account router for DeepSeek Harness and other OpenAI-compatible clients.
 - [liubinwork-ux/chinese-llm-coding-kit](https://github.com/liubinwork-ux/chinese-llm-coding-kit) — Zero-dependency MIT CLI & Agent Skill for estimating coding-agent Prompt Cache costs, benchmarking live TTFT, and generating dual-tier configs across 16 Chinese LLMs (`npx chinese-llm-coding-kit`).
 - [ochprince/model-route](https://github.com/ochprince/model-route) — Per-turn model routing and a right-sidebar cost dashboard for DeepSeek Harness: map Haiku/Sonnet/Opus to existing provider routes and compare actual spend against an all-Opus baseline (Apache-2.0).
+
+- [LegifyX/dsh-usage](https://github.com/LegifyX/dsh-usage) — LegifyX fork of dsh-usage for DSH: DeepSeek account balance and deeprelay subscription meters (monthly and rolling 7-day input/output) in the Usage tab and sidebar card.

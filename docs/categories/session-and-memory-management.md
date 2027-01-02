@@ -1371,3 +1371,5 @@ _Cross-session memory, checkpoints, pinning, and session navigation plugins._
 - [yuan-xin-9997/dsh-global-session-search](https://github.com/yuan-xin-9997/dsh-global-session-search) — Searches the content of every DSH session with CJK-friendly literal matching, grouped snippets and jump-to-session, in the web UI and local only.
 - [ztan4706/dsh-handoff-torch](https://github.com/ztan4706/dsh-handoff-torch) — DSH plugin that hands a session over to the next one at the end of a stretch, starts the following leg and keeps a reviewable chain.
 - [ywsldxk/dsh-cerebellum](https://github.com/ywsldxk/dsh-cerebellum) — Opt-in memory and incremental context compression for long DSH sessions: cache-friendly background curation via tail-handoff and cache-fork, pre-compaction notes, and on-demand evidence recall. MIT.
+
+- [byjameson/SuperAgent-DSH](https://github.com/byjameson/SuperAgent-DSH) — SuperAgent for DSH: local-first structured memory, lossless archive, and memory/history tools (Cordis plugin).

@@ -3108,3 +3108,9 @@ _DSH 的桌面、网页、终端或编辑器前端。_
 - [yuan-xin-9997/dsh-ai-suggestion](https://github.com/yuan-xin-9997/dsh-ai-suggestion) —— 在空的 DSH 输入框内以灰色 ghost text 预测下一条消息；Tab 接受，Esc 忽略，不会自动发送。
 - [zzxxchen/WhiteSur-Titlebar-for-DSH](https://github.com/zzxxchen/WhiteSur-Titlebar-for-DSH) —— 为 Linux 上的 DSH Desktop 提供 WhiteSur 风格标题栏窗口按钮。
 - [xuhao1/gemini-chan-theme](https://github.com/xuhao1/gemini-chan-theme) —— 四位二次元角色随会话模型登场，带动态立绘、回复半身像和气泡，深浅两套。非官方同人作品，代码 MIT，立绘署名且非商用。
+
+- [0x2fovo/DSH-Codinput](https://github.com/0x2fovo/DSH-Codinput) —— 把 DSH 聊天输入框换成编辑器式输入面板的插件。
+- [c-ling/dsh-plugin-pet](https://github.com/c-ling/dsh-plugin-pet) —— DSH（Web / 桌面端）桌面电子宠物插件：实时心情浮层、头像菜单进入的独立宠物页面、内置/自定义精灵图与本地养成。
+- [Fishes-Releaser/dsh-fyy-current](https://github.com/Fishes-Releaser/dsh-fyy-current) —— 洋流 Current：DSH 桌面端的侧栏产品航线，展示产品所处阶段、主线方向与下一步。
+- [samozihu/dsh-plugin-fanren-wallpapers](https://github.com/samozihu/dsh-plugin-fanren-wallpapers) —— 《凡人修仙传》洞天壁纸：DSH 壁纸库、图库浏览与背景替换，支持本地上传/导入。
+- [y-Adrian/better-green](https://github.com/y-Adrian/better-green) —— 豆沙绿 / Better Green：DSH 护眼主题，提供浅色/深色主题与双语设置面板。

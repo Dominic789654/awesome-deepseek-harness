@@ -455,3 +455,7 @@ _多步 / 多 agent 调度器与输出聚合器。_
 - [TekkenSteve/GoAgent](https://github.com/TekkenSteve/GoAgent) —— 基于 Temporal 与 PostgreSQL 的长跑 agent 工作负载控制面，可把 DeepSeek Harness 作为其 agent 后端之一运行。
 - [cf1875/openspec-delivery](https://github.com/cf1875/openspec-delivery) —— 面向 DSH 的 OpenSpec 交付插件：子代理分别承担方案、开发与独立审查，在隔离功能分支上提交，支持返工轮次、任务门禁与推送前确认。
 - [Demon4999/naiwa-crew](https://github.com/Demon4999/naiwa-crew) —— DSH bundle：新增可选的编码智能体模式，并附带兼容 OpenAI / DeepSeek 接口的独立 Python 编码智能体核心包。
+
+- [albernus-labs/harnessgrid](https://github.com/albernus-labs/harnessgrid) —— 多智能体协作编排：协同 Codex、Antigravity、Claude 与 DeepSeek Harness 做独立评审、带交叉校验的分阶段交接和预批准备份。
+- [chenyaqiang1123/dsh-agent-factory](https://github.com/chenyaqiang1123/dsh-agent-factory) —— 基于 DSH 的证据门禁多智能体软件工厂：任务台账、工作会话、冻结检查、评审结论、合并门、界面证据与可度量指标。
+- [patrickb46-hub/string-harness](https://github.com/patrickb46-hub/string-harness) —— String Harness：面向 DSH 的 loop-first 多智能体编排插件，含 intake 链、worker/supervisor 会话、定时与触发循环。

@@ -407,3 +407,5 @@ _把数据 / 结果变成图表、图形、看板的插件。_
 - [lion231226/dsh-graphify-workbench](https://github.com/lion231226/dsh-graphify-workbench) —— 为 DSH 打造的 Graphify 知识图谱工作台：含配套工具、/graphify 命令、网页、守卫、自动索引与 Skill。
 - [Suxeca/dsh-science-map](https://github.com/Suxeca/dsh-science-map) —— DSH 的 Science Map：把研究推理流程编译为可演进、带关卡约束的进化地图的编译器与工具包。
 - [ryzn0518/dsh-shareboard](https://github.com/ryzn0518/dsh-shareboard) —— DSH 插件：交互式 HTML 仪表盘，支持私有草稿、版本历史与仅受邀共享。
+
+- [xiajuxuanran/dsh-function-grapher](https://github.com/xiajuxuanran/dsh-function-grapher) —— DSH 函数作图面板：绘制函数、滑块、切线与积分，并可由 AI 通过 graph 工具驱动。

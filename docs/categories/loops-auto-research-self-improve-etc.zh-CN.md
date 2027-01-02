@@ -132,3 +132,5 @@ _长时运行的循环工作流：自动研究、深度调研、自我精炼、�
 - [6zev/dsh-self-evolve](https://github.com/6zev/dsh-self-evolve) —— DeepSeek Harness 的 Hermes 风格自学习插件：agent 主动保存技能与经验、自行决定何时反思，按不同节奏做后台复盘，并带台账与撤销。
 - [dataelement/mimico](https://github.com/dataelement/mimico) —— 自托管自治 agent：探索递归自我改进，自己编写工具与插件、创建其他 agent 来推进长期目标，其 agent、插件与会话运行在 DeepSeek Harness 上。
 - [Zaljun/dsh-ralph](https://github.com/Zaljun/dsh-ralph) —— DSH 的前台 fresh-agent Ralph 循环插件。
+
+- [dixieWithHeart/dsh-doom-loop-guard](https://github.com/dixieWithHeart/dsh-doom-loop-guard) —— DSH 插件：检测推理中的重复循环（doom loop），命中时提醒、截断或响铃，并写入防护记录（上游已不再维护，功能并入 dsh-comfort）。

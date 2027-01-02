@@ -590,3 +590,5 @@ _Code generation, refactoring, review, repo-level engineering plugins._
 - [drypeek/dsh-git-multirepo](https://github.com/drypeek/dsh-git-multirepo) — Shows commits and uncommitted changes from every Git repository in a DSH workspace in one timeline.
 - [YOMXXX/dsh-walkthrough](https://github.com/YOMXXX/dsh-walkthrough) — Turns a coding task into a reviewable acceptance walkthrough for DeepSeek Harness: checklist first, deterministic evidence, a self-contained HTML receipt per version, and review notes back to the agent.
 - [miorin-chan/dsh-repo-atelier](https://github.com/miorin-chan/dsh-repo-atelier) — Repo Atelier in the DeepSeek Harness right sidebar: working changes, per-change diffs and history with a lane graph for Git and Jujutsu repositories, plus branch, remote-branch, tag and commit actions with one-click upstream sync.
+
+- [btboys/dsh-project-run](https://github.com/btboys/dsh-project-run) — Project run toolbar for DSH, similar to IDEA Run Configurations: Spring Boot, IDEA import and frontend scripts.

@@ -1337,3 +1337,5 @@ _DeepSeek-native or DeepSeek-first agent harnesses / coding agents, plus runtime
 - [ruyi-do/ruyi](https://github.com/ruyi-do/ruyi) — DeepSeek-native, effect-driven coding agent runtime: an append-only SQLite event log, a deterministic kernel, and a Go host handling execution, permission arbitration, snapshot revert, crash recovery and OS sandboxing.
 - [XiaoleC05/dsh-harness-engines](https://github.com/XiaoleC05/dsh-harness-engines) — DSH plugins that bind each session to one engine, such as Kimi Code, Claude Code, Codex, ZCode, MiniMax Code, Antigravity, Grok Build, OpenCode, Oh My Pi or native DeepSeek.
 - [yoookas/dsh-docker](https://github.com/yoookas/dsh-docker) — Tracks upstream deepseek-harness devtools tags and rebuilds a Docker image with OpenSSH and gh, publishing it to releases.
+
+- [dixieWithHeart/dsh-notify-chime](https://github.com/dixieWithHeart/dsh-notify-chime) — DSH plugin that plays notification sounds on task completion, interruption, errors and agent questions (optional Windows toast).

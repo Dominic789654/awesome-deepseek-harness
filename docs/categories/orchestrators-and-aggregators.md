@@ -438,3 +438,7 @@ _Multi-step / multi-agent schedulers and output aggregators._
 - [TekkenSteve/GoAgent](https://github.com/TekkenSteve/GoAgent) — Durable control plane for long-running agent workloads on Temporal and PostgreSQL; can run DeepSeek Harness as one of its agent backends.
 - [cf1875/openspec-delivery](https://github.com/cf1875/openspec-delivery) — OpenSpec delivery plugin for DSH: subagent stages for plan, development and independent review on an isolated feature branch, with rework rounds, task gates and confirmation before push.
 - [Demon4999/naiwa-crew](https://github.com/Demon4999/naiwa-crew) — DSH bundle adding an optional coding agent mode, plus a standalone Python coding agent core package compatible with OpenAI and DeepSeek APIs.
+
+- [albernus-labs/harnessgrid](https://github.com/albernus-labs/harnessgrid) — Multi-agent orchestration for Codex, Antigravity, Claude and DSH: independent reviews, staged handoffs with cross-checks, and pre-approved backups.
+- [chenyaqiang1123/dsh-agent-factory](https://github.com/chenyaqiang1123/dsh-agent-factory) — Evidence-gated multi-agent software factory for DSH: task ledger, worker sessions, frozen checks, review verdicts, merge gates, UI evidence and measured metrics.
+- [patrickb46-hub/string-harness](https://github.com/patrickb46-hub/string-harness) — String Harness: loop-first multi-agent orchestration plugin for DSH with an intake chain, worker/supervisor sessions, timed and trigger loops.
