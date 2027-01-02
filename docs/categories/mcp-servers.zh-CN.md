@@ -413,6 +413,7 @@ _向 DSH 贡献工具 / prompt / 资源的 Model Context Protocol server。_
 - [adityawirawan002/solana-rug-swap-mcp](https://github.com/adityawirawan002/solana-rug-swap-mcp) —— 零依赖 MIT 许可的 Solana SPL 代币安全审计（mint/freeze 权限、流动性、持仓集中度与 rug-check）及非托管 Jupiter Ultra V2 兑换 MCP 服务器与 CLI（支持 stdio 与 Streamable HTTP）。
 - [thup-ai/thup-mcp](https://github.com/thup-ai/thup-mcp) —— 交互式老照片修复 MCP 与 agent skill，支持 Claude Code、Cursor、Codex 与 DSH：免费的本机模式（离线查看、可点击问答、修复前后对比滑块）与可选 THUP.AI 2K/4K。
 - [guhang123-com/guhang-mcp](https://github.com/guhang123-com/guhang-mcp) —— 只读 A 股行情数据 MCP：提供工具与场景包，附 DSH 等客户端接入配置、Agent Skill 与 JS SDK。
+- [oxylabs/web-api-mcp](https://github.com/oxylabs/web-api-mcp) —— Oxylabs Web API 的 MCP 服务器，可自托管或使用 Oxylabs 托管版：网页搜索、公司搜索、将页面抓取为 Markdown 或 JSON，以及专用抓取端点，共七个只读工具。MIT；需要 Oxylabs Web API key。
 - [ldc861117/jev-perspective-video-safety-gate-mcp](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) —— MIT 许可的 Google Perspective API 平滑迁移与多模态短视频安全合规门禁 MCP 服务器（支持 stdio 与 Streamable HTTP），内置 200+ 项全球 AI/隐私/内容合规校验包。
 - [AnalystAIlab/dsh-plugin-analyst-ai](https://github.com/AnalystAIlab/dsh-plugin-analyst-ai) — 将 analyst.ai 实时 QA 测试 MCP 服务（网页、Android .apk、本地服务）接入 DSH，支持免配置访客模式、凭据中心鉴权与排序 Bug 复测。MIT。
 - [WHONOTDESIGNIT/ishine-b2b-mcp](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) —— 面向 B2B 采购的远程 MCP 服务器，覆盖家用 IPL 脱毛与 LED 光疗设备：10 个免 key 的只读目录工具（产品、MOQ、认证、订单条款、政策、资质流程），2 个免 key 但仅在买家明确同意后才会把联系方式转给厂商的提交工具，2 个需要厂商签发 key 的工具；Streamable HTTP 端点 https://mcp.iplmanufacturer.com/mcp。MIT。
