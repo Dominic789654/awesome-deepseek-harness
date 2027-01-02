@@ -709,3 +709,4 @@ _打包好的任务能力（基于 markdown 的 skill、工具包）。_
 - [sevastopol36/dsh-skill-eye-tracking-analysis](https://github.com/sevastopol36/dsh-skill-eye-tracking-analysis) —— DSH 用户 skill：视频眼动（VOG）分析——时间基准诊断、x-t / y-t / x-y 视图、跨缺口扫视检测与检测审计。
 - [wushenjiaotu-ui/autocad-master](https://github.com/wushenjiaotu-ui/autocad-master) —— 面向 DeepSeek / DSH 的 Skill：AutoCAD/DXF 国标工程制图、GB 50017 结构验算、STRtree 碰撞审计与 Word OMML 计算书。
 - [ZZR-rui-997/dsh-project-dept](https://github.com/ZZR-rui-997/dsh-project-dept) —— project-dept skill 及注册它的 bundle：开场闸门、带独立盲审的三层验收、基线自查与交付台账。
+- [ctsien-neuro/lab-ops](https://github.com/ctsien-neuro/lab-ops) — 面向科研课题组的纯 Markdown 五套记录（人·事·思·器·规）：零依赖 Python 只读体检、写前权限守卫、组内标准 Protocol 版本与系列管理、完整中英双语，支持 DSH 侧边栏离线看板插件（dsh-plugin 分支，MIT）。
